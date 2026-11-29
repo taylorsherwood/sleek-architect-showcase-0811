@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { Lock } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 
@@ -257,8 +256,33 @@ const FeaturedProperties = () => {
                 style={{ aspectRatio: "4 / 5", background: "#0C0F24" }}
                 aria-label="Off-Market Opportunities, Exclusive Private Listings"
               >
-                <div className="absolute inset-x-0 top-0 flex items-center justify-center" style={{ height: "45%" }}>
-                  <Lock aria-hidden="true" strokeWidth={1} color="#b9a06c" className="w-[22%] max-w-[96px] h-auto" />
+                <div className="absolute inset-x-0 top-0 flex items-center justify-center" style={{ height: "52%" }}>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 120 120"
+                    fill="none"
+                    className="h-auto w-[30%] max-w-[128px]"
+                  >
+                    <circle cx="60" cy="60" r="45" stroke="#b9a06c" strokeWidth="0.6" />
+                    <circle cx="60" cy="60" r="40" stroke="#b9a06c" strokeWidth="0.4" />
+                    <path
+                      d="M50 57V50a10 10 0 0 1 20 0v7"
+                      stroke="#b9a06c"
+                      strokeWidth="1.7"
+                      strokeLinecap="round"
+                    />
+                    <rect
+                      x="44"
+                      y="57"
+                      width="32"
+                      height="23"
+                      rx="4"
+                      stroke="#b9a06c"
+                      strokeWidth="1.7"
+                    />
+                    <circle cx="60" cy="66" r="2.1" fill="#b9a06c" />
+                    <path d="M60 68v4.5" stroke="#b9a06c" strokeWidth="1.7" strokeLinecap="round" />
+                  </svg>
                 </div>
                 <div
                   aria-hidden="true"

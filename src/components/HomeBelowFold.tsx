@@ -63,6 +63,7 @@ const HomeBelowFold = () => (
     </Suspense>
 
     <FeaturedProperties />
+    <div className="h-12 md:h-20 bg-secondary" aria-hidden="true" />
     <div className="flex justify-center bg-secondary pb-2 md:pb-4">
       <img
         src={evVillaMark.url}

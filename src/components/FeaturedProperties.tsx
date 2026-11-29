@@ -132,14 +132,14 @@ const FeaturedProperties = () => {
               onFocus: () => setActive(index),
               "data-pos": position,
               "aria-label": `${listing.address}${listing.price ? `, ${listing.price}` : ", Exclusive Private Listings"}`,
-              className: "home-deck-card group absolute top-0 left-0 lg:left-[10%] h-full w-[78%] sm:w-[62%] lg:w-[52%] overflow-hidden bg-primary",
+              className: "home-deck-card group absolute top-0 left-[11%] sm:left-[19%] lg:left-[calc(24%-3.5rem)] h-full w-[78%] sm:w-[62%] lg:w-[52%] overflow-hidden bg-primary",
             };
             return listing.link.startsWith("http")
               ? <a key={listing.address} {...cardProps} href={listing.link} target="_blank" rel="noopener noreferrer">{content}</a>
               : <Link key={listing.address} {...cardProps} to={listing.link}>{content}</Link>;
           })}
         </div>
-        <div className="mt-8 lg:mt-0 lg:order-1 flex lg:flex-col items-center justify-center gap-6 lg:shrink-0">
+        <div className="mt-8 lg:mt-0 lg:order-1 flex lg:flex-col items-center justify-center gap-6 lg:shrink-0 lg:w-16">
           <Button type="button" variant="ghost" size="icon" onClick={() => go(1)} aria-label="Next listing" title="Next listing" className="home-deck-arrow rounded-none"><ArrowRight className="w-4 h-4" /></Button>
           <Button type="button" variant="ghost" size="icon" onClick={() => go(-1)} aria-label="Previous listing" title="Previous listing" className="home-deck-arrow rounded-none"><ArrowLeft className="w-4 h-4" /></Button>
           <span aria-live="polite" aria-atomic="true" className="font-display text-sm text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(listings.length).padStart(2, "0")}</span>

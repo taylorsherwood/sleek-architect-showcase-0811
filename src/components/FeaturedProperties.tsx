@@ -72,7 +72,7 @@ const FeaturedProperties = () => {
   const go = (direction: number) => setActive((current) => (current + direction + listings.length) % listings.length);
 
   return (
-    <section className="bg-secondary py-12 md:py-20" aria-labelledby="featured-listings-heading">
+    <section id="featured-properties" className="bg-secondary py-12 md:py-20 scroll-mt-32 md:scroll-mt-28" aria-labelledby="featured-listings-heading">
       <div className="container mx-auto px-6 mb-10 md:mb-14">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div className="max-w-2xl">

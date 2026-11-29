@@ -128,15 +128,25 @@ const Hero = () => {
       <div className="home-editorial-shortcuts absolute z-10 bottom-8 md:bottom-10 inset-x-0 px-6">
         <div className="max-w-5xl mx-auto grid grid-cols-3 gap-4 md:gap-10">
           {[
-            { number: "01", label: "Featured Properties", href: "/search" },
+            { number: "01", label: "Featured Properties", href: "#featured-properties" },
             { number: "02", label: "Private Access", href: "/off-market-real-estate-austin" },
             { number: "03", label: "Explore Austin", href: "/communities" },
           ].map((item) => (
             <Button asChild variant="link" key={item.number} className="home-shortcut h-auto p-0 justify-center whitespace-normal text-primary-foreground hover:text-gold">
-              <Link to={item.href}>
+              {item.href.startsWith("#") ? (
+                <a href={item.href} onClick={(event) => {
+                  const target = document.getElementById(item.href.slice(1));
+                  if (!target) return;
+                  event.preventDefault();
+                  target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
+                }}>
+                  <span className="text-gold text-[10px]">{item.number}</span>
+                  <span className="font-display text-xs md:text-base font-normal">{item.label}</span>
+                </a>
+              ) : <Link to={item.href}>
                 <span className="text-gold text-[10px]">{item.number}</span>
                 <span className="font-display text-xs md:text-base font-normal">{item.label}</span>
-              </Link>
+              </Link>}
             </Button>
           ))}
         </div>

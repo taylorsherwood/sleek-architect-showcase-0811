@@ -113,7 +113,7 @@ const Navigation = ({ editorialHome = false }: { editorialHome?: boolean }) => {
   // Desktop nav item typography
   const desktopLinkStyle: React.CSSProperties = {
     fontFamily: '"Jost", sans-serif',
-    fontSize: "13px",
+    fontSize: "14.5px",
     letterSpacing: "0.04em",
     fontWeight: 500,
     lineHeight: 1,
@@ -412,7 +412,7 @@ const DropdownItem = ({
     className="block relative echelon-dropdown-item"
     style={{
       fontFamily: '"Jost", sans-serif',
-      fontSize: "12.5px",
+      fontSize: "13.5px",
       fontWeight: 500,
       letterSpacing: "0.01em",
       lineHeight: 1.2,

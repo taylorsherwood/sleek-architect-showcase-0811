@@ -1609,7 +1609,7 @@ body.hcs-immersive nav.fixed {
   .home-editorial-nav:not(.is-scrolled) .nav-surface { background: transparent !important; }
   .home-editorial-nav:not(.is-scrolled) .group.cursor-pointer { color: hsl(var(--primary-foreground)) !important; }
   .home-editorial-nav:not(.is-scrolled) .group.cursor-pointer:hover { color: #b9a06c !important; }
-  .home-editorial-nav .group.cursor-pointer { font-size: 10px !important; text-transform: uppercase !important; letter-spacing: 0 !important; }
+  .home-editorial-nav .group.cursor-pointer { font-size: 12px !important; text-transform: uppercase !important; letter-spacing: 0 !important; }
 }
 @media (max-width: 767px) {
   .home-editorial-hero { min-height: 680px; height: 100svh; }

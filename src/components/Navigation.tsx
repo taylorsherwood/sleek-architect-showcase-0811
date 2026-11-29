@@ -485,7 +485,7 @@ const DesktopDropdown = ({
       style={{
         top: "100%",
         left: 0,
-        paddingTop: "3px",
+        paddingTop: "16px",
         // Invisible hover bridge so diagonal cursor moves keep the menu open.
         paddingLeft: "16px",
         paddingRight: "16px",

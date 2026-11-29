@@ -19,3 +19,4 @@
 - Scope reference-inspired homepage presentation through homepage classes and the optional Navigation editorialHome prop so other routes keep their styling.
 - Switch the homepage opening mark and standard header lockup with scroll-state CSS inside Navigation; shared markup keeps prerendering stable and other pages unchanged.
 - Render the homepage neighborhood atlas as an overlapping card deck without scroll pinning; keep every neighborhood link in the DOM and focusable so all remain accessible and crawlable.
+- Reuse the homepage neighborhood deck classes for featured listing cards, retaining all property links in the DOM; this keeps sizing, layering, and motion synchronized between both presentations.

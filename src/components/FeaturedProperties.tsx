@@ -1,5 +1,7 @@
+import { useRef, useState, type MouseEvent } from "react";
 import { Link } from "react-router-dom";
-import ScrollReveal from "@/components/ScrollReveal";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
 
@@ -55,354 +57,92 @@ const properties: {
   },
 ];
 
+const listings = [...properties, {
+  image: "", address: "Off-market opportunities", location: "Austin, TX",
+  price: "", beds: 0, baths: 0, sqft: "",
+  link: "/off-market-real-estate-austin", badge: "Private Access",
+  subtitle: "Exclusive private listings shared only with qualified buyers in our network.",
+  cta: "Request access",
+}];
+
 const FeaturedProperties = () => {
+  const [active, setActive] = useState(0);
+  const touchStart = useRef<number | null>(null);
+  const swiped = useRef(false);
+  const go = (direction: number) => setActive((current) => (current + direction + listings.length) % listings.length);
+
   return (
-    <section
-      className="bg-secondary"
-      style={{ padding: "clamp(80px, 12vw, 120px) 0" }}
-    >
-      <div className="container mx-auto px-6">
-        <div className="max-w-[1200px] mx-auto">
-          <ScrollReveal>
-            <div className="text-center" style={{ marginBottom: "clamp(56px, 8vw, 80px)" }}>
-              <p
-                className="text-gold mb-5"
-                style={{
-                  fontFamily: '"Jost", sans-serif',
-                  fontSize: "0.75rem",
-                  fontWeight: 500,
-                  letterSpacing: "0.3em",
-                  textTransform: "uppercase",
-                }}
-              >
-                Featured Listings
-              </p>
-              <h2
-                className="font-display font-normal text-architectural"
-                style={{
-                  fontFamily: '"Cinzel", serif',
-                  fontSize: "clamp(1.75rem, 4vw, 2.5rem)",
-                  fontWeight: 400,
-                  lineHeight: 1.15,
-                  letterSpacing: "0.02em",
-                  marginBottom: "1.75rem",
-                }}
-              >
-                Exceptional Properties
-              </h2>
-              <div
-                aria-hidden="true"
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: "14px",
-                  margin: "0 auto",
-                }}
-              >
-                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to right, transparent, #b9a06c)" }} />
-                <span
-                  style={{
-                    width: "6px",
-                    height: "6px",
-                    background: "#b9a06c",
-                    transform: "rotate(45deg)",
-                    display: "inline-block",
-                  }}
-                />
-                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to left, transparent, #b9a06c)" }} />
-              </div>
-
-            </div>
-          </ScrollReveal>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 max-w-[400px] md:max-w-[820px] mx-auto" style={{ gap: "16px" }}>
-            {properties.map((p, index) => {
-              const isExternal = p.link.startsWith("http");
-              const Wrapper: any = isExternal ? "a" : Link;
-              const wrapperProps = isExternal
-                ? { href: p.link, target: "_blank", rel: "noopener noreferrer" }
-                : { to: p.link };
-              return (
-                <ScrollReveal key={index} delay={index * 100}>
-                  <Wrapper
-                    {...wrapperProps}
-                    className="expertise-card group relative block w-full overflow-hidden"
-                    style={{ aspectRatio: "4 / 5" }}
-                    aria-label={`${p.address}, ${p.price}`}
-                  >
-                    {p.image ? <img
-                      src={p.image}
-                      alt={p.address}
-                      loading="lazy"
-                      decoding="async"
-                      className="absolute inset-0 w-full h-full object-cover"
-                      style={{ transition: "transform 800ms cubic-bezier(0.22, 1, 0.36, 1)" }}
-                    /> : (
-                      <div className="absolute inset-0 flex items-center justify-center" style={{ background: "#0C0F24" }}>
-                        <img src="/static-assets/echelon-logo-gold-square.webp" alt="" loading="lazy" className="w-[40%] max-w-[280px] h-auto object-contain" />
-                      </div>
-                    )}
-                    <div
-                      aria-hidden="true"
-                      className="absolute inset-0 transition-opacity duration-700"
-                      style={{
-                        background:
-                          "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
-                      }}
-                    />
-                    <div
-                      aria-hidden="true"
-                      className="expertise-card__darken absolute inset-0 opacity-0 transition-opacity duration-700"
-                      style={{ background: "rgba(10,10,12,0.14)" }}
-                    />
-                    {(p as any).sold && (
-                      <div
-                        style={{
-                          position: "absolute",
-                          top: "28px",
-                          left: "-44px",
-                          transform: "rotate(-45deg)",
-                          background: "#b9a06c",
-                          color: "#FFFFFF",
-                          fontFamily: '"Jost", sans-serif',
-                          fontSize: "0.75rem",
-                          fontWeight: 600,
-                          letterSpacing: "0.3em",
-                          textTransform: "uppercase",
-                          padding: "8px 56px",
-                          zIndex: 5,
-                          boxShadow: "0 2px 8px rgba(0,0,0,0.25)",
-                        }}
-                      >
-                        Sold
-                      </div>
-                    )}
-                    <div
-                      className="absolute inset-0 flex flex-col justify-end"
-                      style={{ padding: "clamp(24px, 3.5vw, 40px)" }}
-                    >
-                      <p
-                        style={{
-                          fontFamily: '"Jost", sans-serif',
-                          fontSize: "0.72rem",
-                          fontWeight: 600,
-                          letterSpacing: "0.25em",
-                          textTransform: "uppercase",
-                          color: "#b9a06c",
-                          marginBottom: "0.875rem",
-                        }}
-                      >
-                        {p.badge}
-                      </p>
-                      <h3
-                        style={{
-                          fontFamily: '"Cinzel", serif',
-                          fontSize: "clamp(1.4rem, 2.4vw, 2rem)",
-                          fontWeight: 400,
-                          lineHeight: 1.15,
-                          letterSpacing: "0.02em",
-                          color: "#FAFAF8",
-                          textShadow: "0 1px 18px rgba(10,10,12,0.65)",
-                          marginBottom: "0.875rem",
-                        }}
-                      >
-                        {p.price}
-                      </h3>
-                      <p
-                        style={{
-                          fontFamily: '"Jost", sans-serif',
-                          fontSize: "1rem",
-                          fontWeight: 400,
-                          lineHeight: 1.6,
-                          color: "rgba(250, 250, 248, 0.97)",
-                          textShadow: "0 1px 14px rgba(10,10,12,0.6)",
-                          maxWidth: "400px",
-                          marginBottom: "1.5rem",
-                          textAlign: "left",
-                        }}
-                      >
-                        {(p as any).subtitle
-                          ? (p as any).subtitle
-                          : p.sqft === "—"
-                          ? `${p.location}, private inquiry`
-                          : `${p.address}, ${p.beds} beds · ${p.baths} baths · ${p.sqft} sq ft.`}
-                      </p>
-                      <span
-                        className="expertise-card__cta inline-flex items-center"
-                        style={{
-                          fontFamily: '"Jost", sans-serif',
-                          fontSize: "0.75rem",
-                          fontWeight: 600,
-                          letterSpacing: "0.2em",
-                          textTransform: "uppercase",
-                          color: "#b9a06c",
-                          position: "relative",
-                          paddingBottom: "8px",
-                          alignSelf: "flex-start",
-                        }}
-                      >
-                        <span style={{ position: "relative" }}>
-                          {p.cta ?? "Explore"} →
-                          <span
-                            aria-hidden="true"
-                            className="expertise-card__underline"
-                            style={{
-                              position: "absolute",
-                              left: 0,
-                              bottom: "-6px",
-                              height: "1px",
-                              width: "24px",
-                              background: "#b9a06c",
-                              transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
-                            }}
-                          />
-                        </span>
-                      </span>
-                    </div>
-                  </Wrapper>
-                </ScrollReveal>
-              );
-            })}
-
-            {/* Off-market card, spans full width on second row */}
-            <ScrollReveal delay={properties.length * 100}>
-              <Link
-                to="/off-market-real-estate-austin"
-                className="expertise-card group relative block w-full overflow-hidden"
-                style={{ aspectRatio: "4 / 5", background: "#0C0F24" }}
-                aria-label="Off-Market Opportunities, Exclusive Private Listings"
-              >
-                <div className="absolute inset-x-0 top-0 flex items-center justify-center" style={{ height: "52%" }}>
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 120 120"
-                    fill="none"
-                    className="h-auto w-[30%] max-w-[128px]"
-                  >
-                    <circle cx="60" cy="60" r="45" stroke="#b9a06c" strokeWidth="0.6" />
-                    <circle cx="60" cy="60" r="40" stroke="#b9a06c" strokeWidth="0.4" />
-                    <path
-                      d="M50 57V50a10 10 0 0 1 20 0v7"
-                      stroke="#b9a06c"
-                      strokeWidth="1.7"
-                      strokeLinecap="round"
-                    />
-                    <rect
-                      x="44"
-                      y="57"
-                      width="32"
-                      height="23"
-                      rx="4"
-                      stroke="#b9a06c"
-                      strokeWidth="1.7"
-                    />
-                    <circle cx="60" cy="66" r="2.1" fill="#b9a06c" />
-                    <path d="M60 68v4.5" stroke="#b9a06c" strokeWidth="1.7" strokeLinecap="round" />
-                  </svg>
-                </div>
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-0 transition-opacity duration-700"
-                  style={{
-                    background:
-                      "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
-                  }}
-                />
-                <div
-                  aria-hidden="true"
-                  className="expertise-card__darken absolute inset-0 opacity-0 transition-opacity duration-700"
-                  style={{ background: "rgba(10,10,12,0.14)" }}
-                />
-                <div
-                  className="absolute inset-0 flex flex-col justify-end"
-                  style={{ padding: "clamp(24px, 3.5vw, 40px)" }}
-                >
-                  <p
-                    style={{
-                      fontFamily: '"Jost", sans-serif',
-                      fontSize: "0.72rem",
-                      fontWeight: 600,
-                      letterSpacing: "0.25em",
-                      textTransform: "uppercase",
-                      color: "#b9a06c",
-                      marginBottom: "0.875rem",
-                    }}
-                  >
-                    Private Access
-                  </p>
-                  <h3
-                    style={{
-                      fontFamily: '"Cinzel", serif',
-                      fontSize: "clamp(1.4rem, 2.4vw, 2rem)",
-                      fontWeight: 400,
-                      lineHeight: 1.15,
-                      letterSpacing: "0.02em",
-                      color: "#FAFAF8",
-                      textShadow: "0 1px 18px rgba(10,10,12,0.65)",
-                      marginBottom: "0.875rem",
-                    }}
-                  >
-                    Off-market opportunities
-                  </h3>
-                  <p
-                    style={{
-                      fontFamily: '"Jost", sans-serif',
-                      fontSize: "1rem",
-                      fontWeight: 400,
-                      lineHeight: 1.6,
-                      color: "rgba(250, 250, 248, 0.97)",
-                      textShadow: "0 1px 14px rgba(10,10,12,0.6)",
-                      maxWidth: "400px",
-                      marginBottom: "1.5rem",
-                      textAlign: "left",
-                    }}
-                  >
-                    Exclusive private listings shared only with qualified buyers in our network.
-                  </p>
-                  <span
-                    className="expertise-card__cta inline-flex items-center"
-                    style={{
-                      fontFamily: '"Jost", sans-serif',
-                      fontSize: "0.75rem",
-                      fontWeight: 600,
-                      letterSpacing: "0.2em",
-                      textTransform: "uppercase",
-                      color: "#b9a06c",
-                      position: "relative",
-                      paddingBottom: "8px",
-                      alignSelf: "flex-start",
-                    }}
-                  >
-                    <span style={{ position: "relative" }}>
-                      Request access →
-                      <span
-                        aria-hidden="true"
-                        className="expertise-card__underline"
-                        style={{
-                          position: "absolute",
-                          left: 0,
-                          bottom: "-6px",
-                          height: "1px",
-                          width: "24px",
-                          background: "#b9a06c",
-                          transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
-                        }}
-                      />
-                    </span>
-                  </span>
-                </div>
-              </Link>
-            </ScrollReveal>
+    <section className="bg-secondary py-12 md:py-20" aria-labelledby="featured-listings-heading">
+      <div className="container mx-auto px-6 mb-10 md:mb-14">
+        <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+          <div className="max-w-2xl">
+            <p className="text-xs text-gold uppercase mb-4">Featured Listings</p>
+            <h2 id="featured-listings-heading" className="font-display font-normal text-3xl md:text-4xl mb-5">Exceptional Properties</h2>
           </div>
-
-          <ScrollReveal delay={400}>
-            <div className="text-center mt-16">
-              <Link to="/austin-luxury-homes-for-sale" className="cta-luxury">
-                EXPLORE ALL LISTINGS
-              </Link>
-            </div>
-          </ScrollReveal>
+          <Button asChild variant="link" className="p-0 h-auto self-start md:self-auto text-xs text-foreground hover:text-gold">
+            <Link to="/austin-luxury-homes-for-sale">Explore All Listings →</Link>
+          </Button>
+        </div>
+      </div>
+      <div className="container mx-auto px-6 lg:flex lg:items-center lg:gap-12">
+        <div
+          className="home-deck relative lg:flex-1 lg:order-2 h-[460px] sm:h-[520px] lg:h-[600px] touch-pan-y"
+          aria-label="Featured property listings"
+          onTouchStart={(event) => { touchStart.current = event.touches[0]?.clientX ?? null; swiped.current = false; }}
+          onTouchEnd={(event) => {
+            const end = event.changedTouches[0]?.clientX;
+            if (touchStart.current !== null && end !== undefined && Math.abs(end - touchStart.current) > 50) {
+              swiped.current = true;
+              go(end < touchStart.current ? 1 : -1);
+            }
+            touchStart.current = null;
+          }}
+        >
+          {listings.map((listing, index) => {
+            const position = (index - active + listings.length) % listings.length;
+            const onClick = (event: MouseEvent) => {
+              if (swiped.current) { event.preventDefault(); swiped.current = false; return; }
+              if (position !== 0) { event.preventDefault(); setActive(index); }
+            };
+            const content = <>
+              {listing.image && <img src={listing.image} alt={listing.address} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out motion-safe:group-hover:scale-[1.04]" />}
+              <div className="home-community-shade absolute inset-0 pointer-events-none" />
+              {!listing.image && <div className="absolute inset-x-0 top-0 h-[52%] flex items-center justify-center text-gold">
+                <svg aria-hidden="true" viewBox="0 0 120 120" fill="none" className="h-auto w-[30%] max-w-[128px]">
+                  <circle cx="60" cy="60" r="45" stroke="currentColor" strokeWidth="0.6" />
+                  <circle cx="60" cy="60" r="40" stroke="currentColor" strokeWidth="0.4" />
+                  <path d="M50 57V50a10 10 0 0 1 20 0v7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                  <rect x="44" y="57" width="32" height="23" rx="4" stroke="currentColor" strokeWidth="1.7" />
+                  <circle cx="60" cy="66" r="2.1" fill="currentColor" />
+                  <path d="M60 68v4.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                </svg>
+              </div>}
+              <span className="absolute top-6 left-6 md:top-8 md:left-8 font-display text-sm text-primary-foreground/80">{String(index + 1).padStart(2, "0")}</span>
+              <div className="home-deck-copy absolute inset-x-0 bottom-0 p-6 md:p-10 text-primary-foreground">
+                <p className="text-xs uppercase font-medium mb-3">{listing.badge}</p>
+                {listing.price && <p className="font-display text-xl md:text-2xl mb-4">{listing.price}</p>}
+                <span className="block w-10 h-px bg-gold mb-4" aria-hidden="true" />
+                <h3 className={`font-display font-normal leading-tight mb-3 ${listing.image ? "text-3xl md:text-4xl" : "text-2xl md:text-4xl"}`}>{listing.address}</h3>
+                <p className="text-sm md:text-base text-primary-foreground mb-5 max-w-sm leading-relaxed">{listing.subtitle}</p>
+                <span className="text-[11px] uppercase inline-block border-b border-gold pb-1">{listing.cta ?? "Explore"} →</span>
+              </div>
+            </>;
+            const cardProps = {
+              onClick,
+              onFocus: () => setActive(index),
+              "data-pos": position,
+              "aria-label": `${listing.address}${listing.price ? `, ${listing.price}` : ", Exclusive Private Listings"}`,
+              className: "home-deck-card group absolute top-0 left-0 lg:left-[10%] h-full w-[78%] sm:w-[62%] lg:w-[52%] overflow-hidden bg-primary",
+            };
+            return listing.link.startsWith("http")
+              ? <a key={listing.address} {...cardProps} href={listing.link} target="_blank" rel="noopener noreferrer">{content}</a>
+              : <Link key={listing.address} {...cardProps} to={listing.link}>{content}</Link>;
+          })}
+        </div>
+        <div className="mt-8 lg:mt-0 lg:order-1 flex lg:flex-col items-center justify-center gap-6 lg:shrink-0">
+          <Button type="button" variant="ghost" size="icon" onClick={() => go(1)} aria-label="Next listing" title="Next listing" className="home-deck-arrow rounded-none"><ArrowRight className="w-4 h-4" /></Button>
+          <Button type="button" variant="ghost" size="icon" onClick={() => go(-1)} aria-label="Previous listing" title="Previous listing" className="home-deck-arrow rounded-none"><ArrowLeft className="w-4 h-4" /></Button>
+          <span aria-live="polite" aria-atomic="true" className="font-display text-sm text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(listings.length).padStart(2, "0")}</span>
         </div>
       </div>
     </section>

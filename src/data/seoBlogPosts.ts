@@ -217,9 +217,276 @@ import blogWildfireHero from "@/assets/blog/austin-wildfire-risk-hero.webp.asset
 import blogPrivateOfficeReport from "@/assets/blog/private-office-report-wealth-preservation.webp.asset.json";
 import blogInsuranceHero from "@/assets/blog/austin-luxury-homeowners-insurance-hero.webp.asset.json";
 
+import blogHoaGuideHero from "@/assets/blog/austin-hoa-poa-guide.webp.asset.json";
 import blogPrepareSaleHero from "@/assets/blog/austin-preparing-home-for-sale.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "hoa-poa-guide-austin",
+    title: "HOA and POA Guide for Austin Homebuyers (2026)",
+    metaTitle: "Austin HOA and POA Guide for Buyers | Echelon Property Group",
+    excerpt: "How Texas HOAs and POAs work in Austin: TREC Form 36-11, resale certificates, transfer fees, ARC and leasing rules, liens, MUDs, PIDs, and red flags to check.",
+    author: "Taylor Sherwood",
+    date: "2026-11-29",
+    dateModified: "2026-11-29",
+    readTime: "22 min read",
+    category: "BUYER STRATEGY",
+    keywords: "Austin HOA guide, Texas POA, HOA resale certificate Texas, TREC Form 36-11, HOA transfer fee Texas, Austin short-term rental HOA, HOA vs MUD Austin",
+    aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Travis County, Texas"],
+    imageAlt: "Austin neighborhood homes governed by a property owners association",
+    relatedPostIds: ["austin-home-inspection-checklist", "living-in-spanish-oaks-austin", "living-in-the-hills-lakeway", "how-to-prepare-house-for-sale-austin", "living-in-westlake-hills-austin"],
+    image: blogHoaGuideHero.url,
+    heroImage: blogHoaGuideHero.url,
+    content: `If you buy a house with mandatory membership in a Texas property owners’ association, you are buying the rules as well as the house. The current [TREC Addendum for Property Subject to Mandatory Membership in a Property Owners Association, Form 36-11](https://www.trec.texas.gov/forms/addendum-property-subject-mandatory-membership-property-owners-association), lets you elect to receive the restrictions, bylaws, rules, and a resale certificate described in [Property Code section 207.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm).
+
+This article is general information for Austin buyers and sellers, not legal advice, and not a substitute for a licensed Texas attorney or the official association documents. Confirm current forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts) and current statutes at [statutes.capitol.texas.gov](https://statutes.capitol.texas.gov/).
+
+## Key takeaways
+
+- In Texas, “property owners’ association” is the statutory term. [Chapter 209](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) (the Texas Residential Property Owners Protection Act) applies to a qualifying association whether the documents call it an HOA, a POA, a community association, or something similar. It does not apply to condominiums.
+- A qualifying association generally must deliver the restrictions, bylaws and rules, and a resale certificate no later than the 10th business day after a proper written request. The certificate must have been prepared no earlier than the 60th day before delivery. The association may charge a reasonable and necessary fee of not more than $375 to assemble and deliver that packet, or $75 for an update ([Property Code section 207.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm)).
+- Under current [TREC Form 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf) (effective July 1, 2026), if you elect to receive the Subdivision Information, you generally may terminate within 3 days after you receive it, or before closing, whichever occurs first, and receive the earnest money back. The exact right depends on which box the parties check.
+- There is a statutory cap on the fee for assembling the resale certificate packet. I have not found a matching statutory cap on regular dues, special assessments, or capital contribution fees. Those amounts come from the association’s documents and must be disclosed on the resale certificate and, for transfer-related fees, on the [management certificate](https://hoa.texas.gov/management-certificates-search).
+- A City of Austin short-term rental license does not override association restrictions. City rules and HOA or POA rules both have to be checked.
+
+This guide covers association due diligence. For the inspection and option-period process, use the [Austin home inspection checklist](/blog/austin-home-inspection-checklist). For the seller’s pre-listing file, including HOA documents, use [how to prepare your house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin). For the broader buying path, start with [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026).
+
+
+:::intel-gauge-austin-metro
+:::
+
+## What is the difference between an HOA and a POA in Texas?
+
+People in Austin use “HOA” and “POA” interchangeably, and the documents often do too. Texas law is more precise.
+
+[Property Code section 209.002](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) defines a “property owners’ association” as an incorporated or unincorporated association that is designated as the representative of the owners in a residential subdivision, whose membership consists primarily of those owners, and that manages or regulates the subdivision for their benefit. [Section 209.003](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) says Chapter 209 applies to a residential subdivision whose restrictions or declaration authorize the association to collect regular or special assessments on all or a majority of the property, and, except as otherwise provided, only if membership is mandatory for all or a majority of the residential owners. The chapter applies regardless of whether the entity is designated as a “homeowners’ association,” “community association,” or a similar name. It does not apply to a condominium as defined in Chapter 81 or 82.
+
+So a POA and an HOA are usually the same legal idea: a mandatory property owners’ association with assessment power, governed by recorded dedicatory instruments. The difference that matters is not the acronym. It is whether membership is mandatory, what the declaration and bylaws actually require, and whether Chapter 209 and Chapter 207 apply.
+
+[Chapter 202](https://statutes.capitol.texas.gov/docs/PR/htm/PR.202.htm) sits underneath that structure. It governs the construction and enforcement of restrictive covenants, including declarations, bylaws, and properly adopted rules. A restrictive covenant is to be liberally construed to give effect to its purposes and intent. An association’s exercise of discretionary authority is presumed reasonable unless a court finds it was arbitrary, capricious, or discriminatory.
+
+If the property is a condominium, stop and use the condominium contract and Chapter 82. Form 36-11 is not for condominiums, and Chapters 207 and 209 do not apply to those associations.
+
+## What does TREC Form 36-11 do?
+
+The current form is the [Addendum for Property Subject to Mandatory Membership in a Property Owners Association, TREC No. 36-11](https://www.trec.texas.gov/forms/addendum-property-subject-mandatory-membership-property-owners-association), effective July 1, 2026. TREC describes it as the addendum used when membership in a property owners association is required, and as the form that lets the buyer elect to receive, or not receive, information about the association. It is not for use with condominiums.
+
+Form 36-11 defines “Subdivision Information” as (i) a current copy of the restrictions applying to the subdivision and the bylaws and rules of the association, and (ii) a resale certificate, all as described by Property Code section 207.003. The parties check one box in Paragraph A:
+
+:::compare-table
+Box | Who obtains the Subdivision Information | Buyer termination right under the form
+A.1 | Seller obtains, pays for, and delivers it within a stated number of days after the effective date | If Seller delivers it, Buyer may terminate within 3 days after receipt or prior to closing, whichever occurs first. If Buyer does not receive it, Buyer, as Buyer’s sole remedy, may terminate at any time prior to closing. Earnest money is refunded.
+A.2 | Buyer obtains it at Buyer’s expense within a stated number of days | Buyer may terminate within 3 days after receiving the information or prior to closing, whichever occurs first. Earnest money is refunded. Buyer is deemed to receive the information on the date of actual receipt or the date specified in the paragraph, whichever is earlier.
+A.3 | Buyer has already received and approved the information before signing | Buyer may or may not require an updated resale certificate. If an update is required, Seller, at Buyer’s expense, shall deliver it within 10 days after receiving payment from Buyer. Buyer may terminate if Seller fails to deliver the update within the time required.
+A.4 | Buyer does not require delivery of the Subdivision Information | No document-based termination right under this paragraph
+:::
+
+Source: [TREC Form 36-11 (PDF)](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf), dated 05-04-2026, effective July 1, 2026.
+
+Paragraph B is easy to miss and important. If the seller becomes aware of any material changes in the Subdivision Information, the seller shall promptly give notice. The buyer may terminate prior to closing if any of the Subdivision Information provided was not true, or if any material adverse change occurs prior to closing, and the earnest money is refunded.
+
+Paragraph C allocates transfer-related association charges. The buyer pays association fees, deposits, reserves, and other charges associated with the transfer of the property, not to exceed the dollar amount written in the blank, and the seller pays any excess. That paragraph does not apply to regular periodic maintenance fees, assessments, or dues (including prepaid items) that are prorated under Paragraph 13 of the contract, or to the costs and fees in Paragraphs A and D. If Paragraph C conflicts with any allocation of charges in the Subdivision Information, Paragraph C controls.
+
+The form also authorizes the title company to obtain the Subdivision Information only after the required fee is paid by the party who is obligated to pay it, and it warns that the association may have the sole responsibility to make certain repairs. Read the whole addendum with the contract. A Texas attorney should review any unusual association issue before you waive the document review or leave box A.4 checked as a negotiating tactic.
+
+## What is in a resale certificate, and what are the timing rules?
+
+[Chapter 207](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm) is titled “Disclosure of Information by Property Owners’ Associations.” It applies to a subdivision with a property owners’ association that is entitled to levy regular or special assessments. It does not apply to condominium associations governed by Chapter 81 or 82.
+
+Under section 207.003, not later than the 10th business day after a written request is received from an owner, a purchaser (or their agent), or a title company acting on behalf of the owner or purchaser, and after the requestor’s authority is received and verified, the association shall deliver:
+
+1.  a current copy of the restrictions applying to the subdivision,
+2.  a current copy of the bylaws and rules, and
+3.  a resale certificate prepared not earlier than the 60th day before the date it is delivered.
+
+A purchaser’s request may require reasonable evidence that the purchaser has a contractual or other right to acquire property in the subdivision. The request must specify where the information should be sent, or it is not effective.
+
+The resale certificate is a signed, dated statement that must include, among other items: any right of first refusal or other transfer restraint; the frequency and amount of regular assessments; approved special assessments; amounts due and unpaid on the property; approved capital expenditures for the current fiscal year; reserves for capital expenditures, if any; the current operating budget and balance sheet; unsatisfied judgments; the style and cause number of pending lawsuits (other than a suit over an individual member’s unpaid ad valorem taxes); association insurance relating to common areas; known deed-restriction or rule violations on the property; certain government notices; any administrative transfer fee; the managing agent’s contact information; whether the restrictions allow foreclosure of the association’s lien for unpaid assessments; and a statement of all fees associated with the transfer of ownership, including a description, payee, and amount.
+
+That list is why the certificate is more useful than a verbal “dues are reasonable” comment on a listing. It is also why I want it ordered early in the option window, not the day before you have to decide.
+
+Section 207.003(c) caps the association’s reasonable and necessary fee at $375 to assemble, copy, and deliver the required information, and at $75 to prepare and deliver an update. The association may require payment before it starts the process, but it may not process the payment until the certificate is available for delivery, and it may not charge a fee if the certificate is not provided in the time prescribed. An update, when requested by the original requestor within 180 days, is due not later than the seventh business day after the request is received.
+
+If the association does not timely deliver the information, section 207.004 gives the owner (the seller, in a typical sale) a second-request process and, after that, possible court remedies, including a judgment of not more than $5,000 plus costs and attorney’s fees. The owner may also give the buyer an affidavit that two written requests were made and were not timely answered. If that affidavit is given, the buyer, lender, and title company are not liable for amounts due or claims that accrued before the affidavit, and the association’s lien to secure those amounts automatically terminates. That affidavit process is a seller-side statutory remedy. It is not the same thing as the buyer’s 3-day termination right in Form 36-11.
+
+Under section 207.005, the association may not deny the validity of statements in the resale certificate. Its lien to secure amounts that were due on the preparation date and were not disclosed automatically terminates as a lien securing the undisclosed amount. The certificate does not cut off debts or claims that arise after it is prepared, or the lien for future assessments.
+
+## What documents should you actually review?
+
+Start with the Subdivision Information. Then go deeper where the certificate raises a question. I ask buyers to read, or have an attorney read, at least:
+
+- The declaration or CC&Rs (the recorded restrictions)
+- Bylaws and current rules, including architectural guidelines
+- The resale certificate itself
+- The current operating budget, balance sheet, and the reserve figure disclosed in the certificate
+- A reserve study, if the association has one (Chapter 207 requires a reserve amount to be disclosed, not a study by that name)
+- Recent meeting minutes, if they can be obtained through the seller or the association
+- Pending litigation listed on the certificate, and any explanation the seller or association can provide
+- Special assessments that have been approved and are due after delivery of the certificate
+- Insurance information for common areas
+- Any known violations on the property
+- Transfer fees, capital contributions, and deposit amounts
+- Leasing, occupancy, and short-term rental rules
+- Parking, fence, roof, and exterior alteration rules
+
+[Section 207.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm) requires associations of at least 60 lots, or associations that have contracted with a management company, to post current dedicatory instruments that are filed in the county deed records on a website maintained by the association or its management company and available to members. That is a useful starting point, but it does not replace the resale certificate.
+
+Owners also have records rights under [section 209.005](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209). A buyer who is not yet an owner should not assume those inspection rights have already attached. Use the contract, the seller, the title company, and, when needed, a Texas attorney to get the file during the option period.
+
+## How much are transfer fees and capital contributions?
+
+I will only cite fee figures that are in the statute. [Section 207.003(c)](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm) caps the reasonable and necessary fee to assemble, copy, and deliver the resale information at $375, and the update fee at $75. That is a cap on the certificate packet, not on every dollar an association can collect at closing.
+
+Regular dues, special assessments, administrative transfer fees, and capital contribution or reserve contribution fees are set by the dedicatory instruments and the association’s budget process. Section 207.003 requires the resale certificate to state the regular assessment amount and frequency, approved special assessments, any administrative transfer fee, and all fees associated with a transfer, including the amount and who is paid. [Section 209.004](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) also requires the recorded management certificate to state the amount and description of fees charged by the association relating to a property transfer.
+
+I do not invent “typical Austin HOA dues” or a typical capital contribution. Look at the certificate, the management certificate, and the budget. Then use Form 36-11, Paragraph C, to decide who pays transfer-related charges up to a stated cap.
+
+## How do you find the dues?
+
+The cleanest source is the current resale certificate, which must state the frequency and amount of regular assessments and any approved special assessment. Cross-check that number against the current budget and against the management certificate or the association’s member website, if one exists. Listing remarks are not official, and a verbal figure from a neighbor is not a disclosure.
+
+If the certificate is stale (remember, it must be prepared no earlier than the 60th day before delivery), request an update. If a special assessment has been approved, ask when it is due and whether it stays with the seller or becomes your obligation after closing. Proration of regular dues is usually handled under the contract, separate from transfer fees.
+
+## How do architectural review and ARC rules work?
+
+Most Austin associations require written approval before you change the exterior: paint, fences, roofs, landscaping, pools, accessory buildings, and sometimes even visible equipment. The authority lives in the declaration and the architectural guidelines, not in a hallway conversation with a board member.
+
+[Chapter 202](https://statutes.capitol.texas.gov/docs/PR/htm/PR.202.htm) still limits what an association may prohibit. For example, section 202.007 generally prevents an association from prohibiting composting of vegetation, rain barrels or rainwater harvesting, efficient irrigation including drip systems, or drought-resistant landscaping or water-conserving natural turf, though the association may still regulate location, materials, aesthetics, and similar details as the statute allows. Section 202.010 generally protects the installation of solar energy devices, with listed exceptions and placement rules. Section 202.018 generally protects the display of religious items motivated by a sincere religious belief, with listed limits. Those statutes are not a blank check to skip the application. They are a reason to read the guidelines against the Property Code, and to get legal advice if a denial looks like it conflicts with state law.
+
+If you plan work after closing, ask how long reviews take, what happens if you buy a house with an existing unapproved alteration, and whether a violation already appears on the resale certificate.
+
+## How do short-term rental and leasing rules work?
+
+Two layers apply, and they are not the same.
+
+Inside the City of Austin, a short-term rental is a residence rented for less than 30 consecutive days, and it must be licensed. The City’s [short-term rental page](https://www.austintexas.gov/development-services/short-term-rentals) states that licenses are valid for two years, and that in February 2025 the City Council adopted changes that made STRs an additional (accessory) use to all residential uses in all zoning districts as long as they have a valid operating license. City licensing, spacing, and tax rules can change. Confirm the current ordinance and license process on the City site before you underwrite a rental plan.
+
+A City license does not cancel a deed restriction. Many associations limit or prohibit short-term rentals, set a minimum lease term, or require that leases be in writing and on file. [Property Code section 209.016](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm) generally provides that an association may not adopt or enforce a dedicatory provision that requires a lease applicant or tenant to be submitted to and approved by the association, or that requires submission of a consumer or credit report or the rental application. The association may still request contact information for each person who will reside at the property under the lease, and the commencement date and term of the lease. The same section says it does not prohibit a dedicatory provision that establishes a restriction relating to occupancy or leasing.
+
+[Section 202.024](https://statutes.capitol.texas.gov/docs/PR/htm/PR.202.htm) separately provides that an association may not include or enforce a dedicatory provision that prohibits or restricts an owner from renting a dwelling to a person based on the person’s method of payment, including a housing choice voucher or other listed housing assistance.
+
+If leasing or short-term rental use is part of your plan, read the restrictions before you waive Form 36-11 review. Do not assume a City license, a neighbor’s rental, or a listing remark is the last word.
+
+## What are the foreclosure and lien rules under Chapter 209?
+
+Assessment liens are real, and Chapter 209 puts process around them. This is a summary, not a foreclosure manual. Get legal advice if a lien or delinquency appears.
+
+[Section 209.0094](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) requires notices of delinquency before an assessment lien is filed. The first notice must be provided by first class mail to the owner’s last known mailing address in the association’s records, or by email to an address the owner has provided. The second notice must be sent by certified mail, return receipt requested, not earlier than the 30th day after the first notice. The association may not file the assessment lien before the 90th day after the second notice was sent.
+
+[Section 209.009](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) prohibits foreclosure of the association’s assessment lien if the debt securing the lien consists solely of fines, attorney’s fees incurred solely in connection with those fines, or certain amounts added to an account under the records or meeting provisions cited in that section.
+
+[Section 209.0092](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) generally requires the association to obtain a court order in an expedited foreclosure application, under rules adopted by the Texas Supreme Court, before foreclosing an assessment lien. The owner may waive expedited foreclosure in writing at the time foreclosure is sought, but that waiver may not be required as a condition of transferring title. The association may instead foreclose under a court judgment and order of sale.
+
+[Section 209.011](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) gives the owner, and in some cases a lienholder of record, a right to redeem the property after an assessment-lien foreclosure, generally not later than the 180th day after the association mails written notice of the sale as required by section 209.010.
+
+The resale certificate must state whether the restrictions allow foreclosure of the association’s lien for failure to pay assessments. If the certificate or the title commitment shows a delinquency or a recorded lien, treat that as a contract issue, not a paperwork afterthought.
+
+## How do you look up a management certificate?
+
+[Section 209.004](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209) requires a property owners’ association to record a management certificate in each county where any part of the subdivision is located. The certificate must include the subdivision and association names, recording data for the subdivision and the declaration, the association’s mailing address, the manager’s or designated representative’s contact information, the website where dedicatory instruments are posted if section 207.006 applies, and the amount and description of fees charged by the association relating to a property transfer.
+
+The association must record an amendment within 30 days after it has notice of a change in the required information, and must electronically file the certificate or amendment with the Texas Real Estate Commission not later than the seventh day after it is filed for recording. TREC maintains a public search at [hoa.texas.gov](https://hoa.texas.gov/management-certificates-search). [TREC’s own explanation](https://www.trec.texas.gov/article/trec%E2%80%99s-role-hoa-management-certificates) is that the 87th Legislature required TREC to collect these certificates and make them available, and that TREC does not license or regulate HOA conduct. If you cannot find a certificate there, TREC suggests checking the county clerk or contacting the association. Travis County recordings are also in the official real property records.
+
+If an association fails to record the management certificate or an amended certificate as required, section 209.004(d) and (e) limit a bona fide purchaser’s liability for amounts due on the transfer date and limit enforcement of the association’s lien for pre-sale amounts. Do not use a missing certificate as a reason to skip the resale packet. Use the lookup as an early research tool, then still order the current documents.
+
+## How is an HOA or POA different from a MUD or a PID?
+
+An HOA or POA is a private association created by recorded dedicatory instruments. It charges assessments to fund private amenities, common maintenance, and enforcement of covenants.
+
+A municipal utility district and a public improvement district are government or quasi-government assessment structures, not social clubs and not architectural committees. If the property is in a MUD, [Water Code section 49.452](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=WA&Value=49.452) generally requires a statutory notice to the purchaser before a binding contract is executed. If it is in a PID, [Property Code section 5.014](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.014) generally requires a PID assessment notice before a binding contract. A property can be in an HOA and a MUD or PID at the same time. For the tax side of districts, use our existing guide to [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin).
+
+## What should buyers know about west Austin gated and luxury POA communities?
+
+Mandatory membership is common in planned and gated communities in west Austin and along the hills. Association quality, dues, rental rules, and amenities vary by subdivision, and sometimes by village inside a larger master association. Confirm the exact association name on the management certificate and the declaration, not just the neighborhood name on a sign.
+
+I am not publishing dues for any of these communities, because I do not have an official, current fee schedule I can cite. Use the resale certificate.
+
+Amenities below are taken only from official community or association sites, not from marketing rumor:
+
+- [Spanish Oaks](/communities/spanish-oaks) is presented on the official community site as a gated Hill Country community with two gatehouses staffed 24 hours a day, a private Pool Pavilion, trails and parks, a Fish Camp, and the private Spanish Oaks Golf Club ([spanishoaks.com](https://www.spanishoaks.com/)). The site does not publish dues. For neighborhood context, see [living in Spanish Oaks](/blog/living-in-spanish-oaks-austin).
+- [Steiner Ranch](/communities/steiner-ranch) is administered by the [Steiner Ranch Master Association](https://steinerranchhoa.org/), whose official site lists pools, parks, a lake club, trails, soccer fields, tennis courts, community centers, and a dog park. Confirm current access rules and any sub-association fees in the documents.
+- [Barton Creek](/communities/barton-creek), [West Lake Hills](/communities/westlake-hills), [Lakeway](/communities/lakeway), and [Rob Roy](/communities/rob-roy) include gated or association-governed pockets, but the amenities and the responsible association can differ from one enclave to another. Use the management-certificate lookup and the recorded declaration for the specific property, and see our [gated communities in Austin](/blog/gated-communities-austin) overview plus the [West Lake Hills](/blog/living-in-westlake-hills-austin) and [Lakeway](/blog/living-in-the-hills-lakeway) living guides. For luxury purchase strategy, use [how to buy a luxury home in Austin](/blog/how-to-buy-a-luxury-home-in-austin).
+
+## What questions should you ask, and what are the red flags?
+
+Questions I want answered before you waive the Form 36-11 review:
+
+- What are the regular assessments, when are they due, and what do they include?
+- Is a special assessment approved or under discussion?
+- What transfer fees, deposits, or capital contributions are due at closing, and who pays them under Paragraph C?
+- What do the reserves look like relative to the budget and any upcoming capital work?
+- Are there pending lawsuits, unsatisfied judgments, or insurance gaps on common areas?
+- Are there open violations on this property?
+- What are the leasing and short-term rental rules, in writing?
+- How does architectural review work, and is any recent work unapproved?
+- Does the association have foreclosure authority for unpaid assessments, and is any delinquency already on the lot?
+- Who is the manager, and is the management certificate current on [hoa.texas.gov](https://hoa.texas.gov/management-certificates-search)?
+
+Red flags include a stale or missing resale certificate, a large special assessment with no written explanation, thin or undisclosed reserves, repeated assessments to cover operating shortfalls, litigation that the certificate lists but no one will describe, a pattern of unapproved alterations, rental rules that conflict with the way the property was marketed, and a management certificate that cannot be found in the TREC database or the county records. None of those automatically means you should walk away. All of them mean you should slow down, get documents, and, when the dollars or the restrictions are material, involve a Texas attorney.
+
+## How do HOAs and POAs affect sellers?
+
+Sellers feel the same calendar from the other side. If Form 36-11 box A.1 is checked, the seller must obtain, pay for, and deliver the Subdivision Information within the agreed number of days. The statutory cap for assembling that packet is $375, or $75 for an update, but only if the association delivers it on time. The association may require payment before it starts, and it may not charge a fee if it misses the 10-business-day deadline.
+
+If the packet is late, the buyer may have a termination right under the addendum, and the seller may have the second-request and affidavit process under section 207.004. That is why I want sellers to request the resale certificate and the current restrictions during pre-listing prep, as outlined in [how to prepare your house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin), rather than waiting for the first contract. Transfer fees and capital contributions should be identified early so Paragraph C can be completed accurately. Known violations, pending assessments, and leasing restrictions belong in the disclosure conversation, not in a surprise package three days before the buyer has to decide.
+
+## Frequently asked questions
+
+:::faq
+Q: Is an HOA the same as a POA in Texas?
+A: Usually, yes, in everyday use. Texas statutes use “property owners’ association.” Chapter 209 applies to a qualifying mandatory association whether the documents call it an HOA, a POA, or a community association. The chapter does not apply to condominiums. Read the recorded declaration to confirm that membership is mandatory and that the association can levy assessments.
+
+Q: How long does an association have to deliver a resale certificate?
+A: Under Property Code section 207.003, a qualifying association generally must deliver the restrictions, bylaws and rules, and a resale certificate no later than the 10th business day after a proper written request is received and verified. The certificate must be prepared no earlier than the 60th day before delivery. An update is generally due within seven business days.
+
+Q: Can I terminate a Texas contract after I receive HOA documents?
+A: Often yes, if current TREC Form 36-11 is used and a box requires delivery of the Subdivision Information. The buyer generally may terminate within 3 days after receiving it, or prior to closing, whichever occurs first, and receive the earnest money back. The exact right depends on the box checked. Chapter 207 does not create that 3-day right.
+
+Q: How much can a Texas HOA charge for a resale certificate?
+A: Property Code section 207.003 caps the association’s reasonable and necessary fee to assemble, copy, and deliver the required information at $375, and the fee for an update at $75. The association may not charge a fee if it does not provide the certificate in the time prescribed. That cap does not limit regular dues, special assessments, or capital contribution fees.
+
+Q: Does a City of Austin short-term rental license override HOA rules?
+A: No. The City requires a license for a residence rented for less than 30 consecutive days, and City rules can change. Association dedicatory instruments may still limit or prohibit short-term rentals. You need both the City license path and the recorded restrictions to line up before you assume rental use is allowed.
+
+Q: Can an HOA in Texas foreclose for unpaid assessments?
+A: Yes, if the dedicatory instruments allow an assessment lien and the association follows Chapter 209. Foreclosure is generally not allowed if the debt consists solely of fines or related fine-only attorney’s fees. A court order in an expedited foreclosure proceeding is generally required, and an owner typically has a 180-day redemption period after required notice of the sale.
+
+Q: How do I look up an Austin HOA management certificate?
+A: Search the official TREC database at hoa.texas.gov by association name, county, city, or ZIP code. Chapter 209 also requires the certificate to be recorded with the county clerk. If you cannot find it online, check the county records or contact the association. TREC collects the certificates for public access and does not regulate HOA operations.
+
+Q: What is the difference between an HOA and a MUD in Austin?
+A: An HOA or POA is a private association that enforces covenants and collects assessments for amenities and maintenance. A MUD is a special district that can levy taxes or assessments for utilities and related infrastructure, with its own statutory purchaser notice. A property can be subject to both. See our MUD and PID tax guide for the district side.
+:::
+
+## Sources
+
+- [TREC, Addendum for Property Subject to Mandatory Membership in a Property Owners Association](https://www.trec.texas.gov/forms/addendum-property-subject-mandatory-membership-property-owners-association) and [Form 36-11 (PDF)](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf), effective July 1, 2026
+- [Texas Property Code Chapter 207](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm), including sections 207.002, 207.003, 207.004, 207.005, and 207.006
+- [Texas Property Code Chapter 209](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=209), Texas Residential Property Owners Protection Act, including sections 209.002, 209.003, 209.004, 209.005, 209.009, 209.0092, 209.0094, 209.011, and 209.016
+- [Texas Property Code Chapter 202](https://statutes.capitol.texas.gov/docs/PR/htm/PR.202.htm), including sections 202.003, 202.004, 202.007, 202.010, 202.018, and 202.024
+- [TREC, HOA Management Certificate Search](https://hoa.texas.gov/management-certificates-search), [HOA management certificate requirements](https://www.hoa.texas.gov/hoa-management-certificate-requirements), and [Why TREC Maintains an HOA Management Certificate Database](https://www.trec.texas.gov/article/trec%E2%80%99s-role-hoa-management-certificates)
+- [City of Austin, Short-Term Rentals](https://www.austintexas.gov/development-services/short-term-rentals)
+- [Texas Water Code section 49.452](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=WA&Value=49.452) and [Texas Property Code section 5.014](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.014)
+- [Spanish Oaks official community site](https://www.spanishoaks.com/) and [Steiner Ranch Master Association](https://steinerranchhoa.org/)
+
+## Thinking about a home in an Austin HOA or POA?
+
+I can help you read the association documents against the contract, time the resale certificate inside the option period, and compare how different west Austin communities actually govern daily life, including Spanish Oaks, Barton Creek, Steiner Ranch, West Lake Hills, Lakeway, and Rob Roy. 
+:::cta
+heading: Thinking about a home in an Austin HOA or POA?
+button: Request a Private Consultation
+href: /contact
+:::
+
+## About the author
+
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
+
+Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB | <taylor@echelonpropertygroup.com> | (512) 661-3843
+
+This article is for general information only. It is not legal advice and not a substitute for advice from a licensed Texas attorney, a title company, or the official association documents. Forms, statutes, City ordinances, and association rules can change. Confirm the current official text before you rely on it.`,
+  },
+
   {
     id: "how-to-prepare-house-for-sale-austin",
     title: "How to Prepare Your House for Sale in Austin in 2026",
@@ -246,7 +513,7 @@ This article is a pre-listing checklist and timeline, not legal, tax, or inspect
 - In the Austin metro (Bastrop, Caldwell, Hays, Travis, and Williamson Counties) over the same period, median days on market were 56, the sales-to-list ratio was -2.74%, and Agent Intel counted 29,454 price reductions and 31,293 sales.
 - Metro luxury homes priced at $1,000,000 and above had 6.56 months of inventory and a 55.5% success rate in that same 12-month window, so pricing and presentation matter even more at the high end.
 - Complete the current TREC [Seller's Disclosure Notice, Form 55-1](https://www.trec.texas.gov/forms/sellers-disclosure-notice) (effective May 28, 2026) in line with [Texas Property Code section 5.008](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008), and gather survey, HOA, permit, and district notices before you go live.
-- Texas A&M Forest Service advises avoiding oak pruning from February through June to help prevent oak wilt. Plan tree work outside that window, and paint any oak wound immediately.
+- Texas A&M Forest Service advises avoiding oak pruning from February through June to help prevent oak wilt. Plan tree work outside that window, and paint any oak wound immediately. Sellers in an association should also review our [Austin HOA and POA guide](/blog/hoa-poa-guide-austin) for resale certificate timing and fees.
 
 This guide is the pre-listing plan. For timing, seller costs, staging budgets, and marketing execution, use the existing posts linked below rather than repeating them here.
 
@@ -497,7 +764,7 @@ This article is general information for buyers, not legal advice, not an inspect
 - If you give timely notice of termination, the option fee is not refunded and the earnest money is refunded to you. Notices must be given by 5:00 p.m. (local time where the property is located) on the last day of the option period.
 - TREC-licensed inspectors must use the [Property Inspection Report, Form REI 7-6](https://www.trec.texas.gov/forms/inspection-report-form) (effective February 1, 2022) and follow the [TREC Standards of Practice](https://www.trec.texas.gov/online-sops).
 - Repair requests and option-period extensions are typically written on the current [Amendment to Contract, Form 39-11](https://www.trec.texas.gov/forms/amendment) (effective July 1, 2026). A “Deficient” item on the report does not, by itself, require the seller to make a repair.
-- The current TREC [Seller’s Disclosure Notice is Form 55-1](https://www.trec.texas.gov/forms/sellers-disclosure-notice) (effective May 28, 2026). It implements [Texas Property Code section 5.008](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008). If the contract is entered without the required notice, the purchaser may terminate for any reason within seven days after receiving it.
+- The current TREC [Seller’s Disclosure Notice is Form 55-1](https://www.trec.texas.gov/forms/sellers-disclosure-notice) (effective May 28, 2026). It implements [Texas Property Code section 5.008](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008). If the contract is entered without the required notice, the purchaser may terminate for any reason within seven days after receiving it. If the home sits in an association, pair this checklist with our [Austin HOA and POA guide](/blog/hoa-poa-guide-austin) to time the resale certificate inside the option period.
 
 ## What is the Texas option period and option fee?
 
@@ -2366,7 +2633,7 @@ If you are still comparing gated options across the metro, start with my [guide 
 - **Lake Travis ISD.** Listings most often name Lake Pointe Elementary and Lake Travis High School, with middle school split between Lake Travis Middle and Bee Cave Middle, per [ALEX listing records](https://alex-companies.com/real-estate/neighborhoods/spanish-oaks/).
 - **Outside Bee Cave city limits.** The [City of Bee Cave](https://www.beecavetexas.gov/government/departments/planning_development/building/neighborhoods.php) lists Spanish Oaks under neighborhoods outside its city limits.
 - **About a $3.59 million median.** Fourteen single-family homes sold in the 12 months ending October 31, 2026, at a median of $671 per square foot, per [ALEX Intelligence](https://alex-companies.com/market-data/tx-travis-austin-spanish-oaks-2026-11-14).
-- **Lots near three quarters of an acre.** The typical recent sale sat on about 0.78 acres, per [ALEX](https://alex-companies.com/real-estate/neighborhoods/spanish-oaks/).
+- **Lots near three quarters of an acre.** The typical recent sale sat on about 0.78 acres, per [ALEX](https://alex-companies.com/real-estate/neighborhoods/spanish-oaks/). For how resale certificates, transfer fees, and ARC approvals work in communities like this, see our [Austin HOA and POA guide](/blog/hoa-poa-guide-austin).
 
 ## Where is Spanish Oaks, and how do you get there?
 

@@ -12,7 +12,32 @@ const properties: {
   link: string;
   badge: string;
   subtitle?: string;
-}[] = [];
+}[] = [
+  {
+    image: "/static-assets/listings/4314-gillis.webp",
+    address: "4314 Gillis Street",
+    location: "Austin, TX 78745",
+    price: "$1,850,000",
+    beds: 0,
+    baths: 0,
+    sqft: "",
+    link: "https://4314gillis.com",
+    badge: "Under Contract",
+    subtitle: "4314 Gillis Street, Austin 78745. A 24-unit multifamily community.",
+  },
+  {
+    image: "",
+    address: "1902 W 33rd Street",
+    location: "Austin, TX 78703",
+    price: "$1,195,000",
+    beds: 0,
+    baths: 0,
+    sqft: "",
+    link: "https://1902w33rd.com",
+    badge: "Private Offering · Bryker Woods",
+    subtitle: "1902 W 33rd Street, Austin 78703. Two leased units on an 11,694 SF lot.",
+  },
+];
 
 const FeaturedProperties = () => {
   return (
@@ -90,14 +115,18 @@ const FeaturedProperties = () => {
                     style={{ aspectRatio: "4 / 5" }}
                     aria-label={`${p.address}, ${p.price}`}
                   >
-                    <img
+                    {p.image ? <img
                       src={p.image}
                       alt={p.address}
                       loading="lazy"
                       decoding="async"
                       className="absolute inset-0 w-full h-full object-cover"
                       style={{ transition: "transform 800ms cubic-bezier(0.22, 1, 0.36, 1)" }}
-                    />
+                    /> : (
+                      <div className="absolute inset-0 flex items-center justify-center" style={{ background: "#0C0F24" }}>
+                        <img src="/static-assets/echelon-logo-gold-square.webp" alt="" loading="lazy" className="w-[40%] max-w-[280px] h-auto object-contain" />
+                      </div>
+                    )}
                     <div
                       aria-hidden="true"
                       className="absolute inset-0 transition-opacity duration-700"

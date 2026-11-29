@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Lock } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 
@@ -256,15 +257,8 @@ const FeaturedProperties = () => {
                 style={{ aspectRatio: "4 / 5", background: "#0C0F24" }}
                 aria-label="Off-Market Opportunities, Exclusive Private Listings"
               >
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <img
-                    src="/static-assets/echelon-logo-gold-square.webp"
-                    alt="Echelon Property Group"
-                    loading="lazy"
-                    decoding="async"
-                    className="w-[40%] max-w-[280px] h-auto object-contain"
-                    style={{ transition: "transform 800ms cubic-bezier(0.22, 1, 0.36, 1)" }}
-                  />
+                <div className="absolute inset-x-0 top-0 flex items-center justify-center" style={{ height: "45%" }}>
+                  <Lock aria-hidden="true" strokeWidth={1} color="#b9a06c" className="w-[22%] max-w-[96px] h-auto" />
                 </div>
                 <div
                   aria-hidden="true"

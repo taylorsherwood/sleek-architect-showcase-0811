@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import ScrollReveal from "@/components/ScrollReveal";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
+import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
 
 const properties: {
   image: string;
@@ -13,6 +14,7 @@ const properties: {
   link: string;
   badge: string;
   subtitle?: string;
+  cta?: string;
 }[] = [
   {
     image: "/static-assets/listings/4314-gillis.webp",
@@ -37,6 +39,19 @@ const properties: {
     link: "https://1902w33rd.com",
     badge: "Private Offering · Bryker Woods",
     subtitle: "1902 W 33rd Street, Austin 78703. Two leased units on an 11,694 SF lot.",
+  },
+  {
+    image: templeAsset.url,
+    address: "717 S 11th Street",
+    location: "Temple, TX",
+    price: "$325,000",
+    beds: 0,
+    baths: 0,
+    sqft: "",
+    link: "/contact",
+    badge: "Private Offering · Temple",
+    subtitle: "717 S 11th Street, Temple. A six-unit multifamily property.",
+    cta: "Inquire",
   },
 ];
 
@@ -101,7 +116,7 @@ const FeaturedProperties = () => {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 max-w-[400px] md:max-w-none mx-auto" style={{ gap: "16px" }}>
+          <div className="grid grid-cols-1 md:grid-cols-2 max-w-[400px] md:max-w-[820px] mx-auto" style={{ gap: "16px" }}>
             {properties.map((p, index) => {
               const isExternal = p.link.startsWith("http");
               const Wrapper: any = isExternal ? "a" : Link;
@@ -228,7 +243,7 @@ const FeaturedProperties = () => {
                         }}
                       >
                         <span style={{ position: "relative" }}>
-                          Explore →
+                          {p.cta ?? "Explore"} →
                           <span
                             aria-hidden="true"
                             className="expertise-card__underline"

@@ -101,7 +101,7 @@ const FeaturedProperties = () => {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2" style={{ gap: "16px" }}>
+          <div className="grid grid-cols-1 md:grid-cols-3 max-w-[400px] md:max-w-none mx-auto" style={{ gap: "16px" }}>
             {properties.map((p, index) => {
               const isExternal = p.link.startsWith("http");
               const Wrapper: any = isExternal ? "a" : Link;

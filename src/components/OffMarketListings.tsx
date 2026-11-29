@@ -195,7 +195,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                     className="absolute inset-0 transition-opacity duration-700"
                     style={{
                       background:
-                        "linear-gradient(to top, rgba(10,10,12,0.78) 0%, rgba(10,10,12,0.3) 50%, rgba(10,10,12,0.08) 100%)",
+                        "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
                     }}
                   />
                   <div
@@ -366,7 +366,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   className="absolute inset-0 transition-opacity duration-700"
                   style={{
                     background:
-                      "linear-gradient(to top, rgba(10,10,12,0.78) 0%, rgba(10,10,12,0.3) 50%, rgba(10,10,12,0.08) 100%)",
+                      "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
                   }}
                 />
                 <div

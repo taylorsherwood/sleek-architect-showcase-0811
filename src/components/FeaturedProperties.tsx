@@ -133,7 +133,7 @@ const FeaturedProperties = () => {
                       className="absolute inset-0 transition-opacity duration-700"
                       style={{
                         background:
-                          "linear-gradient(to top, rgba(10,10,12,0.78) 0%, rgba(10,10,12,0.3) 50%, rgba(10,10,12,0.08) 100%)",
+                          "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
                       }}
                     />
                     <div
@@ -170,8 +170,8 @@ const FeaturedProperties = () => {
                       <p
                         style={{
                           fontFamily: '"Jost", sans-serif',
-                          fontSize: "0.7rem",
-                          fontWeight: 500,
+                          fontSize: "0.72rem",
+                          fontWeight: 600,
                           letterSpacing: "0.25em",
                           textTransform: "uppercase",
                           color: "#b9a06c",
@@ -188,6 +188,7 @@ const FeaturedProperties = () => {
                           lineHeight: 1.15,
                           letterSpacing: "0.02em",
                           color: "#FAFAF8",
+                          textShadow: "0 1px 18px rgba(10,10,12,0.65)",
                           marginBottom: "0.875rem",
                         }}
                       >
@@ -196,10 +197,11 @@ const FeaturedProperties = () => {
                       <p
                         style={{
                           fontFamily: '"Jost", sans-serif',
-                          fontSize: "0.95rem",
-                          fontWeight: 300,
+                          fontSize: "1rem",
+                          fontWeight: 400,
                           lineHeight: 1.6,
-                          color: "rgba(250, 250, 248, 0.9)",
+                          color: "rgba(250, 250, 248, 0.97)",
+                          textShadow: "0 1px 14px rgba(10,10,12,0.6)",
                           maxWidth: "400px",
                           marginBottom: "1.5rem",
                           textAlign: "left",
@@ -216,7 +218,7 @@ const FeaturedProperties = () => {
                         style={{
                           fontFamily: '"Jost", sans-serif',
                           fontSize: "0.75rem",
-                          fontWeight: 500,
+                          fontWeight: 600,
                           letterSpacing: "0.2em",
                           textTransform: "uppercase",
                           color: "#b9a06c",
@@ -289,7 +291,7 @@ const FeaturedProperties = () => {
                   className="absolute inset-0 transition-opacity duration-700"
                   style={{
                     background:
-                      "linear-gradient(to top, rgba(10,10,12,0.78) 0%, rgba(10,10,12,0.3) 50%, rgba(10,10,12,0.08) 100%)",
+                      "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
                   }}
                 />
                 <div
@@ -304,8 +306,8 @@ const FeaturedProperties = () => {
                   <p
                     style={{
                       fontFamily: '"Jost", sans-serif',
-                      fontSize: "0.7rem",
-                      fontWeight: 500,
+                      fontSize: "0.72rem",
+                      fontWeight: 600,
                       letterSpacing: "0.25em",
                       textTransform: "uppercase",
                       color: "#b9a06c",
@@ -322,6 +324,7 @@ const FeaturedProperties = () => {
                       lineHeight: 1.15,
                       letterSpacing: "0.02em",
                       color: "#FAFAF8",
+                      textShadow: "0 1px 18px rgba(10,10,12,0.65)",
                       marginBottom: "0.875rem",
                     }}
                   >
@@ -330,10 +333,11 @@ const FeaturedProperties = () => {
                   <p
                     style={{
                       fontFamily: '"Jost", sans-serif',
-                      fontSize: "0.95rem",
-                      fontWeight: 300,
+                      fontSize: "1rem",
+                      fontWeight: 400,
                       lineHeight: 1.6,
-                      color: "rgba(250, 250, 248, 0.9)",
+                      color: "rgba(250, 250, 248, 0.97)",
+                      textShadow: "0 1px 14px rgba(10,10,12,0.6)",
                       maxWidth: "400px",
                       marginBottom: "1.5rem",
                       textAlign: "left",
@@ -346,7 +350,7 @@ const FeaturedProperties = () => {
                     style={{
                       fontFamily: '"Jost", sans-serif',
                       fontSize: "0.75rem",
-                      fontWeight: 500,
+                      fontWeight: 600,
                       letterSpacing: "0.2em",
                       textTransform: "uppercase",
                       color: "#b9a06c",

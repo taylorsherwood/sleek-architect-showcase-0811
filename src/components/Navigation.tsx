@@ -199,8 +199,8 @@ const Navigation = ({ editorialHome = false }: { editorialHome?: boolean }) => {
 
         {/* Desktop nav - CENTER */}
         <div
-          className="hidden min-[1280px]:flex items-center absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
-          style={{ overflow: "visible", gap: "36px" }}
+          className="hidden min-[1280px]:flex items-center absolute left-1/2 top-1/2"
+          style={{ overflow: "visible", gap: "36px", transform: "translate(calc(-50% + 30px), -50%)" }}
         >
           <ul
             className="flex items-center list-none p-0 m-0"

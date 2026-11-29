@@ -76,7 +76,7 @@ const FeaturedProperties = () => {
       <div className="container mx-auto px-6 mb-10 md:mb-14">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div className="max-w-2xl">
-            <p className="text-xs text-gold uppercase mb-4">Featured Listings</p>
+            <p className="text-xs text-gold uppercase mb-4">FEATURED ECHELON LISTINGS</p>
             <h2 id="featured-listings-heading" className="font-display font-normal text-3xl md:text-4xl mb-5">Exceptional Properties</h2>
           </div>
           <Button asChild variant="link" className="p-0 h-auto self-start md:self-auto text-xs text-foreground hover:text-gold">

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import ScrollReveal from "@/components/ScrollReveal";
+import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 
 const properties: {
   image: string;
@@ -26,7 +27,7 @@ const properties: {
     subtitle: "4314 Gillis Street, Austin 78745. A 24-unit multifamily community.",
   },
   {
-    image: "",
+    image: w33rdAsset.url,
     address: "1902 W 33rd Street",
     location: "Austin, TX 78703",
     price: "$1,195,000",

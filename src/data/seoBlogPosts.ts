@@ -219,8 +219,338 @@ import blogInsuranceHero from "@/assets/blog/austin-luxury-homeowners-insurance-
 
 import blogHoaGuideHero from "@/assets/blog/austin-hoa-poa-guide.webp.asset.json";
 import blogPrepareSaleHero from "@/assets/blog/austin-preparing-home-for-sale.webp.asset.json";
+import blogRateBuydownHero from "@/assets/blog/austin-seller-paid-rate-buydown.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "seller-paid-rate-buydown-austin",
+    title: "Seller-Paid Rate Buydowns in Austin: A 2026 Guide",
+    metaTitle: "Seller-Paid Rate Buydowns in Austin | Echelon Property Group",
+    excerpt: "How seller-paid rate buydowns work in Austin: 2-1, 1-0 and 3-2-1 plans, discount points, cost examples on a $570,000 and a $1,370,000 home, concession caps, and the Texas contract terms.",
+    author: "Taylor Sherwood",
+    date: "2026-11-29",
+    dateModified: "2026-11-29",
+    readTime: "22 min read",
+    category: "SELLER STRATEGY",
+    keywords: "seller paid rate buydown Austin, 2-1 buydown, 3-2-1 buydown, temporary interest rate buydown, seller concessions Austin, discount points Texas, buydown cost, TREC Form 20-19 Paragraph 12A, third party financing addendum 40-11",
+    aboutPlaces: ["Austin, Texas", "Travis County, Texas", "Williamson County, Texas"],
+    imageAlt: "Buyer and adviser reviewing a mortgage application across a closing table",
+    relatedPostIds: ["austin-mortgage-rate-impact", "assumable-mortgage-austin", "how-to-prepare-house-for-sale-austin", "cost-to-sell-a-house-austin", "austin-housing-market-competitive"],
+    image: blogRateBuydownHero.url,
+    heroImage: blogRateBuydownHero.url,
+    content: `A seller-paid rate buydown is a closing concession that lowers a buyer's mortgage rate, temporarily (such as a 2-1 plan) or permanently with discount points. [Freddie Mac's Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) averaged 7.21% for a 30-year fixed loan as of November 25, 2026, far above the 2.65% weekly low on January 7, 2021.
+
+This article is general information for Austin sellers and buyers. It is not legal, financial, or lending advice, and it is not a loan offer or a rate quote. Confirm current loan-program rules with a licensed loan officer, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- As of November 25, 2026, the [Freddie Mac PMMS](https://www.freddiemac.com/pmms) 30-year fixed average was 7.21%, and the 15-year average was 6.54%. Those national averages sit well above the survey's January 7, 2021 weekly low of 2.65% for the 30-year loan, but they are not a historic peak. The same survey reached 18.63% on October 9, 1981, and 7.79% on October 26, 2023 ([PMMS history](https://www.freddiemac.com/pmms/docs/PMMS_history.csv)).
+- A temporary buydown, such as a 2-1, 1-0, or 3-2-1 plan, reduces the buyer's interest rate for the first one to three years. The note still carries the permanent rate. A permanent buydown uses discount points paid at closing to lower the note rate itself. [Fannie Mae](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) requires a written buydown agreement and requires the borrower to qualify at the note rate.
+- The seller usually funds the buydown from proceeds at closing. Temporary-buydown cost is typically the sum of the monthly principal-and-interest differences over the buydown term, deposited in an escrow or custodial account. That contribution generally counts toward interested-party or seller-concession limits.
+- In the City of Austin, the median sale price was $570,000 over the 12 months ending October 31, 2026, median days on market were 43, and homes sold about 3.06% below list, with 9,677 price reductions and 10,721 sales (Agent Intel (Unlock MLS via MLS Grid), pulled November 29, 2026). In the metro $1 million-plus segment, the median sale was $1,370,000, sales ran about 4.12% below list, and months of inventory were 6.56.
+- A seller-paid buydown can cut early monthly principal and interest more than using the same dollars as a list-price reduction, but it does not automatically help a buyer who cannot qualify at the note rate, and unused funds are not automatically returned to the seller if the buyer refinances.
+
+For pricing and timing, see [how to prepare your house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin), [the cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin), and [the best time to sell a house in Austin](/blog/best-time-to-sell-a-house-austin). For rate and financing context I have already covered elsewhere, use [how mortgage rates affect the Austin market](/blog/austin-mortgage-rate-impact) and [assumable mortgages in Austin](/blog/assumable-mortgage-austin). This post focuses on seller-paid buydowns, not those topics.
+
+## Where do mortgage rates actually stand in 2026?
+
+People still talk about a "high-rate" market. The honest comparison is against the pandemic-era lows, and against last year, not against the entire history of the survey.
+
+[Freddie Mac's Primary Mortgage Market Survey (PMMS)](https://www.freddiemac.com/pmms), as of November 25, 2026, reported:
+
+- A 30-year fixed-rate average of 7.21%, down from 7.28% the prior week, and up from 6.23% a year earlier
+- A 15-year fixed-rate average of 6.54%, down from 6.66% the prior week, and up from 5.51% a year earlier
+
+PMMS is a national weekly average, published on Thursdays at 12 p.m. ET, based on conventional, conforming, single-family purchase applications that meet the survey criteria. It is not a quote for a specific Austin borrower, and it is not a commitment from any lender.
+
+The same official history file shows how unusual the 2020 to 2021 period was. The 30-year PMMS average reached an all-time weekly low of 2.65% on January 7, 2021, when the 15-year average was 2.16%. The all-time PMMS high was 18.63% on October 9, 1981. Before the post-2022 rate cycle, the 30-year average last printed at 7.21% or higher on July 13, 2001. In the recent cycle, the survey reached 7.79% on October 26, 2023. In 2026 it printed as low as 5.98% on February 26 and as high as 7.40% on October 8 ([Freddie Mac PMMS history](https://www.freddiemac.com/pmms/docs/PMMS_history.csv)).
+
+So 7.21% is meaningfully higher than the 2020 to 2021 trough, and higher than a year ago. It is not the highest reading on record, and it is not even the high for this year. That is still enough to make monthly payment a central issue in many Austin negotiations, which is why seller-paid rate buydowns come up.
+
+## What is a seller-paid rate buydown?
+
+A rate buydown is money paid at closing to reduce the interest rate used to calculate the buyer's payment, either for a limited number of years or for the life of the loan.
+
+When the seller pays that cost, it is a seller concession, sometimes called an interested-party contribution in conventional and FHA rules. The seller is not changing the list price. The seller is using part of the proceeds, or an agreed credit, to help the buyer obtain a lower payment.
+
+Two structures dominate resale conversations:
+
+- A temporary buydown, often labeled 2-1, 1-0, or 3-2-1, which reduces the rate used for the payment in the early years and then steps up to the note rate
+- A permanent buydown, which uses discount points to lower the note rate itself
+
+[Fannie Mae's Selling Guide topic B2-1.4-04](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) allows temporary buydowns on fixed-rate loans, and on certain adjustable-rate loans, for a principal residence or second home. The rate reduction may not exceed 3 percentage points, the rate may not increase more than 1 percentage point per year, and the buydown period may not exceed three years. The mortgage note must reflect the permanent terms, not the temporary payment. Investor properties and cash-out refinances are not eligible under that Fannie Mae topic.
+
+The buydown does not replace a well-priced listing, and it does not replace a complete loan pre-approval. It is one negotiating tool among several.
+
+## What is the difference between a temporary buydown and a permanent buydown?
+
+### Temporary plans: 2-1, 1-0, and 3-2-1
+
+A 2-1 buydown typically works like this, when the note rate is the permanent rate:
+
+- Year 1: the payment is calculated at 2 percentage points below the note rate
+- Year 2: the payment is calculated at 1 percentage point below the note rate
+- Year 3 and after: the buyer pays the full note rate
+
+A 1-0 buydown reduces the payment rate by 1 percentage point in year 1 only. A 3-2-1 buydown reduces it by 3, then 2, then 1 percentage points over three years, then the note rate applies. These labels are market shorthand for the schedule above. The lender's written buydown agreement, not the nickname, controls.
+
+The cost is usually the sum of the differences between the note-rate principal-and-interest payment and the reduced payment, for each month of the buydown term. That total is deposited at closing so the servicer can apply the subsidy as payments come due. [Fannie Mae](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) requires the account to be fully funded, holds that the borrower's interest in the funds is to have them applied to payments, and says the funds cannot be used to pay past-due payments or to reduce the loan amount for LTV purposes.
+
+### Permanent buydowns: discount points
+
+A discount point is a closing cost equal to 1% of the loan amount per point. Paying points can lower the note rate for the life of the loan, or for as long as the borrower keeps that loan.
+
+The number of points required to reduce the rate by a given amount is not a public, fixed formula. Lender pricing sets the tradeoff, and it changes. I will not invent a "one point equals a quarter point of rate" rule. If a seller is considering points, the buyer's loan officer should run a current pricing scenario, in writing, before anyone treats a rate reduction as a given.
+
+[The CFPB](https://www.consumerfinance.gov/ask-cfpb/what-costs-come-with-taking-out-a-mortgage-en-153/) explains that some mortgage costs are paid up front at closing, including costs that can affect the rate and the monthly payment. Compare a temporary plan and a points scenario on the same Loan Estimate, not from a rule of thumb.
+
+## Who pays for a buydown, and how is it funded at closing?
+
+In a seller-paid buydown, the cost is a negotiated seller contribution. It usually shows up as a credit or charge on the Closing Disclosure and is paid from the seller's proceeds, the same way other seller-paid buyer expenses are paid.
+
+The money for a temporary plan is typically placed in a buydown escrow or custodial account at closing, in the amount required by the plan. The buyer then makes the reduced principal-and-interest payment during the buydown period, and the account covers the difference. After the plan ends, the buyer pays the note-rate payment.
+
+A seller can also pay discount points for a permanent rate reduction, subject to the same kind of contribution limits discussed below. In either case, the contribution generally cannot be used as the buyer's minimum down payment or required cash investment. [Fannie Mae topic B3-4.1-02](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs) states that interested-party contributions may not fund the down payment, reserves, or the borrower's minimum contribution. [FHA Handbook 4000.1](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf) (issued August 12, 2026) states that interested-party contributions may not be used for the borrower's minimum required investment.
+
+Builders and new-construction sellers use buydowns often enough that buyers sometimes assume every resale seller will offer one too. On resale, it is a negotiation, not an automatic feature. I am not naming specific lenders or builders here, because the terms have to be written for the actual loan and the actual contract.
+
+## What do the payments look like on Austin price points?
+
+The figures below are illustrative calculations, not quotes, not lender offers, and not a prediction of what any Austin buyer will be charged. I used standard 30-year, fully amortizing, level-payment mortgage math:
+
+Monthly principal and interest = P × r(1+r)^n divided by ((1+r)^n - 1), where P is the loan amount, r is the annual rate divided by 12, and n is 360.
+
+The temporary-buydown cost is 12 times the difference between the note-rate payment and the year-1 payment, plus 12 times the difference between the note-rate payment and the year-2 payment (and year 3, if the plan is a 3-2-1). Dollar amounts are rounded to the nearest dollar.
+
+Shared assumptions for both examples:
+
+- 20% down payment (the historic PMMS borrower profile uses an 80% loan-to-value purchase loan)
+- 30-year fixed loan
+- Note rate of 7.21%, matching the [PMMS 30-year average as of November 25, 2026](https://www.freddiemac.com/pmms), used only as a published national average
+- Principal and interest only. Property taxes, insurance, association dues, and mortgage insurance are excluded
+- A 2-1 schedule of 5.21% in year 1, 6.21% in year 2, and 7.21% thereafter
+
+### City of Austin median example: $570,000
+
+The City of Austin median sale price was $570,000 for the 12 months ending October 31, 2026 (Agent Intel (Unlock MLS via MLS Grid), pulled November 29, 2026). A 20% down payment leaves a $456,000 loan.
+
+:::compare-table
+Scenario | Year 1 payment | Year 2 | Year 3 and after | Buydown cost
+No buydown, 7.21% note rate | $3,098 | $3,098 | $3,098 | $0
+1-0 buydown (6.21% in year 1) | $2,796 | $3,098 | $3,098 | $3,631
+2-1 buydown | $2,507 | $2,796 | $3,098 | $10,730
+3-2-1 buydown | $2,233 | $2,507 | $2,796, then $3,098 | $21,119
+:::
+
+Sources: Agent Intel price; [Freddie Mac PMMS](https://www.freddiemac.com/pmms) rate; standard amortization as stated above. Not a quote.
+
+Under these assumptions, the 2-1 plan lowers year-1 principal and interest by about $591 a month compared with the note-rate payment, and it costs the seller about $10,730 at closing, or roughly 1.9% of the $570,000 price.
+
+### Metro luxury example: $1,370,000
+
+The median sale in the Austin metro $1 million-plus residential segment was $1,370,000 over the same 12 months (Agent Intel (Unlock MLS via MLS Grid), pulled November 29, 2026). That market is Bastrop, Caldwell, Hays, Travis, and Williamson Counties. A 20% down payment leaves a $1,096,000 loan, which may be above conforming loan limits. Jumbo pricing can differ from the PMMS average. The 7.21% rate is used here only so the math is transparent.
+
+:::compare-table
+Scenario | Year 1 payment | Year 2 | Year 3 and after | Buydown cost
+No buydown, 7.21% note rate | $7,447 | $7,447 | $7,447 | $0
+1-0 buydown (6.21% in year 1) | $6,720 | $7,447 | $7,447 | $8,726
+2-1 buydown | $6,025 | $6,720 | $7,447 | $25,789
+3-2-1 buydown | $5,366 | $6,025 | $6,720, then $7,447 | $50,760
+:::
+
+Sources: Agent Intel price; [Freddie Mac PMMS](https://www.freddiemac.com/pmms) rate; standard amortization as stated above. Not a quote.
+
+The 2-1 plan in this example lowers year-1 principal and interest by about $1,422 a month and costs about $25,789, still roughly 1.9% of the sale price under the same formula.
+
+If the buyer's actual rate, down payment, loan program, or term is different, the cost and the payment will be different. Ask the loan officer to run the file.
+
+## Is a buydown better than a price reduction?
+
+A price cut and a seller-paid buydown can use the same dollars and produce very different monthly payments.
+
+Using the City median assumptions above, a 2-1 buydown costs about $10,730. If that same $10,730 is instead taken off the $570,000 price, the new price is about $559,270. With 20% down, the loan is about $447,416, and the principal-and-interest payment at 7.21% is about $3,040. That is only about $58 a month lower than the $3,098 note-rate payment on the original price. The 2-1 year-1 payment of about $2,507 is about $533 a month lower than the price-cut payment.
+
+On the $1,370,000 example, the same comparison is sharper. A 2-1 cost of about $25,789, applied as a price cut, produces a year-1-equivalent payment of about $7,307 at the 7.21% note rate. The 2-1 year-1 payment of about $6,025 is about $1,282 a month lower than that reduced-price payment.
+
+Why the gap? A price reduction shrinks the loan only by the down-payment-adjusted amount of the cut. A temporary buydown applies the seller's dollars directly to the early payments. After the buydown ends, that advantage goes away, and the buyer pays the note rate on the original loan amount. The price cut, by contrast, slightly lowers the payment for the life of that loan and slightly lowers the recorded sale price.
+
+The appraisal and comparable-sales angle matters for sellers. A lower contract price can become a comparable for nearby listings. A financing concession does not change the headline sale price in the same way, but it is not invisible. [Fannie Mae](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) requires the buydown terms to be disclosed to the property appraiser, and [Fannie Mae topic B3-4.1-02](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs) treats financing concessions that exceed program limits, or that exceed actual closing costs, as sales concessions that are deducted from the sales price for LTV purposes. [FHA Handbook 4000.1](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf) treats contributions above the 6% cap, or above actual allowed costs, as inducements to purchase that reduce the price used to compute adjusted value. For the current appraisal form and what appraisers are asked to consider, see [the new appraisal report in Austin](/blog/new-appraisal-report-2026-austin).
+
+The "better" tool depends on whether the buyer needs a lower payment now, whether the buyer can qualify at the note rate, whether the concession fits the loan-program cap, and whether the seller is trying to protect nearby comps. It is a transaction-level choice, not a rule that a buydown always wins.
+
+## What are the official seller-concession limits?
+
+Contribution caps are set by the loan program, not by the contract form. They change, and a loan officer has to apply the current rule to the file. The figures below are from official guides I opened in late November 2026.
+
+:::compare-table
+Loan program | Official cap (verified November 29, 2026) | Do buydowns count? | Source
+Fannie Mae conventional, principal residence or second home | Financing concessions may not exceed 3% of the lower of sales price or appraised value when LTV/CLTV is greater than 90%; 6% when LTV/CLTV is 75.01% to 90%; and 9% when LTV/CLTV is 75% or less | Yes. Temporary buydown funds from an interested party count toward the interested-party contribution limits | [Selling Guide B3-4.1-02](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs) (05/07/2025) and [B2-1.4-04](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns)
+Fannie Mae conventional, investment property | 2% at all CLTV levels | Same interested-party rules; temporary buydowns are not eligible on investor properties under B2-1.4-04 | [B3-4.1-02](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs); [B2-1.4-04](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns)
+FHA | Interested parties may contribute up to 6% of the sales price toward origination fees, other closing costs, prepaid items, and discount points. The 6% limit also includes permanent and temporary interest-rate buydowns and other payment supplements, certain mortgage-interest payments, mortgage payment protection insurance, and payment of the upfront MIP. Contributions may not fund the borrower's minimum required investment. Amounts above actual allowed costs, or above 6%, are inducements to purchase | Yes | [HUD Handbook 4000.1](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf), II.A.4.d.iii(G), issued August 12, 2026
+VA | Any seller concession or combination of concessions that exceeds 4% of the property's established reasonable value is considered excessive and unacceptable. Usual and customary buyer closing costs, and points that are appropriate to the market, are not included in that 4% calculation. Temporary interest-rate buydowns and extra points for a permanent buydown are included | Yes, for the items VA counts as concessions | [VA lender training on fees and seller concessions](https://www.benefits.va.gov/HOMELOANS/training/lender-webinar/documents/lesson3-borrower-fees-and-charges.pdf), reflecting VA Pamphlet 26-7, Chapter 8, Topic 5; see also [VA loan fees](https://benefits.va.gov/HOMELOANS/purchaseco_loan_fee.asp)
+Freddie Mac conventional | Freddie Mac limits interested-party contributions in its [Single-Family Seller/Servicer Guide, section 5501.6](https://guide.freddiemac.com/app/guide/section/5501.6). [Bulletin 2025-6](https://guide.freddiemac.com/app/guide/bulletin/2025-6) (May 7, 2025) updated IPC definitions for note dates on or after September 3, 2025 | Confirm with the loan officer. I was not able to extract the live percentage table from the rendered Guide page, so I am not restating a Freddie percentage cap here | [Guide section 5501.6](https://guide.freddiemac.com/app/guide/section/5501.6); [Bulletin 2025-6](https://guide.freddiemac.com/app/guide/bulletin/2025-6)
+:::
+
+Typical local-custom seller-paid fees may be treated differently from financing concessions under Fannie Mae's guide. Excess contributions can reduce the price used for LTV or, on an FHA loan, adjusted value. Stay inside the cap, and do not assume a dollar credit that looks fine on a resale contract will clear underwriting.
+
+## Do buyers qualify at the bought-down rate?
+
+Usually, no, not on a temporary buydown.
+
+[Fannie Mae topic B2-1.4-04](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) says the lender must qualify the borrower based on the note rate, without consideration of the bought-down rate. [FHA Handbook 4000.1](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf) says the mortgagee must use the note rate when calculating principal and interest for mortgages that involve a temporary interest-rate buydown.
+
+That is the point I emphasize with both sides. A 2-1 plan can make the first year more comfortable. It does not, by itself, let a buyer qualify for a loan they cannot afford at the note rate. If the payment at 7.21% is the problem, a temporary buydown may not solve it. A permanent rate reduction, a different price, a larger down payment, or a different loan structure might. Those choices belong in a conversation with a licensed loan officer.
+
+The buydown agreement should also say that the borrower is still obligated to make the note payment if the buydown funds are not available. [Fannie Mae](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) requires that protection.
+
+## How is a seller-paid buydown written into a Texas contract?
+
+On a Texas resale, start with the current [One to Four Family Residential Contract (Resale), TREC Form 20-19](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), effective July 1, 2026.
+
+[Paragraph 12A(1)(b)](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf) is the seller-contribution line for buyer expenses. The seller agrees to pay "an amount not to exceed" a stated dollar figure, "to be applied to Buyer's Expenses other than brokerage compensation or contributions under Paragraph 12B." That dollar cap is how a seller-paid buydown, points, or other permitted buyer costs are usually authorized on the contract. It is a dollar amount on the form, not a percentage field.
+
+Paragraph 12B is separate. It covers contributions toward brokerage compensation and is not the buydown paragraph. Paragraph 12C says that if a government loan program prohibits the buyer from paying certain charges, the amount in 12A(1)(b) is first applied to those prohibited expenses, then to other Buyer's Expenses, and not to brokerage compensation or contributions.
+
+The [Third Party Financing Addendum, TREC Form 40-11](https://www.trec.texas.gov/forms/third-party-financing-addendum-0), effective January 3, 2025, is used when a third party is financing all or part of the purchase price. The addendum states the loan type, a principal amount, a term, and "interest not to exceed" a stated percent "for the first" stated number of years, plus an origination-charge cap tied to the Loan Estimate. It also covers Buyer Approval and Property Approval, including the lender's underwriting of the property.
+
+Form 40-11 does not have a separate checkbox labeled "temporary buydown." The buydown has to be consistent with the rate and term written on the addendum, the seller's dollar contribution in Paragraph 12A(1)(b), and the lender's written buydown agreement. Special provisions in the contract may be used when the parties need to describe the plan more clearly. That drafting is fact-specific. I am a REALTOR®, not an attorney, and this is not a form-filling tutorial.
+
+New homes sold by a builder use different TREC forms than Form 20-19. The financing and contribution language still has to match the loan program.
+
+## What happens if the buyer refinances during the buydown?
+
+A temporary buydown is most useful if the buyer actually keeps the loan through the subsidy period, or at least understands what happens if they do not.
+
+If the borrower refinances, the original mortgage is typically paid off. [Fannie Mae topic B2-1.4-04](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) says that if the mortgage is paid in full during the buydown period, the remaining funds should be credited to the total amount required to pay off the mortgage, or they may be returned to the borrower or to the lender, as the buydown agreement specifies. The funds are not refundable except where the mortgage is paid off before all funds have been applied, and then only as that agreement allows.
+
+I do not treat unused buydown funds as money that automatically comes back to the seller. If a seller cares about that point, it has to be addressed in the written agreement, and the loan program has to allow it, before anyone counts on it.
+
+A refinance can still be a reasonable plan if rates fall. Just do not sell the buydown as a cost-free bridge to a future refinance. The seller has already funded the account. The buyer may recapture some unused subsidy only as the agreement and the payoff process provide.
+
+## What do current Austin sale, DOM, and price-reduction figures show?
+
+These housing figures are from Agent Intel (Unlock MLS via MLS Grid), pulled November 29, 2026, for the 12 months ending October 31, 2026. They describe closed and listed activity. They are not a concession census.
+
+:::intel-gauge-austin-metro
+:::
+
+In the City of Austin:
+
+- Median sale price: $570,000
+- Median days on market: 43
+- Asking versus sales price (sales-to-list): -3.06%
+- Price reductions: 9,677
+- Sales: 10,721
+- Success rate: 60.9%
+- Months of inventory: 4.94
+
+In the Austin metro residential segment priced at $1 million and above (Bastrop, Caldwell, Hays, Travis, and Williamson Counties):
+
+- Median sale price: $1,370,000
+- Median days on market: 41
+- Asking versus sales price: -4.12%
+- Price reductions: 2,508
+- Sales: 2,933
+- Success rate: 55.5%
+- Months of inventory: 6.56
+
+The reduced-listings figures are counts, not a percentage of listings, and I am not converting them into a reduction rate. The sales-to-list figures already show that, on average, closed prices came in below the last asking price, and the gap was wider in the $1 million-plus segment than in the City overall.
+
+Agent Intel's market-stats pull I used for this post does not include a closed seller-concession dollar amount or a concession rate. The MLS field catalog includes a listing flag, "Seller Consider Concession YN," which is not the same thing as concessions actually paid at closing, and the fill rate is too thin to treat as a market statistic. I am not inventing a typical Austin concession percentage.
+
+The takeaway I will stand behind is simpler. Buyers have been negotiating. Sellers have been reducing prices. In that setting, a carefully structured concession can be more useful than another price cut, especially if the goal is monthly payment. For the broader market backdrop, see the [Austin housing market forecast](/blog/austin-housing-market-forecast-2027) and [whether the Austin market is competitive](/blog/austin-housing-market-competitive). If a listing has already stalled, read [why didn't my house sell in Austin](/blog/why-didnt-my-house-sell-austin) before you assume a buydown will fix a pricing or condition problem.
+
+## When does a seller-paid buydown make sense in Austin?
+
+I look at a buydown when it solves a payment problem for a qualified buyer without creating a new underwriting or appraisal problem for the file.
+
+It often comes up in these situations:
+
+- Higher-price or luxury listings, where sale-to-list discounts already run deeper and inventory is heavier. If you are on that side of the market, see [how to buy a luxury home in Austin](/blog/how-to-buy-a-luxury-home-in-austin) and [why a luxury home might not be selling](/blog/luxury-home-not-selling-austin)
+- Listings that have been on the market longer than comparable homes, especially after one or more price reductions have not produced a contract
+- New construction, where sellers sometimes budget a financing concession as part of bringing a buyer to closing. The same official contribution caps still apply
+- A buyer who can comfortably qualify at the note rate, but who wants a lower payment for the first one or two years, for example after a relocation or while waiting on a planned but unpromised refinance
+
+It is less useful when the list price is simply too high, when the house has unresolved condition issues, or when the buyer cannot qualify at the note rate. In those cases, I would rather talk about price, repairs, or a different financing path, including the buyer-side steps in [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026).
+
+A buydown is also a proceeds decision. The seller is spending real money at closing. Compare that cost with a price cut, with paying some of the buyer's other closing costs, and with the carrying cost of more days on market.
+
+## What are the risks?
+
+A seller-paid buydown is not free, and it is not automatic.
+
+- The buyer generally must qualify at the note rate, so the plan may not rescue an over-stretched file
+- The payment steps up. A 2-1 or 3-2-1 buyer has to be able to make the note payment when the subsidy ends
+- Program caps can shrink or recharacterize a contribution that looked fine in Paragraph 12A(1)(b)
+- The appraiser has to be told about the buydown on loans sold to Fannie Mae, and excess concessions can affect the value used for LTV
+- If the buyer refinances or otherwise pays the loan off early, remaining funds follow the buydown agreement, not an informal expectation that the seller is reimbursed
+- Temporary plans expire. They do not permanently solve a rate that the buyer finds too high
+- Eligibility is limited on some loan types. Under Fannie Mae's current temporary-buydown topic, investor properties and cash-out refinances are not eligible
+- This is not legal, financial, or lending advice. Loan guidelines, TREC forms, and pricing all change. Use a licensed loan officer for the loan, and use the current promulgated forms, or counsel, for the contract
+
+Fair housing still applies. Structure any concession around the property, the contract, and the loan program, not around the personal characteristics of a buyer.
+
+## Frequently asked questions
+
+:::faq
+Q: What is a seller-paid rate buydown?
+A: A seller-paid rate buydown is a closing concession that lowers the rate used for the buyer's mortgage payment, either for a set introductory period or, with discount points, for the life of the loan. The seller typically funds the cost from sale proceeds. That amount usually counts toward official loan-program contribution limits.
+
+Q: What is the difference between a 2-1 buydown and discount points?
+A: A 2-1 buydown is temporary. The payment is calculated two percentage points below the note rate in year one and one point below in year two, then the note rate applies. Discount points are a closing cost, usually 1% of the loan amount per point, paid to lower the note rate. Lender pricing, not a public formula, sets that drop.
+
+Q: Do buyers qualify at the bought-down rate or the note rate?
+A: For temporary buydowns on loans [Fannie Mae](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) will purchase, the lender must qualify the borrower at the note rate, not the bought-down rate. [FHA Handbook 4000.1](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf) likewise requires the mortgagee to use the note rate when calculating principal and interest. A lower introductory payment does not, by itself, create qualification room.
+
+Q: How much can a seller contribute toward a buydown?
+A: It depends on the loan program. [Fannie Mae](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs) caps financing concessions at 3%, 6%, or 9% of the lower of price or value for a primary or second home, and 2% for investment property. [FHA](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf) allows interested-party contributions up to 6% of sales price, including buydowns. [VA](https://www.benefits.va.gov/HOMELOANS/training/lender-webinar/documents/lesson3-borrower-fees-and-charges.pdf) counts certain concessions, including buydowns, under a 4% of reasonable value limit.
+
+Q: How is a seller-paid buydown written into a Texas contract?
+A: On current [TREC Form 20-19](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale) (effective July 1, 2026), [Paragraph 12A(1)(b)](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf) is the seller's dollar contribution toward Buyer's Expenses, excluding brokerage compensation. The [Third Party Financing Addendum, Form 40-11](https://www.trec.texas.gov/forms/third-party-financing-addendum-0), states the loan type, amount, and a maximum interest rate. The addendum has no separate buydown checkbox. The lender also typically requires a written buydown agreement.
+
+Q: Can a seller-paid buydown beat a price reduction for the monthly payment?
+A: Yes, it can, in the early years. In the illustrative $570,000 example above, a $10,730 2-1 buydown lowered year-1 principal and interest much more than applying the same dollars as a price cut. A price cut slightly reduces the payment for the life of that loan and can affect comparable sales. Choose based on qualification, appraisal, limits, and proceeds.
+
+Q: What happens to unused buydown funds if the buyer refinances?
+A: If the loan is paid off during the buydown period, [Fannie Mae](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) says remaining funds should be credited to the payoff or returned to the borrower or the lender, as the buydown agreement specifies. Unused funds are not automatically returned to the seller. Read the agreement before anyone relies on a refinance plan.
+
+Q: When do seller-paid rate buydowns make sense for an Austin seller?
+A: They can make sense when a qualified buyer is payment-sensitive but can still qualify at the note rate, when a listing has sat longer than comparable homes, or in a higher-price segment where sale-to-list discounts already run deeper. A buydown is not a substitute for pricing the house correctly. It is also not legal, financial, or lending advice.
+:::
+
+## Sources
+
+- [Freddie Mac Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), weekly averages as of November 25, 2026 (30-year 7.21%, 15-year 6.54%)
+- [Freddie Mac PMMS history file](https://www.freddiemac.com/pmms/docs/PMMS_history.csv), including the January 7, 2021 30-year low of 2.65%, the October 9, 1981 high of 18.63%, and other weekly prints cited above
+- [Fannie Mae Selling Guide B3-4.1-02, Interested Party Contributions](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs) (05/07/2025)
+- [Fannie Mae Selling Guide B2-1.4-04, Temporary Interest Rate Buydowns](https://selling-guide.fanniemae.com/sel/b2-1.4-04/temporary-interest-rate-buydowns) (08/07/2024)
+- [HUD Handbook 4000.1](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf), issued August 12, 2026, including II.A.4.d.iii(G) on interested-party contributions and the temporary-buydown qualifying-rate rule; handbook landing page: [HUD SFH Handbook 4000.1](https://www.hud.gov/hud-partners/single-family-handbook-4000-1)
+- [VA lender training, Borrower Fees and Charges and the VA Funding Fee](https://www.benefits.va.gov/HOMELOANS/training/lender-webinar/documents/lesson3-borrower-fees-and-charges.pdf) (4% of established reasonable value; buydowns included; usual closing costs and market-appropriate points excluded); [VA loan fees consumer page](https://benefits.va.gov/HOMELOANS/purchaseco_loan_fee.asp)
+- [Freddie Mac Seller/Servicer Guide section 5501.6](https://guide.freddiemac.com/app/guide/section/5501.6) and [Bulletin 2025-6](https://guide.freddiemac.com/app/guide/bulletin/2025-6) (May 7, 2025)
+- [TREC Form 20-19, One to Four Family Residential Contract (Resale)](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), effective July 1, 2026; [PDF](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf), Paragraph 12
+- [TREC Form 40-11, Third Party Financing Addendum](https://www.trec.texas.gov/forms/third-party-financing-addendum-0), effective January 3, 2025; [PDF](https://www.trec.texas.gov/sites/default/files/pdf-forms/40-11.pdf)
+- [CFPB, What costs come with taking out a mortgage?](https://www.consumerfinance.gov/ask-cfpb/what-costs-come-with-taking-out-a-mortgage-en-153/)
+- Agent Intel (Unlock MLS via MLS Grid), City of Austin and Austin metro $1 million-plus residential statistics, 12 months ending October 31, 2026, pulled November 29, 2026
+
+## Want help deciding whether a buydown belongs in your offer or listing plan?
+
+If you are selling or buying in Austin and want to compare a seller-paid buydown with a price change, I can walk through the contract language, the market context, and the questions to take to your loan officer. [Contact me](/contact) for a private consult, or start with [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026) or [how to prepare your house for sale](/blog/how-to-prepare-house-for-sale-austin).
+
+:::cta
+heading: Want help deciding whether a buydown belongs in your offer or listing plan?
+button: Request a Private Consultation
+href: /contact
+:::
+
+This article is not legal, financial, or lending advice. It is not a mortgage offer, a rate lock, or a commitment to any loan term. Consult a licensed loan officer about qualification, pricing, and program limits, and consult a licensed Texas attorney about contract drafting when the transaction calls for it. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with sellers and buyers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843`,
+  },
+
   {
     id: "hoa-poa-guide-austin",
     title: "HOA and POA Guide for Austin Homebuyers (2026)",
@@ -500,7 +830,7 @@ This article is for general information only. It is not legal advice and not a s
     keywords: "how to prepare house for sale Austin, Austin pre-listing checklist, preparing house for sale Austin, seller disclosure Texas, pre-listing inspection Austin, Austin home sale timeline",
     aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Travis County, Texas"],
     imageAlt: "Homeowners arranging living room cushions and packing personal belongings before listing their house for sale",
-    relatedPostIds: ["austin-home-inspection-checklist", "best-time-to-sell-a-house-austin", "cost-to-sell-a-house-austin", "luxury-home-staging-cost-austin", "how-to-sell-a-luxury-home-in-austin"],
+    relatedPostIds: ["austin-home-inspection-checklist", "best-time-to-sell-a-house-austin", "cost-to-sell-a-house-austin", "luxury-home-staging-cost-austin", "how-to-sell-a-luxury-home-in-austin", "seller-paid-rate-buydown-austin"],
     image: blogPrepareSaleHero.url,
     heroImage: blogPrepareSaleHero.url,
     content: `Preparing your house for sale in Austin means pricing to the current market, finishing repairs and documents, and launching with a clean presentation. City of Austin median days on market were 43 and the sales-to-list ratio was -3.06% for the 12 months ending October 31, 2026, per Agent Intel (Unlock MLS via MLS Grid), pulled November 28, 2026.
@@ -511,7 +841,7 @@ This article is a pre-listing checklist and timeline, not legal, tax, or inspect
 
 - For the 12 months ending October 31, 2026, Agent Intel (Unlock MLS via MLS Grid), pulled November 28, 2026, shows a City of Austin median sale price of $570,000, median days on market of 43, a sales-to-list ratio of -3.06%, and 9,689 price reductions alongside 10,721 sales.
 - In the Austin metro (Bastrop, Caldwell, Hays, Travis, and Williamson Counties) over the same period, median days on market were 56, the sales-to-list ratio was -2.74%, and Agent Intel counted 29,454 price reductions and 31,293 sales.
-- Metro luxury homes priced at $1,000,000 and above had 6.56 months of inventory and a 55.5% success rate in that same 12-month window, so pricing and presentation matter even more at the high end.
+- Metro luxury homes priced at $1,000,000 and above had 6.56 months of inventory and a 55.5% success rate in that same 12-month window, so pricing and presentation matter even more at the high end. A seller-paid rate buydown is one way to move a listing that has stalled without cutting the recorded price: [seller-paid rate buydowns in Austin](/blog/seller-paid-rate-buydown-austin).
 - Complete the current TREC [Seller's Disclosure Notice, Form 55-1](https://www.trec.texas.gov/forms/sellers-disclosure-notice) (effective May 28, 2026) in line with [Texas Property Code section 5.008](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008), and gather survey, HOA, permit, and district notices before you go live.
 - Texas A&M Forest Service advises avoiding oak pruning from February through June to help prevent oak wilt. Plan tree work outside that window, and paint any oak wound immediately. Sellers in an association should also review our [Austin HOA and POA guide](/blog/hoa-poa-guide-austin) for resale certificate timing and fees.
 
@@ -1455,7 +1785,7 @@ Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd ST
     keywords: "how competitive is the Austin housing market, how competitive is Austin, Austin market trends, how long does it take to sell a house in Austin, Austin luxury housing market, Austin inventory November 2026",
     aboutPlaces: ["Austin, Texas", "Travis County, Texas", "West Lake Hills, Texas", "Lakeway, Texas"],
     imageAlt: "Covered stone patio and swimming pool overlooking a lake and wooded hills",
-    relatedPostIds: ["how-long-to-sell-house-austin", "austin-housing-market-forecast-2027", "how-to-buy-home-austin-buyers-market-2026", "living-in-westlake-hills-austin"],
+    relatedPostIds: ["how-long-to-sell-house-austin", "austin-housing-market-forecast-2027", "how-to-buy-home-austin-buyers-market-2026", "living-in-westlake-hills-austin", "seller-paid-rate-buydown-austin"],
     image: blogAustinCompetitiveHero.url,
     heroImage: blogAustinCompetitiveHero.url,
     content: `**Short answer:** Austin is moderately competitive. In the City of Austin, homes sold in a median of 43 days and closed an average of 3.06% below list over the 12 months ending October 31, 2026, with 4.94 months of inventory versus a [six to 6.5 month balanced benchmark](https://trerc.tamu.edu/wp-content/uploads/files/PDFs/Articles/1897.pdf), per Agent Intel (Unlock MLS via MLS Grid), pulled November 25, 2026.
@@ -1473,7 +1803,7 @@ I refresh this guide every quarter. The next update is planned for February 2027
 - **Prices are flat to slightly lower.** The City of Austin median is down 0.87% from the prior 12 months. Travis County is down 2.16% and the five-county Austin metro is down 2.56%, per Agent Intel.
 - **Luxury moves at a similar pace with larger discounts.** Metro-wide $1M+ homes had a $1,370,500 median, 41 median days and a 4.12% average discount to list, per Agent Intel.
 - **Homes are selling faster than a year ago.** City median days on market fell from 47 to 43, and months of inventory from 5.40 to 4.94, per Agent Intel.
-- **Mortgage rates remain the swing factor.** Freddie Mac's 30-year average was 7.28% for the week of November 19, 2026, up from 6.26% a year earlier, per [FRED](https://fred.stlouisfed.org/series/MORTGAGE30US).
+- **Mortgage rates remain the swing factor.** Freddie Mac's 30-year average was 7.28% for the week of November 19, 2026, up from 6.26% a year earlier, per [FRED](https://fred.stlouisfed.org/series/MORTGAGE30US). Where the rate itself is the obstacle, a seller-paid rate buydown is one of the tools that can close the gap: [seller-paid rate buydowns in Austin](/blog/seller-paid-rate-buydown-austin).
 - **Texas A&M's benchmark.** The [Texas A&M Real Estate Center](https://trerc.tamu.edu/wp-content/uploads/files/PDFs/Articles/1897.pdf) treats a six to 6.5 month supply as a balanced market.
 
 :::intel-gauge-austin-metro
@@ -8285,6 +8615,8 @@ This guide covers the mechanics, the real math on an Austin priced example, the 
 An assumable mortgage lets a buyer take over the seller's existing FHA, VA, or USDA loan at its original interest rate instead of originating a new loan at today's rates. The buyer must qualify with the loan servicer and must cover the difference between the purchase price and the loan balance, in cash or with secondary financing. In Austin's current market, assuming a 2.75% note instead of borrowing at 6.67% saves roughly $235 per month for every $100,000 of loan balance. Conventional loans are generally not assumable in a sale, though federal regulators said in late 2025 they are evaluating changing that.
 :::
 
+Assumptions are not the only financing lever. When the existing loan cannot be assumed, a seller-paid rate buydown is the other common way to lower a buyer's payment, and the two tools compare on very different math: [seller-paid rate buydowns in Austin](/blog/seller-paid-rate-buydown-austin).
+
 ## Which loans are assumable
 
 :::compare-table
@@ -10490,6 +10822,8 @@ This guide walks the entire stack, line by line, with current numbers, and finis
 :::callout
 Quick answer: Selling a house in Austin in 2026 typically costs 4.5 to 7 percent of the sale price in direct transaction costs, depending mostly on how you structure agent compensation. On a $1.5 million home, that is roughly $67,800 to $105,300, made up of the listing fee, any buyer-agent concession, a state-regulated owner's title policy of $7,256, escrow and document charges of about $1,100 to $1,700, and a prorated property tax credit to the buyer. Pre-listing prep, staging, and carrying costs while the home markets come on top of that. Texas charges no real estate transfer tax and no state income tax on the sale.
 :::
+
+One line item that does not appear in that list is a seller-paid rate buydown, a financing concession that lowers the buyer's mortgage payment instead of the sale price. Funded from proceeds at closing, it typically runs under 2 percent of the price. See [seller-paid rate buydowns in Austin](/blog/seller-paid-rate-buydown-austin) for the worked examples and the loan-program caps.
 
 ## The Commission Is Still the Whole Ballgame
 

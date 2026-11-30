@@ -102,6 +102,7 @@ const Navigation = ({ editorialHome = false }: { editorialHome?: boolean }) => {
       children: [
         { href: "/about", label: "Meet the Team" },
         { href: "/why-engel-volkers", label: "Why Engel & Völkers" },
+        { href: "/reviews", label: "What our Clients Say" },
       ],
     },
   ];

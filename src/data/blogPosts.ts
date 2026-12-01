@@ -10314,7 +10314,7 @@ Zillow will show you photos and price history. It won't tell you what your effec
 
 **Infrastructure and Commute Patterns:** MoPac (Loop 1) carries significant north-south congestion, particularly during peak hours. I-35 through central Austin is undergoing a major reconstruction project that will affect the corridor for years. The 183A toll road offers a faster alternative for certain northern routes. These aren't minor inconveniences. They're daily realities that affect quality of life and, in some cases, property desirability. Project Connect, Austin's voter-approved light rail initiative, will eventually reshape certain corridors. Construction timelines have evolved since initial approval, but proximity to planned rail access is worth factoring into long-term location decisions.
 
-**Flood Zone Awareness:** Some of Austin's most desirable areas carry flood risk. Properties near Barton Creek, Waller Creek, and portions of Lake Austin may fall within FEMA-designated flood zones, which affects insurance costs and can complicate resale. For buyers drawn to the Barton Creek area specifically, understanding what [living in Barton Creek](/communities/barton-creek) actually involves is an important part of due diligence. This is a due diligence item, not a dealbreaker in all cases, but it needs to be evaluated explicitly during the buying process.
+**Flood Zone Awareness:** Some of Austin's most desirable areas carry flood risk. Properties near Barton Creek, Waller Creek, and portions of Lake Austin may fall within FEMA-designated flood zones, which affects insurance costs and can complicate resale. For buyers drawn to the Barton Creek area specifically, understanding what [living in Barton Creek](/communities/barton-creek) actually involves is an important part of due diligence. This is a due diligence item, not a dealbreaker in all cases, but it needs to be evaluated explicitly during the buying process. Our [Austin flood zones guide for homebuyers](/blog/austin-flood-zones-homebuyers) explains how to read the maps before you offer.
 
 ## Step 4: Build Your Local Advisory Team Before You Start Making Offers
 
@@ -10597,7 +10597,7 @@ label: Key takeaways
 - LCRA dock permits are property-specific and do not transfer automatically. Verify permit status before making an offer.
 - Lake Travis is not one market: Lakeway, Bee Cave, Hudson Bend, Spicewood, and Lago Vista each behave differently on price and lifestyle.
 - The best waterfront estates often trade off-market. Access requires a prepared buyer and an advisor with relationships in this specific corridor.
-- Structure your offer with waterfront-specific contingencies: dock inspection, permit transferability, flood zone, and seawall condition.
+- Structure your offer with waterfront-specific contingencies: dock inspection, permit transferability, flood zone, and seawall condition. Our [Austin flood zones guide for homebuyers](/blog/austin-flood-zones-homebuyers) covers the Lake Travis flood pool.
 :::
 
 Lake Travis occupies a distinct position in the Central Texas real estate market. Stretching roughly 65 miles through the Hill Country, it offers some of the most sought-after waterfront real estate in the state, with properties ranging from gated lakefront estates to private cove retreats with deep-water access.

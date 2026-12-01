@@ -220,8 +220,322 @@ import blogInsuranceHero from "@/assets/blog/austin-luxury-homeowners-insurance-
 import blogHoaGuideHero from "@/assets/blog/austin-hoa-poa-guide.webp.asset.json";
 import blogPrepareSaleHero from "@/assets/blog/austin-preparing-home-for-sale.webp.asset.json";
 import blogRateBuydownHero from "@/assets/blog/austin-seller-paid-rate-buydown.webp.asset.json";
+import blogFloodZonesHero from "@/assets/blog/austin-flood-zones-homebuyers.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "austin-flood-zones-homebuyers",
+    title: "Austin Flood Zones for Homebuyers: 2026 Guide",
+    metaTitle: "Austin Flood Zones for Homebuyers: 2026 Guide",
+    excerpt: "Austin flood zones for homebuyers: how FEMA zones, Zone X, the Austin floodplain, and Lake Travis flood pool rules work, plus what to ask before you offer.",
+    author: "Taylor Sherwood",
+    date: "2026-12-01",
+    dateModified: "2026-12-01",
+    readTime: "25 min read",
+    category: "BUYER STRATEGY",
+    keywords: "Austin flood zones, Austin flood map, Zone X Austin, Austin floodplain, FEMA flood zone Austin, flood insurance Austin, Lake Travis flood pool, Lake Austin flooding, elevation certificate Texas, seller's disclosure flooding Texas",
+    aboutPlaces: ["Austin, Texas", "Travis County, Texas", "Lake Travis, Texas", "Lake Austin, Texas"],
+    imageAlt: "Illustrative aerial map of an Austin creek corridor with higher and moderate flood risk zones shaded",
+    relatedPostIds: ["austin-home-inspection-checklist", "austin-luxury-homeowners-insurance-guide", "lake-austin-vs-lake-travis", "hoa-poa-guide-austin", "buying-lake-travis-waterfront-property"],
+    image: blogFloodZonesHero.url,
+    heroImage: blogFloodZonesHero.url,
+    content: `Austin flood zones are FEMA's risk labels for a property: Zone A and Zone AE mark the 1% annual chance floodplain, Zone X (shaded) marks moderate risk, and Zone X (unshaded) marks minimal risk. [FEMA's flood zone glossary](https://www.fema.gov/about/glossary/flood-zones) defines each one, but City of Austin rules and Lake Travis flood operations add layers the FEMA label alone does not show.
+
+This article is general information for Austin homebuyers. I am a REALTOR®, not an insurance agent, surveyor, engineer, or attorney. It is not insurance, legal, or engineering advice. Confirm any property's flood status with the City of Austin or the correct local floodplain office, confirm coverage and cost with a licensed insurance agent, confirm elevations with a licensed surveyor, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- A FEMA Special Flood Hazard Area (SFHA), shown as Zone A, AE, AO, AH, V, or a related label, has a 1% annual chance of flooding, which [FEMA](https://www.fema.gov/flood-maps/know-your-risk/homeowners) describes as about a 26% chance over a 30-year mortgage. Zone X (shaded) covers the area between the base flood and the 0.2% annual chance (500-year) flood.
+- The City of Austin says [about 10% of land in Austin is in the floodplain](https://www.austintexas.gov/watershed-protection/programs/floodplain-management). Until its Atlas 14 remapping is finished, the City's regulatory floodplain is based on the current FEMA 500-year floodplain, so a Zone X (shaded) label can still carry City development rules.
+- Flood risk is not limited to high-risk zones. [FloodSmart](https://www.floodsmart.gov/flood-zones-and-maps/what-is-my-flood-risk) reports that nearly one-third of NFIP claims from 2014 to 2024 came from outside high-risk areas, and the [Texas Department of Insurance](https://tdi.texas.gov/consumer/storms/flood-insurance.html) says most home insurance policies do not cover flood damage.
+- The Texas seller's disclosure, under [Property Code 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), asks about floodplains, floodways, flood pools, reservoirs, water penetration, flood insurance, claims, and FEMA or SBA assistance. The seller answers from the seller's own knowledge.
+- On Lake Travis, [LCRA says](https://www.lcra.org/water/flood-management/) the lake can hold an additional 33 feet, or 776,062 acre-feet, in its flood pool, and any area in the flood pool is subject to being inundated. Lake Austin has no flood storage, and its normal operating range is only 491.8 to 492.8 feet above sea level.
+- Before the option period ends, I want buyers to have the official map and City or county floodplain result, the completed seller's disclosure, a written flood insurance quote, and, near water, an elevation certificate or surveyor's opinion.
+
+For related diligence, see my [Austin home inspection checklist](/blog/austin-home-inspection-checklist), my [HOA and POA guide](/blog/hoa-poa-guide-austin), my [Austin luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide), and [Lake Austin vs. Lake Travis](/blog/lake-austin-vs-lake-travis). This post focuses on flood zones and flood rules, not those topics.
+
+## What do Austin flood zones actually tell a buyer?
+
+A flood zone is a map label, not a prediction of what will happen at one address on one rainy night. FEMA draws the label on a Flood Insurance Rate Map (FIRM) to show how severe or what type of flooding an area faces, and the label drives insurance and lending rules.
+
+[FEMA's glossary](https://www.fema.gov/about/glossary/flood-zones) explains the structure. Special Flood Hazard Areas are the area that would be inundated by a flood with a 1% chance of being equaled or exceeded in any given year. FEMA also calls this the base flood or the 100-year flood. Moderate flood hazard areas, labeled Zone B or Zone X (shaded), sit between the base flood and the 0.2% annual chance (500-year) flood. Minimal hazard areas, labeled Zone C or Zone X (unshaded), are outside the SFHA and higher than the 0.2% annual chance flood elevation.
+
+Those percentages are annual chances, not schedules. The City of Austin notes on its [floodplain management page](https://www.austintexas.gov/watershed-protection/programs/floodplain-management) that areas within the 100-year floodplain may flood in much smaller storms as well. The City's [ATX Flood Safety page](https://www.austintexas.gov/watershed-protection/atx-flood-safety) says Austin lies in the heart of Flash Flood Alley, which the [Texas Department of Insurance](https://tdi.texas.gov/consumer/storms/flood-insurance.html) describes as a wide band through Central and North Texas.
+
+## What are the FEMA flood zones, and what does Zone X mean?
+
+Zone X is the label buyers ask about most, and it is the easiest to misread. Zone X (shaded) means moderate flood hazard. Zone X (unshaded) means minimal flood hazard. Neither means “no flood risk.”
+
+:::compare-table
+FEMA zone label | What FEMA says it means | Federal lender flood insurance rule | What I ask a buyer to confirm
+Zone A, AE, AH, AO (SFHA) | 1% annual chance of flooding. AE zones show base flood elevations. | Required for loans from federally regulated lenders when the community participates in the NFIP | Base flood elevation, lowest floor elevation, insurance quote, lender requirements
+Zone X (shaded) | Moderate hazard, between the 100-year and 500-year flood limits | Not federally required, but a lender may require it by contract | City floodplain status, insurance quote, flood history, drainage
+Zone X (unshaded) | Minimal hazard, above the 500-year flood level | Not federally required, but a lender may require it by contract | Local drainage, creek and low-water-crossing exposure, insurance quote
+Zone V, VE (coastal) | Coastal high hazard with wave action | Required when in an SFHA | Not typical for Austin, listed for completeness
+:::
+
+Sources: [FEMA flood zones glossary](https://www.fema.gov/about/glossary/flood-zones); [FEMA NFIP terminology index](https://www.fema.gov/flood-insurance/terminology-index); [helpwithmymortgage.gov, Can the bank force me to buy flood insurance?](https://helpwithmymortgage.gov/help-topics/mortgages-home-equity/flood-insurance/flood-required.html); [FloodSmart](https://www.floodsmart.gov/flood-zones-and-maps/what-is-my-flood-risk). Right-hand column is my own checklist, not an official FEMA list.
+
+Two details matter in practice. First, [FEMA's terminology index](https://www.fema.gov/flood-insurance/terminology-index) says AE zones show base flood elevations, while a plain Zone A does not show depths or base flood elevations because detailed analyses were not performed. Second, FEMA's definition of Zone C, the older label for Zone X (unshaded), notes that the area may have ponding and local drainage problems that do not warrant a detailed study.
+
+## How do I check the Austin flood map for a specific address?
+
+You use more than one map, because the maps answer different questions. I recommend running all of the following and keeping the printouts with the contract file.
+
+1.  **FEMA Flood Map Service Center.** The [Flood Map Service Center at msc.fema.gov](https://msc.fema.gov/portal/home) is FEMA's official public source for flood hazard information produced for the National Flood Insurance Program. FEMA notes that maps change over time, so effective information you print may later be superseded.
+2.  **City of Austin floodplain maps.** For addresses in Austin, the City's [floodplain page](https://www.austintexas.gov/watershed-protection/programs/floodplain-management) says to go to ATXFloodPro.com, choose “I want to,” then “Find Floodplain Information,” and enter the address. Light blue areas are in the fully developed floodplain and subject to floodplain regulations. Darker blue areas are subject to stricter regulations.
+3.  **The Floodplain Office.** The City's floodplain page lists the FloodPro contact at 512-974-2843. Call or email when the result is unclear, the lot sits near a creek, or you plan to build or remodel.
+4.  **Travis County, for unincorporated areas.** [Travis County says](https://www.traviscountytx.gov/tnr/environmental-quality/stormwater/floodplain) it has floodplain jurisdiction only in unincorporated areas outside city limits. If the property is inside another city, contact that city's floodplain administrator. The county points to the [Texas Flood floodplain administrator directory](https://www.texasflood.org/flood-basics/fpa.html) and publishes a [TNR Flood Risk Viewer](https://tnrfloodriskviewer.halff.com/).
+5.  **Real-time road and crossing information.** [ATXFloods.com](https://atxfloods.com/about) provides flooded road closure information for Austin and surrounding communities through a partnership of the City's Watershed Protection Department, CAPCOG, and participating counties and cities. It does not give a home's zone, but it shows how nearby roads behave in storms.
+
+## Why does the City of Austin regulate more than the FEMA map shows?
+
+The City of Austin's floodplain rules are tied to updated rainfall data, not only to the FEMA label. That is one reason a buyer should always check the City's tool in addition to FEMA's.
+
+The [City's floodplain management page](https://www.austintexas.gov/watershed-protection/programs/floodplain-management) explains the background. The National Weather Service completed a rainfall study for Texas called Atlas 14 in 2018. The City says the study shows Central Texas is experiencing heavier rainfall and that severe flooding is more likely than previously thought. The City's current floodplain maps show where flooding is likely with 10.2 inches of rain in 24 hours. Updated maps will reflect almost 13 inches of rain in some areas, an amount with a 1% chance of occurring in any given year.
+
+The City then changed its rules in November 2019. Per the City, the most significant change was to base development regulations on the current FEMA 500-year floodplain instead of the 100-year floodplain. The City says the 500-year floodplain is larger, reflects heavier rainfall, and gives the City time to update its maps while helping prevent new houses and businesses from being built or significantly improved in flood-prone areas. The City's [Ordinance No. 20191114-064](https://services.austintexas.gov/edims/document.cfm?id=332097) added the Atlas 14 definition and a new Section 25-7-6 definition of the 100-year floodplain, and Parts 1 through 26 and 34 took effect November 25, 2019.
+
+Two practical consequences follow:
+
+- **Fully developed floodplain.** The City's maps default to the fully developed floodplain used to regulate development. Pending completion of its study updates, the City says the regulatory floodplain is based on the current FEMA 500-year floodplain. A property labeled Zone X (shaded) by FEMA may therefore still be treated as floodplain for City permitting. Ask the Floodplain Office how the rules apply to the specific lot.
+- **Maps are still being updated.** The [ATXFloodplains project hub](https://atxfloodplains-austin.hub.arcgis.com/) says the City and regional partners began a five-year effort in 2020 to update floodplain models and maps. The City's page says it has begun updating floodplains citywide. I could not confirm a current completion status from an official source, so confirm today's status with the Floodplain Office before you rely on any boundary.
+
+The City also says that if you are simply living in your home, you do not need to change anything to comply. The rules apply when you build, redevelop, or remodel in the floodplain, which matters for buyers who plan renovations.
+
+## Do I need flood insurance if the home is not in a floodplain?
+
+Whether you need it and whether a lender requires it are different questions. A federally regulated lender must require flood insurance for a loan secured by property in an SFHA where NFIP coverage is available. Outside an SFHA, a lender can still require it by contract.
+
+The [helpwithmymortgage.gov page on flood insurance](https://helpwithmymortgage.gov/help-topics/mortgages-home-equity/flood-insurance/flood-required.html) says that if a home is in an SFHA where flood insurance is available under the National Flood Insurance Act, any federally regulated lender will require flood insurance before a mortgage. It also says buyers can buy through the NFIP or from private insurers, and that outside an SFHA a lender may still require coverage as a matter of contract. Federal law also requires regulated lenders to [accept qualifying private flood insurance](https://uscode.house.gov/us/usc/119-149/t42/s4012a/) as satisfying the requirement.
+
+The better question for a buyer is whether the home needs coverage regardless of the lender. The official numbers say yes, worth pricing:
+
+- [FloodSmart](https://www.floodsmart.gov/flood-zones-and-maps/what-is-my-flood-risk) reports that nearly one-third of NFIP claims from 2014 to 2024 came from outside current high-risk areas, and that most homeowners and renters policies do not cover flood damage.
+- The [Texas Department of Insurance](https://tdi.texas.gov/consumer/storms/flood-insurance.html) says that on average 40% of NFIP claims occur outside high-risk flood areas. The sources use different periods, so treat the range as roughly one-third to 40%.
+- FloodSmart reports that the average payment on all NFIP claims from 2020 to 2024 was $82,614. That is a national average and not a prediction for any Austin home.
+- TDI says a flood insurance policy will cover a home up to $250,000, and that personal belongings need a separate flood policy with coverage up to $100,000. Ask a licensed insurance agent how private coverage compares with NFIP limits.
+
+Timing matters too. The [FDIC's compliance manual](https://www.fdic.gov/consumer-compliance-examination-manual/v-6-flood-disaster-protection-act) says NFIP policies not issued with a loan have a 30-day waiting period, and that there is no waiting period when the initial purchase is made in connection with making a loan, as long as the application and premium are submitted at or before closing. The same manual describes a one-day waiting period when the purchase happens within 13 months after a map revision. The practical takeaway is to request a quote while you are still in the option period, not the week of closing.
+
+Insurance premiums are a recurring carrying cost, like the items in my [Austin property taxes explained](/blog/austin-property-taxes-explained) post, so I add a flood quote to the monthly budget before an offer rather than after.
+
+## What does Risk Rating 2.0 mean for flood insurance premiums?
+
+Risk Rating 2.0 is FEMA's current NFIP pricing method, and it prices a property by its own features rather than only by its map zone. I will not quote premiums, because they depend on the individual property and only a licensed agent can quote them.
+
+[FEMA](https://www.fema.gov/flood-insurance/risk-rating) says it implemented the approach in phases from October 1, 2021, with new policies first, all policies renewing on or after April 1, 2022, and full implementation as of April 1, 2023. FEMA says the approach incorporates more flood risk variables, including flood frequency, multiple flood types such as river overflow and heavy rainfall, and distance to a water source, along with property characteristics such as elevation and the cost to rebuild.
+
+The [Congressional Research Service](https://www.congress.gov/crs-product/IN11777) lists the property features used in a premium: distance from water, type of flooding, flood frequency, foundation type, height of the lowest floor relative to the base flood elevation, prior claims, and replacement cost. The same summary says Risk Rating 2.0 adds pluvial flood risk, meaning flooding from heavy rainfall.
+
+Premium increases are limited by statute. FEMA says most rates cannot increase more than 18% per year, and the CRS explains that the 18% limit applies to primary residences, while other categories, including non-primary residences, increase by 25% per year until they reach full risk-based rates. The CRS also says all new policies pay the full risk-based rate. If you are buying a second home, that distinction is worth raising with your insurance agent.
+
+## What does the Texas seller's disclosure say about flooding?
+
+The Texas seller's disclosure asks direct flood questions, and a buyer should read the flood section line by line before the option period ends. Texas law requires a seller of residential property with no more than one dwelling unit to give the buyer a written notice under [Property Code 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm).
+
+The flood questions in their current form came from S.B. 339 in the 2019 legislative session, effective September 1, 2019. The [Senate bill analysis](https://capitol.texas.gov/tlodocs/86R/analysis/html/SB00339F.htm) states that sellers previously only had to disclose, if they knew, whether the home was in a 100-year floodplain, and that the bill expanded the notice and required the form to define the terms. The current TREC form is the [Seller's Disclosure Notice, Form 55-1](https://www.trec.texas.gov/forms/sellers-disclosure-notice), dated 05-04-2026, which replaces Form 55-0. Confirm the current version at trec.texas.gov.
+
+Item 6 asks the seller whether the seller is aware of:
+
+- Present flood insurance coverage.
+- Previous flooding due to a failure or breach of a reservoir, or a controlled or emergency release of water from a reservoir.
+- Previous water penetration into a structure on the property due to a natural flood event.
+- Whether the property is located wholly or partly in a 100-year floodplain (SFHA, Zones A, V, A99, AE, AO, AH, VE, or AR), a 500-year floodplain (Zone X shaded), a floodway, a flood pool, or a reservoir.
+
+Item 7 asks whether the seller has ever filed a flood damage claim with any insurance provider, including the NFIP. Item 8 asks whether the seller has ever received FEMA or U.S. Small Business Administration assistance for flood damage to the property. Item 4 also asks about “Improper Drainage” and “Water Damage Not Due to a Flood Event.”
+
+Four limits to remember:
+
+1.  **Knowledge-based.** Under [Section 5.008(d)](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), the seller completes the notice to the best of the seller's belief and knowledge, and a seller who does not know can indicate “unknown.” The form itself says it is not a substitute for any inspections or warranties the purchaser may wish to obtain.
+2.  **Timing.** The seller must deliver the notice on or before the effective date of the contract. If the contract is entered without the notice, the statute lets the purchaser terminate for any reason within seven days after receiving it.
+3.  **Exemptions.** Section 5.008(e) lists transfers the section does not apply to. One is a transfer of a new residence that has not previously been occupied for residential purposes. A buyer of new construction should therefore run the flood checks above independently and not wait for a seller's notice.
+4.  **Definitions.** The form defines “100-year floodplain,” “500-year floodplain,” “flood pool,” “reservoir,” “floodway,” and “flood insurance rate map.” Its flood pool and reservoir definitions refer to areas under the management or operation of the U.S. Army Corps of Engineers. How that applies to a particular lakefront home is a question for a Texas real estate attorney. I always ask the seller's side directly about lake flooding and rely on the title documents and survey rather than a checked box alone.
+
+Form 55-1 also notes that FEMA encourages homeowners in high, moderate, and low risk zones to buy flood insurance covering the structure and its contents.
+
+## How do Lake Travis flood operations affect a lakefront buyer?
+
+Lake Travis is a working flood-control reservoir, and a lakefront buyer is buying next to a lake that is designed to rise. The numbers below come from LCRA and the federal Water Control Manual, and every elevation is in feet above mean sea level unless noted.
+
+[LCRA](https://www.lcra.org/water/flood-management/) says Lake Travis is the only one of the six Highland Lakes designed to capture and store floodwaters. It can hold an additional 33 feet, or 776,062 acre-feet, in its flood pool, and any area in the flood pool is subject to being inundated. LCRA also says FEMA and local officials, not LCRA, designate floodplains and control development in floodplain areas, and that Lake Travis flood storage cannot prevent flooding along tributary creeks or from rain falling downstream of Mansfield Dam.
+
+:::compare-table
+Elevation (feet msl) | What it means for Lake Travis | Source
+681 | Lake Travis is considered full for water supply. LCRA can begin floodgate releases when the lake exceeds or is projected to exceed this level. | [LCRA key elevations](https://www.lcra.org/water/flood-management/key-elevations-for-lake-travis-during-floods/)
+681 to 714 | The flood pool range. Any area in this range is subject to being inundated. | [LCRA Mansfield Dam flood operations](https://www.lcra.org/download/mansfield-dam-flood-operations/?wpdmdl=42559), [LCRA flood management](https://www.lcra.org/water/flood-management/)
+714 | Water flows over the Mansfield Dam spillway above this level. | [LCRA key elevations](https://www.lcra.org/water/flood-management/key-elevations-for-lake-travis-during-floods/)
+715 | LCRA flowage easements generally reach to this elevation, and landowners are restricted from building habitable structures below it. | [U.S. Army Corps of Engineers Water Control Manual](https://water.usace.army.mil/cda/documents/wc/3338/MANSFIELD%20DAM%20AND%20LAKE%20TRAVIS%20WATER%20CONTROL%20MANUAL.pdf), September 2013
+722 | The 1% annual chance floodplain elevation at Lake Travis, per the 2013 manual. New habitable structures are prohibited below it under NFIP regulations and the Travis and Burnet County ordinances. The manual notes numerous existing structures sit below 722. | [U.S. Army Corps of Engineers Water Control Manual](https://water.usace.army.mil/cda/documents/wc/3338/MANSFIELD%20DAM%20AND%20LAKE%20TRAVIS%20WATER%20CONTROL%20MANUAL.pdf), September 2013
+:::
+
+Source line: LCRA and U.S. Army Corps of Engineers pages linked in the table, opened December 1, 2026. Confirm current figures with LCRA and the local floodplain administrator.
+
+A few buyer-focused notes on those elevations:
+
+- **Ownership and easements.** The Corps manual says LCRA acquired some land outright and flowage easements from most landowners, with the right to occasionally and intermittently flood the land. Easements vary by parcel, so ask the title company for the plat, deed, and easement documents, and order a survey that relates the improvements to the elevations.
+- **Datum.** LCRA expresses elevations in feet above mean sea level. The Texas Water Development Board's [Lake Travis page](https://www.twdb.texas.gov/surfacewater/rivers/reservoirs/travis/) cites a 2008 volumetric survey in NAVD88, giving conservation pool as 681.6 feet and flood pool as 714.6 feet. The numbers differ by a fraction of a foot depending on the datum. [FEMA](https://www.fema.gov/flood-maps/change-your-flood-zone/loma-lomr-f) tells surveyors to reference elevations to the same datum as the official NFIP map. Ask any surveyor to state the datum on the certificate.
+- **Water level fluctuation notice.** TREC [Form 20-19](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), Paragraph 7D(10), requires a Seller's notice when the property adjoins an impoundment with a storage capacity of at least 5,000 acre-feet at normal operating level. The notice says the water level fluctuates for various reasons, including drought or flood conditions.
+- **Federal operating rules.** LCRA says it conducts flood operations in accordance with the U.S. Army Corps of Engineers Water Control Manual, which the Corps' Fort Worth District revised in September 2013.
+
+To compare Lake Travis with other waterfront options, read my guides to [Lake Austin vs. Lake Travis waterfront homes](/blog/lake-austin-vs-lake-travis-waterfront-homes) and [buying Lake Travis waterfront property](/blog/buying-lake-travis-waterfront-property), and the [Lake Travis community page](/communities/lake-travis).
+
+## What about Lake Austin flooding?
+
+Lake Austin is a different animal from Lake Travis. It is a pass-through lake with no flood storage, so storm water moves through it rather than being held back.
+
+The [LCRA flood page](https://www.lcra.org/water/flood/) says Inks, LBJ, Marble Falls, and Austin are pass-through lakes with no flood storage capacity, that they typically operate within a one-foot range, and that they can rise well above normal levels during floods. LCRA lists Lake Austin's target operating range as 491.8 to 492.8 feet msl, and its status table lists Tom Miller Dam and Lake Austin alongside Mansfield Dam and Lake Travis.
+
+For a Lake Austin buyer, the practical questions are different:
+
+- Where does the lot sit relative to the lake's normal range, to the FEMA and City floodplain boundaries, and to any creek that feeds the lake?
+- What did the seller disclose about past water penetration, flood insurance, and claims?
+- What do the City's floodplain regulations allow if you later remodel or rebuild?
+
+I can say what the maps and dam operators publish. I cannot tell you how high a storm would push Lake Austin at a specific dock. That is a question for the City's Floodplain Office and a licensed surveyor or engineer. For more on the lake itself, see my guides to [living on Lake Austin](/blog/living-on-lake-austin) and [Lake Austin vs. Lake Travis](/blog/lake-austin-vs-lake-travis), the [Lake Austin community page](/communities/lake-austin), and the [waterfront luxury home buying strategies](/blog/austin-waterfront-luxury-homes-buying-strategies) post.
+
+## What is an elevation certificate, and can a flood zone be changed?
+
+An elevation certificate is a surveyor's or engineer's document that records a building's elevations. A Letter of Map Amendment (LOMA) is FEMA's official way to remove a property from the SFHA when the ground is at or above the base flood elevation. They are related but not interchangeable.
+
+[FEMA's elevation certificate form](https://www.fema.gov/elevation-certificate) says the certificate is used to document compliance with local floodplain management, to inform the proper insurance premium, and to support a request for a LOMA or similar map change. FEMA also says the certificate may provide elevation information for buildings in any flood zone, and that using the certificate does not waive the flood insurance purchase requirement. Only a LOMA or LOMR-F from FEMA can do that.
+
+On [FEMA's LOMA page](https://www.fema.gov/flood-maps/change-your-flood-zone/loma-lomr-f):
+
+- A LOMA applies where small areas may be inadvertently shown within an SFHA even though the property is on natural ground at or above the base flood elevation. FEMA calls these “inadvertent inclusions.”
+- In most cases the applicant hires a licensed land surveyor or registered professional engineer to prepare an elevation certificate, and for a structure the lowest adjacent grade must be at or above the base flood elevation.
+- FEMA says there is no review fee for a LOMA, and it normally issues a determination in 60 days.
+- A LOMA or LOMR-F eliminates the federal flood insurance purchase requirement as a condition of federally backed financing, but the lender keeps the right to require coverage regardless of location.
+- A LOMA does not mean the property is safe from all flooding. FEMA says events greater than the one-percent-annual-chance event can and do occur.
+
+An existing elevation certificate from the seller is useful but not the whole answer. Ask when it was prepared, by whom, which map and datum it uses, and whether anything was built or filled afterward. A licensed insurance agent can tell you how it affects the quote.
+
+## Can I remodel or build on a home in the Austin floodplain?
+
+Sometimes, but the City limits it, and a buyer who plans a renovation should confirm the rules before closing. The City's floodplain rules are connected to the National Flood Insurance Program.
+
+The [City of Austin](https://www.austintexas.gov/watershed-protection/programs/floodplain-management) says its floodplain regulations limit the amount of work that may be done on an existing building in the floodplain without bringing the building into compliance with local floodplain regulations. Any remodel, repair, or alteration of an existing building must include a cost estimate of all proposed work on the building in the floodplain. Residential floodplain review happens during Plan Review.
+
+The City also says that in November 2019 it created a path for some residential redevelopment: when redevelopment or remodeling meets specific requirements for making the property safer from flooding, City staff can approve the permit instead of seeking City Council approval. It also changed how high a building must be elevated above the regulatory flood elevation. I am not quoting percentages or heights, because I did not verify the current numbers. Ask the Floodplain Office for the rules that apply to the lot and project.
+
+A related issue is drainage easements. The City says permanent structures are generally not allowed in drainage easements, including buildings, sheds, fences, and pools, and that you should avoid planting trees or intensive landscaping in those areas. Some easements allow limited improvements depending on the document, so review the plat, deed records, and survey before you plan a pool, addition, or outbuilding.
+
+## What flood questions and documents should a buyer request?
+
+A good flood review is mostly a document request list. I use the list below as my working checklist. It is my own process, built from the official sources above, not an official or complete list.
+
+:::compare-table
+Item | Where it comes from | What I look for
+FEMA map result (FIRMette or map printout) | [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home) | Zone label, effective map, SFHA status
+City or county floodplain result | [City of Austin floodplain page](https://www.austintexas.gov/watershed-protection/programs/floodplain-management) or the correct local floodplain administrator | Regulatory floodplain status, which can differ from FEMA's label
+Seller's Disclosure Notice | Seller, on [TREC Form 55-1](https://www.trec.texas.gov/forms/sellers-disclosure-notice) | Items 4, 6, 7, and 8, plus any attached explanations
+Written flood insurance quote | Licensed insurance agent | Cost, limits, waiting period, lender requirements
+Elevation certificate | Seller, or a licensed surveyor or engineer | Lowest floor, lowest adjacent grade, datum, date
+Survey, T-47 affidavit or declaration, plat, and easements | Seller, title company, surveyor | Drainage easements, structures near water, changes since the survey
+Prior flood history | Seller disclosure, neighbors, inspector observations | Water marks, repairs, past claims, and FEMA or SBA assistance
+Lake documents (lakefront only) | Title company, LCRA, local floodplain administrator | Flowage easements, elevations, shoreline rules
+Association and district documents | Seller, association, district | Drainage or flood control obligations, assessments
+:::
+
+Source line: Items drawn from [Property Code 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), [TREC Form 20-19](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), and the FEMA, City, and county pages cited above. Checklist structure is mine.
+
+My [Austin home inspection checklist](/blog/austin-home-inspection-checklist) covers the drainage, grading, foundation, and moisture checks that complement this paperwork. Association and district paperwork is covered in my [HOA and POA guide](/blog/hoa-poa-guide-austin). If the property is in a statutory district that provides drainage or flood control, TREC Form 20-19, Paragraph 7D(3), points to the Chapter 49 Texas Water Code notice, and my [MUD and PID taxes guide](/blog/mud-pid-taxes-austin) explains how those districts affect carrying costs.
+
+## How do I fit flood diligence into the contract timeline?
+
+Flood diligence has to finish before the option period ends, because that is when a buyer has the unrestricted right to terminate under the TREC contract. Start on day one.
+
+Under [TREC Form 20-19](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), Paragraph 5B, the buyer may terminate within the number of days negotiated for the option period, by 5:00 p.m. local time on the date specified, in exchange for the option fee. Paragraph 6C covers the survey, including a seller's existing survey and T-47 affidavit or declaration, or a new survey. Paragraph 12A(2) lists required premiums for flood and hazard insurance among the buyer's prepaid items. Contract terms are negotiated, so the dates and who pays depend on your contract.
+
+A realistic sequence looks like this:
+
+1.  **Before offering:** Pull the FEMA and City or county results, and ask for the seller's disclosure if it is available.
+2.  **First days under contract:** Request a written flood insurance quote, order any survey or elevation certificate, and request lake or easement documents if applicable.
+3.  **During inspections:** Ask the inspector to note drainage, grading, water staining, and low areas, and compare them with the seller's answers.
+4.  **Before the option period ends:** Decide with the full picture. If a question is open, ask your attorney, insurance agent, or the Floodplain Office before the deadline, not after.
+5.  **Before closing:** Confirm with your lender and insurance agent that any flood coverage is in place by the closing date.
+
+If you are considering a property that has not been publicly listed, the same list applies. My guides to [off-market homes in Austin](/blog/off-market-homes-austin) and [how to find off-market homes](/blog/find-off-market-homes-austin) explain how those opportunities work. Off-market deals can move quickly, so I ask for the flood documents early instead of assuming a listing packet will include them. For a broader view of the buying process, see my guide to [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026).
+
+## Frequently asked questions
+
+:::faq
+Q: What are Austin flood zones?
+A: Austin flood zones are FEMA's map labels for flood risk. Zone A and AE mark the 1% annual chance floodplain, Zone X (shaded) marks moderate risk, and Zone X (unshaded) marks minimal risk. The City of Austin also regulates its own floodplain, so check [FEMA](https://www.fema.gov/about/glossary/flood-zones) and the [City](https://www.austintexas.gov/watershed-protection/programs/floodplain-management).
+
+Q: Where can I find the Austin flood map for an address?
+A: Use FEMA's [Flood Map Service Center](https://msc.fema.gov/portal/home) for the official federal map, then the City of Austin's ATXFloodPro tool described on its [floodplain page](https://www.austintexas.gov/watershed-protection/programs/floodplain-management). For unincorporated areas, use [Travis County](https://www.traviscountytx.gov/tnr/environmental-quality/stormwater/floodplain). Save printouts, and call the Floodplain Office if results look unclear.
+
+Q: Is Zone X safe from flooding in Austin?
+A: No. FEMA describes Zone X (shaded) as moderate hazard and Zone X (unshaded) as minimal hazard, not zero. [FloodSmart](https://www.floodsmart.gov/flood-zones-and-maps/what-is-my-flood-risk) reports nearly one-third of NFIP claims from 2014 to 2024 came from outside high-risk areas. The City also bases its interim regulatory floodplain on the FEMA 500-year floodplain.
+
+Q: Do I need flood insurance if the home is not in a floodplain?
+A: Federal law requires it for regulated-lender loans on property in a Special Flood Hazard Area, but a lender can require it elsewhere by contract. [TDI](https://tdi.texas.gov/consumer/storms/flood-insurance.html) says most home policies exclude flood damage. Ask a licensed insurance agent for a written quote before your option period ends, since NFIP policies often carry a 30-day wait.
+
+Q: What does the Texas seller's disclosure say about flooding?
+A: Under [Property Code 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), TREC Form 55-1 asks whether the seller knows of flood insurance, past water penetration, floodplain, floodway, flood pool, or reservoir status, flood claims, and FEMA or SBA aid. The seller answers from knowledge, and the form is not a substitute for inspections, a survey, or an insurance quote.
+
+Q: How do Lake Travis flood operations affect lakefront buyers?
+A: [LCRA](https://www.lcra.org/water/flood-management/) says Lake Travis can hold an additional 33 feet of floodwater in its flood pool, and any area in the flood pool is subject to inundation. Water flows over the Mansfield Dam spillway above 714 feet msl. Ask for easement documents, a survey, and a surveyor's elevation opinion.
+
+Q: Does Lake Austin have a flood pool like Lake Travis?
+A: No. [LCRA](https://www.lcra.org/water/flood/) classifies Lake Austin as a pass-through lake with no flood storage capacity, with a target operating range of 491.8 to 492.8 feet msl. LCRA says pass-through lakes can rise well above normal levels during floods, so check the lot's floodplain status and elevations with the City and a surveyor.
+
+Q: What is an elevation certificate, and can I change my flood zone?
+A: An elevation certificate is a licensed surveyor's or engineer's record of a building's elevations, per [FEMA](https://www.fema.gov/elevation-certificate). FEMA can remove a property from a Special Flood Hazard Area through a Letter of Map Amendment when the ground is at or above the base flood elevation, per its [LOMA page](https://www.fema.gov/flood-maps/change-your-flood-zone/loma-lomr-f). A certificate alone does not waive the insurance requirement.
+:::
+
+## Sources
+
+- [FEMA, Flood Zones (glossary)](https://www.fema.gov/about/glossary/flood-zones), last updated July 8, 2020
+- [FEMA, National Flood Insurance Program Terminology Index](https://www.fema.gov/flood-insurance/terminology-index), last updated June 22, 2022
+- [FEMA, Know Your Flood Risk: Homeowners, Renters or Business Owners](https://www.fema.gov/flood-maps/know-your-risk/homeowners), last updated November 18, 2025
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+- [FEMA, NFIP's Pricing Approach (Risk Rating 2.0)](https://www.fema.gov/flood-insurance/risk-rating)
+- [FEMA, Letter of Map Amendment and Letter of Map Revision-Based on Fill process](https://www.fema.gov/flood-maps/change-your-flood-zone/loma-lomr-f)
+- [FEMA, NFIP Elevation Certificate and Instructions (2022 edition)](https://www.fema.gov/elevation-certificate)
+- [FloodSmart (NFIP), What is My Flood Risk](https://www.floodsmart.gov/flood-zones-and-maps/what-is-my-flood-risk)
+- [Congressional Research Service, National Flood Insurance Program Risk Rating 2.0: Frequently Asked Questions (IN11777)](https://www.congress.gov/crs-product/IN11777), updated May 28, 2024
+- [helpwithmymortgage.gov, Can the bank force me to buy flood insurance for my mortgage?](https://helpwithmymortgage.gov/help-topics/mortgages-home-equity/flood-insurance/flood-required.html)
+- [42 U.S.C. 4012a, Flood insurance purchase and compliance requirements](https://uscode.house.gov/us/usc/119-149/t42/s4012a/)
+- [FDIC Consumer Compliance Examination Manual, V-6 Flood Disaster Protection Act](https://www.fdic.gov/consumer-compliance-examination-manual/v-6-flood-disaster-protection-act)
+- [Texas Department of Insurance, Flood insurance: Why you need a policy](https://tdi.texas.gov/consumer/storms/flood-insurance.html)
+- [City of Austin Watershed Protection, Floodplain Management](https://www.austintexas.gov/watershed-protection/programs/floodplain-management)
+- [City of Austin Watershed Protection, ATX Flood Safety](https://www.austintexas.gov/watershed-protection/atx-flood-safety)
+- [City of Austin, ATXFloodplains project hub](https://atxfloodplains-austin.hub.arcgis.com/)
+- [City of Austin, Ordinance No. 20191114-064](https://services.austintexas.gov/edims/document.cfm?id=332097)
+- [ATXFloods.com, About](https://atxfloods.com/about)
+- [Travis County, Floodplain Maps](https://www.traviscountytx.gov/tnr/environmental-quality/stormwater/floodplain) and [TNR Flood Risk Viewer](https://tnrfloodriskviewer.halff.com/)
+- [Texas Flood, Floodplain Administrators directory](https://www.texasflood.org/flood-basics/fpa.html)
+- [LCRA, Managing Floods in Flash Flood Alley](https://www.lcra.org/water/flood-management/)
+- [LCRA, Key elevations for Lake Travis during floods](https://www.lcra.org/water/flood-management/key-elevations-for-lake-travis-during-floods/)
+- [LCRA, Mansfield Dam flood operations](https://www.lcra.org/download/mansfield-dam-flood-operations/?wpdmdl=42559)
+- [LCRA, Flood (Highland Lakes status and lake levels)](https://www.lcra.org/water/flood/), viewed December 1, 2026
+- [U.S. Army Corps of Engineers, Fort Worth District, Mansfield (Marshall Ford) Dam and Lake Travis Water Control Manual](https://water.usace.army.mil/cda/documents/wc/3338/MANSFIELD%20DAM%20AND%20LAKE%20TRAVIS%20WATER%20CONTROL%20MANUAL.pdf), revised September 2013
+- [Texas Water Development Board, Lake Travis (Colorado River Basin)](https://www.twdb.texas.gov/surfacewater/rivers/reservoirs/travis/)
+- [Texas Property Code Section 5.008, Seller's Disclosure of Property Condition](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm)
+- [Texas Legislature Online, S.B. 339 (86th Legislature) enrolled bill analysis](https://capitol.texas.gov/tlodocs/86R/analysis/html/SB00339F.htm)
+- [TREC Form 55-1, Seller's Disclosure Notice](https://www.trec.texas.gov/forms/sellers-disclosure-notice), dated 05-04-2026
+- [TREC Form 20-19, One to Four Family Residential Contract (Resale)](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), effective July 1, 2026, Paragraphs 5B, 6C, 7D(3), 7D(10), and 12A(2)
+
+## Want help checking flood risk before you make an offer?
+
+If you are buying in Austin and want a second set of eyes on the flood map results, the seller's disclosure, and the questions to take to your insurance agent and surveyor, I can walk through the documents with you. [Contact me](/contact) for a private consult, or start with my [Austin home inspection checklist](/blog/austin-home-inspection-checklist) and [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026).
+
+:::cta
+heading: Want help checking flood risk before you make an offer?
+button: Request a Private Consultation
+href: /contact
+:::
+
+This article is not insurance, legal, or engineering advice. Flood zones, floodplain boundaries, premiums, and elevations change, and every property is different. Confirm a property's flood status with the City of Austin or the correct local floodplain office, confirm coverage and price with a licensed insurance agent, confirm elevations with a licensed surveyor or engineer, and consult a licensed Texas attorney about disclosures and contract rights. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
+  },
   {
     id: "seller-paid-rate-buydown-austin",
     title: "Seller-Paid Rate Buydowns in Austin: A 2026 Guide",
@@ -1214,7 +1528,7 @@ Mature oaks are part of the value and the risk on many Austin and Hill Country l
 
 Do not skip the maps. For properties in Austin, use the City’s [FloodPro viewer](https://maps.austintexas.gov/FloodPro/) and the City’s [floodplain maps and storm drain service page](https://www.austintexas.gov/services/view-floodplain-maps-and-storm-drain-infrastructure). FloodPro can show floodplain information, elevation certificates, and FEMA map-change research. The City states that the product is for informational purposes and may not be suitable for legal, engineering, or surveying purposes.
 
-Also look up the address in the [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home). A flood designation can affect insurance and future resale. Use the option period to ask your insurer and, if you have a lender, the lender what the maps mean for coverage. This is review work you can start the same day the contract becomes effective.
+Also look up the address in the [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home). A flood designation can affect insurance and future resale. Use the option period to ask your insurer and, if you have a lender, the lender what the maps mean for coverage. This is review work you can start the same day the contract becomes effective. For how FEMA zones, Zone X, and City floodplain rules work, see my [Austin flood zones guide for homebuyers](/blog/austin-flood-zones-homebuyers).
 
 ### HOA and POA documents
 
@@ -4101,7 +4415,7 @@ If you own in West Lake Hills, Tarrytown, Barton Creek or on Lake Austin, Novemb
 - **The backstop has a ceiling:** the Texas FAIR Plan caps dwelling coverage at $1,000,000.
 
 
-Roof, hail and floodplain findings often surface during the option period. See the [Austin home inspection checklist](/blog/austin-home-inspection-checklist).
+Roof, hail and floodplain findings often surface during the option period. See the [Austin home inspection checklist](/blog/austin-home-inspection-checklist). For FEMA zones, Zone X, and lender flood rules, see the [Austin flood zones guide for homebuyers](/blog/austin-flood-zones-homebuyers).
 
 ## How much is homeowners insurance in Austin in 2026?
 

@@ -538,7 +538,7 @@ Item | Monthly amount | Basis
 Principal and interest | $3,081 | $566,778 median, 20% down, 30-year fixed at 7.21%
 Property tax, with homestead exemptions | $790 | 2026 Travis County rates, $9,484 a year
 Electricity | $122 | Austin Energy example bill, 860 kWh
-**Subtotal** | **$3,993** | 
+**Subtotal** | **$3,993** |
 Subtotal if no homestead exemption applies | $4,205 | Property tax $1,002 a month instead of $790
 :::
 Illustration only, my arithmetic from the figures in the sections above. Sources: Agent Intel (Unlock MLS via MLS Grid) pulled December 2, 2026; Freddie Mac PMMS as of November 25, 2026; Travis County Tax Office 2026 rates; TCAD 2026 exemption listing; Austin Energy example bill reviewed as of October 1, 2026. Not a loan estimate or a tax bill. Amounts are rounded to the nearest dollar.

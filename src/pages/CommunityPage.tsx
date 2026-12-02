@@ -59,6 +59,7 @@ const neighborhoodInsights: Record<string, { title: string; description: string;
     { title: "Best Luxury Neighborhoods in Austin", description: "Where Tarrytown ranks among Austin's most desirable addresses.", href: "/blog/best-luxury-neighborhoods-austin-texas" },
   ],
   "westlake-hills": [
+    { title: "Cost of Living in Austin: 2026 Data Guide", description: "Compare West Lake Hills housing costs with Austin, plus taxes, utilities, and an ownership budget.", href: "/blog/cost-of-living-in-austin" },
     { title: "Rollingwood vs West Lake Hills", description: "A side-by-side comparison of two premier west Austin neighborhoods.", href: "/blog/rollingwood-vs-westlake-hills" },
     { title: "Best Luxury Neighborhoods in Austin", description: "Explore how West Lake Hills anchors Austin's luxury landscape.", href: "/blog/best-luxury-neighborhoods-austin-texas" },
   ],
@@ -103,6 +104,7 @@ const neighborhoodInsights: Record<string, { title: string; description: string;
     { title: "Moving to Austin from California", description: "Why Travis Heights appeals to buyers relocating from coastal California.", href: "/blog/moving-to-austin-texas-from-california" },
   ],
   "downtown": [
+    { title: "Cost of Living in Austin: 2026 Data Guide", description: "Housing, property taxes, utilities, and city comparisons for an Austin relocation budget.", href: "/blog/cost-of-living-in-austin" },
     { title: "Austin Luxury Market Forecast", description: "What the data says about downtown Austin's condo market and pricing trajectory.", href: "/blog/austin-luxury-real-estate-market-forecast" },
     { title: "Moving to Austin, Complete Relocation Guide", description: "Downtown living, cost of living, and what to expect as a new Austin resident.", href: "/blog/moving-to-austin-texas-complete-relocation-guide" },
   ],

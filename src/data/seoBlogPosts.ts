@@ -222,7 +222,436 @@ import blogPrepareSaleHero from "@/assets/blog/austin-preparing-home-for-sale.we
 import blogRateBuydownHero from "@/assets/blog/austin-seller-paid-rate-buydown.webp.asset.json";
 import blogFloodZonesHero from "@/assets/blog/austin-flood-zones-homebuyers.webp.asset.json";
 
+import blogCostOfLivingHero from "@/assets/blog/austin-cost-of-living-skyline.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "cost-of-living-in-austin",
+    title: "Cost of Living in Austin, TX: 2026 Data Guide",
+    metaTitle: "Cost of Living in Austin, TX: 2026 Guide | Echelon Property Group",
+    excerpt: "Austin living costs compared with Dallas, Nashville, Denver, New York and California, plus housing, 2026 taxes, utilities and an illustrative monthly ownership budget.",
+    author: "Taylor Sherwood",
+    date: "2026-12-02",
+    dateModified: "2026-12-02",
+    readTime: "28 min read",
+    category: "RELOCATION",
+    keywords: "cost of living in Austin, Austin cost of living 2026, Austin housing costs, Austin vs Dallas cost of living, Austin property taxes, Austin utilities, moving to Austin budget",
+    aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Lakeway, Texas", "Dripping Springs, Texas", "Bee Cave, Texas"],
+    imageAlt: "Downtown Austin skyline above people picnicking on the lawn at Auditorium Shores",
+    relatedPostIds: ["living-in-austin-tx", "austin-home-prices-by-zip-code", "austin-property-taxes-explained", "texas-homestead-exemption-2026", "best-austin-suburbs-2026"],
+    image: blogCostOfLivingHero.url,
+    heroImage: blogCostOfLivingHero.url,
+    content: `The cost of living in Austin is near the national average overall and well above it on housing. The U.S. Bureau of Economic Analysis puts Austin's 2024 all-items price level at 98.1 (U.S. = 100) and housing rents at 120.4 ([BEA](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)). Agent Intel shows a City of Austin median sale price of $566,778.
+
+This article is general information for people weighing a move to Austin or a purchase here. I am a REALTOR®, not a financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure below carries its source and date, and any math I show is labeled illustrative. Confirm costs, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- On the Bureau of Economic Analysis (BEA) 2024 price index (U.S. = 100), Austin scores 98.1 on all items but 120.4 on housing rents. Everyday prices sit close to the national average, and housing is where Austin runs high.
+- Austin's all-items index (98.1) is below Dallas (103.1), Denver (105.8), New York (112.6), and California statewide (110.7), and about 1.8% above Nashville (96.3). On housing rents, Austin is above Dallas and Nashville and below Denver, New York, and California.
+- Housing data from Agent Intel (Unlock MLS via MLS Grid), pulled December 2, 2026, shows a City of Austin median sale price of $566,778 for the 12 months ending November 30, 2026. Westlake's 78746 ZIP is $1,847,500 and West Lake Hills is $2,350,000, with Lakeway, Dripping Springs, and the Bee Cave area between.
+- Texas has no state personal income tax, but the City of Austin's combined sales tax is 8.25% and the 2026 property tax stack for a home in the City of Austin and Austin ISD is $2.121064 per $100 of taxable value before exemptions.
+- On my illustrative math (20% down, Freddie Mac's 7.21% rate, the median price, and the 2026 homestead exemptions), principal, interest, and property tax on a City of Austin median home come to roughly $3,871 a month, before insurance, HOA dues, and utilities.
+- MIT's Living Wage Calculator, updated February 15, 2026, puts the pre-tax income needed for one adult at $49,322 in Austin, the lowest of the six places in my comparison.
+
+For neighborhood-level detail and lifestyle, see my [living in Austin guide](/blog/living-in-austin-tx). For price levels by ZIP, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code). This post focuses on what it costs to live here, by category, and how that compares with other places.
+
+## What is the cost of living in Austin in 2026?
+
+The cost of living in Austin in 2026 is a mix of one high line item, housing, and several lines that sit near U.S. averages. No single number captures it, so I use four sources that each measure something different.
+
+Here is what each source in this guide does and does not tell you:
+
+- **BEA Regional Price Parities (RPP)** compare price levels between places in the same year, with the U.S. at 100. The latest data year is 2024, released February 19, 2026. The housing component reflects observed tenants' rents, not home prices.
+- **BLS Consumer Price Index (CPI)** measures how prices change over time. It does not compare levels between cities. The Bureau of Labor Statistics says so directly on its area releases, and it does not publish a separate CPI for Austin.
+- **MIT's Living Wage Calculator** estimates the pre-tax income a single adult needs to cover basic needs in a metro area. It is a budget model, not a market survey.
+- **Agent Intel (Unlock MLS via MLS Grid)** reports what homes actually sold for. I pulled it on December 2, 2026 for the 12 months ending November 30, 2026.
+
+Recent history matters too. BEA's housing RPP for the Austin metro was 126.4 in 2023 and 120.4 in 2024, so the premium over the U.S. average narrowed in the latest data year, and the City's median sale price is down 1.43% in the Agent Intel 12-month window. Older headlines may overstate today's housing premium.
+
+## Is Austin expensive compared with the rest of the country?
+
+Austin is not expensive on everyday prices, and it is expensive on housing. The BEA's 2024 Regional Price Parities put the Austin metro's all-items index at 98.066, which is about 1.9% below the national average of 100. The same release puts Austin's housing rents index at 120.361, or about 20.4% above the national average.
+
+That gap is the core of the cost of living in Austin. The all-items index is a weighted average of everything BEA measures, so housing pulls it up while other categories pull it down.
+
+Two cautions apply. First, the housing RPP covers rents paid by tenants, so it says little about what it costs to buy. For buying costs, use the Agent Intel figures in the housing section. Second, RPP is a metro average, and Westlake and West Lake Hills sit far above the City median.
+
+The BLS adds the time dimension. The CPI cannot rank Austin against anywhere, but it shows how fast prices have been rising in places near it:
+
+:::compare-table
+Area | CPI-U all items, 12 months to September 2026
+U.S. city average | 3.7%
+South region | 3.4%
+West South Central division | 3.0%
+Dallas-Fort Worth-Arlington | 3.0%
+Denver-Aurora-Lakewood | 4.0%
+New York-Newark-Jersey City | 4.5%
+Los Angeles-Long Beach-Anaheim | 3.7%
+:::
+Source: U.S. Bureau of Labor Statistics, [CPI Table 4, selected areas, October 2026 release](https://www.bls.gov/news.release/cpi.t04.htm). BLS did not publish October 2026 12-month changes because October 2025 data were unavailable after the 2025 lapse in appropriations. Austin and Nashville are not among the published local areas. Not seasonally adjusted. CPI measures change, not price level.
+
+The West South Central division, which includes Texas, rose 3.0%, below the 3.7% national figure. I use Dallas-Fort Worth as a published Texas metro for context. In its [September 2026 release](https://www.bls.gov/regions/southwest/news-release/consumerpriceindex_dallasfortworth.htm), BLS reported energy up 17.4% and gasoline up 33.1% over the year, while shelter was up 1.3%. A fuel price swing can matter more to a commuter's budget than housing does in a given year.
+
+## How does the cost of living in Austin compare with Dallas, Nashville, Denver, New York, and California?
+
+Austin's overall price level is lower than Dallas, Denver, New York, and California, and slightly higher than Nashville. Housing rents are higher in Austin than in Dallas and Nashville and lower than in Denver, New York, and California. The tables below use BEA's 2024 data and MIT's February 2026 update, so each place is measured the same way.
+
+**BEA Regional Price Parities, 2024 (U.S. average = 100)**
+
+:::compare-table
+Place | All items | Austin vs. place | Housing rents | Austin vs. rents
+Austin metro | 98.066 | n/a | 120.361 | n/a
+Dallas metro | 103.090 | Austin 4.9% lower | 117.874 | Austin 2.1% higher
+Nashville metro | 96.338 | Austin 1.8% higher | 104.626 | Austin 15.0% higher
+Denver metro | 105.782 | Austin 7.3% lower | 146.919 | Austin 18.1% lower
+New York metro | 112.563 | Austin 12.9% lower | 148.616 | Austin 19.0% lower
+California (state) | 110.7 | Austin 11.4% lower | 154.3 | Austin 22.0% lower
+:::
+Source: U.S. Bureau of Economic Analysis, Regional Price Parities, data year 2024, released February 19, 2026, via [FRED series RPPALL](https://fred.stlouisfed.org/data/RPPALL12420) and [RPPSERVERENT](https://fred.stlouisfed.org/data/RPPSERVERENT12420) for each metro, and BEA's [February 2026 release](https://www.bea.gov/sites/default/files/2026-02/rpp0226.pdf) for California. The "Austin vs." columns are my arithmetic on BEA's index values. Metro figures cover the metro areas BEA defines. California is a statewide figure, not a single metro. BEA's next release is scheduled for December 10, 2026.
+
+Nashville deserves an honest note. On BEA's all-items measure, Nashville is slightly cheaper than Austin, and its housing rents index is much lower. If price level is your only filter, Nashville wins that comparison in the BEA data. Austin's case rests on other factors, such as having no state income tax.
+
+**MIT Living Wage Calculator, single adult, February 15, 2026 update**
+
+:::compare-table
+Place | Hourly wage | Pre-tax income | Annual housing | Annual transport
+Austin metro | $23.71 | $49,322 | $17,779 | $9,016
+Dallas metro | $24.14 | $50,205 | $18,416 | $9,103
+Nashville metro | $24.56 | $51,095 | $17,656 | $9,452
+Denver metro | $27.41 | $57,013 | $19,817 | $8,188
+New York metro | $31.50 | $65,510 | $26,341 | $7,254
+California (state) | $30.48 | $63,402 | $23,383 | $9,528
+:::
+Source: [MIT Living Wage Calculator](https://livingwage.mit.edu/metros/12420) pages for each metro and for [California](https://livingwage.mit.edu/states/06), single-adult column, data last updated February 15, 2026. Housing and transportation are MIT's annual basic-needs estimates, not market rents or car costs. Required pre-tax income includes MIT's estimate of annual taxes.
+
+On MIT's model, Austin has the lowest required income of the six places, with Dallas and Nashville close behind and large gaps to Denver, New York, and California. The model is deliberately basic, so treat it as a floor, not a lifestyle budget.
+
+The two measures differ on Nashville, and both put Austin below Denver, New York, and California. Those are my readings, not a ranking either agency published. For move-specific detail, see my guides for [moving to Austin from California](/blog/moving-to-austin-texas-from-california) and [moving from New York to Austin](/blog/moving-from-new-york-to-austin), and the [complete relocation guide](/blog/moving-to-austin-texas-complete-relocation-guide).
+
+## How much does housing cost in Austin?
+
+Housing is the largest line in most Austin budgets. Agent Intel (Unlock MLS via MLS Grid), pulled December 2, 2026, shows a City of Austin median sale price of $566,778 across 10,568 residential sales in the 12 months ending November 30, 2026, at a median of 42 days on market.
+
+**Residential sales, 12 months ending November 30, 2026**
+
+**Prices and sales**
+
+:::compare-table
+Market | Median sale price | Median $ per sq ft | Sales
+City of Austin | $566,778 | $294 | 10,568
+ZIP 78746 (Westlake) | $1,847,500 | $561 | 318
+West Lake Hills (city) | $2,350,000 | $743 | 43
+Lakeway (city) | $728,250 | $280 | 286
+Dripping Springs (city) | $595,000 | $242 | 618
+ZIP 78738 (Bee Cave area) | $880,000 | $283 | 667
+:::
+
+**Market pace and price changes**
+
+:::compare-table
+Market | Median days on market | Months of inventory | Median price change, 12 months
+City of Austin | 42 | 4.98 | -1.43%
+ZIP 78746 (Westlake) | 46 | 4.87 | +2.93%
+West Lake Hills (city) | 50 | 4.92 | -4.55%
+Lakeway (city) | 48 | 5.39 | -2.58%
+Dripping Springs (city) | 48.5 | 5.01 | -7.03%
+ZIP 78738 (Bee Cave area) | 43 | 4.07 | +3.53%
+:::
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 2, 2026. Residential sales only, 12-month rolling window. Agent Intel has no city-level market for Bee Cave, so I use ZIP 78738 as the Bee Cave area. A median is a midpoint, not the price of any particular home. Small markets such as West Lake Hills (43 sales) can swing with a few sales.
+
+Three things stand out. First, the City median is about $567,000 while Westlake and West Lake Hills medians are more than three times higher. "Austin" can mean very different price points depending on the address. Second, price per square foot is a better comparison than price alone, because the luxury areas also have larger homes. Third, months of inventory in all six markets ranges from 4.07 to 5.39. For ZIP-level prices across the city, see my [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code) post. For the market's direction, see my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027).
+
+### What would a mortgage cost on those prices?
+
+Mortgage cost depends on the rate, which moves weekly. [Freddie Mac's Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) reported a national average 30-year fixed rate of 7.21% and a 15-year rate of 6.54% as of November 25, 2026. The survey publishes on Thursdays, so check the current figure before you plan.
+
+**Illustrative principal and interest, 30-year fixed at 7.21%, 20% down**
+
+:::compare-table
+Market | Median price | Loan amount (80%) | Monthly principal and interest
+City of Austin | $566,778 | $453,422 | $3,081
+ZIP 78746 (Westlake) | $1,847,500 | $1,478,000 | $10,042
+West Lake Hills | $2,350,000 | $1,880,000 | $12,774
+Lakeway | $728,250 | $582,600 | $3,959
+Dripping Springs | $595,000 | $476,000 | $3,234
+ZIP 78738 (Bee Cave area) | $880,000 | $704,000 | $4,783
+:::
+Illustration only. This is my arithmetic: the Agent Intel median price from the table above, a 20% down payment, a 30-year fixed term, and Freddie Mac's 7.21% national average as of November 25, 2026. It is not a rate quote or a loan estimate. Freddie Mac's survey reflects conforming loans, and larger loans in the luxury ZIPs are priced differently. Your rate depends on your lender, credit, down payment, and loan type. It excludes property tax, insurance, mortgage insurance, and HOA dues.
+
+If you want to see how rate-reduction structures work, my posts on [seller-paid rate buydowns](/blog/seller-paid-rate-buydown-austin) and [how mortgage rates affect Austin](/blog/austin-mortgage-rate-impact) cover that separately, and I will not repeat them here.
+
+### What about renting in Austin?
+
+I do not quote a market median rent in this guide, because I could not source one from a government or neutral dataset for this post. Two neutral measures bracket it. BEA's 2024 housing rents index for the Austin metro is 120.361 against a U.S. average of 100. MIT's February 2026 basic-needs model assumes housing costs of $17,779 a year for a single adult in the Austin metro, which works out to about $1,482 a month (my arithmetic). That model reflects a modest housing assumption and is not a market median rent.
+
+For a real rent figure, use current listings for the specific neighborhood and unit type you want. If you are deciding between renting and buying, I walk through the numbers one-on-one, and my guide to [selling versus renting a house in Austin](/blog/sell-or-rent-my-house-austin) covers the owner side of that choice.
+
+## How much are property taxes on a typical Austin home?
+
+Texas has no state property tax and no state personal income tax, so local property tax carries much of the load. The [Texas.gov taxes page](https://www.texas.gov/business-taxes/taxes) says local governments set the rates, and the [Travis County 2026 tax rate list](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls) shows what each taxing unit adopted.
+
+For a home in the City of Austin and Austin ISD, the 2026 rates per $100 of taxable value are:
+
+:::compare-table
+Taxing unit | 2026 total rate per $100
+City of Austin | $0.579948
+Austin ISD | $0.918400
+Travis County | $0.386210
+Travis Central Health | $0.132863
+Austin Community College | $0.103643
+**Combined** | **$2.121064**
+:::
+Source: Travis County Tax Office, 2026 jurisdiction rate list (file last saved November 5, 2026). Combined is my sum. Your address may also be in a special district such as a MUD, ESD, or PID that adds to the total.
+
+The [Travis Central Appraisal District's 2026 exemption listing](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf) shows the homestead exemptions that apply to a primary residence:
+
+- Austin ISD: $140,000 off the taxable value for school taxes
+- City of Austin: 20% of value, with a $5,000 minimum
+- Travis County: 20% of value, with a $5,000 minimum
+- Travis Central Health: 20% of value, with a $5,000 minimum
+- Austin Community College: 1% of value, with a $5,000 minimum
+
+You must apply to receive a homestead exemption. The [Texas Comptroller's exemption guide](https://comptroller.texas.gov/taxes/property-tax/docs/98-1070.pdf) says the general deadline is April 30. For filing steps, caps, and the senior and disability exemptions, see my [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) and [Austin property taxes explained](/blog/austin-property-taxes-explained).
+
+**Illustrative annual property tax on the City of Austin median**
+
+:::compare-table
+Scenario | Taxable value assumed | Annual tax | Per month
+No exemptions | $566,778 | $12,022 | $1,002
+With 2026 homestead exemptions | Varies by unit (see below) | $9,484 | $790
+:::
+Illustration only. This is my arithmetic. I used the $566,778 Agent Intel median (pulled December 2, 2026) as the taxable value, which is a simplification, because the appraisal district sets taxable value and it often differs from a sale price. With homestead: Austin ISD on ($566,778 minus $140,000), City, County, and Central Health on 80% of value, and Austin Community College on 99% of value. The result is about 1.67% of the median price. It excludes special districts, the 10% homestead appraisal cap, and any protest result.
+
+In this illustration the exemptions are worth about $2,500 a year, and a home you do not occupy as your primary residence does not get them. A buyer generally has to apply for the exemption after purchase, so I treat the exemption as an item to confirm, not assume. If you think your value is too high, my [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide) covers the process.
+
+### Why do luxury-area property taxes look different?
+
+Taxing units differ by address, so the same price can produce different bills. Using the same Travis County 2026 rate list, the school and city rates show how much they vary:
+
+:::compare-table
+Taxing unit | 2026 total rate per $100
+Austin ISD | $0.9184
+Eanes ISD | $0.8254
+Lake Travis ISD | $1.0329
+Dripping Springs ISD | $1.0985
+City of Austin | $0.579948
+City of West Lake Hills | $0.174896
+City of Lakeway | $0.170076
+City of Bee Cave | $0.02
+:::
+Source: Travis County Tax Office, 2026 jurisdiction rate list. These are single-unit rates, not full bills. A property's total depends on every unit that taxes it, including the county, any hospital or college district, and any MUD, ESD, or PID, and on the exemptions that unit offers. I have not computed a full stack for these areas.
+
+Low city rates do not mean low bills. Smaller cities can have lower city rates, but a property may also sit in a MUD or other district, and school rates vary by district. My [MUD and PID tax guide](/blog/mud-pid-taxes-austin) explains how those districts work. For the school district comparison, see [Austin ISD vs. Eanes ISD](/blog/austin-isd-vs-eanes-isd). For how the suburbs compare, see [best Austin suburbs](/blog/best-austin-suburbs-2026) and [Bee Cave vs. Lakeway](/blog/bee-cave-vs-lakeway-luxury-buyers).
+
+## What do state income tax and sales tax mean for Austin's cost of living?
+
+Texas has no state personal income tax, which is a real difference from the other places in this comparison. The [Texas.gov taxes page](https://www.texas.gov/business-taxes/taxes) states it directly. The state sales tax rate is 6.25% and local taxing authorities can add up to 2%, for a combined maximum of 8.25%.
+
+The [Texas Comptroller's city sales tax list](https://comptroller.texas.gov/taxes/sales/city.php) shows the City of Austin at 1%, and the [Comptroller's transit page](https://comptroller.texas.gov/taxes/sales/mta.php) shows the Austin MTA at 1%. With the 6.25% state rate, that is 8.25% inside the City of Austin. Texas also charges a 6.25% motor vehicle sales tax on a vehicle purchase, per Texas.gov.
+
+**State personal income tax, selected states**
+
+:::compare-table
+State | Rule or rate (tax year shown)
+Texas | No state personal income tax
+Tennessee | No tax on earned income; the Hall income tax was repealed effective January 1, 2021
+Colorado | Flat 4.4% (2026)
+New York | 3.9% to 10.9% (2026), plus New York City resident tax of 3.078% to 3.876%
+California | 1% to 12.3% (2025 schedule), plus a 1% Behavioral Health Services Tax above $1,000,000 of taxable income
+:::
+Source: [Texas.gov](https://www.texas.gov/business-taxes/taxes); [Tennessee Department of Revenue](https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding); [Colorado DR 0104EP (2026)](https://tax.colorado.gov/sites/default/files/documents/DR_0104EP_2026.pdf); [New York IT-2105 instructions (2026)](https://www.tax.ny.gov/pdf/current%5Fforms/it/it2105i.pdf); [California FTB 2025 tax rate schedules](https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf) and [2025 Form 540 booklet](https://www.ftb.ca.gov/forms/2025/2025-540-booklet.pdf). Rates are statutory ranges, not what any particular filer pays, and they exclude federal tax.
+
+A fair way to weigh this: no state income tax raises take-home pay relative to a high-tax state, and property tax and an 8.25% sales tax still apply. Whether you come out ahead depends on your income, whether you own, and how much you spend on taxable goods. A licensed tax professional can run your numbers. I cannot.
+
+## What do utilities cost in Austin?
+
+Many homes inside the City of Austin buy electricity from Austin Energy and water from Austin Water, both City utilities, so the rates are public.
+
+### How much is electricity?
+
+For a typical month, Austin Energy publishes its own example. On its [residential rates page](https://austinenergy.com/rates/residential-rates), reviewed as of October 1, 2026, Austin Energy says a typical residential user consumes 860 kWh per month, and shows a sample inside-city bill of $121.94. That total includes a $17.35 customer charge, tiered energy charges, a power supply adjustment, a regulatory charge, community benefit charges, and a 1% city sales tax.
+
+The inside-city rate structure is tiered. Energy charges are 4.872 cents per kWh for the first 300 kWh, 5.395 cents for 301 to 900 kWh, 7.901 cents for 901 to 2,000 kWh, and 11.428 cents above 2,000 kWh, per Austin Energy's [October 1, 2026 rates and fees schedule](https://austinenergy.com/-/media/Project/Websites/shared/PDFs/Rates/COA-Utilities-Rates-and-Fees-FY-2026-2027.pdf). A power supply adjustment of 3.912 cents per kWh and a regulatory charge of 1.799 cents per kWh also apply, and the power supply adjustment can change during the year. Because the top tiers cost more per kWh, a large home or heavy summer use costs more per unit, not just more in total.
+
+Homes outside the City of Austin may use a different electric provider, so rates differ. Check the provider for the address.
+
+**Average residential electricity price, September 2026 (cents per kWh)**
+
+:::compare-table
+Place | Residential price
+Texas | 15.91
+Colorado | 17.88
+Tennessee | 13.29
+New York | 28.42
+California | 30.86
+U.S. total | 18.17
+:::
+Source: U.S. Energy Information Administration, [Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a), data for September 2026, released November 24, 2026. State averages, not city rates, and preliminary. Local utility rates can differ from the state average.
+
+Texas sits below the U.S. average and well below New York and California on this EIA measure. Tennessee is lower than Texas. This is a state-level comparison, so it says nothing about a specific Austin bill. Use Austin Energy's schedule for that.
+
+### What about water, trash, and drainage?
+
+Austin Water and Austin Resource Recovery publish their charges in the same City schedule. I am not building a sample water bill, because the bill combines a meter charge, tiered minimums, volume tiers, and surcharges, and it depends on your use. The published components for a standard 5/8-inch residential meter, effective October 1, 2026, are:
+
+:::compare-table
+Component | Published charge
+Water, monthly minimum charge, 5/8-inch meter | $7.75
+Water volume, first 2,000 gallons (non-CAP residential) | $3.57 per 1,000 gallons
+Wastewater, monthly customer charge | $11.26
+Wastewater volume, first 2,000 gallons (non-CAP) | $7.13 per 1,000 gallons
+Trash, residential base charge | $24.90 per month plus cart charge
+Trash cart, medium (32-gallon) / large (64-gallon) | $6.55 / $13.10 per month
+Clean Community Services, Austin Resource Recovery, residential | $5.65 per month
+:::
+Source: City of Austin Utilities Rates and Fees Schedule, [October 1, 2026](https://austinenergy.com/-/media/Project/Websites/shared/PDFs/Rates/COA-Utilities-Rates-and-Fees-FY-2026-2027.pdf). Trash and Clean Community rates take effect November 1, 2026. Water and wastewater charges also include higher usage tiers, surcharges, and a community benefit charge not shown here. The City also bills a monthly drainage charge based on the impervious cover on your property.
+
+## What does it cost to drive and get around in Austin?
+
+Austin is a car-oriented city for most buyers, so vehicle costs belong in the budget. The fixed state and county costs are modest and published. Gas, insurance, and maintenance are not set by the state, and I do not quote them here.
+
+For a passenger vehicle or light truck of 6,000 pounds or less, the [TxDMV 2026 fee chart](https://www.txdmv.gov/sites/default/files/body-files/FeeChart_1C.pdf) lists a $50.75 annual registration fee, and Travis County's local fee is $11.50. The Texas Department of Public Safety says Texas ended safety inspections for non-commercial vehicles on January 1, 2025, and replaced them with a $7.50 inspection program replacement fee paid at registration. New vehicles pay $16.75 for two years, per [DPS](https://www.dps.texas.gov/news/vehicle-safety-inspection-program-changes-now-effect).
+
+Travis County remains an emissions county, so gasoline vehicles two to 24 years old need an emissions inspection. The DPS [cost of inspection page](https://www.dps.texas.gov/section/vehicle-inspection/cost-inspection) lists a maximum station charge of $11.50 for Travis County, but the page carries a 2020 date, so confirm the current price at the station. Electric-only vehicles are exempt.
+
+Adding only the published annual items (my arithmetic): $50.75 registration, $11.50 Travis County fee, and the $7.50 replacement fee total $69.75 a year, before any emissions test and any other fees. On a purchase, Texas.gov lists a 6.25% motor vehicle sales tax.
+
+For transit, [CapMetro's fare page](https://www.capmetro.org/fare/general-fares-overview/fares) lists local fares of $1.25 per ride, $2.50 per service day, and $41.25 per calendar month. Commuter service, which includes Express and Rail, is $3.50 per ride, $7.00 per day, and $96.25 per month. CapMetro also states that fares increase on January 10, 2027, so the current figures will change. MIT's model puts annual transportation for a single adult at $9,016 in the Austin metro, against $9,103 in Dallas-Fort Worth, $9,452 in Nashville, $8,188 in Denver, and $7,254 in New York. Those are model estimates, and they show that car-heavy metros do not all cost the same to get around.
+
+## What income do you need to live in Austin?
+
+On MIT's model, a single adult in the Austin metro needs about $23.71 an hour, or $49,322 a year before taxes, to cover basic needs. MIT's February 15, 2026 update lists annual costs of $17,779 for housing, $9,016 for transportation, $4,047 for food, $3,075 for medical care, and $8,159 for civic, internet, mobile, and other items, plus $7,245 in taxes.
+
+That is a floor, not a typical household. It assumes modest housing and no home purchase. Local earnings give a sense of where people actually sit. The [U.S. Bureau of Labor Statistics Austin Area Economic Summary](https://www.bls.gov/regions/southwest/summary/blssummary_austin.pdf), updated November 3, 2026, reports average weekly wages of $1,957 in the Austin area in the first quarter of 2026, against $1,654 for the United States. The [Census Bureau's QuickFacts](https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225) lists a city median household income of $93,658 (2020 to 2024 American Community Survey, in 2024 dollars).
+
+Those are area-wide averages and medians, not a prediction of your income. If you are relocating for a job, compare the offer with your own spending.
+
+## What would owning a median-priced home cost per month in Austin?
+
+For a City of Austin home at the median price, my illustration lands near $4,000 a month for the three items I can source: the mortgage payment, property tax, and electricity. It leaves out several items that can be large.
+
+**Illustrative monthly cost, City of Austin median home**
+
+:::compare-table
+Item | Monthly amount | Basis
+Principal and interest | $3,081 | $566,778 median, 20% down, 30-year fixed at 7.21%
+Property tax, with homestead exemptions | $790 | 2026 Travis County rates, $9,484 a year
+Electricity | $122 | Austin Energy example bill, 860 kWh
+**Subtotal** | **$3,993** | 
+Subtotal if no homestead exemption applies | $4,205 | Property tax $1,002 a month instead of $790
+:::
+Illustration only, my arithmetic from the figures in the sections above. Sources: Agent Intel (Unlock MLS via MLS Grid) pulled December 2, 2026; Freddie Mac PMMS as of November 25, 2026; Travis County Tax Office 2026 rates; TCAD 2026 exemption listing; Austin Energy example bill reviewed as of October 1, 2026. Not a loan estimate or a tax bill. Amounts are rounded to the nearest dollar.
+
+Not included, and often significant:
+
+- **Homeowners insurance.** I do not quote a premium, because I could not source one from a government or neutral dataset. Rates vary by home, location, and carrier, so get written quotes. My [luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) covers what to ask.
+- **Flood insurance**, if the home needs it or you choose it. See my [Austin flood zones guide](/blog/austin-flood-zones-homebuyers).
+- **HOA or POA dues.** These vary widely by community. See my [HOA and POA guide](/blog/hoa-poa-guide-austin).
+- **Mortgage insurance**, if you put down less than 20%.
+- **Water, wastewater, trash, drainage, internet, and maintenance.**
+- **Special district taxes**, such as a MUD or PID, in some areas.
+
+## What can change these numbers?
+
+Several inputs move on a schedule, and it helps to know when:
+
+- **Mortgage rates** update every Thursday in Freddie Mac's survey. The 30-year rate was 7.28% on November 19 and 7.21% on November 25, 2026, per [Freddie Mac](https://www.freddiemac.com/pmms).
+- **Property tax rates** are adopted each year by each taxing unit. Per the same Travis County rate list, the City of Austin's total rate was $0.524017 in 2025 and $0.579948 in 2026, an increase of about 10.7% (my arithmetic), while Austin ISD's moved from $0.9252 to $0.9184.
+- **Appraisals and caps.** The appraisal district sets taxable value, and a homestead has a cap on annual increases in taxable value. My [homestead guide](/blog/texas-homestead-exemption-2026) explains how the cap works.
+- **Utility and transit charges.** Austin Energy's power supply adjustment can change during the year, and CapMetro has announced fare increases effective January 10, 2027.
+- **Home prices** move with the market. The Agent Intel median price change over the last 12 months was -1.43% for the City of Austin, but it ranges from -7.03% to +3.53% across the six markets above.
+
+## How should I budget for a move to Austin?
+
+Start with the line you control most, which is where you live, then confirm the rest with sources specific to your address. This is the sequence I suggest to buyers and renters:
+
+1.  **Pick the area first.** The City median and the luxury-area medians above are far apart. Use my [best Austin suburbs](/blog/best-austin-suburbs-2026) and [living in Austin](/blog/living-in-austin-tx) guides to narrow the list.
+2.  **Price the home at the real rate.** Ask a lender for a written estimate, because Freddie Mac's national average is not a quote.
+3.  **Build the tax line from the address.** Ask which taxing units apply, including any MUD or PID, and whether the seller's homestead exemption will carry over. It does not carry over automatically to the buyer.
+4.  **Request twelve months of utility bills** from the seller or the current tenant.
+5.  **Get insurance quotes before you are under contract**, including a flood quote if the property is near water.
+6.  **Set a vehicle and transit assumption** from the published fees and fares above, plus your own fuel and insurance costs.
+7.  **Compare against your take-home pay.** A licensed tax professional can model the effect of Texas having no state income tax.
+
+For relocation timing and logistics, my [Austin relocation guide](/blog/austin-relocation-guide-plan-research-settle) walks through the plan, and [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026) covers the buying process.
+
+:::faq
+Q: What is the cost of living in Austin in 2026?
+A: Austin's overall cost of living is slightly below the U.S. average, but its housing is well above it. BEA's 2024 data puts Austin's all-items price level at 98.1 (U.S. = 100) and housing rents at 120.4. The City of Austin's median sale price was $566,778 for the 12 months ending November 30, 2026, per Agent Intel.
+
+Q: Is Austin expensive to live in?
+A: Austin is expensive for housing and about average for everything else. BEA's 2024 index shows all items at 98.1, about 1.9% below the national average, while housing rents are 20.4% above it. A median-priced City of Austin home with 20% down at 7.21% has an illustrative principal and interest payment of about $3,081 a month.
+
+Q: How does the cost of living in Austin compare with Dallas and Nashville?
+A: On BEA's 2024 all-items index, Austin (98.1) is about 4.9% below Dallas (103.1) and about 1.8% above Nashville (96.3). Austin's housing rents index (120.4) is above both Dallas (117.9) and Nashville (104.6). MIT's single-adult model puts Austin's required pre-tax income at $49,322, versus $50,205 in Dallas-Fort Worth and $51,095 in Nashville.
+
+Q: How does the cost of living in Austin compare with Denver, New York, and California?
+A: Austin is lower than all three on BEA's 2024 all-items index: 98.1 versus 105.8 for Denver, 112.6 for New York, and 110.7 for California statewide. Austin's housing rents index is also lower than all three. MIT's single-adult required pre-tax income is $49,322 in Austin, compared with $57,013, $65,510, and $63,402.
+
+Q: Does Austin have a state income tax, and what is the sales tax?
+A: Texas has no state personal income tax, per Texas.gov. Sales tax inside the City of Austin is 8.25%: the 6.25% state rate, plus 1% for the City and 1% for the Austin MTA, which is the 2% local maximum. Property tax is the main local tax, and rates vary by address because each taxing unit sets its own.
+
+Q: How much are property taxes on a median Austin home?
+A: For a home in the City of Austin and Austin ISD, the 2026 combined rate is $2.121064 per $100 of taxable value. On my illustrative math using the $566,778 median, that is about $12,022 a year without exemptions and about $9,484 with the 2026 homestead exemptions. Taxable value and special districts can change the real bill.
+
+Q: How much does electricity cost in Austin?
+A: Austin Energy's own example for an inside-city residential customer using 860 kWh, which it calls typical, is a $121.94 total bill, as of its page reviewed October 1, 2026. The customer charge is $17.35 a month and energy rates are tiered. Austin Energy's power supply adjustment can change during the year, and bills vary with use.
+
+Q: How much income do you need to live in Austin?
+A: MIT's Living Wage Calculator, updated February 15, 2026, estimates a single adult in the Austin metro needs $23.71 an hour, or $49,322 a year before taxes, for basic needs. That model assumes modest housing and no home purchase. Buying at the City median price takes more income, and a lender will tell you how much.
+:::
+
+## Sources
+
+- [U.S. Bureau of Economic Analysis, Regional Price Parities by State and Metro Area](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)
+- [BEA, Real Personal Income and Regional Price Parities, February 2026 release](https://www.bea.gov/sites/default/files/2026-02/rpp0226.pdf)
+- [BEA RPP all items via FRED: Austin](https://fred.stlouisfed.org/data/RPPALL12420), [Dallas](https://fred.stlouisfed.org/data/RPPALL19100), [Nashville](https://fred.stlouisfed.org/data/RPPALL34980), [Denver](https://fred.stlouisfed.org/data/RPPALL19740), [New York](https://fred.stlouisfed.org/data/RPPALL35620)
+- [BEA RPP housing rents via FRED: Austin](https://fred.stlouisfed.org/data/RPPSERVERENT12420), [Dallas](https://fred.stlouisfed.org/data/RPPSERVERENT19100), [Nashville](https://fred.stlouisfed.org/data/RPPSERVERENT34980), [Denver](https://fred.stlouisfed.org/data/RPPSERVERENT19740), [New York](https://fred.stlouisfed.org/data/RPPSERVERENT35620)
+- [BEA, Regional Price Parities infographic, 2026](https://apps.bea.gov/scb/infographics/2026/0526-rpp.pdf)
+- Agent Intel (Unlock MLS via MLS Grid), residential market statistics for the City of Austin, ZIP 78746, West Lake Hills, Lakeway, Dripping Springs, and ZIP 78738, 12 months ending November 30, 2026, pulled December 2, 2026
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) and [PMMS history](https://www.freddiemac.com/pmms/docs/PMMS_history.csv), week of November 25, 2026
+- [U.S. Bureau of Labor Statistics, CPI Table 4, selected areas, October 2026](https://www.bls.gov/news.release/cpi.t04.htm)
+- [BLS, Consumer Price Index, Dallas-Fort Worth-Arlington area, September 2026](https://www.bls.gov/regions/southwest/news-release/consumerpriceindex_dallasfortworth.htm), released October 14, 2026
+- [BLS, Austin Area Economic Summary](https://www.bls.gov/regions/southwest/summary/blssummary_austin.pdf), updated November 3, 2026
+- [U.S. Census Bureau, QuickFacts: Austin city, Texas](https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225)
+- MIT Living Wage Calculator: [Austin](https://livingwage.mit.edu/metros/12420), [Dallas-Fort Worth](https://livingwage.mit.edu/metros/19100), [Nashville](https://livingwage.mit.edu/metros/34980), [Denver](https://livingwage.mit.edu/metros/19740), [New York](https://livingwage.mit.edu/metros/35620), [California](https://livingwage.mit.edu/states/06), updated February 15, 2026
+- [Texas.gov, Taxes](https://www.texas.gov/business-taxes/taxes)
+- [Texas Comptroller, City Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/city.php) and [Transit Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/mta.php)
+- [Texas Comptroller, Residence Homestead Exemptions (#98-1070, 11/25)](https://comptroller.texas.gov/taxes/property-tax/docs/98-1070.pdf)
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+- [Austin Energy, Residential Rates](https://austinenergy.com/rates/residential-rates), reviewed as of October 1, 2026
+- [City of Austin Utilities Rates and Fees Schedule, October 1, 2026](https://austinenergy.com/-/media/Project/Websites/shared/PDFs/Rates/COA-Utilities-Rates-and-Fees-FY-2026-2027.pdf)
+- [U.S. Energy Information Administration, Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a), September 2026 data, released November 24, 2026
+- [Texas Department of Motor Vehicles, Texas Registration Fees chart (effective January 1, 2026)](https://www.txdmv.gov/sites/default/files/body-files/FeeChart_1C.pdf)
+- [Texas Department of Public Safety, Vehicle Safety Inspection Program Changes Now in Effect](https://www.dps.texas.gov/news/vehicle-safety-inspection-program-changes-now-effect), January 3, 2025
+- [Texas Department of Public Safety, Cost of Inspection](https://www.dps.texas.gov/section/vehicle-inspection/cost-inspection) (page dated September 4, 2020)
+- [CapMetro, Fares](https://www.capmetro.org/fare/general-fares-overview/fares)
+- [Tennessee Department of Revenue, Income Tax Withholding (GEN-34)](https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding)
+- [Colorado Department of Revenue, DR 0104EP (2026)](https://tax.colorado.gov/sites/default/files/documents/DR_0104EP_2026.pdf)
+- [New York State Department of Taxation and Finance, IT-2105 instructions (2026)](https://www.tax.ny.gov/pdf/current%5Fforms/it/it2105i.pdf)
+- [California Franchise Tax Board, 2025 Tax Rate Schedules](https://www.ftb.ca.gov/forms/2025/2025-540-tax-rate-schedules.pdf) and [2025 Form 540 booklet](https://www.ftb.ca.gov/forms/2025/2025-540-booklet.pdf)
+
+## Want help turning these numbers into a real Austin budget?
+
+If you are moving to Austin or buying here and want a second set of eyes on the numbers for a specific address, I can walk through the tax units, exemptions, and the questions to take to your lender and insurance agent. [Contact me](/contact) for a private consult, or start with my [living in Austin guide](/blog/living-in-austin-tx) and [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+:::cta
+heading: Want help turning these numbers into a real Austin budget?
+button: Request a Private Consultation
+href: /contact
+:::
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, utility charges, and premiums change, and every property and household is different. Confirm costs and taxes with the relevant agency or a licensed tax professional, confirm loan terms with a licensed lender, confirm coverage and price with a licensed insurance agent, and consult a licensed Texas attorney about contract rights. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
+  },
+
   {
     id: "austin-flood-zones-homebuyers",
     title: "Austin Flood Zones for Homebuyers: 2026 Guide",
@@ -1799,6 +2228,8 @@ This article is for general information only. It is not legal advice, not a prop
     image: blogLivingInAustinHero.url,
     heroImage: blogLivingInAustinHero.url,
     content: `**Short answer:** Living in Austin, TX in 2026 means a city of just over one million people, no state personal income tax, long hot summers and a housing market that has cooled but is still expensive. City of Austin homes sold at a $570,000 median over the 12 months ending October 31, 2026, versus $423,850 across the metro.
+
+For a category-by-category budget, city comparisons, and a worked monthly ownership example, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin).
 
 ## Key takeaways
 
@@ -5352,6 +5783,8 @@ A: A recast applies a lump sum to principal and re-amortizes the remaining balan
     relatedPostIds: ["most-expensive-neighborhoods-in-austin", "austin-housing-market-forecast-2027", "best-time-to-sell-a-house-austin", "eanes-isd-premium"],
     extraSchema: [{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code#dataset", "name": "Austin Home Prices by ZIP Code, Trailing 12 Months Through September 30, 2026", "description": "Median sale price, median price per square foot, median days on market, months of inventory, sale-to-list ratio and one-year change for 72 ZIP codes in the Austin-Round Rock metro, all residential property types, October 1, 2025 through September 30, 2026.", "url": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code", "creator": {"@type": "Organization", "name": "Echelon Property Group", "url": "https://www.echelonpropertygroup.com"}, "temporalCoverage": "2025-10-01/2026-09-30", "spatialCoverage": {"@type": "Place", "name": "Austin-Round Rock, Texas metropolitan area"}, "dateModified": "2026-10-16", "isBasedOn": ["Unlock MLS via MLS Grid", "Agent Intel housing dataset"], "variableMeasured": ["median sale price", "median price per square foot", "median days on market", "months of inventory", "sale-to-list ratio", "one-year change in median sale price", "listing success rate"], "keywords": ["Austin home prices by ZIP code", "Austin median home price 2026", "most expensive ZIP code in Austin", "Austin price per square foot by ZIP"], "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code#download"}}, {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer", ".key-facts"]}, "mentions": [{"@type": "Place", "name": "78746 Westlake Hills"}, {"@type": "Place", "name": "78703 Tarrytown"}, {"@type": "Place", "name": "78701 Downtown Austin"}, {"@type": "Place", "name": "78704 South Austin"}, {"@type": "Place", "name": "78738 Bee Cave"}, {"@type": "Place", "name": "78739 Circle C Ranch"}]}],
     content: `Median price, price per square foot, days on market and months of inventory for 72 ZIPs, trailing twelve months through September 30, 2026
+
+A purchase price is only part of the budget. My [cost of living in Austin guide](/blog/cost-of-living-in-austin) compares housing, property taxes, utilities, and transportation, with a worked ownership example.
 
 Data through September 30, 2026. Updated October 16, 2026. Next refresh January 2027.
 
@@ -19379,6 +19812,8 @@ West Lake Hills, Barton Creek, Tarrytown, and Lake Austin waterfront communities
     title: "Austin Property Taxes Explained",
     excerpt: "A comprehensive guide to understanding property taxes in Austin, Texas. Learn about tax rates, exemptions, protests, and how property taxes affect luxury real estate.",
     content: `## Understanding Property Taxes in Austin Texas
+
+For a worked 2026 homestead example and how taxes fit alongside mortgage payments and utilities, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin).
 
 For how property tax fits into the overall cost of daily life here, read my guide to [living in Austin, TX](/blog/living-in-austin-tx).
 

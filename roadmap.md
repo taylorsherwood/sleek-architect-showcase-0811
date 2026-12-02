@@ -1,4 +1,8 @@
 # Clarksville neighborhood guide
+# Cost of living in Austin guide
+- [x] Add the supplied draft and skyline photo with tables, FAQs, sources, and consultation link; correct the Westlake mortgage rounding by $1.
+- [x] Add four related article and two community backlinks, refresh the sitemap, and verify desktop and phone presentation.
+
 - [x] Apply uploaded factual and citation corrections to three historical market posts; nine tests passed and preview confirms original dates, editorial update dates, metadata, plain-text FAQ schema and preserved links/widgets.
 - [x] Add Austin housing market competitiveness article, supplied image, seven internal backlinks and sitemap; desktop and phone image, five tables, seven FAQs, schema and blog-index navigation verified.
 - [x] Add supplied article and photo with comparison table, seven FAQs, sources and consultation CTA.

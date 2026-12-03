@@ -776,7 +776,7 @@ var update_community_default = defineTool5({
 });
 
 // src/lib/mcp/index.ts
-var projectRef = "ouerzfsimnfqkrmtired";
+var projectRef = "";
 var mcp_default = defineMcp({
   name: "echelon-property-group-mcp",
   title: "Echelon Property Group",

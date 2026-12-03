@@ -327,3 +327,11 @@
  .ev-sell .ev-statement-panel blockquote { font-size: 28px; }
  .ev-sell .ev-brand-statement { margin-bottom: 80px; }
 }
+
+/* The Journey of a Listing and the client testimonials read as one movement. */
+.ev-sell .ev-reviews { padding-bottom: 93px; }
+.ev-sell .ev-journey { padding-top: 93px; }
+@media (max-width: 767px) {
+ .ev-sell .ev-reviews { padding-bottom: 53px; }
+ .ev-sell .ev-journey { padding-top: 53px; }
+}

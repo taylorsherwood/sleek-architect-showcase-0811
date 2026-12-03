@@ -176,6 +176,11 @@ const Sell = () => {
         </section>
         <section className="ev-section ev-panel">
           <div className="ev-container">
+            <figure className="ev-brand-statement">
+              <blockquote className="ev-serif"><span>We link together the aspirations of people around the world.</span><span>With total passion.</span></blockquote>
+              <div className="ev-brand-rule" aria-hidden="true" />
+              <figcaption className="ev-label">ENGEL &amp; VÖLKERS</figcaption>
+            </figure>
             <div className="ev-reach-intro"><p className="ev-label">Engel &amp; Völkers Network</p><h2>Local discretion.<br />Global audience.</h2><p className="ev-body">Austin expertise, connected to a worldwide audience. Through Engel &amp; Völkers, your home reaches discerning buyers and trusted advisors across borders, supported by a considered presence in leading property and lifestyle publications.</p></div>
             <div className="ev-partners" aria-label="Media partners">{["Robb Report", "Mansion Global", "The Wall Street Journal", "Barron's", "JamesEdition", "Unique Homes", "LuxuryEstate"].map(name => <span className="ev-label" key={name}>{name}</span>)}</div>
             <div className="ev-reach-stats">{[["1.6B", "Monthly Media Impressions"], ["7.3M", "Property Views"], ["30+", "Countries"], ["5", "Language Editions"]].map(([value, label]) => <div key={label}><p className="ev-serif">{value}</p><p className="ev-label">{label}</p></div>)}</div>

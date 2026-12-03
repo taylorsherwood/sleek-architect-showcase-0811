@@ -101,3 +101,7 @@
 # Seller three pillars and marketing film
 - [x] Restore the three presentation pillars on /sell with the film in column one; verify desktop and phone.
 - [x] Confirm the "Marketing in motion" background film is the Barton Creek home footage; verified playback on desktop.
+
+# Seller marketing motion
+- [x] Place the supplied Austin aerial under the mission statement panel; verified desktop and phone.
+- [x] Restore the original film still as the "Marketing in motion" poster and play the marketing film on every device; verify desktop and phone.

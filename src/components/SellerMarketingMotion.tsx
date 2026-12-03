@@ -2,9 +2,8 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import marketingAerial from "@/assets/sell/marketing-aerial.webp.asset.json";
 const marketingVideo = "https://res.cloudinary.com/dp4xn1jto/video/upload/q_90,br_8m,f_mp4/My_Movie_4_gxjr7u";
-const marketingPoster = marketingAerial.url;
+const marketingPoster = "https://res.cloudinary.com/dp4xn1jto/video/upload/so_2,f_webp,q_90/My_Movie_4_gxjr7u";
 
 export default function SellerMarketingMotion() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -15,13 +14,12 @@ export default function SellerMarketingMotion() {
     const video = videoRef.current;
     if (!section || !video) return;
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const desktop = window.matchMedia("(min-width: 768px)");
     let inView = false;
     const play = () => {
-      if (inView && desktop.matches && !motion.matches) void video.play().catch(() => {});
+      if (inView && !motion.matches) void video.play().catch(() => {});
     };
     const update = () => {
-      if (!desktop.matches || motion.matches) {
+      if (motion.matches) {
         video.pause();
         if (video.hasAttribute("src")) { video.removeAttribute("src"); video.load(); }
       } else if (inView) {
@@ -36,12 +34,10 @@ export default function SellerMarketingMotion() {
     observer.observe(section);
     video.addEventListener("canplay", play);
     motion.addEventListener("change", update);
-    desktop.addEventListener("change", update);
     return () => {
       observer.disconnect();
       video.removeEventListener("canplay", play);
       motion.removeEventListener("change", update);
-      desktop.removeEventListener("change", update);
       video.pause();
     };
   }, []);

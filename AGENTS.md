@@ -11,7 +11,7 @@
 - Consolidate seller brokerage benefits, media reach, and brand statement into one supporting section after the seller process; this avoids duplicated platform content competing with personal representation.
 - Keep seller proof figures in a separately tested configuration so page-specific updates do not change shared career counters.
 - Preserve the seller consultation validation and submission handlers when restyling the form so tracking and routing remain unchanged.
-- Keep the seller cinematic marketing section separate from brokerage benefits, loading its muted background film only when visible on desktop and using its poster on mobile or reduced motion; this preserves seller positioning and avoids unnecessary video downloads.
+- Keep the seller cinematic marketing section separate from brokerage benefits, loading its muted background film when the section is visible on every device and showing its poster only for reduced motion; this keeps the film playing on phones and desktops.
 - Show one primary figure per seller marketing pillar and keep supporting figures and attribution in native disclosures; this preserves evidence without overwhelming the image-led presentation.
 - Expose only two rasterized opening pages for the relocation preview; attempted page turns open the existing lead gate before the private PDF reader loads.
 - Use the shared MovingToAustinGuideCTA for contextual relocation invitations; link to the existing gated guide page so every entry point shares validation and reader access.

@@ -5,6 +5,29 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Seller-only Engel & Völkers palette; shared chrome remains outside this scope. */
+.ev-sell {
+  --ev-ink: 0 0% 5.098%;
+  --ev-secondary: 0 0% 40%;
+  --ev-paper: 0 0% 100%;
+  --ev-panel: 0 0% 95.686%;
+  --ev-rule: 0 0% 83.922%;
+  --ev-photo-overlay: hsl(var(--ev-ink) / .43);
+  --background: var(--ev-paper);
+  --foreground: var(--ev-ink);
+  --primary: var(--ev-ink);
+  --primary-foreground: var(--ev-paper);
+  --secondary: var(--ev-panel);
+  --secondary-foreground: var(--ev-ink);
+  --muted: var(--ev-panel);
+  --muted-foreground: var(--ev-secondary);
+  --accent: var(--ev-panel);
+  --accent-foreground: var(--ev-ink);
+  --border: var(--ev-rule);
+  --ring: var(--ev-ink);
+  --gold: var(--ev-secondary);
+}
+
 /* ── Global mobile overflow guard ── */
 html, body {
   overflow-x: hidden;

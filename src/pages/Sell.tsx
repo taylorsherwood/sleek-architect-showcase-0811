@@ -1,6 +1,4 @@
-import HomeValuationInline from "@/components/HomeValuationInline";
-import { useState, useEffect, useRef, useCallback, lazy, Suspense } from "react";
-import FeaturedCommunities from "@/components/FeaturedCommunities";
+import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import OptimizedImage from "@/components/OptimizedImage";
@@ -8,246 +6,43 @@ import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { realEstateAgentSchema, createFAQSchema, createBreadcrumbSchema } from "@/components/SchemaMarkup";
 import { useToast } from "@/hooks/use-toast";
 import { z } from "zod";
-import ScrollReveal from "@/components/ScrollReveal";
 import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
-
-
-const Testimonials = lazy(() => import("@/components/SellerTestimonials"));
-const OfficeListings = lazy(() => import("@/components/HomeOfficeListings"));
-const GlobalLuxuryAdvertising = lazy(() => import("@/components/GlobalLuxuryAdvertising"));
-const CinematicVideoSection = lazy(() => import("@/components/CinematicVideoSection"));
-const Footer = lazy(() => import("@/components/Footer"));
-import LandCrossLinks from "@/components/LandCrossLinks";
+import { Button } from "@/components/ui/button";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import MarketBalanceGauge from "@/components/market-intel/MarketBalanceGauge";
-import evVillaMark from "@/assets/ev-villa-rgb.svg.asset.json";
-
-import {
-  CheckCircle,
-  
-  Camera,
-  BarChart3,
-  Globe,
-  Handshake,
-  ClipboardList,
-  Sparkles } from
-"lucide-react";
-
-import heroImg from "@/assets/sell-hero-luxury-home.jpg";
+import { testimonials } from "@/components/Testimonials";
+import { sellerProof } from "@/config/sellerProof";
 import sellHeroVideo from "@/assets/sell-hero-video.mp4";
-
-// Slow, cinematic smooth-scroll helper for in-page anchors
-const slowSmoothScrollTo = (
-  elementId: string,
-  options: { duration?: number; offset?: number } = {}
-) => {
-  const target = document.getElementById(elementId);
-  if (!target) return;
-
-  const { duration = 5600, offset = 12 } = options;
-  const start = window.scrollY;
-  let startTime: number | null = null;
-
-  const easeInOutQuart = (t: number) =>
-    t < 0.5 ? 8 * t * t * t * t : 1 - Math.pow(-2 * t + 2, 4) / 2;
-
-  const getTargetTop = () =>
-    Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset);
-
-  const step = (timestamp: number) => {
-    if (startTime === null) startTime = timestamp;
-    const elapsed = timestamp - startTime;
-    const progress = Math.min(elapsed / duration, 1);
-    const liveTargetTop = getTargetTop();
-
-    window.scrollTo(0, start + (liveTargetTop - start) * easeInOutQuart(progress));
-
-    if (progress < 1) {
-      requestAnimationFrame(step);
-      return;
-    }
-
-    window.scrollTo({ top: getTargetTop(), behavior: "auto" });
-    requestAnimationFrame(() => {
-      window.scrollTo({ top: getTargetTop(), behavior: "auto" });
-    });
-  };
-
-  requestAnimationFrame(step);
-};
-
 import sellHeroVideoPoster from "@/assets/sell-hero-video-poster.webp";
-import taylorProfileSell from "@/assets/echelon-for-sale-sign.jpg";
-import echelonWatermark from "@/assets/echelon-watermark.webp";
-import austinLuxuryNetwork from "@/assets/austin-luxury-network.jpg";
-import topAgentNetwork from "@/assets/top-agent-network.webp";
-import homesComLogo from "@/assets/homes-com-logo.webp";
-import ggMagazineLogo from "@/assets/gg-magazine-logo.png.asset.json";
-import commissionClubhouse from "@/assets/clubhouse-commission.png";
-
-/* ------------------------------------------------------------------ */
-/*  DATA                                                               */
-/* ------------------------------------------------------------------ */
-
-const sellingSteps = [
-{
-  icon: ClipboardList,
-  number: "01",
-  title: "Listing Preparation",
-  description:
-  "We begin with a thorough assessment of your property's condition, market position, and competitive landscape. From staging recommendations to pre-listing repairs, we ensure your home makes a powerful first impression."
-},
-{
-  icon: BarChart3,
-  number: "02",
-  title: "Strategic Pricing",
-  description:
-  "Our comprehensive comparative market analysis uses MLS data, off-market comps, and neighborhood-specific trends to establish a pricing strategy that attracts buyers and maximizes your return. Whether you're in Barton Creek real estate or Central Austin, precision pricing is key."
-},
-{
-  icon: Camera,
-  number: "03",
-  title: "Luxury Marketing & Exposure",
-  description:
-  "Every listing receives professional HDR photography, cinematic video, drone footage, 3-D virtual tours, a custom property website, targeted digital advertising, and syndication to 500+ listing platforms worldwide. This isn't a template, it's a bespoke campaign."
-},
-{
-  icon: Globe,
-  number: "04",
-  title: "Showings & Buyer Engagement",
-  description:
-  "We actively market to our network of qualified buyers, relocation clients, and high-net-worth investors. Private broker previews, luxury open houses, and targeted outreach ensure your home reaches the right audience, locally and globally."
-},
-{
-  icon: Handshake,
-  number: "05",
-  title: "Negotiation & Closing",
-  description:
-  "When offers arrive, our disciplined, data-driven negotiation protects your interests and secures the best possible terms. We manage every detail through contract execution, inspections, appraisal, and final settlement."
-}];
-
-
-const whySell = [
-{
-  title: "Results-Driven Marketing",
-  description:
-  "Our multi-channel marketing strategy is designed for Austin's luxury market. From cinematic video tours to precision-targeted digital campaigns, every listing is presented at the highest level to attract qualified, motivated buyers."
-},
-{
-  title: "Expert Negotiation",
-  description:
-  "With hundreds of transactions closed and deep experience in Austin luxury real estate, Taylor Sherwood delivers disciplined negotiation that consistently achieves above-market results for sellers."
-},
-{
-  title: "Luxury Property Presentation",
-  description:
-  "We coordinate professional staging, photography, and property branding to position your home as a standout in the market, whether it's a Barton Creek estate, a Westlake hilltop, or a Lake Austin waterfront."
-},
-{
-  title: "Global Reach, Local Expertise",
-  description:
-  "Through Engel & Völkers, we connect your property to a worldwide network of agents and affluent buyers, while our Austin roots ensure hyper-local market knowledge and pricing accuracy."
-}];
-
-
-const marketingFeatures = [
-"Professional HDR photography & cinematic video production",
-"Drone & aerial footage for estates, acreage, and waterfront",
-"3-D Matterport virtual tours",
-"Custom property website & branded marketing materials",
-"Targeted social media & Google ad campaigns",
-"Private broker previews & luxury open houses",
-"Syndication to 500+ listing platforms worldwide",
-"Engel & Völkers global referral network",
-"Email campaigns to curated buyer database",
-"Print features in luxury real estate publications"];
-
-
-const stats = [
-  { target: 98, suffix: "%", label: "List-to-Sale Price Ratio", countDown: false, from: 75 },
-  { target: 21, suffix: "", label: "Avg. Days on Market", countDown: true, from: 10 },
-  { target: 155, prefix: "$", suffix: "M+", label: "Career Sales Volume", countDown: false, from: 75 },
+import mobileHero from "@/assets/sell-hero-luxury-home.webp";
+import standardImage from "@/assets/sell-private-approach-kitchen.webp";
+import privateImage from "@/assets/spanish-oaks-private-sale.avif";
+import "./Sell.css";
+const Footer = lazy(() => import("@/components/Footer"));
+const valuationUrl = "https://taylorsherwood.lofty.me/propertyvalue";
+const faqs = [
+      { question: "How long does it take to sell a luxury home in Austin?", answer: "Well-priced luxury homes in Austin typically sell within 30 to 90 days depending on neighborhood, price point, and condition. Homes in West Lake Hills, Barton Creek, and Tarrytown that are move-in ready and strategically priced often sell faster." },
+      { question: "What does it cost to sell a home in Austin Texas?", answer: "Typical seller costs include agent commissions, title insurance, property taxes prorated to closing, and any repairs or staging. In Texas, sellers also provide a survey and pay for an owner's title policy." },
+      { question: "Should I sell my Austin home off-market?", answer: "Off-market sales offer privacy and the ability to test pricing without public days-on-market accumulation. They're ideal for high-profile sellers or unique luxury properties. Echelon Property Group helps sellers evaluate which approach best serves their goals." },
+      { question: "How should I prepare my Austin home for sale?", answer: "Key preparation steps include professional staging, decluttering, addressing deferred maintenance, fresh paint, and landscaping. For luxury homes, professional photography, cinematic video, drone footage, and a custom property website are essential." },
+      { question: "What marketing does Echelon Property Group provide for listings?", answer: "Every listing receives professional HDR photography, cinematic video, drone footage, 3-D virtual tours, a custom property website, targeted digital advertising, and syndication to 500+ listing platforms. Luxury listings also receive private broker previews and global network exposure through the Engel & Völkers network." },
+      { question: "Is now a good time to sell a luxury home in Austin?", answer: "Austin's luxury inventory remains limited in top neighborhoods, creating favorable conditions for well-positioned sellers. Based on current market data, properly priced homes in West Lake Hills, Barton Creek, and Lake Austin are achieving strong results with motivated buyers." },
 ];
-
-function useCountUp(target: number, duration = 3500, from = 0) {
-  const [count, setCount] = useState(target);
-  const [inView, setInView] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    let frame = 0;
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const observer = new IntersectionObserver(([entry]) => {
-      cancelAnimationFrame(frame);
-      setInView(entry.isIntersecting);
-      if (!entry.isIntersecting || reducedMotion.matches) {
-        setCount(target);
-        return;
-      }
-      setCount(from);
-      const start = performance.now();
-      const animate = (now: number) => {
-        const progress = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        setCount(Math.round(from + (target - from) * eased));
-        if (progress < 1) frame = requestAnimationFrame(animate);
-      };
-      frame = requestAnimationFrame(animate);
-    }, { threshold: 0.3 });
-    observer.observe(el);
-    return () => {
-      observer.disconnect();
-      cancelAnimationFrame(frame);
-    };
-  }, [target, duration, from]);
-  return { count, ref, inView };
-};
-
-function AnimatedStat({ target, suffix = "", prefix = "", label, from = 0 }: {
-  target: number; suffix?: string; prefix?: string; label: string; countDown?: boolean; from?: number;
-}) {
-  const { count, ref, inView } = useCountUp(target, 3500, from);
-  return (
-    <div ref={ref} className="text-center group/stat">
-      <p aria-label={`${prefix}${target}${suffix} ${label}`} style={{
-        fontFamily: '"Cinzel", serif', fontWeight: 400,
-        fontSize: "clamp(48px, 6vw, 80px)", lineHeight: 1, color: "#F5F3EF",
-      }}>
-        <span className="sr-only">{prefix}{target}{suffix}</span>
-        <span aria-hidden="true" className="tabular-nums">{prefix}{count}</span>
-        <span style={{
-          fontFamily: '"Cinzel", serif', fontWeight: 400,
-          fontSize: "0.6em", color: "hsl(38 39% 61%)", verticalAlign: "super",
-        }} aria-hidden="true">
-          {suffix}
-        </span>
-      </p>
-      <div className="relative inline-block mt-2 pb-3">
-        <p style={{
-          fontFamily: '"Jost", sans-serif', fontWeight: 300,
-          fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase",
-          color: "#9A9690",
-        }}>
-          {label}
-        </p>
-        <div
-          className="absolute bottom-0 left-0 h-px"
-          style={{
-            background: "hsl(38 39% 61%)",
-            width: inView ? "100%" : "0%",
-            transition: "width 3.5s cubic-bezier(0.22, 1, 0.36, 1)",
-          }}
-        />
-      </div>
-    </div>
-  );
-}
-
-/* ------------------------------------------------------------------ */
-/*  FORM SCHEMAS                                                       */
-/* ------------------------------------------------------------------ */
-
-
+const standards = [
+  ["Positioning", "Pricing strategy built from MLS, off-market, and private sale data."],
+  ["Presentation", "Staging direction, architectural photography, cinematic film, aerial, and 3D tours."],
+  ["Private Audience", "Broker previews, curated buyer outreach, and select off-market networks before and alongside public launch."],
+  ["Global Exposure", "The Engel & Völkers network across 30+ countries plus luxury syndication."],
+  ["Negotiation", "Disciplined representation through inspection, appraisal, and close."],
+];
+const sellingSteps = [
+  ["Listing Preparation", "We assess your home's condition and market position, then guide staging and preparation before launch."],
+  ["Strategic Pricing", "MLS data, private sale comparisons, and neighborhood trends inform a precise pricing strategy."],
+  ["Luxury Marketing & Exposure", "Architectural photography, cinematic film, and a tailored campaign bring your home to a qualified audience."],
+  ["Showings & Buyer Engagement", "Private previews and curated outreach connect your home with buyers whose priorities align with it."],
+  ["Negotiation & Closing", "We protect your interests from the first offer through inspection, appraisal, and final settlement."],
+];
+const communities = [["Barton Creek", "barton-creek"], ["Bee Cave", "bee-cave"], ["Dripping Springs", "dripping-springs"], ["Lake Austin", "lake-austin"], ["Pemberton Heights", "pemberton-heights"], ["Rob Roy", "rob-roy"], ["Rollingwood", "rollingwood"], ["Spanish Oaks", "spanish-oaks"], ["Tarrytown", "tarrytown"], ["West Lake Hills", "westlake-hills"]];
 const consultSchema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100),
   email: z.string().trim().email("Please enter a valid email").max(255),
@@ -255,38 +50,25 @@ const consultSchema = z.object({
   message: z.string().trim().max(2000).optional()
 });
 
-/* ------------------------------------------------------------------ */
-/*  PAGE COMPONENT                                                     */
-/* ------------------------------------------------------------------ */
 
 const Sell = () => {
   const { toast } = useToast();
   const heroVideoRef = useRef<HTMLVideoElement>(null);
-
-  // Replay hero video whenever the user scrolls back to the top
+  const [activeReview, setActiveReview] = useState(0);
+  const moveReview = (direction: number) => setActiveReview(current => (current + direction + testimonials.length) % testimonials.length);
   useEffect(() => {
     const video = heroVideoRef.current;
     if (!video) return;
-    let wasAwayFromTop = false;
-    const onScroll = () => {
-      const atTop = window.scrollY < 80;
-      if (!atTop) {
-        wasAwayFromTop = true;
-        return;
-      }
-      if (wasAwayFromTop) {
-        wasAwayFromTop = false;
-        try {
-          video.currentTime = 0;
-          void video.play();
-        } catch {}
-      }
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const update = () => {
+      if (motion.matches || !desktop.matches) { video.pause(); video.removeAttribute("src"); video.load(); }
+      else { if (!video.getAttribute("src")) video.src = sellHeroVideo; void video.play().catch(() => {}); }
     };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    update();
+    motion.addEventListener("change", update); desktop.addEventListener("change", update);
+    return () => { motion.removeEventListener("change", update); desktop.removeEventListener("change", update); };
   }, []);
-
-
   /* Consult form */
   const [conForm, setConForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [conErrors, setConErrors] = useState<Record<string, string>>({});
@@ -346,613 +128,124 @@ const Sell = () => {
     );
   };
 
-  const inputDark =
-  "w-full bg-transparent border-b border-primary-foreground/20 focus:border-primary-foreground/50 outline-none py-3 text-primary-foreground placeholder:text-primary-foreground/30 transition-colors duration-300";
 
   return (
     <div className="min-h-screen bg-background">
-      <SEOHead
-        title="Sell Your Austin Home"
-        description="Sell your Austin home for top dollar. Strategic marketing, expert negotiation, and luxury listing presentation from Taylor Sherwood and Echelon Property Group."
-        canonical="https://www.echelonpropertygroup.com/sell" />
+      <SEOHead title="Sell Your Austin Home" description="Boutique, founder-led luxury home selling in Austin. Private and public sale strategies, Engel & Völkers global reach, and personal representation by Taylor Sherwood." canonical="https://www.echelonpropertygroup.com/sell" />
       <SchemaMarkup schema={realEstateAgentSchema} />
-      <SchemaMarkup schema={createBreadcrumbSchema([
-      { name: "Home", url: "https://www.echelonpropertygroup.com/" },
-      { name: "Sell Your Home", url: "https://www.echelonpropertygroup.com/sell" }]
-      )} />
-      <SchemaMarkup schema={createFAQSchema([
-      { question: "How long does it take to sell a luxury home in Austin?", answer: "Well-priced luxury homes in Austin typically sell within 30–90 days depending on neighborhood, price point, and condition. Homes in West Lake Hills, Barton Creek, and Tarrytown that are move-in ready and strategically priced often sell faster." },
-      { question: "What does it cost to sell a home in Austin Texas?", answer: "Typical seller costs include agent commissions, title insurance, property taxes prorated to closing, and any repairs or staging. In Texas, sellers also provide a survey and pay for an owner's title policy." },
-      { question: "Should I sell my Austin home off-market?", answer: "Off-market sales offer privacy and the ability to test pricing without public days-on-market accumulation. They're ideal for high-profile sellers or unique luxury properties. Echelon Property Group helps sellers evaluate which approach best serves their goals." },
-      { question: "How should I prepare my Austin home for sale?", answer: "Key preparation steps include professional staging, decluttering, addressing deferred maintenance, fresh paint, and landscaping. For luxury homes, professional photography, cinematic video, drone footage, and a custom property website are essential." },
-      { question: "What marketing does Echelon Property Group provide for listings?", answer: "Every listing receives professional HDR photography, cinematic video, drone footage, 3-D virtual tours, a custom property website, targeted digital advertising, and syndication to 500+ listing platforms. Luxury listings also receive private broker previews and global network exposure through the Engel & Völkers network." },
-      { question: "Is now a good time to sell a luxury home in Austin?", answer: "Austin's luxury inventory remains limited in top neighborhoods, creating favorable conditions for well-positioned sellers. Based on current market data, properly priced homes in West Lake Hills, Barton Creek, and Lake Austin are achieving strong results with motivated buyers." },
-      ])} />
+      <SchemaMarkup schema={createBreadcrumbSchema([{ name: "Home", url: "https://www.echelonpropertygroup.com/" }, { name: "Sell Your Home", url: "https://www.echelonpropertygroup.com/sell" }])} />
+      <SchemaMarkup schema={createFAQSchema(faqs)} />
       <Navigation />
-
-      {/* ── Hero ── */}
-      <section className="relative min-h-[780px] md:min-h-[720px] lg:h-[820px] xl:h-[860px] 2xl:h-[880px] flex flex-col justify-end overflow-hidden bg-primary pt-28 md:pt-0">
-        <div className="absolute inset-0">
-          {/* Mobile: keep existing image as LCP. Hidden on md+ */}
-          <OptimizedImage src={heroImg} alt="Luxury property in Austin Texas" title="Sell your Austin luxury home, Echelon Property Group" width={1920} height={1080} priority sizes="100vw" className="md:hidden w-full h-full object-cover" />
-          {/* Desktop: poster paints instantly (LCP), video plays once on load and again when user scrolls back to top */}
-          <video
-            ref={heroVideoRef}
-            className="hidden md:block w-full h-full object-cover"
-            src={sellHeroVideo}
-            poster={sellHeroVideoPoster}
-            autoPlay
-            muted
-            playsInline
-            preload="metadata"
-            aria-hidden="true"
-            width={1920}
-            height={1080}
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0C0F24]/80 via-[#0C0F24]/55 to-[#0C0F24]/35" />
-        </div>
-        <div className="relative container mx-auto px-6 pb-12 md:pb-16">
-          <div className="max-w-xl mb-10 md:mb-14">
-            <p className="text-minimal text-gold mb-4 reveal" style={{ textShadow: "0 1px 12px rgba(0,0,0,0.45)" }}>SELLER SERVICES</p>
-            <h1
-              className="text-4xl sm:text-5xl md:text-6xl font-display font-normal text-primary-foreground leading-[1.1] mb-6 reveal"
-              style={{ textShadow: "0 2px 18px rgba(0,0,0,0.55), 0 1px 2px rgba(0,0,0,0.45)" }}
-            >
-              Sell Your Home
-              <br />
-              in Austin, TX
-            </h1>
-            <p
-              className="text-primary-foreground/80 text-base sm:text-lg max-w-lg mb-8 reveal-delayed"
-              style={{ textShadow: "0 1px 10px rgba(0,0,0,0.5)" }}
-            >
-              Strategic marketing and expert representation designed to maximize your property's value in Austin's competitive luxury market. Every listing is led personally by founder{" "}
-              <Link to="/taylor-sherwood" className="underline decoration-[hsl(var(--gold)/0.5)] underline-offset-4 hover:text-primary-foreground hover:decoration-[hsl(var(--gold))] transition-colors duration-300">
-                Taylor Sherwood
-              </Link>.
-            </p>
-            <a
-              href="#home-valuation"
-              onClick={(e) => {
-                e.preventDefault();
-                slowSmoothScrollTo("home-valuation", { duration: 5600, offset: 0 });
-              }}
-              className="inline-block text-minimal px-8 py-3.5 transition-all duration-300 reveal-delayed-2 cursor-pointer"
-              style={{
-                border: "1px solid hsl(var(--gold))",
-                color: "hsl(var(--gold))",
-                background: "rgba(255,255,255,0.08)",
-                backdropFilter: "blur(12px)",
-                WebkitBackdropFilter: "blur(12px)",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.background = "hsl(var(--gold))";
-                e.currentTarget.style.color = "#fff";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.background = "transparent";
-                e.currentTarget.style.color = "hsl(var(--gold))";
-              }}>REQUEST A PROPERTY VALUATION
-            </a>
+      <div className="ev-sell">
+        <section className="ev-hero ev-photo" aria-labelledby="sell-title">
+          <OptimizedImage src={mobileHero} alt="An exceptional Austin home overlooking the pool and grounds" width={1920} height={1080} priority className="ev-photo-media md:hidden" sizes="100vw" />
+          <video ref={heroVideoRef} poster={sellHeroVideoPoster} muted playsInline loop preload="none" aria-hidden="true" className="ev-photo-media hidden md:block" width={1920} height={1080} />
+          <div className="ev-container">
+            <p className="ev-label">Private Seller Representation</p>
+            <h1 id="sell-title">The Art of Selling<br className="hidden md:block" /> Exceptional Homes.</h1>
+            <p className="ev-body">A boutique, founder-led approach for Austin's finest properties. Every listing is guided personally by <Link to="/taylor-sherwood" className="ev-link">Taylor Sherwood</Link>, with the global reach of Engel &amp; Völkers.</p>
+            <div className="ev-actions">
+              <Button asChild variant="outline" className="ev-button"><a href="#consultation" onClick={event => { event.preventDefault(); document.getElementById("consultation")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }}>Request a Private Consultation</a></Button>
+              <Button asChild variant="outline" className="ev-button"><a href={valuationUrl}>Discover Your Home's Value</a></Button>
+            </div>
           </div>
-
-
-          {/* ── Stats ── */}
-          <div className="max-w-5xl mx-auto grid grid-cols-3 gap-3 sm:gap-6 text-center mt-12 md:mt-28">
-            {stats.map((s) => (
-              <AnimatedStat key={s.label} {...s} />
-            ))}
+        </section>
+        <section className="ev-proof" aria-label="Seller representation results">
+          <div className="ev-container ev-proof-grid">
+            <div><p className="ev-serif ev-proof-number">{sellerProof.listToSalePercent}%</p><p className="ev-label">List to Sale Price</p></div>
+            <div><p className="ev-serif ev-proof-number">{sellerProof.averageDaysOnMarket}</p><p className="ev-label">Average Days on Market</p></div>
+            <div><p className="ev-serif ev-proof-number">${sellerProof.careerSalesMillions}M+</p><p className="ev-label">Career Sales</p></div>
           </div>
-        </div>
-      </section>
-
-      <HomeValuationInline />
-
-      {/* ── Listing Consultation (tracked lead form) ── */}
-      <section
-        id="listing-consultation"
-        className="py-24 md:py-28 bg-primary text-primary-foreground"
-        style={{ scrollMarginTop: "6rem" }}
-      >
-        <div className="container mx-auto px-6">
-          <div className="max-w-6xl mx-auto grid gap-14 lg:grid-cols-[1fr_1.15fr] lg:gap-20 items-start">
-            <div>
-              <p className="text-minimal text-gold mb-5">PRIVATE CONSULTATION</p>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-normal leading-[1.1] mb-6 text-balance">
-                Plan your sale with Echelon Property Group.
-              </h2>
-              <p className="text-primary-foreground/70 leading-relaxed text-base md:text-lg max-w-md">
-                Pricing, preparation and a marketing plan built around your timing, whether you sell privately or on the open market.
+        </section>
+        <section className="ev-section ev-philosophy">
+          <div className="ev-container ev-split">
+            <div><p className="ev-label">Our Approach</p><h2>Fewer clients.<br />Deeper attention.</h2></div>
+            <p className="ev-body">Echelon Property Group intentionally limits the number of homes we represent at any one time. You work directly with Taylor from first walkthrough to closing table, never handed off to a junior agent. The result is a sale that is positioned, not simply listed.</p>
+          </div>
+        </section>
+        <section className="ev-section ev-standard">
+          <div className="ev-container ev-standard-grid">
+            <OptimizedImage src={standardImage} alt="Austin estate with a pool, covered terrace, and sunset views" width={1000} height={1300} className="ev-standard-image" sizes="(max-width: 767px) 100vw, 45vw" />
+            <div><p className="ev-label">A Considered Standard</p><h2>The Echelon Property Group Standard</h2>
+              <ol>{standards.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p className="ev-body">{description}</p></div></li>)}</ol>
+            </div>
+          </div>
+        </section>
+        <section className="ev-section ev-panel">
+          <div className="ev-container">
+            <div className="ev-reach-intro"><p className="ev-label">Engel &amp; Völkers Network</p><h2>Local discretion.<br />Global audience.</h2><p className="ev-body">Austin expertise, connected to a worldwide audience. Through Engel &amp; Völkers, your home reaches discerning buyers and trusted advisors across borders, supported by a considered presence in leading property and lifestyle publications.</p></div>
+            <div className="ev-partners" aria-label="Media partners">{["Robb Report", "Mansion Global", "The Wall Street Journal", "Barron's", "JamesEdition", "Unique Homes", "LuxuryEstate"].map(name => <span className="ev-label" key={name}>{name}</span>)}</div>
+            <div className="ev-reach-stats">{[["1.6B", "Monthly Media Impressions"], ["7.3M", "Property Views"], ["30+", "Countries"], ["5", "Language Editions"]].map(([value, label]) => <div key={label}><p className="ev-serif">{value}</p><p className="ev-label">{label}</p></div>)}</div>
+          </div>
+        </section>
+        <section className="ev-section ev-private ev-photo">
+          <OptimizedImage src={privateImage} alt="Private Spanish Oaks estate with a pool and landscaped grounds" width={1920} height={1080} className="ev-photo-media" sizes="100vw" />
+          <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>
+        </section>
+        <section className="ev-section"><div className="ev-container"><p className="ev-label">The Process</p><h2>A clear path, personally guided.</h2><ol className="ev-process-grid">{sellingSteps.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p className="ev-body">{description}</p></li>)}</ol></div></section>
+        <section className="ev-section ev-reviews" aria-labelledby="seller-perspectives">
+          <div className="ev-container"><p className="ev-label">Client Perspectives</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
+            <div role="region" aria-roledescription="carousel" aria-label="Client perspectives" tabIndex={0} onKeyDown={event => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); moveReview(event.key === "ArrowLeft" ? -1 : 1); } }}>
+              {testimonials.map((review, index) => <figure key={review.name} className="ev-review" hidden={index !== activeReview} aria-label={`${index + 1} of ${testimonials.length}`}><blockquote>“{review.quote.replace(/[—–]/g, ",")}”</blockquote><figcaption>{review.name}<br />{review.type} · {review.context}</figcaption></figure>)}
+              <div className="ev-review-controls"><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(-1)} aria-label="Previous client review">Previous</Button><span className="ev-label !m-0" aria-live="polite">{String(activeReview + 1).padStart(2, "0")} / {String(testimonials.length).padStart(2, "0")}</span><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(1)} aria-label="Next client review">Next</Button></div>
+            </div>
+            <Link to="/reviews" className="ev-link">Read more reviews</Link>
+          </div>
+        </section>
+        <section id="consultation" className="ev-section">
+          <div className="ev-container">
+            <div className="ev-split">
+              <div><p className="ev-label">Private Consultation</p><h2>Begin with a conversation.</h2><p className="ev-body">Share a few details and Taylor will personally reach out within one business day. Every inquiry is confidential.</p><p className="mt-8"><a className="ev-link" href={valuationUrl}>Discover your home's value →</a></p></div>
+              <form onSubmit={handleConSubmit} noValidate className="ev-form" aria-label="Request a listing consultation">
+                <div><label htmlFor="con-name" className="ev-label">Full name</label><input id="con-name" name="name" type="text" autoComplete="name" maxLength={100} placeholder="Your full name" value={conForm.name} onChange={handleConChange} aria-invalid={!!conErrors.name} aria-describedby={conErrors.name ? "con-name-error" : undefined} />{conErrors.name && <p id="con-name-error" role="alert" className="ev-form-error">{conErrors.name}</p>}</div>
+                <div><label htmlFor="con-email" className="ev-label">Email</label><input id="con-email" name="email" type="email" autoComplete="email" maxLength={255} placeholder="Your email address" value={conForm.email} onChange={handleConChange} aria-invalid={!!conErrors.email} aria-describedby={conErrors.email ? "con-email-error" : undefined} />{conErrors.email && <p id="con-email-error" role="alert" className="ev-form-error">{conErrors.email}</p>}</div>
+                <div><label htmlFor="con-phone" className="ev-label">Phone</label><input id="con-phone" name="phone" type="tel" autoComplete="tel" placeholder="Your phone number" value={conForm.phone} onChange={handleConChange} aria-invalid={!!conErrors.phone} aria-describedby={conErrors.phone ? "con-phone-error" : undefined} />{conErrors.phone && <p id="con-phone-error" role="alert" className="ev-form-error">{conErrors.phone}</p>}</div>
+                <div><label htmlFor="con-message" className="ev-label">About your property</label><textarea id="con-message" name="message" rows={3} maxLength={1000} placeholder="Property address and timing (optional)" value={conForm.message} onChange={handleConChange} aria-invalid={!!conErrors.message} />{conErrors.message && <p className="ev-form-error">{conErrors.message}</p>}</div>
+                <div><Button type="submit" disabled={conSubmitting} className="ev-button w-full">{conSubmitting ? "Sending…" : "Request a Consultation"}</Button><p className="ev-footnote">Confidential. No obligation.</p></div>
+              </form>
+            </div>
+            <p className="ev-footnote ev-disclosure">Engel &amp; Völkers Austin. Each Engel &amp; Völkers brokerage is independently owned and operated.</p>
+          </div>
+        </section>
+        <section className="ev-section ev-reference" aria-label="Austin seller resources">
+          <div className="ev-container">
+            <div className="ev-market ev-reference-block"><h2 className="sr-only">Austin market intelligence</h2><MarketBalanceGauge communityName="Greater Austin Metro" marketName="Austin Metro" eyebrow="Greater Austin Metro · Market Intelligence" /></div>
+            <article className="ev-reference-block ev-insight"><div><p className="ev-label">Expert Insight</p><h2>Austin Seller Market Conditions in 2026</h2></div>
+            <div className="ev-body">
+              <p>
+                Based on current Austin market data, sellers in premium neighborhoods are benefiting from limited inventory and sustained buyer demand. Homes in <Link to="/communities/westlake-hills" className="ev-link">West Lake Hills</Link>, <Link to="/communities/barton-creek" className="ev-link">Barton Creek</Link>, and <Link to="/communities/lake-austin" className="ev-link">Lake Austin</Link> that are properly staged and strategically priced continue to achieve strong results.
+              </p>
+              <p>
+                From recent transactions in the area, we're seeing the strongest outcomes for sellers who invest in professional marketing, including cinematic video, HDR photography, and custom property websites. The difference between a standard listing and a premium-marketed listing is measurable in both days on market and final sale price. Review our <Link to="/austin-luxury-market-report" className="ev-link">Austin luxury market report</Link> for current data.
+              </p>
+              <p>
+                Off-market selling has become an increasingly viable strategy for high-net-worth homeowners who value discretion. Echelon Property Group helps sellers evaluate whether a public or <Link to="/off-market-real-estate-austin" className="ev-link">private approach</Link> best serves their goals, based on the property's profile and the current competitive landscape. <Link to="/home-value-austin" className="ev-link">Get a free home valuation</Link> to understand where your property stands.
               </p>
             </div>
-            <form onSubmit={handleConSubmit} noValidate className="space-y-7" aria-label="Request a listing consultation">
-              <div className="grid gap-7 sm:grid-cols-2">
-                <div>
-                  <label htmlFor="con-name" className="sr-only">Full name</label>
-                  <input id="con-name" name="name" type="text" autoComplete="name" maxLength={100} placeholder="Full name" value={conForm.name} onChange={handleConChange} className={inputDark} aria-invalid={!!conErrors.name} />
-                  {conErrors.name && <p className="mt-2 text-xs text-gold">{conErrors.name}</p>}
-                </div>
-                <div>
-                  <label htmlFor="con-email" className="sr-only">Email</label>
-                  <input id="con-email" name="email" type="email" autoComplete="email" maxLength={255} placeholder="Email" value={conForm.email} onChange={handleConChange} className={inputDark} aria-invalid={!!conErrors.email} />
-                  {conErrors.email && <p className="mt-2 text-xs text-gold">{conErrors.email}</p>}
-                </div>
-              </div>
-              <div>
-                <label htmlFor="con-phone" className="sr-only">Phone</label>
-                <input id="con-phone" name="phone" type="tel" autoComplete="tel" placeholder="Phone" value={conForm.phone} onChange={handleConChange} className={inputDark} aria-invalid={!!conErrors.phone} />
-                {conErrors.phone && <p className="mt-2 text-xs text-gold">{conErrors.phone}</p>}
-              </div>
-              <div>
-                <label htmlFor="con-message" className="sr-only">About your property</label>
-                <textarea id="con-message" name="message" rows={3} maxLength={1000} placeholder="Property address and timing (optional)" value={conForm.message} onChange={handleConChange} className={`${inputDark} resize-none`} />
-                {conErrors.message && <p className="mt-2 text-xs text-gold">{conErrors.message}</p>}
-              </div>
-              <div className="flex flex-col sm:flex-row sm:items-center gap-5 pt-2">
-                <button type="submit" disabled={conSubmitting} style={{ border: "1px solid #b9a06c" }} className="inline-flex items-center justify-center px-9 py-4 text-xs tracking-[0.22em] uppercase text-primary-foreground transition-colors duration-300 hover:bg-gold hover:text-primary disabled:opacity-60">
-                  {conSubmitting ? "Sending…" : "Request a Consultation"}
-                </button>
-                <p className="text-[11px] tracking-wide text-primary-foreground/45">Confidential. No obligation.</p>
-              </div>
-            </form>
+
+            </article>
+            <div className="ev-reference-block"><p className="ev-label">Seller Questions</p><h2>Frequently Asked Questions About Selling in Austin</h2><Accordion type="single" collapsible className="ev-faq">{faqs.map((faq, index) => <AccordionItem value={`faq-${index}`} key={faq.question}><AccordionTrigger>{faq.question}</AccordionTrigger><AccordionContent><p className="ev-body">{faq.answer}</p></AccordionContent></AccordionItem>)}</Accordion></div>
+            <div className="ev-reference-block"><p className="ev-label">Featured Austin Communities</p><h2 className="sr-only">Explore Austin's premier neighborhoods</h2><nav aria-label="Featured Austin communities" className="ev-text-links">{communities.map(([name, slug]) => <Link className="ev-link" key={slug} to={`/communities/${slug}`}>{name}</Link>)}<Link className="ev-link" to="/communities">View all communities →</Link></nav></div>
+            <div className="ev-reference-block"><p className="ev-label">Land &amp; Acreage Advisory</p><h2 className="sr-only">Land and development advisory</h2><div className="ev-text-links"><Link to="/land-ranch" className="ev-link">Texas Hill Country Ranches &amp; Acreage →</Link><Link to="/land-development" className="ev-link">Central Texas Development &amp; Strategic Acreage →</Link></div></div>
+            <div className="ev-reference-block"><p className="ev-label">Explore More</p><h2 className="sr-only">Explore More Austin Real Estate</h2><nav className="ev-text-links" aria-label="More Austin real estate resources">
+              <Link to="/buy" className="ev-link">→ BUYING A HOME IN AUSTIN</Link>
+              <Link to="/best-neighborhoods-in-austin-texas" className="ev-link">→ BEST NEIGHBORHOODS IN AUSTIN</Link>
+              <Link to="/home-value-austin" className="ev-link">→ FREE HOME VALUATION</Link>
+              <Link to="/past-transactions" className="ev-link">→ PAST TRANSACTIONS</Link>
+              <Link to="/about" className="ev-link">→ ABOUT TAYLOR SHERWOOD</Link>
+              <Link to="/communities" className="ev-link">→ EXPLORE ALL COMMUNITIES</Link>
+              <Link to="/sell" className="ev-link">→ SELLER GUIDE</Link>
+              <Link to="/private-opportunities" className="ev-link">→ PRIVATE OPPORTUNITIES</Link>
+              <Link to="/blog" className="ev-link">→ BLOG & MARKET INSIGHTS</Link>
+              <Link to="/listings" className="ev-link">→ CURRENT LISTINGS</Link>
+
+              <Link to="/austin-commercial-real-estate" className="ev-link">Commercial property</Link><Link to="/austin-luxury-homes-for-sale" className="ev-link">Luxury homes in Austin</Link><Link to="/austin-multifamily-report-2026" className="ev-link">Multifamily acquisitions</Link><Link to="/land-for-sale-austin" className="ev-link">Land brokerage</Link><Link to="/invest" className="ev-link">Investor advisory</Link><Link to="/about-austin-real-estate-advisory" className="ev-link">Austin real estate advisors</Link>
+            </nav></div>
           </div>
-        </div>
-      </section>
-
-      {/* ── Greater Austin Metro — Buyer/Seller Market Conditions ── */}
-      <MarketBalanceGauge
-        communityName="Greater Austin Metro"
-        marketName="Austin Metro"
-        eyebrow="Greater Austin Metro · Market Intelligence"
-      />
-
-      {/* ── Why List With Taylor ── */}
-      <section className="py-28 bg-background">
-        <div className="container mx-auto px-6">
-          <div className="max-w-7xl mx-auto">
-            <div className="mb-16 max-w-2xl">
-              <p className="text-minimal text-gold mb-4 font-extrabold">YOUR ADVANTAGE</p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-architectural mb-6">
-                Why List With Echelon Property Group
-              </h2>
-              <p className="text-muted-foreground leading-relaxed">
-                Selling property in Austin requires more than a listing, it requires a strategy. Here's why top sellers trust Taylor as their Austin luxury listing agent.
-              </p>
-            </div>
-            <div className="grid md:grid-cols-2 gap-x-16 gap-y-12">
-              {whySell.map((item, i) =>
-              <div key={i} className="group">
-                  <div className="flex items-start gap-4 mb-3">
-                    <CheckCircle className="w-5 h-5 text-gold mt-1 shrink-0" />
-                    <h3 className="text-xl font-display font-medium group-hover:text-muted-foreground transition-colors duration-300">
-                      {item.title}
-                    </h3>
-                  </div>
-                  <p className="text-muted-foreground leading-relaxed text-sm pl-9">{item.description}</p>
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Cinematic Video ── */}
-      <div className="pt-16 md:pt-24">
-        <Suspense fallback={<div className="min-h-[300px]" />}><CinematicVideoSection /></Suspense>
+        </section>
       </div>
-
-      {/* ── White spacer ── */}
-      <div className="bg-background py-8" />
-
-
-      {/* ── Marketing Strategy (Editorial) ── */}
-      <section className="relative py-24 md:py-36 bg-secondary overflow-hidden">
-        {/* Single watermark, bottom-right ambient depth */}
-        <div
-          className="pointer-events-none absolute right-[-5%] bottom-[-18%] w-[60vw] max-w-[800px] aspect-square overflow-hidden opacity-[0.03]"
-          aria-hidden="true"
-        >
-          <img src={echelonWatermark} alt="" className="w-full object-contain"
-                    loading="lazy" decoding="async"
-                    style={{ width: "100%", height: "100%" }}
-                    />
-        </div>
-
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] items-start">
-          {/* Left column, Copy (stays in container) */}
-          <div className="px-6 lg:pl-[max(1.5rem,calc((100vw-80rem)/2+1.5rem))] lg:pr-20">
-            <div className="max-w-[620px]">
-              <ScrollReveal>
-              <p
-                  className="text-minimal text-gold mb-6 font-extrabold"
-                >
-                  MARKETING STRATEGY
-                </p>
-              </ScrollReveal>
-
-              <ScrollReveal delay={80}>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-architectural mb-8 leading-[1.08]">
-                  Your Property Deserves More Than Just a Sign
-                </h2>
-              </ScrollReveal>
-
-              <ScrollReveal delay={160}>
-                <p className="text-muted-foreground/80 leading-relaxed mb-14 max-w-[580px] text-[15px]">
-                  Every Echelon Property Group listing receives a bespoke marketing campaign engineered to attract qualified, motivated buyers, locally and globally. Here's what's included when you sell your home in Austin with us.
-                </p>
-              </ScrollReveal>
-
-              {/* Refined feature list */}
-              <ul className="space-y-5">
-                {marketingFeatures.map((item, i) => (
-                  <ScrollReveal key={item} delay={220 + i * 70}>
-                    <li className="flex items-start gap-4 group">
-                      <span
-                        className="mt-[7px] w-2 h-2 rounded-full bg-gold group-hover:bg-gold shrink-0 transition-colors duration-300"
-                        aria-hidden="true"
-                      />
-                      <span className="text-foreground/85 text-[14.5px] leading-relaxed tracking-wide">
-                        {item}
-                      </span>
-                    </li>
-                  </ScrollReveal>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          {/* Right column, Image: full width to right edge */}
-          <div className="relative lg:mt-12">
-            <ScrollReveal delay={250} distance={32} duration={1200}>
-              <div
-                className="relative overflow-hidden rounded-l-[3px] group cursor-default"
-                style={{
-                  boxShadow: "0 20px 60px rgba(0,0,0,0.07)",
-                }}
-              >
-                <img
-                  src={taylorProfileSell}
-                  alt="Echelon Property Group luxury listing sign in front of modern Austin home"
-                  title="Echelon Property Group, luxury listing marketing"
-                  className="relative z-10 w-full h-full object-cover object-[65%_65%] transition-transform duration-[1200ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:scale-[1.015]"
-                  style={{ minHeight: "420px", maxHeight: "600px" }}
-                  loading="lazy"
-                  decoding="async"
-                  sizes="(max-width: 1024px) 100vw, 60vw"
-                  width={1200}
-                  height={700}
-                />
-              </div>
-            </ScrollReveal>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Premier Partnerships & Credentials (Editorial Strip) ── */}
-      <section className="relative bg-background py-24 md:py-32 overflow-hidden">
-        {/* Faint gold hairline divider at top */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 h-px w-24 bg-gold/40" aria-hidden="true" />
-
-        <div className="mx-auto px-6 max-w-[1180px]">
-          {/* Editorial heading, centered */}
-          <ScrollReveal>
-            <div className="flex flex-col items-center text-center mb-16 md:mb-20">
-              <p className="text-gold font-extrabold tracking-[0.42em] text-[10.5px] uppercase">
-                Premier Partnerships &amp; Credentials
-              </p>
-              <div className="mt-5 h-px w-8 bg-gold/50" aria-hidden="true" />
-            </div>
-          </ScrollReveal>
-
-          {/* Partnership and credential strip */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-y-12 md:gap-x-12 lg:gap-x-16 mx-auto">
-            {/* Homes.com */}
-            <ScrollReveal delay={120}>
-              <div className="flex flex-col items-center text-center">
-                <div className="h-16 md:h-20 flex items-center justify-center">
-                  <a
-                    href="https://www.homes.com/report/listing-presentation/eg8309q08lmyk/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="View Homes.com listing presentation"
-                    className="inline-flex items-center justify-center transition-opacity duration-500 hover:opacity-80"
-                  >
-                  <img
-                    src={homesComLogo}
-                    alt="Homes.com Premier Agent"
-                    className="h-9 md:h-10 w-auto object-contain"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  </a>
-                </div>
-                <p className="mt-8 max-w-[360px] text-foreground/70 text-[13.5px] leading-[1.8] tracking-[0.01em]">
-                  Premier placement and enhanced exposure across one of the nation's fastest-growing luxury home search platforms.
-                </p>
-              </div>
-            </ScrollReveal>
-
-            {/* GG Magazine */}
-            <ScrollReveal delay={170}>
-              <div className="flex flex-col items-center text-center">
-                <div className="h-16 md:h-20 flex items-center justify-center">
-                  <a
-                    href="https://www.engelvoelkers.com/gg-magazine/en/about-us"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="About GG Magazine"
-                    className="inline-flex items-center justify-center transition-opacity duration-500 hover:opacity-80"
-                  >
-                    <img
-                      src={ggMagazineLogo.url}
-                      alt="GG Magazine"
-                      width={500}
-                      height={272}
-                      className="h-14 md:h-16 w-auto object-contain"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </a>
-                </div>
-                <p className="mt-8 max-w-[360px] text-foreground/70 text-[13.5px] leading-[1.8] tracking-[0.01em]">
-                  GG Magazine, the international lifestyle magazine from Engel &amp; Völkers.
-                </p>
-              </div>
-            </ScrollReveal>
-
-            {/* CLHMS */}
-            <ScrollReveal delay={220}>
-              <div className="flex flex-col items-center text-center">
-                <div className="h-16 md:h-20 flex items-center justify-center">
-                  <a
-                    href="https://www.luxuryhomemarketing.com/clhms/mini-verified.html?m=47b7631918fd737ab569ce1c45792b4b"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      window.open(
-                        "https://www.luxuryhomemarketing.com/clhms/mini-verified.html?m=47b7631918fd737ab569ce1c45792b4b",
-                        "_blank",
-                        "width=700,height=470,left=100,top=100,scrollbars=1"
-                      );
-                    }}
-                    className="inline-flex items-center justify-center transition-opacity duration-500 hover:opacity-80"
-                    aria-label="Verify Certified Luxury Home Marketing Specialist credential"
-                  >
-                    <img
-                      src="https://www.luxuryhomemarketing.com/en/logo.html?m=47b7631918fd737ab569ce1c45792b4b&v=10"
-                      alt="Certified Luxury Home Marketing Specialist (CLHMS), verified member"
-                      className="h-[72px] md:h-[84px] w-auto object-contain"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </a>
-                </div>
-                <p className="mt-8 max-w-[360px] text-foreground/70 text-[13.5px] leading-[1.8] tracking-[0.01em]">
-                  Recognized expertise in the marketing and negotiation of luxury residential properties.
-                </p>
-              </div>
-            </ScrollReveal>
-          </div>
-        </div>
-
-        {/* Faint gold hairline divider at bottom */}
-        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 h-px w-24 bg-gold/40" aria-hidden="true" />
-      </section>
-
-      {/* ── Network Logos ── */}
-      <section className="py-12 md:py-16 bg-background">
-        <div className="container mx-auto px-6">
-          <p className="text-center text-minimal text-muted-foreground mb-8 tracking-[0.2em]">MEMBER OF SELECT OFF-MARKET BROKER NETWORKS</p>
-          <div className="flex flex-wrap items-center justify-center gap-10 md:gap-14">
-            <OptimizedImage src={austinLuxuryNetwork} alt="Austin Luxury Network" width={200} height={64} className="h-12 md:h-16 object-contain" />
-            <OptimizedImage src={topAgentNetwork} alt="Top Agent Network" width={200} height={64} className="h-12 md:h-16 object-contain" />
-            <OptimizedImage src={commissionClubhouse} alt="Commission Clubhouse" width={200} height={64} className="h-12 md:h-16 object-contain -translate-x-1 translate-y-[7px]" />
-          </div>
-        </div>
-      </section>
-
-      <div className="h-12 md:h-20 bg-background" aria-hidden="true" />
-
-
-      <section className="pt-16 md:pt-20 pb-28 bg-background">
-        <div className="container mx-auto px-6">
-          <div className="max-w-7xl mx-auto">
-            <div className="mb-16">
-              <p className="text-minimal text-gold mb-4 font-extrabold">THE PROCESS</p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-architectural">
-                The Selling Process, Step by Step
-              </h2>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-              {sellingSteps.map((step) =>
-              <div key={step.number} className="group">
-                  <div className="flex items-start gap-4 mb-4">
-                    <span className="text-minimal text-muted-foreground">{step.number}</span>
-                    <step.icon className="w-5 h-5 text-gold mt-0.5 shrink-0" />
-                  </div>
-                  <h3 className="text-xl font-display font-medium mb-3 group-hover:text-muted-foreground transition-colors duration-300">
-                    {step.title}
-                  </h3>
-                  <p className="text-muted-foreground leading-relaxed text-sm">{step.description}</p>
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div className="h-12 md:h-20 bg-background" aria-hidden="true" />
-
-      {/* ── Discreet Path, Private Sale bridge ── */}
-      <section className="py-16 md:py-24 bg-secondary">
-        <div className="container mx-auto px-6">
-          <div className="max-w-3xl mx-auto text-center">
-            <p className="text-minimal text-gold mb-4 font-extrabold">A QUIETER PATH</p>
-            <h2 className="text-2xl sm:text-3xl md:text-[2.25rem] font-display font-normal text-architectural mb-5 leading-[1.15]">
-              Prefer a more discreet approach?
-            </h2>
-            <p className="text-muted-foreground leading-relaxed mb-8 max-w-xl mx-auto">
-              If you're not ready to fully go to market, there's a quieter way to explore your options, without open houses, public days on market, or unnecessary exposure.
-            </p>
-            <Link
-              to="/sell-private"
-              className="inline-block tracking-[0.22em] uppercase font-sans border-b border-gold/50 hover:border-gold pb-1 text-foreground hover:text-gold transition-colors"
-              style={{ fontSize: "0.7rem" }}
-            >
-              Explore Private Sale Options →
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Global Luxury Advertising ── */}
-      <Suspense fallback={<div className="min-h-[200px]" />}>
-        <GlobalLuxuryAdvertising />
-      </Suspense>
-      <Suspense fallback={<div className="min-h-[200px]" />}>
-        <Testimonials />
-      </Suspense>
-
-      <div className="h-12 md:h-20 bg-secondary" aria-hidden="true" />
-
-      {/* ── Full-Spectrum Real Estate Advisory ── */}
-      <section className="py-20 bg-background">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto">
-            <div className="mb-12">
-               <p className="text-minimal text-gold mb-4 font-extrabold">OUR EXPERTISE</p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-architectural mb-6">
-                Full-Spectrum Austin Real Estate Advisory
-              </h2>
-            </div>
-            <div className="space-y-6 text-muted-foreground leading-relaxed max-w-4xl">
-              <p>
-                Echelon Property Group provides comprehensive real estate services across residential, commercial, land, and investment sectors. Unlike single-focus agents, our breadth of experience allows us to advise clients holistically, whether they're purchasing a primary residence, diversifying into <Link to="/austin-commercial-real-estate" className="text-foreground underline hover:text-muted-foreground">commercial property</Link>, or assembling land for development.
-              </p>
-              <p>
-                Our residential practice covers <Link to="/austin-luxury-homes-for-sale" className="text-foreground underline hover:text-muted-foreground">luxury homes in Austin</Link>'s most coveted neighborhoods including <Link to="/communities/westlake-hills" className="text-foreground underline hover:text-muted-foreground">West Lake Hills</Link>, <Link to="/communities/barton-creek" className="text-foreground underline hover:text-muted-foreground">Barton Creek</Link>, <Link to="/communities/lake-austin" className="text-foreground underline hover:text-muted-foreground">Lake Austin</Link>, <Link to="/communities/tarrytown" className="text-foreground underline hover:text-muted-foreground">Tarrytown</Link>, <Link to="/communities/rollingwood" className="text-foreground underline hover:text-muted-foreground">Rollingwood</Link>, and <Link to="/communities/spanish-oaks" className="text-foreground underline hover:text-muted-foreground">Spanish Oaks</Link>. We represent both buyers and sellers, bringing strategic pricing, premium marketing, and disciplined negotiation to every transaction.
-              </p>
-              <p>
-                On the commercial and investment side, we advise on <Link to="/austin-multifamily-report-2026" className="text-foreground underline hover:text-muted-foreground">multifamily acquisitions</Link>, retail and office tenant representation, <Link to="/land-development" className="text-foreground underline hover:text-muted-foreground">development land sourcing</Link>, and portfolio strategy. Our background in economics and investment analysis gives clients an institutional-grade perspective that most residential-only agents cannot provide.
-              </p>
-              <p>
-                <Link to="/land-for-sale-austin" className="text-foreground underline hover:text-muted-foreground">Land brokerage</Link> is a core competency, encompassing residential lots, ranch properties, Hill Country acreage, and entitled development parcels throughout the Austin MSA. We guide clients through zoning analysis, highest-and-best-use evaluation, and acquisition negotiation for properties ranging from single homesites to large-scale development tracts.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                If your property may be better suited for a renovation buyer or investor sale, <Link to="/invest" className="text-foreground underline hover:text-muted-foreground">explore our investor advisory approach</Link>. To understand how the broader practice operates across buyers, sellers, and investors, see <Link to="/about-austin-real-estate-advisory" className="text-foreground underline hover:text-muted-foreground">how we work as Austin real estate advisors</Link>.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div className="flex justify-center bg-secondary pt-16 md:pt-24 pb-2 md:pb-4">
-        <img
-          src={evVillaMark.url}
-          alt="Engel & Völkers"
-          title="Brokered by Engel & Völkers Austin"
-          width={283}
-          height={118}
-          className="w-[150px] sm:w-[180px] md:w-[210px] h-auto object-contain"
-          loading="lazy"
-          decoding="async"
-        />
-      </div>
-
-      <Suspense fallback={<div className="min-h-[320px]" />}>
-        <OfficeListings topSpacing="pt-8 md:pt-12" />
-      </Suspense>
-
-      {/* ── Expert Insight ── */}
-      <section className="py-20 bg-background">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto">
-            <p className="text-minimal text-gold mb-4 font-extrabold">EXPERT INSIGHT</p>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-architectural mb-6">
-              Austin Seller Market Conditions in 2026
-            </h2>
-            <div className="space-y-4 text-muted-foreground leading-relaxed">
-              <p>
-                Based on current Austin market data, sellers in premium neighborhoods are benefiting from limited inventory and sustained buyer demand. Homes in <Link to="/communities/westlake-hills" className="text-foreground underline hover:text-muted-foreground">West Lake Hills</Link>, <Link to="/communities/barton-creek" className="text-foreground underline hover:text-muted-foreground">Barton Creek</Link>, and <Link to="/communities/lake-austin" className="text-foreground underline hover:text-muted-foreground">Lake Austin</Link> that are properly staged and strategically priced continue to achieve strong results.
-              </p>
-              <p>
-                From recent transactions in the area, we're seeing the strongest outcomes for sellers who invest in professional marketing, including cinematic video, HDR photography, and custom property websites. The difference between a standard listing and a premium-marketed listing is measurable in both days on market and final sale price. Review our <Link to="/austin-luxury-market-report" className="text-foreground underline hover:text-muted-foreground">Austin luxury market report</Link> for current data.
-              </p>
-              <p>
-                Off-market selling has become an increasingly viable strategy for high-net-worth homeowners who value discretion. Echelon Property Group helps sellers evaluate whether a public or <Link to="/off-market-real-estate-austin" className="text-foreground underline hover:text-muted-foreground">private approach</Link> best serves their goals, based on the property's profile and the current competitive landscape. <Link to="/home-value-austin" className="text-foreground underline hover:text-muted-foreground">Get a free home valuation</Link> to understand where your property stands.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── FAQ ── */}
-      <section className="py-28 bg-secondary">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-architectural mb-8">
-              Frequently Asked Questions About Selling in Austin
-            </h2>
-            <div className="space-y-6">
-              {[
-              { q: "How long does it take to sell a luxury home in Austin?", a: "Well-priced luxury homes in Austin typically sell within 30–90 days depending on neighborhood, price point, and condition. Homes in West Lake Hills, Barton Creek, and Tarrytown that are move-in ready and strategically priced often sell faster." },
-              { q: "What does it cost to sell a home in Austin Texas?", a: "Typical seller costs include agent commissions, title insurance, property taxes prorated to closing, and any repairs or staging. In Texas, sellers also provide a survey and pay for an owner's title policy." },
-              { q: "Should I sell my Austin home off-market?", a: "Off-market sales offer privacy and the ability to test pricing without public days-on-market accumulation. They're ideal for high-profile sellers or unique luxury properties. Echelon Property Group helps sellers evaluate which approach best serves their goals." },
-              { q: "How should I prepare my Austin home for sale?", a: "Key preparation steps include professional staging, decluttering, addressing deferred maintenance, fresh paint, and landscaping. For luxury homes, professional photography, cinematic video, drone footage, and a custom property website are essential." },
-              { q: "What marketing does Echelon Property Group provide for listings?", a: "Every listing receives professional HDR photography, cinematic video, drone footage, 3-D virtual tours, a custom property website, targeted digital advertising, and syndication to 500+ listing platforms. Luxury listings also receive private broker previews and global network exposure through the Engel & Völkers network." },
-              { q: "Is now a good time to sell a luxury home in Austin?", a: "Austin's luxury inventory remains limited in top neighborhoods, creating favorable conditions for well-positioned sellers. Based on current market data, properly priced homes in West Lake Hills, Barton Creek, and Lake Austin are achieving strong results with motivated buyers." },
-              ].
-              map((faq, i) =>
-              <div key={i} className="border-b border-border pb-6">
-                  <h3 className="text-lg font-medium text-foreground mb-2">{faq.q}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
-                </div>
-              )}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Internal Links ── */}
-      <section className="py-16 bg-background">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-2xl font-display font-normal text-architectural mb-6">
-              Explore More Austin Real Estate
-            </h2>
-            <div className="grid sm:grid-cols-2 gap-4">
-              <Link to="/buy" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ BUYING A HOME IN AUSTIN</Link>
-              <Link to="/best-neighborhoods-in-austin-texas" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ BEST NEIGHBORHOODS IN AUSTIN</Link>
-              <Link to="/home-value-austin" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ FREE HOME VALUATION</Link>
-              <Link to="/past-transactions" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ PAST TRANSACTIONS</Link>
-              <Link to="/about" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ ABOUT TAYLOR SHERWOOD</Link>
-              <Link to="/communities" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ EXPLORE ALL COMMUNITIES</Link>
-              <Link to="/sell" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ SELLER GUIDE</Link>
-              <Link to="/private-opportunities" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ PRIVATE OPPORTUNITIES</Link>
-              <Link to="/blog" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ BLOG & MARKET INSIGHTS</Link>
-              <Link to="/listings" className="text-foreground hover:text-gold transition-colors duration-300 text-minimal">→ CURRENT LISTINGS</Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-
-      {/* ── Thin gold divider ── */}
-      <div className="h-[2px] bg-gold" />
-
-      <FeaturedCommunities />
-
-      <LandCrossLinks
-        variant="ivory"
-        eyebrow="LANDOWNERS"
-        heading="Own land, acreage, or a property with development potential?"
-        intro="We advise landowners on highest-and-best-use, ranch dispositions, and quiet conversations with developers and investors well before a property is widely marketed."
-      />
-
-      <Suspense fallback={<div className="min-h-[100px]" />}><Footer /></Suspense>
-
-
-    </div>);
-
+      <div className="ev-sell-footer"><Suspense fallback={<div className="min-h-[100px]" />}><Footer /></Suspense></div>
+    </div>
+  );
 };
-
 export default Sell;

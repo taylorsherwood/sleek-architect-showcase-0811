@@ -88,3 +88,6 @@
 # Austin pre-listing guide
 - [x] Add supplied article and image, eight FAQs, timeline table, consultation CTA, five contextual backlinks, and sitemap entry.
 - [x] Verify desktop and phone article, image, links, metadata, and FAQ schema.
+
+# Austin buying timing guide
+- [x] Add supplied draft and Capitol photo, 12 tables, eight FAQs, four article and two community backlinks and sitemap; desktop/phone article and blog-card navigation verified, payment tests passed.

@@ -224,7 +224,386 @@ import blogFloodZonesHero from "@/assets/blog/austin-flood-zones-homebuyers.webp
 
 import blogCostOfLivingHero from "@/assets/blog/austin-cost-of-living-skyline.webp.asset.json";
 
+import blogBuyAustinHero from "@/assets/blog/austin-buying-capitol.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "is-it-a-good-time-to-buy-a-house-in-austin",
+    title: "Is It a Good Time to Buy a House in Austin? 2026 Data",
+    metaTitle: "Is It a Good Time to Buy a House in Austin? | Echelon Property Group",
+    excerpt: "Austin's December 2026 prices, mortgage payments, inventory and negotiation data, with buying-versus-waiting tradeoffs and clearly labeled forecasts.",
+    author: "Taylor Sherwood",
+    date: "2026-12-03",
+    dateModified: "2026-12-03",
+    readTime: "28 min read",
+    category: "BUYER STRATEGY",
+    keywords: "is it a good time to buy a house in Austin, buy now or wait Austin, Austin housing market 2026, Austin home prices, Austin mortgage rates, Austin housing market crash",
+    aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Lakeway, Texas"],
+    imageAlt: "Texas State Capitol viewed along Congress Avenue with pedestrians and downtown Austin buildings",
+    imageCaption: "Texas State Capitol from Congress Avenue. Photo by Justin Wallace on Unsplash.",
+    relatedPostIds: ["austin-housing-market-forecast-2027", "how-to-buy-home-austin-buyers-market-2026", "cost-of-living-in-austin", "seller-paid-rate-buydown-austin", "austin-home-prices-by-zip-code"],
+    image: blogBuyAustinHero.url,
+    heroImage: blogBuyAustinHero.url,
+    content: `Is it a good time to buy a house in Austin? It is a better time to negotiate than to rush, and a harder time to afford. City of Austin homes closed 3.07% below asking at a $566,500 median with 4.98 months of supply (Agent Intel, 12 months to November 30, 2026), while [Freddie Mac](https://www.freddiemac.com/pmms) reports a 7.21% 30-year rate.
+
+This article is general information, not financial, tax, insurance, or legal advice. I am a REALTOR®, not a lender, financial advisor, insurance agent, or attorney. I keep three things apart on purpose: what the data shows, what the forecasters say, and my own view, which I label as opinion and assumptions. Nothing here guarantees that prices or rates will rise or fall. Confirm any decision with a licensed lender, tax professional, insurance agent, and attorney, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- **The data does not show a crash.** The City of Austin's 12-month median sale price is $566,500, which is 7.9% below its January 2023 peak and has stayed in a band of $565,000 to $577,150 for three years. It is down 1.48% over the past year (Agent Intel (Unlock MLS via MLS Grid), pulled December 3, 2026).
+- **Buyers have negotiating room, but it is moderate.** Homes in the City sold an average of 3.07% below asking over 12 months and 3.61% below in November, and 10,022 listings had a price reduction in the past year.
+- **Rates are the hard part.** Freddie Mac's 30-year average was 7.21% on December 3, 2026, versus 6.19% a year earlier. On my illustrative math, that adds about $306 a month in principal and interest on a median-priced home compared with last December's rate.
+- **Supply is rising, not flooding.** Months of inventory in the City was 5.63 in November alone and 4.98 over 12 months, below the 6 to 6.5 month range that Texas A&M's real estate research center describes as balanced.
+- **Luxury and mid-market behave differently.** ZIP 78746 is up 2.93% over 12 months, Lakeway is down 2.58%, and the metro's $1M+ segment has 6.60 months of supply.
+- **Your timeline matters more than any forecast.** Fannie Mae's economists expect rates near 7.2% through 2027, and no one can promise otherwise. If the payment works at today's rate and you plan to stay, the market gives you room to negotiate. If it only works at a lower rate, waiting is a bet.
+
+I wrote this to answer the "should I" question directly with current data. For the full 2027 outlook, read my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027). For how to compete once you decide, see [how to buy a home in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026). If you are on the other side, my guide on [whether to sell now or wait](/blog/should-i-sell-my-house-now-or-wait-austin) covers it.
+
+## What does the Austin housing market look like right now?
+
+The Austin housing market in late 2026 is slower, steadier, and more negotiable than in 2022, and softer in the latest month than in the 12-month average. I pulled the City of Austin residential data from Agent Intel on December 3, 2026. The table compares the 12 months to November 30, 2026 with the same window a year earlier, plus November alone for both years. For an earlier snapshot, see my [June 2026 market update](/blog/austin-housing-market-update-june-2026).
+
+:::compare-table
+City of Austin metric | T12 Nov 2026 | T12 Nov 2025 | Nov 2026 | Nov 2025
+Median sale price | $566,500 | $575,000 | $535,000 | $560,000
+Closed sales | 10,581 | 10,138 | 554 | 697
+Active listings (snapshot) | 3,989 | 4,163 | 3,989 | 4,163
+Months of inventory | 4.98 | 5.42 | 5.63 | 5.17
+Median days on market | 42 | 47 | 49 | 59
+Sale price vs asking | 3.07% below | 3.24% below | 3.61% below | 3.33% below
+Listings with a price reduction | 10,022 | 10,180 | 1,184 | 794
+New listings | 17,581 | 18,201 | 825 | 863
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 3, 2026. Residential property type, City of Austin market. Months of inventory and "sale price vs asking" are Agent Intel's definitions. The active listings figure is a point-in-time count reported with each window.
+
+Here is how I read it, and where the picture is mixed:
+
+- **The 12-month view improved on a year ago.** Months of inventory fell from 5.42 to 4.98, median days on market fell from 47 to 42, and closed sales rose 4.4%, from 10,138 to 10,581 (my arithmetic).
+- **The latest month was softer.** November's median of $535,000 is 4.5% below November 2025's $560,000, and November closed sales are down 20.5%, from 697 to 554 (my arithmetic). Monthly medians swing with the mix of homes that closed, and in this series the City's January and February 2026 medians ($535,000 each) were lower than May and June ($595,000 and $598,000), so I do not read one month as a trend.
+- **Sellers are adjusting.** The count of listings with a price reduction rose from 794 in November 2025 to 1,184 in November 2026, while new listings fell slightly, from 863 to 825.
+- **Some sellers pull back instead of cutting.** Over the 12 months, 2,400 listings expired and 4,532 were withdrawn. Together that is 6,932 listings, equal to about 39% of the 17,581 new listings (my arithmetic, as a rough scale only, since some of those listings were new in an earlier period).
+
+The City's 12-month median was $566,778 in the data I pulled on December 2 for my [cost of living in Austin](/blog/cost-of-living-in-austin) guide. It is $566,500 today. MLS records update as late-reported closings and corrections arrive, so small differences between pulls are normal.
+
+### How does Unlock MLS describe October 2026?
+
+The Unlock MLS October 2026 Central Texas Housing Report, released November 11, 2026, is the most recent monthly report as of this writing. It gives a wider view that is useful for cross-checking.
+
+:::compare-table
+October 2026 (Unlock MLS) | Austin-Round Rock-San Marcos metro | City of Austin
+Median price | $404,802 (down 6.9% from October 2025) | $550,000 (flat)
+Closed sales | 2,114 (down 11.4%) | 704 (down 14.6%)
+Active listings | 13,196 (down 2.2%) | 4,400 (down 7.9%)
+New listings | 3,177 (down 14.3%) | 1,091 (down 19.4%)
+Months of inventory | 6.2 (up 0.4 from a year earlier) | 5.7 (down 0.2)
+:::
+
+Source: Unlock MLS, October 2026 Central Texas Housing Report, released November 11, 2026.
+
+Two details in that report matter for a buyer. First, Unlock MLS says the metro median price decline followed "months of relatively stable pricing" and attributes it to lower-priced homes accounting for a greater share of sales. In other words, part of the headline drop reflects what sold, not a drop in the price of any one house. Second, the report notes that pending resale contracts increased 6% year over year even as total pending sales fell 4.0%, and it says builders have relied on incentives such as price reductions and rate buydowns. When I compare a resale home with a new one for a buyer, I compare the full price after incentives, not the sticker.
+
+These figures and the Agent Intel figures use different geography, definitions, and dates. Unlock MLS reports average close-to-list price on a monthly basis, while Agent Intel reports the sale price relative to asking over rolling windows. Do not mix the two when you compare numbers.
+
+## Is the Austin housing market going to crash?
+
+The data I pulled does not show a crash in the City of Austin. It shows a correction that came in 2023, a long flat stretch since, and a small decline over the past year. A crash has no official definition, so I use a plain one: a fast, deep, broad price drop, usually with forced selling. Here is what the City's 12-month data shows.
+
+:::compare-table
+12 months ending | Median price | Sales | Supply (months) | Median DOM | Vs asking
+Oct 31, 2022 | $610,000 | 13,212 | 1.79 | 7 | 2.61% above
+Jan 31, 2023 (peak window) | $614,999 | 11,714 | 2.52 | 9 | 1.91% above
+Nov 30, 2023 | $571,000 | 10,288 | 3.81 | 34 | 2.80% below
+Nov 30, 2024 | $570,000 | 9,956 | 4.77 | 41 | 2.84% below
+Nov 30, 2025 | $575,000 | 10,138 | 5.42 | 47 | 3.24% below
+Nov 30, 2026 | $566,500 | 10,581 | 4.98 | 42 | 3.07% below
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 3, 2026. Each row is a rolling 12-month window for the City of Austin. The earliest window I pulled ends October 31, 2022, so I cannot see earlier highs.
+
+What this table tells me:
+
+- **The decline was one step, not a slide.** The rolling median went from $614,999 in the January 2023 window to $571,000 by the window ending November 2023, a drop of about 7.2% (my arithmetic). Since then it has stayed between $565,000 and $577,150 in every window through November 2026. Today's $566,500 is 7.9% below the peak window (my arithmetic).
+- **Volume fell harder than price.** Closed sales dropped from 13,212 to 9,956 between the first and fourth rows, about 24.6% (my arithmetic), and have recovered to 10,581, which is 6.3% above the 2024 window.
+- **The market shifted from sellers to a more balanced one.** Homes went from selling above asking in 2022 and early 2023 to selling about 3% below asking in each of the last three years. Months of inventory went from 1.79 to 4.98 and median days on market from 7 to 42.
+- **It matters which price measure you use.** My [forecast for 2027](/blog/austin-housing-market-forecast-2027) compares the metro median with its May 2022 peak and reports a larger decline than the City figures here. That is a different geography, window, and measure. Metro medians are more affected by the mix of homes sold, which is the point Unlock MLS made above, and a 12-month rolling median is smoother but lags.
+
+### What would a crash require, and what do the signals say today?
+
+The usual ingredients are a sudden jump in supply, forced sales, and a shock to jobs or credit. I track a handful of signals. None of these is a prediction. They show where the market stands against benchmarks I can source.
+
+:::compare-table
+Signal | Where it stands | Reference point
+Months of inventory, City, November 2026 | 5.63 | Texas A&M's real estate research center describes 6 to 6.5 months as balanced, with local equilibrium usually between 5 and 7
+Months of inventory, 12-month, City | 4.98 | 12-month window to Nov 30, 2025 was 5.42
+Metro months of inventory, October 2026 | 6.2 (Unlock MLS) | 5.8 in October 2025 (6.2 minus the 0.4 increase)
+Sale price vs asking, City, November 2026 | 3.61% below | 3.33% below in November 2025
+Austin-area unemployment rate, October 2026 (preliminary) | 3.7% | Texas 4.3%, U.S. 3.9% (BLS)
+Austin-area payroll jobs, over the year to October 2026 (preliminary) | up 1.8% | Texas up 1.4%, U.S. up 0.6% (BLS)
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 3, 2026; Unlock MLS October 2026 report; [Texas Real Estate Research Center, Housing Markets (publication 1897)](https://trerc.tamu.edu/wp-content/uploads/files/PDFs/Articles/1897.pdf); [BLS Austin metropolitan area data tables](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm), accessed December 3, 2026.
+
+The Texas A&M center's publication says that when months of inventory is high or rising, the median price tends to grow more slowly or fall, and that low inventory pushes prices up faster. It is an older article from April 2009, so I use it for the benchmark and the logic, not for a current forecast. By that logic, the City's months of inventory is still below the balanced range, but it is rising from the 2022 low, which fits a market with flat prices.
+
+Here is what I did not pull. I do not have foreclosure or distressed-sale counts, so I cannot tell you whether forced selling is rising. I also cannot see inside every submarket. If you hear about a crash in a specific neighborhood, ask for the closed-sale data for that ZIP, not a headline, and check my [home prices by ZIP code](/blog/austin-home-prices-by-zip-code) page for the latest ZIP table.
+
+One more honest point: a crash is not impossible. Prices could fall if rates rise, if layoffs hit a major local employer group, or if sellers who have been holding back all list at once. The data shows that none of those has happened yet. It does not rule them out.
+
+## Are Austin home prices going down?
+
+Prices in the City of Austin are slightly lower than a year ago, and the answer depends on the segment. I pulled four segments from Agent Intel on December 3, 2026. All use residential property and the 12 months to November 30, 2026.
+
+### Prices and negotiation by segment
+
+:::compare-table
+Segment | Median sale price | Change vs prior 12 months | Sale price vs asking
+City of Austin | $566,500 | -1.48% | 3.07% below
+ZIP 78746 (Westlake) | $1,847,500 | +2.93% | 4.99% below
+Lakeway | $728,250 | -2.58% | 3.10% below
+Austin metro, $1M+ (5 counties) | $1,370,000 | +1.48% | 4.12% below
+:::
+
+### Supply and sales activity by segment
+
+:::compare-table
+Segment | Active | Supply (months) | Median DOM | Sales | Price reductions
+City of Austin | 3,989 | 4.98 | 42 | 10,581 | 10,022
+ZIP 78746 (Westlake) | 99 | 4.87 | 46 | 318 | 236
+Lakeway | 115 | 5.39 | 48 | 286 | 269
+Austin metro, $1M+ (5 counties) | 1,411 | 6.60 | 39 | 2,905 | 2,622
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 3, 2026. "Change vs prior 12 months" is Agent Intel's appreciation metric, the change in the 12-month median sale price from the prior-year window. The metro $1M+ segment is Agent Intel's "Luxury (>$1M)" segment for Bastrop, Caldwell, Hays, Travis, and Williamson counties, so it is not limited to the City of Austin.
+
+A few observations that connect to your decision:
+
+- **Westlake (78746) is the strongest of the four.** Its median is up 2.93%, and its months of inventory dropped from 7.86 a year ago to 4.87. Median days on market fell from 69 to 46. It still closes about 5% below asking, which is the widest gap of the four, so there is room to negotiate even where the median is rising. A ZIP with 318 sales a year can swing, though. Its 12-month median was $1,885,000 in the window ending May 2026 and $1,847,500 now (about 2% lower, my arithmetic).
+- **Lakeway shows the biggest decline in my pulls.** Its 12-month median is $728,250, which is 14.8% below its $855,000 peak window of April 2023 (my arithmetic), and down 2.58% from a year ago. If someone says prices dropped hard in parts of the Hill Country, that is partly right. The same data shows days on market improving, from 62 to 48 over the past year.
+- **The $1M+ segment has more supply than the City overall.** At 6.60 months it is just above the 6 to 6.5 month balanced benchmark, down from 7.33 a year ago. Buyers there closed 4.12% below asking, and its median is up 1.48%.
+- **The $1M+ median has barely moved in four years.** In every 12-month window I pulled, from October 2022 forward, it stayed between $1,340,000 and $1,375,000, while median days on market rose from 8 in the first window to 55 in the window to November 2025, and is 39 now. Closed sales are 2,905, up from 2,697 a year ago.
+
+For more on those markets, read my [Austin luxury market trends for 2026](/blog/austin-luxury-market-trends-2026) and the post on why [Austin real estate is down while the top ZIP code is up 3.5%](/blog/austin-real-estate-down-top-zip-code-up-3-5-percent). Neither replaces your own ZIP-level search, because the answer changes street by street.
+
+## How much do mortgage rates change the answer?
+
+Rates changed the answer more than prices did. Prices are about 1.5% lower than a year ago, but the rate is a full point higher, so the monthly payment on the same home is higher. The Freddie Mac Primary Mortgage Market Survey is a weekly average of rates on conforming conventional loans, published Thursdays. It is not a quote for any borrower, and your rate depends on your loan, credit, and lender.
+
+Freddie Mac's December 3, 2026 release shows these averages:
+
+:::compare-table
+Date | 30-year fixed | 15-year fixed
+December 3, 2026 | 7.21% | 6.50%
+November 25, 2026 | 7.21% | 6.54%
+November 19, 2026 | 7.28% | 6.66%
+October 8, 2026 (2026 high for the 30-year, matched on October 15) | 7.40% | 6.73%
+February 26, 2026 (2026 low for the 30-year, 5.98%) | 5.98% | 5.44%
+December 4, 2025 | 6.19% | 5.44%
+:::
+
+Source: [Freddie Mac PMMS](https://www.freddiemac.com/pmms) and [PMMS history file](https://www.freddiemac.com/pmms/docs/PMMS_history.csv), release of December 3, 2026. The December 3 survey is the latest published. Freddie Mac described rates as having "remained within a narrow range in recent weeks."
+
+### What would the payment be on a median-priced Austin home?
+
+This is an illustration, not a quote. I used the City's $566,500 median from Agent Intel, 20% down ($113,300), a $453,200 loan, a 30-year fixed term, and the Freddie Mac rates above. Principal and interest only.
+
+:::compare-table
+Scenario | Rate | Monthly principal and interest | Difference vs today
+2026 low (Feb 26) | 5.98% | $2,711 | -$368
+One year ago (Dec 4, 2025) | 6.19% | $2,773 | -$306
+Today (Dec 3, 2026) | 7.21% | $3,079 | none
+2026 high (Oct 8) | 7.40% | $3,138 | +$59
+:::
+
+Illustration only. My arithmetic from the Agent Intel median price and Freddie Mac survey rates. It excludes property tax, insurance, mortgage insurance, HOA dues, and utilities.
+
+Three things stand out:
+
+1.  **A year ago, the same purchase cost less per month.** The City median was $575,000 in the window to November 30, 2025. At the 6.19% rate from December 4, 2025, principal and interest on 20% down would have been about $2,814. Today's median at 7.21% is $3,079, which is $265 a month more (my arithmetic).
+2.  **Prices would have to fall about 10% to offset the rate.** To match the $2,773 payment from a 6.19% rate, a 7.21% loan would need a home priced around $510,100 (my arithmetic), roughly 10% below today's median. The 12-month median is down 1.48%.
+3.  **The all-in payment is large relative to local income.** On my illustrative math from my [cost of living guide](/blog/cost-of-living-in-austin), property tax on this home with 2026 homestead exemptions is about $790 a month, for about $3,869 in principal, interest, and tax. That is about 49.6% of the City's median household income of $93,658 before tax (my arithmetic; [Census QuickFacts](https://www.census.gov/quickfacts/austincitytexas), 2020 to 2024 in 2024 dollars). The median price is about 6.05 times that income. A lender will apply its own underwriting, and many buyers put more down or buy below the median.
+
+### Should I wait for rates to drop and refinance later?
+
+Some buyers buy now at 7.21% intending to refinance if rates fall. That can work, but it is a bet on rates, and I do not tell clients to underwrite to it. Here is what the math looks like, labeled illustrative only.
+
+:::compare-table
+Illustrative refinance scenario | New rate | Monthly principal and interest | Monthly change
+Original $453,200 loan at 7.21% | 7.21% | $3,079 | none
+Refinance of the full original amount, 30 years (simplified) | 6.19% | $2,773 | -$306
+Refinance of the balance after 24 payments ($444,030), new 30-year term | 6.19% | $2,717 | -$362
+:::
+
+Illustration only, not a prediction that rates will fall. My arithmetic, with differences taken from the rounded payments shown. It ignores refinance closing costs, which vary by loan, and it assumes you qualify and that rates reach 6.19%.
+
+To see whether a refinance would pay off, divide the closing costs on your lender's estimate by the monthly savings. The answer is the number of months to break even. A new 30-year term also restarts the clock on your payoff, even when the payment drops. Speak with a licensed lender about real numbers.
+
+The reason I hesitate to lean on this is Fannie Mae's forecast. Fannie Mae's Economic and Strategic Research (ESR) Group, in its November 2026 Housing Forecast dated November 12, 2026, projects the 30-year rate at 7.2% in each quarter of 2027 and 2028, after averages of 6.6% in 2025 and 2026. Its rate forecast is based on rates from October 30, 2026. These are opinions that Fannie Mae states are based on assumptions and subject to change. They are not guarantees, and they could be wrong in either direction. My point is narrower: a plan that only works if rates fall is a plan with risk. If you want a lower payment without waiting, a [seller-paid rate buydown in Austin](/blog/seller-paid-rate-buydown-austin) is one way to negotiate it into the purchase, and my [guide to Austin mortgage rate impact](/blog/austin-mortgage-rate-impact) covers how rates have moved local prices.
+
+## What is the Austin housing market outlook for 2027?
+
+I do not predict prices, and nobody can, so here is what the sources say and where I add my own view. My [2027 forecast post](/blog/austin-housing-market-forecast-2027) has the full scenarios. This section is the short version for a buyer.
+
+### What do outside forecasters say?
+
+Fannie Mae's ESR Group publishes national figures, not Austin figures. In its November 12, 2026 forecast:
+
+:::compare-table
+National forecast (Fannie Mae ESR, November 2026) | 2026 | 2027 | 2028
+30-year fixed mortgage rate, annual average | 6.6% | 7.2% | 7.2%
+Fannie Mae home price index, fourth quarter over fourth quarter | 2.7% | 0.6% | 1.1%
+Existing home sales | 4.003 million | 3.989 million | 4.185 million
+:::
+
+Source: [Fannie Mae, Housing Forecast, November 2026](https://www.fanniemae.com/media/58571/display), dated November 12, 2026. Fannie Mae states that its views are opinions and estimates, are based on a number of assumptions, and are subject to change.
+
+Reading that as a buyer: Fannie Mae's economists do not expect rates to fall much in 2027, and they expect national price growth to be slight. That is the national picture. Austin can differ, and Austin's supply, jobs, and price history are local.
+
+### What does the local data suggest about demand?
+
+The BLS data for the Austin metro, accessed December 3, 2026, shows a job market that is growing rather than shrinking. All of these are preliminary or from the latest quarter available.
+
+:::compare-table
+Austin-Round Rock-San Marcos metro (BLS) | Austin | Texas | United States
+Nonfarm payroll jobs, change from Oct 2025 to Oct 2026 (preliminary, not seasonally adjusted) | up 1.8%, to 1,432,600 | up 1.4% | up 0.6%
+Unemployment rate, Oct 2026 (preliminary, not seasonally adjusted) | 3.7% | 4.3% | 3.9%
+:::
+
+Source: [BLS, Austin-Round Rock-San Marcos Metropolitan Area Data Tables](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm), accessed December 3, 2026.
+
+The jobs data is not uniformly positive. BLS shows the Information sector in the Austin metro down 3.0% over the year (1,500 fewer jobs, from 50,100 to 48,600). Professional and business services grew 3.3%, and mining, logging, and construction grew 6.3%. A buyer whose income depends on one industry should think about that exposure, and I am not in a position to advise on it.
+
+### What is my view? (Opinion and assumptions)
+
+This is my opinion as an agent working in this market, not a forecast I can prove. It rests on these assumptions:
+
+- **Assumption 1: Rates stay in a range close to where they are.** Freddie Mac's survey has moved between 5.98% and 7.40% in the past 52 weeks, and Fannie Mae's base case is flat at 7.2%. I would not underwrite a purchase to a rate below what a lender quotes today.
+- **Assumption 2: Supply stays near current levels.** Many owners hold mortgages with lower rates than today's, which I think keeps new listings subdued. New City listings were 17,581 over the 12 months to November 30, 2026, versus 18,201 a year earlier (Agent Intel). If supply jumps, prices could soften.
+- **Assumption 3: Local jobs keep growing.** If Austin's job growth reversed, I would revise everything here.
+
+On those assumptions, my opinion is that Austin is a market where a prepared buyer can negotiate price, credits, and repairs, and where a payment that fits today is a reasonable basis for a decision. I think waiting for a "bottom" is hard to execute, because no one sees the bottom in advance. I also think a buyer who is stretching to qualify has more risk than a buyer who is not, no matter what the market does. If the median-priced home does not fit your budget at 7.21%, I would not buy one just because it is negotiable.
+
+## Should I buy a house in Austin now or wait?
+
+Buy now if the payment works at today's rate and you plan to stay for several years. Wait if the numbers only work at a lower rate or if you may move soon. The market itself is not telling you to rush, because homes sell below asking and take weeks to sell. The data supports both choices, so I weigh the factors below.
+
+:::compare-table
+Factor | Points toward buying now | Points toward waiting
+Negotiating power | Homes close about 3.07% below asking in the City, 4.99% in 78746, and 4.12% in the metro $1M+ segment. November's City discount was 3.61%, wider than November 2025's 3.33% | The 12-month City discount (3.07%) is slightly narrower than a year ago (3.24%)
+Selection | 3,989 active City listings, with 1,184 price reductions in November | Active listings are 4.2% lower than a year ago (4,163 to 3,989, my arithmetic)
+Price trend | Median is 1.48% below last year and 7.9% below its 2023 peak window | No data shows prices falling quickly, so there may be no sharp bargain coming
+Rate | Rates have stayed in a narrow range in recent weeks, per Freddie Mac | Rate is 1.02 points above last December's 6.19% (my arithmetic)
+Season | City median days on market ran 73 to 76.5 from December 2025 to February 2026, versus 24 to 28 in May and June 2026, so winter buyers had more time | New City listings were 1,907 in May 2026 versus 1,246 in January 2026, so spring offers more choice
+Personal timeline | You plan to stay and the payment fits today | You may relocate in a few years or need a lower payment to qualify
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 3, 2026; Freddie Mac PMMS, December 3, 2026. The season row uses Agent Intel's one-month City windows and is a pattern in one year of data, not a rule.
+
+### When does waiting make sense?
+
+Waiting makes sense in a few situations, and none of them is "to catch the bottom":
+
+- You lack reserves for the down payment, closing costs, and first-year repairs.
+- You would be stretching at 7.21%, and your income or savings are likely to rise.
+- You are not sure you will stay in Austin for several years.
+- The home has a large unknown, such as a flood question, a septic system, or an HOA with special assessments. My guides to [Austin flood zones](/blog/austin-flood-zones-homebuyers) and [HOA and POA documents](/blog/hoa-poa-guide-austin) help.
+
+### What does the buyer's side cost once you add everything up?
+
+Your lender counts principal, interest, property tax, and insurance, and you should also plan for HOA dues, utilities, and maintenance. My [cost of living in Austin](/blog/cost-of-living-in-austin) guide breaks out a City example. My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) explains how the exemption lowers the tax bill on a primary residence, and you must apply for it because it does not carry over from the seller. For tax mechanics by address, see [Austin property taxes explained](/blog/austin-property-taxes-explained).
+
+## What can a buyer negotiate in Austin right now?
+
+A buyer can usually negotiate price, closing-cost credits, a seller-paid rate buydown, repairs after inspection, and the timeline. Nothing is guaranteed, and each seller is different. The data shows sellers cutting prices and accepting offers below asking, which is the setup for negotiation.
+
+1.  **Price.** The median City sale closed about 3% below asking after 42 days. A home that has sat longer than that has more room.
+2.  **A seller-paid rate buydown.** Instead of a price cut, a seller can pay to lower your rate. My [rate buydown guide](/blog/seller-paid-rate-buydown-austin) covers the mechanics, concession limits, and tradeoffs.
+3.  **Closing-cost credits.** Sellers can contribute within the limits of your loan program. Your lender confirms what is allowed.
+4.  **Inspection and repairs.** The option period is your window to inspect and negotiate. See my [Austin home inspection checklist](/blog/austin-home-inspection-checklist).
+5.  **Timeline.** A flexible closing date or a rent-back can matter to a seller more than a few thousand dollars.
+
+My [eight strategies for buying in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026) go deeper on each. If you own a home now, [buying before you sell](/blog/buy-before-you-sell-austin) covers the sequencing risk, and [how competitive the Austin market is](/blog/austin-housing-market-competitive) looks at the luxury tiers.
+
+## What should I check before I decide?
+
+Use this checklist as a planning tool, not advice.
+
+1.  **Run the payment at today's rate.** Use a quote from a licensed lender, not a hoped-for rate.
+2.  **Add property tax and insurance.** Ask which taxing units apply to the address, including any MUD or PID, and get an insurance quote before you offer.
+3.  **Check flood and drainage.** Read the seller's disclosure and review the FEMA flood map for the address. See my [flood zones guide](/blog/austin-flood-zones-homebuyers).
+4.  **Plan reserves.** Down payment, closing costs, moving costs, and a repair cushion. The right number depends on the home.
+5.  **Confirm your timeline.** If you may move within a few years, the cost of buying and selling again matters more than the market.
+6.  **Review the paperwork.** The Texas Real Estate Commission publishes contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts). Read my guide to the [Texas buyer representation agreement](/blog/buyer-representation-agreement-texas) and have a licensed Texas attorney explain anything unclear.
+7.  **Compare submarkets.** The City, Lakeway, and the luxury segment behave differently. Start with [home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+## What does the data not tell us?
+
+A confident answer without limits is not a service, so here are the limits.
+
+- **Agent Intel covers MLS-listed residential sales.** It misses private sales, and I pulled four segments, not every neighborhood.
+- **A median is not an appraisal.** It describes a group of homes, not yours.
+- **Rolling windows lag.** That is why I show November alone beside the 12-month view.
+- **Forecasts are opinions.** Fannie Mae's are national, and mine are labeled opinion.
+- **I did not pull foreclosure counts or insurance costs.** Either could change a specific decision.
+- **Unlock MLS had not published its November report as of December 3.** I used the October report and will update this post when November's arrives.
+
+:::faq
+Q: Is it a good time to buy a house in Austin?
+A: It can be, if the payment fits at today's 7.21% rate and you plan to stay several years. Buyers have negotiating room, with City homes closing about 3.07% below asking and 4.98 months of supply (Agent Intel, pulled December 3, 2026). If the numbers only work at a lower rate, waiting is a bet.
+
+Q: Should I buy a house in Austin now or wait for lower rates?
+A: Buy on today's payment, not on a hoped-for rate. Fannie Mae's November 2026 forecast projects 7.2% through 2027, but forecasts can be wrong either way. If you want a lower payment now, ask about a seller-paid rate buydown. A licensed lender can quote real numbers for your situation.
+
+Q: Is the Austin housing market going to crash?
+A: The data I pulled does not show a crash. The City's 12-month median is $566,500, down 1.48% from last year and 7.9% below its January 2023 peak window, after a one-time 2023 step down. A downturn is not impossible, but I do not predict one. Watch months of inventory, jobs, and rates.
+
+Q: Are Austin home prices going down?
+A: Slightly in the City, and it varies. The City's 12-month median is down 1.48%, Lakeway is down 2.58%, ZIP 78746 is up 2.93%, and the metro's $1M+ segment is up 1.48% (Agent Intel, pulled December 3, 2026). November's $535,000 median is lower, but monthly medians swing with the mix of homes sold.
+
+Q: What is the Austin housing market forecast for 2027?
+A: No one can forecast it with certainty. Fannie Mae's November 12, 2026 outlook is national: a 7.2% average rate and 0.6% home price growth for 2027. My own Austin scenarios, with ranges, are in my 2027 forecast post. They are opinions based on stated assumptions, and they are not guarantees.
+
+Q: How much is the monthly payment on a median Austin home?
+A: On my illustrative math, a $566,500 City of Austin median with 20% down at 7.21% has a principal and interest payment of about $3,079 a month. Homestead-adjusted property tax adds about $790 a month, for roughly $3,869, before insurance and HOA dues. A lender will give you an actual quote.
+
+Q: Is Austin a buyer's market right now?
+A: I would call it more balanced, with room for buyers to negotiate. City homes closed about 3.07% below asking and took a median of 42 days. Months of inventory is 4.98 over 12 months and 5.63 in November, below the 6 to 6.5 months that Texas A&M's real estate research center describes as balanced. Conditions vary by price tier and ZIP.
+
+Q: What should I do before I make an offer on a house in Austin?
+A: Get pre-approved and run the payment at today's rate. Ask for tax units, insurance quotes, and HOA documents. Check flood risk and plan your inspection during the option period. Review the current contract forms at trec.texas.gov and have a licensed attorney explain anything unclear. I can walk you through the process.
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), residential market statistics for the City of Austin (12-month, 3-month, and 1-month windows), ZIP 78746, Lakeway, and the Austin metro "Luxury (>$1M)" segment (Bastrop, Caldwell, Hays, Travis, and Williamson counties), windows through November 30, 2026, pulled December 3, 2026
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) and [PMMS history](https://www.freddiemac.com/pmms/docs/PMMS_history.csv), release of December 3, 2026
+- [Fannie Mae, Housing Forecast, November 2026](https://www.fanniemae.com/media/58571/display), Economic and Strategic Research Group, dated November 12, 2026
+- [Unlock MLS, October 2026 Central Texas Housing Report](https://www.unlockmls.com/news/october-2026-central-texas-housing-report), released November 11, 2026
+- [Texas Real Estate Research Center at Texas A&M University, Housing Markets, publication 1897](https://trerc.tamu.edu/wp-content/uploads/files/PDFs/Articles/1897.pdf), April 2009
+- [U.S. Bureau of Labor Statistics, Austin-Round Rock-San Marcos, TX, Metropolitan Area Data Tables](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm), accessed December 3, 2026
+- [U.S. Census Bureau, QuickFacts: Austin city, Texas](https://www.census.gov/quickfacts/austincitytexas), median household income 2020 to 2024 in 2024 dollars
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls) and [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf), used for the illustrative property tax line, as shown in my [cost of living guide](/blog/cost-of-living-in-austin)
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+## Want help deciding whether now is your time to buy?
+
+If you are weighing a purchase in Austin, Westlake, Lakeway, or the surrounding area, I can walk through the payment at today's rate, the numbers for a specific ZIP or address, and the questions to bring to your lender and insurance agent. [Contact me](/contact) for a private consult, or start with my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027) and my guide to [buying in a buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026).
+
+:::cta
+heading: Want help deciding whether now is your time to buy?
+button: Request a Private Consultation
+href: /contact
+:::
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, and premiums change, and every property and household is different. Confirm loan terms with a licensed lender, coverage and price with a licensed insurance agent, tax questions with a licensed tax professional, and contract rights with a licensed Texas attorney. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
+  },
+
   {
     id: "cost-of-living-in-austin",
     title: "Cost of Living in Austin, TX: 2026 Data Guide",
@@ -241,7 +620,9 @@ export const seoBlogPosts: BlogPost[] = [
     relatedPostIds: ["living-in-austin-tx", "austin-home-prices-by-zip-code", "austin-property-taxes-explained", "texas-homestead-exemption-2026", "best-austin-suburbs-2026"],
     image: blogCostOfLivingHero.url,
     heroImage: blogCostOfLivingHero.url,
-    content: `The cost of living in Austin is near the national average overall and well above it on housing. The U.S. Bureau of Economic Analysis puts Austin's 2024 all-items price level at 98.1 (U.S. = 100) and housing rents at 120.4 ([BEA](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)). Agent Intel shows a City of Austin median sale price of $566,778.
+    content: `For the decision itself, my [guide to whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) weighs December 2026 payments, prices, and negotiating room against waiting.
+
+The cost of living in Austin is near the national average overall and well above it on housing. The U.S. Bureau of Economic Analysis puts Austin's 2024 all-items price level at 98.1 (U.S. = 100) and housing rents at 120.4 ([BEA](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)). Agent Intel shows a City of Austin median sale price of $566,778.
 
 This article is general information for people weighing a move to Austin or a purchase here. I am a REALTOR®, not a financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure below carries its source and date, and any math I show is labeled illustrative. Confirm costs, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
@@ -981,7 +1362,9 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["austin-mortgage-rate-impact", "assumable-mortgage-austin", "how-to-prepare-house-for-sale-austin", "cost-to-sell-a-house-austin", "austin-housing-market-competitive"],
     image: blogRateBuydownHero.url,
     heroImage: blogRateBuydownHero.url,
-    content: `A seller-paid rate buydown is a closing concession that lowers a buyer's mortgage rate, temporarily (such as a 2-1 plan) or permanently with discount points. [Freddie Mac's Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) averaged 7.21% for a 30-year fixed loan as of November 25, 2026, far above the 2.65% weekly low on January 7, 2021.
+    content: `For how a buydown fits into the broader timing decision, see [is it a good time to buy a house in Austin?](/blog/is-it-a-good-time-to-buy-a-house-in-austin), with December 2026 market data and illustrative monthly payments.
+
+A seller-paid rate buydown is a closing concession that lowers a buyer's mortgage rate, temporarily (such as a 2-1 plan) or permanently with discount points. [Freddie Mac's Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) averaged 7.21% for a 30-year fixed loan as of November 25, 2026, far above the 2.65% weekly low on January 7, 2021.
 
 This article is general information for Austin sellers and buyers. It is not legal, financial, or lending advice, and it is not a loan offer or a rate quote. Confirm current loan-program rules with a licensed loan officer, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
@@ -7121,7 +7504,9 @@ A: A reservation is required every day of the week and is currently available th
     image: blogAustinHousingForecast2027,
     heroImage: blogAustinHousingForecast2027,
     imageAlt: "New homes at framing stage with ZIP System sheathing and a CAT skid steer on site",
-    content: `For the November 2026 figures on pricing, days on market and negotiation by price tier, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
+    content: `For a December 3, 2026 snapshot and the practical buying decision, see [is it a good time to buy a house in Austin?](/blog/is-it-a-good-time-to-buy-a-house-in-austin). It separates current data from forecasts and payment assumptions.
+
+For the November 2026 figures on pricing, days on market and negotiation by price tier, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
 
 A year ago this week, Fannie Mae told the country that mortgage rates would end 2026 at 5.9 percent. Freddie Mac's survey printed 6.95 percent on September 17, 2026, the daily trackers are above 7 percent, and on September 16 the Federal Reserve raised its policy rate for the first time since 2023. If you built a 2026 plan around the consensus forecast, you were off by a full point in the wrong direction.
 
@@ -14121,7 +14506,9 @@ Working with advisors who understand both the regulatory landscape and the local
     heroImage: blogBuyerMarketAustin2026,
     imageAlt: "An Austin homebuyer's planning desk with an 8-strategy checklist notebook, tablet showing a buyer's market chart, Texas mug, and house keys, with a stone Hill Country home and For Sale sign in the background",
     imageCaption: "Mid-2026 Austin: more inventory, longer days on market, and motivated sellers, but a 6.5% rate environment that rewards disciplined, well-structured offers.",
-    content: `For the November 2026 figures on pricing, days on market and negotiation by price tier, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
+    content: `Before choosing a negotiating strategy, see [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) for December 2026 pricing, mortgage payments, and buying-versus-waiting tradeoffs.
+
+For the November 2026 figures on pricing, days on market and negotiation by price tier, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
 
 Austin's real estate market has shifted in buyers' favor, with 5.3 months of inventory, homes closing 3-4% under list price, and sellers under genuine pressure, but navigating [how to buy a home in Austin](/austin-luxury-homes-for-sale) in a buyer's market still requires strategy given mortgage rates hovering near 6.5% and an uncertain Fed outlook. These eight tactics help buyers capitalize on current leverage while managing financing realities in mid-2026.
 

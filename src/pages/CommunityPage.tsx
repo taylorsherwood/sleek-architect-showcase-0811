@@ -59,6 +59,7 @@ const neighborhoodInsights: Record<string, { title: string; description: string;
     { title: "Best Luxury Neighborhoods in Austin", description: "Where Tarrytown ranks among Austin's most desirable addresses.", href: "/blog/best-luxury-neighborhoods-austin-texas" },
   ],
   "westlake-hills": [
+    { title: "Is It a Good Time to Buy a House in Austin?", description: "Compare current prices, payments, and negotiating room before deciding whether to buy or wait.", href: "/blog/is-it-a-good-time-to-buy-a-house-in-austin" },
     { title: "Cost of Living in Austin: 2026 Data Guide", description: "Compare West Lake Hills housing costs with Austin, plus taxes, utilities, and an ownership budget.", href: "/blog/cost-of-living-in-austin" },
     { title: "Rollingwood vs West Lake Hills", description: "A side-by-side comparison of two premier west Austin neighborhoods.", href: "/blog/rollingwood-vs-westlake-hills" },
     { title: "Best Luxury Neighborhoods in Austin", description: "Explore how West Lake Hills anchors Austin's luxury landscape.", href: "/blog/best-luxury-neighborhoods-austin-texas" },
@@ -95,6 +96,7 @@ const neighborhoodInsights: Record<string, { title: string; description: string;
     { title: "Top Investment Neighborhoods in Austin", description: "Master-planned communities in Austin's luxury landscape.", href: "/blog/top-investment-neighborhoods-austin" },
   ],
   "lakeway": [
+    { title: "Is It a Good Time to Buy a House in Austin?", description: "Compare current prices, payments, and negotiating room before deciding whether to buy or wait.", href: "/blog/is-it-a-good-time-to-buy-a-house-in-austin" },
     { title: "A Guide to Lakeway: Waterfront and Golf Course Living", description: "Everything buyers need to know about Lake Travis waterfront estates and resort-caliber living.", href: "/blog/guide-to-lakeway-waterfront-golf-living" },
     { title: "Bee Cave vs Lakeway for Luxury Buyers", description: "How Lakeway compares to its nearest Hill Country neighbor.", href: "/blog/bee-cave-vs-lakeway-luxury-buyers" },
     { title: "Best Neighborhoods Near Bee Cave", description: "How Lakeway fits into Austin's broader Hill Country corridor.", href: "/blog/best-neighborhoods-near-bee-cave" },

@@ -106,3 +106,6 @@
 - [x] Place the supplied Austin aerial under the mission statement panel; verified desktop and phone.
 - [x] Restore the original film still as the "Marketing in motion" poster and play the marketing film on every device; verify desktop and phone.
 - [x] Shorten the gap between The Journey of a Listing and the client testimonials by one third; verified desktop and phone.
+
+# Seller market gauge marker
+- [x] Make the buyer/seller slider's red marker the same diamond as the seller bullet points; verified desktop and phone.

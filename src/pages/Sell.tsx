@@ -207,6 +207,25 @@ const Sell = () => {
           <OptimizedImage src={privateImage.url} alt="Modern poolside home at dusk with illuminated interiors and a covered terrace" width={1920} height={1280} className="ev-photo-media" sizes="100vw" />
           <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>
         </section>
+        <section className="ev-section ev-market-intel" aria-label="Market conditions and expert insight">
+          <div className="ev-container">
+            <div className="ev-market ev-reference-block"><h2 className="sr-only">Austin market intelligence</h2><MarketBalanceGauge communityName="Greater Austin Metro" marketName="Austin Metro" eyebrow="Greater Austin Metro · Market Intelligence" /></div>
+            <article className="ev-reference-block ev-insight"><div><p className="ev-label">Expert Insight</p><h2>Austin Seller Market Conditions in 2026</h2></div>
+            <div className="ev-body">
+              <p>
+                Based on current Austin market data, sellers in premium neighborhoods are benefiting from limited inventory and sustained buyer demand. Homes in <Link to="/communities/westlake-hills" className="ev-link">West Lake Hills</Link>, <Link to="/communities/barton-creek" className="ev-link">Barton Creek</Link>, and <Link to="/communities/lake-austin" className="ev-link">Lake Austin</Link> that are properly staged and strategically priced continue to achieve strong results.
+              </p>
+              <p>
+                From recent transactions in the area, we're seeing the strongest outcomes for sellers who invest in professional marketing, including cinematic video, HDR photography, and custom property websites. The difference between a standard listing and a premium-marketed listing is measurable in both days on market and final sale price. Review our <Link to="/austin-luxury-market-report" className="ev-link">Austin luxury market report</Link> for current data.
+              </p>
+              <p>
+                Off-market selling has become an increasingly viable strategy for high-net-worth homeowners who value discretion. Echelon Property Group helps sellers evaluate whether a public or <Link to="/off-market-real-estate-austin" className="ev-link">private approach</Link> best serves their goals, based on the property's profile and the current competitive landscape. <Link to="/home-value-austin" className="ev-link">Get a free home valuation</Link> to understand where your property stands.
+              </p>
+            </div>
+
+            </article>
+          </div>
+        </section>
         <section className="ev-section"><div className="ev-container"><p className="ev-label">The Process</p><h2>A clear path, personally guided.</h2><ol className="ev-process-grid">{sellingSteps.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p className="ev-body">{description}</p></li>)}</ol></div></section>
         <section className="ev-section ev-platform" aria-labelledby="platform-title">
           <div className="ev-container">
@@ -248,21 +267,6 @@ const Sell = () => {
         </section>
         <section className="ev-section ev-reference" aria-label="Austin seller resources">
           <div className="ev-container">
-            <div className="ev-market ev-reference-block"><h2 className="sr-only">Austin market intelligence</h2><MarketBalanceGauge communityName="Greater Austin Metro" marketName="Austin Metro" eyebrow="Greater Austin Metro · Market Intelligence" /></div>
-            <article className="ev-reference-block ev-insight"><div><p className="ev-label">Expert Insight</p><h2>Austin Seller Market Conditions in 2026</h2></div>
-            <div className="ev-body">
-              <p>
-                Based on current Austin market data, sellers in premium neighborhoods are benefiting from limited inventory and sustained buyer demand. Homes in <Link to="/communities/westlake-hills" className="ev-link">West Lake Hills</Link>, <Link to="/communities/barton-creek" className="ev-link">Barton Creek</Link>, and <Link to="/communities/lake-austin" className="ev-link">Lake Austin</Link> that are properly staged and strategically priced continue to achieve strong results.
-              </p>
-              <p>
-                From recent transactions in the area, we're seeing the strongest outcomes for sellers who invest in professional marketing, including cinematic video, HDR photography, and custom property websites. The difference between a standard listing and a premium-marketed listing is measurable in both days on market and final sale price. Review our <Link to="/austin-luxury-market-report" className="ev-link">Austin luxury market report</Link> for current data.
-              </p>
-              <p>
-                Off-market selling has become an increasingly viable strategy for high-net-worth homeowners who value discretion. Echelon Property Group helps sellers evaluate whether a public or <Link to="/off-market-real-estate-austin" className="ev-link">private approach</Link> best serves their goals, based on the property's profile and the current competitive landscape. <Link to="/home-value-austin" className="ev-link">Get a free home valuation</Link> to understand where your property stands.
-              </p>
-            </div>
-
-            </article>
             <div className="ev-reference-block"><p className="ev-label">Seller Questions</p><h2>Frequently Asked Questions About Selling in Austin</h2><Accordion type="single" collapsible className="ev-faq">{faqs.map((faq, index) => <AccordionItem value={`faq-${index}`} key={faq.question}><AccordionTrigger>{faq.question}</AccordionTrigger><AccordionContent><p className="ev-body">{faq.answer}</p></AccordionContent></AccordionItem>)}</Accordion></div>
             <div className="ev-reference-block"><p className="ev-label">Featured Austin Communities</p><h2 className="sr-only">Explore Austin's premier neighborhoods</h2><nav aria-label="Featured Austin communities" className="ev-text-links">{communities.map(([name, slug]) => <Link className="ev-link" key={slug} to={`/communities/${slug}`}>{name}</Link>)}<Link className="ev-link" to="/communities">View all communities →</Link></nav></div>
             <div className="ev-reference-block"><p className="ev-label">Land &amp; Acreage Advisory</p><h2 className="sr-only">Land and development advisory</h2><div className="ev-text-links"><Link to="/land-ranch" className="ev-link">Texas Hill Country Ranches &amp; Acreage →</Link><Link to="/land-development" className="ev-link">Central Texas Development &amp; Strategic Acreage →</Link></div></div>

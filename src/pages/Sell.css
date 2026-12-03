@@ -122,6 +122,9 @@
 .ev-sell .ev-reference-block { padding-block: 56px; border-bottom: 1px solid hsl(var(--ev-rule)); }
 .ev-sell .ev-insight { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; }
 .ev-sell .ev-insight p + p { margin-top: 20px; }
+.ev-sell .ev-market-intel { padding-block: 120px 0; }
+.ev-sell .ev-market-intel .ev-reference-block { padding-block: 0; border-bottom: 0; }
+.ev-sell .ev-market-intel .ev-insight { margin-top: 88px; padding-top: 88px; border-top: 1px solid hsl(var(--ev-rule)); }
 .ev-sell .ev-faq [data-state] { border-color: hsl(var(--ev-rule)); }
 .ev-sell .ev-faq button { font-family: "Engel Voelkers Text", "Jost", sans-serif; font-size: 15px; font-weight: 400; text-align: left; line-height: 1.6; padding-block: 24px; color: hsl(var(--ev-ink)); }
 .ev-sell .ev-faq button:hover { text-decoration: none; }
@@ -189,6 +192,8 @@
  .ev-sell .ev-private h2 { font-size: 34px; }
  .ev-sell .ev-review blockquote { font-size: 22px; }
  .ev-sell .ev-reference-block { padding-block: 40px; }
+ .ev-sell .ev-market-intel { padding-block: 64px 0; }
+ .ev-sell .ev-market-intel .ev-insight { margin-top: 56px; padding-top: 56px; }
  .ev-sell .ev-text-links { gap: 20px 28px; }
  .ev-sell .ev-reference h2 { font-size: 28px; }
 }

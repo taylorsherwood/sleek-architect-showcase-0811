@@ -18,7 +18,7 @@ import sellHeroVideo from "@/assets/sell-hero-video.mp4";
 import sellHeroVideoPoster from "@/assets/sell-hero-video-poster.webp";
 import mobileHero from "@/assets/sell-hero-luxury-home.webp";
 import standardImage from "@/assets/seller-standard-marble-kitchen.webp.asset.json";
-import privateImage from "@/assets/spanish-oaks-private-sale.avif";
+import privateImage from "@/assets/seller-discretion-pool-home.webp.asset.json";
 import lakeLifestyle from "@/assets/testimonial-split-lake-austin.webp";
 import interiorLifestyle from "@/assets/testimonial-westlake-living-room.webp";
 import taylorPortrait from "@/assets/taylor-headshot.webp";
@@ -204,7 +204,7 @@ const Sell = () => {
           </div>
         </section>
         <section id="private-sale" className="ev-section ev-private ev-photo">
-          <OptimizedImage src={privateImage} alt="Private Spanish Oaks estate with a pool and landscaped grounds" width={1920} height={1080} className="ev-photo-media" sizes="100vw" />
+          <OptimizedImage src={privateImage.url} alt="Modern poolside home at dusk with illuminated interiors and a covered terrace" width={1920} height={1280} className="ev-photo-media" sizes="100vw" />
           <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>
         </section>
         <section className="ev-section"><div className="ev-container"><p className="ev-label">The Process</p><h2>A clear path, personally guided.</h2><ol className="ev-process-grid">{sellingSteps.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p className="ev-body">{description}</p></li>)}</ol></div></section>

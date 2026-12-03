@@ -10,7 +10,8 @@
   --ev-ink: 0 0% 5.098%;
   --ev-secondary: 0 0% 40%;
   --ev-paper: 0 0% 100%;
-  --ev-panel: 0 0% 95.686%;
+  --ev-panel: 40 13.043% 95.49%;
+  --ev-marker: 356.4706 94.8498% 45.6863%;
   --ev-rule: 0 0% 83.922%;
   --ev-photo-overlay: hsl(var(--ev-ink) / .43);
   --background: var(--ev-paper);

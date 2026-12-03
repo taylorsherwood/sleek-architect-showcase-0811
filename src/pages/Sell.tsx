@@ -37,6 +37,18 @@ const standards = [
   ["Global Exposure", "The Engel & Völkers network across 30+ countries plus luxury syndication."],
   ["Negotiation", "Disciplined representation through inspection, appraisal, and close."],
 ];
+const brandAdvantages = [
+  ["Brand recognition", "Buyers and agents worldwide already trust the name on your sign."],
+  ["Bespoke experience", "A strategy built around your home, your timing, and your privacy."],
+  ["Collaborative global network", "Referrals from Engel & Völkers advisors in 30+ countries."],
+  ["Culture of service", "Founder-led, with direct access to Taylor from start to close."],
+  ["Distinctive marketing", "Editorial presentation, never a template listing."],
+  ["Exclusively Engel & Völkers", "Platforms and publications only our network can offer."],
+  ["Iconic shop experience", "Our Austin shop on Bee Caves Road, a home for your sale."],
+  ["The journey of a listing", "Clear stages, so you always know what comes next."],
+  ["Luxury lifestyle brand", "Your home positioned for buyers who buy a way of life."],
+  ["Local expertise", "Neighborhood-level knowledge across Travis, Williamson, and Hays counties."],
+];
 const sellingSteps = [
   ["Listing Preparation", "We assess your home's condition and market position, then guide staging and preparation before launch."],
   ["Strategic Pricing", "MLS data, private sale comparisons, and neighborhood trends inform a precise pricing strategy."],
@@ -166,6 +178,14 @@ const Sell = () => {
           </div>
           <figure className="ev-lifestyle-lake"><OptimizedImage src={lakeLifestyle} alt="Lake Austin outdoor living with an infinity pool, shaded terraces, and Hill Country views" width={1536} height={1024} sizes="100vw" /></figure>
         </section>
+        <section className="ev-section ev-advantage">
+          <div className="ev-container">
+            <p className="ev-label">THE ENGEL &amp; VÖLKERS ADVANTAGE</p>
+            <h2>What our brand means for your sale.</h2>
+            <ul className="ev-advantage-grid">{brandAdvantages.map(([label, benefit]) => <li key={label}><h3>{label}</h3><p className="ev-body">{benefit}</p></li>)}</ul>
+            <figure className="ev-statement-panel"><blockquote className="ev-serif">Every feature of our brand, tailored <em>to your home.</em></blockquote></figure>
+          </div>
+        </section>
         <section className="ev-section ev-standard">
           <div className="ev-container ev-standard-grid">
             <OptimizedImage src={standardImage} alt="Austin estate with a pool, covered terrace, and sunset views" width={1000} height={1300} className="ev-standard-image" sizes="(max-width: 767px) 100vw, 45vw" />
@@ -176,8 +196,8 @@ const Sell = () => {
         </section>
         <section className="ev-section ev-panel">
           <div className="ev-container">
-            <figure className="ev-brand-statement">
-              <blockquote className="ev-serif"><span>We link together the aspirations of people around the world.</span><span>With total passion.</span></blockquote>
+            <figure className="ev-brand-statement ev-statement-panel">
+              <blockquote className="ev-serif"><span>We link together the aspirations of people around the world.</span><span><em>With total passion.</em></span></blockquote>
               <div className="ev-brand-rule" aria-hidden="true" />
               <figcaption className="ev-label">ENGEL &amp; VÖLKERS</figcaption>
             </figure>

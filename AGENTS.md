@@ -7,7 +7,7 @@
 - Keep the homepage office inventory feed separate from the consolidated seller editorial page so seller presentation does not alter inventory elsewhere.
 - Reuse the testimonial data on the homepage and Sell, with a seller-only single-quote presentation so review content stays synchronized without coupling page layouts.
 - Scope seller typography, palette and editorial layout to the seller content and its newsletter only; preserve shared navigation, footer marks, footer navigation and advisor styling outside that scope.
-- Use the existing site font families for seller editorial typography and reuse lazy-loaded site photography for image pauses so seller styling stays consistent without a separate licensed-font dependency.
+- Use a system Georgia serif with the shared sans-serif for seller editorial typography and reuse lazy-loaded site photography; route-scoped presentation avoids licensed-font dependencies and changes to shared chrome.
 - Keep seller proof figures in a separately tested configuration so page-specific updates do not change shared career counters.
 - Preserve the seller consultation validation and submission handlers when restyling the form so tracking and routing remain unchanged.
 - Expose only two rasterized opening pages for the relocation preview; attempted page turns open the existing lead gate before the private PDF reader loads.

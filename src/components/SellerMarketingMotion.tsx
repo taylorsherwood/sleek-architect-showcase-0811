@@ -2,8 +2,9 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import marketingAerial from "@/assets/sell/marketing-aerial.webp.asset.json";
 const marketingVideo = "https://res.cloudinary.com/dp4xn1jto/video/upload/q_90,br_8m,f_mp4/My_Movie_4_gxjr7u";
-const marketingPoster = "https://res.cloudinary.com/dp4xn1jto/video/upload/so_2,f_webp,q_90/My_Movie_4_gxjr7u";
+const marketingPoster = marketingAerial.url;
 
 export default function SellerMarketingMotion() {
   const sectionRef = useRef<HTMLElement>(null);

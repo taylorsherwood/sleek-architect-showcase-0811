@@ -46,8 +46,8 @@ export default function SellerMarketingMotion() {
     <section ref={sectionRef} className="ev-photo ev-marketing-motion" aria-labelledby="marketing-motion-title">
       <video ref={videoRef} poster={marketingPoster} muted loop playsInline preload="none" aria-hidden="true" className="ev-photo-media" width={1920} height={1080} />
       <div className="ev-container">
-        <p className="ev-label">IMAGE IN MOTION</p>
-        <h2 id="marketing-motion-title">Marketing in motion.<br /><span>That <em>Moves</em> Buyers.</span></h2>
+        <p className="ev-label">MARKETING IN MOTION</p>
+        <h2 id="marketing-motion-title">Marketing<br /><span>That <em>Moves</em> Buyers.</span></h2>
         <p className="ev-motion-position">Most agents list. We position.</p>
         <p className="ev-body">Cinematic presentation is part of how we position exceptional homes to stand apart, attract attention, and drive stronger perceived value.</p>
         <div className="ev-actions"><Button asChild variant="link" className="ev-motion-link"><Link to="/contact">See how your property would be positioned <ArrowRight size={16} aria-hidden="true" /></Link></Button></div>

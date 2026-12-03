@@ -183,7 +183,7 @@ const Sell = () => {
         <section className="ev-section ev-philosophy">
           <div className="ev-container ev-split">
             <div><p className="ev-label">Our Approach</p><h2>Fewer clients.<br />Deeper attention.</h2></div>
-            <p className="ev-body">Echelon Property Group intentionally limits the number of homes we represent at any one time. Taylor sets the strategy for every listing, and our team carries it through with precision, from first walkthrough to closing table. The result is a sale that is positioned, not simply listed.</p>
+            <div className="ev-body"><p>Echelon Property Group intentionally limits the number of homes we represent at any one time.</p><p>Taylor sets the strategy for every listing, and our team carries it through with precision, from first walkthrough to closing table. The result is a sale that is positioned, not simply listed.</p></div>
           </div>
           <figure className="ev-lifestyle-lake"><OptimizedImage src={lakeLifestyle} alt="Lake Austin outdoor living with an infinity pool, shaded terraces, and Hill Country views" width={1536} height={1024} sizes="100vw" /></figure>
         </section>

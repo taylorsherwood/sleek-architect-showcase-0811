@@ -10,7 +10,6 @@ import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import MarketBalanceGauge from "@/components/market-intel/MarketBalanceGauge";
-import SellerListingJourney from "@/components/SellerListingJourney";
 import { testimonials } from "@/components/Testimonials";
 import { sellerProof } from "@/config/sellerProof";
 import sellHeroVideo from "@/assets/sell-hero-video.mp4";
@@ -20,6 +19,7 @@ import standardImage from "@/assets/sell-private-approach-kitchen.webp";
 import privateImage from "@/assets/spanish-oaks-private-sale.avif";
 import lakeLifestyle from "@/assets/testimonial-split-lake-austin.webp";
 import interiorLifestyle from "@/assets/testimonial-westlake-living-room.webp";
+import taylorPortrait from "@/assets/taylor-headshot.webp";
 import "./Sell.css";
 const Footer = lazy(() => import("@/components/Footer"));
 const valuationUrl = "https://taylorsherwood.lofty.me/propertyvalue";
@@ -35,20 +35,16 @@ const standards = [
   ["Positioning", "Pricing strategy built from MLS, off-market, and private sale data."],
   ["Presentation", "Staging direction, architectural photography, cinematic film, aerial, and 3D tours."],
   ["Private Audience", "Broker previews, curated buyer outreach, and select off-market networks before and alongside public launch."],
-  ["Global Exposure", "The Engel & Völkers network across 30+ countries plus luxury syndication."],
+  ["Global Exposure", "Engel & Völkers reach, deployed with an Echelon Property Group strategy."],
   ["Negotiation", "Disciplined representation through inspection, appraisal, and close."],
 ];
 const brandAdvantages = [
   ["Brand recognition", "Buyers and agents worldwide already trust the name on your sign."],
-  ["Bespoke experience", "A strategy built around your home, your timing, and your privacy."],
   ["Collaborative global network", "Referrals from Engel & Völkers advisors in 30+ countries."],
-  ["Culture of service", "Founder-led, with direct access to Taylor from start to close."],
   ["Distinctive marketing", "Editorial presentation, never a template listing."],
-  ["Exclusively Engel & Völkers", "Platforms and publications only our network can offer."],
-  ["Iconic shop experience", "Our Austin shop on Bee Caves Road, a home for your sale."],
-  ["The journey of a listing", "Clear stages, so you always know what comes next."],
   ["Luxury lifestyle brand", "Your home positioned for buyers who buy a way of life."],
-  ["Local expertise", "Neighborhood-level knowledge across Travis, Williamson, and Hays counties."],
+  ["Iconic shop experience", "Our Austin shop on Bee Caves Road, a home for your sale."],
+  ["Culture of service", "Founder-led, with direct access to Taylor from start to close."],
 ];
 const sellingSteps = [
   ["Listing Preparation", "We assess your home's condition and market position, then guide staging and preparation before launch."],
@@ -146,7 +142,7 @@ const Sell = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <SEOHead title="Sell Your Austin Home" description="Boutique, founder-led luxury home selling in Austin. Private and public sale strategies, Engel & Völkers global reach, and personal representation by Taylor Sherwood." canonical="https://www.echelonpropertygroup.com/sell" />
+      <SEOHead title="Sell Your Austin Home" description="Founder-led luxury home selling in Austin with Taylor Sherwood of Echelon Property Group. Private and public sale strategies, off-market expertise, and Engel & Völkers global reach." canonical="https://www.echelonpropertygroup.com/sell" />
       <SchemaMarkup schema={realEstateAgentSchema} />
       <SchemaMarkup schema={createBreadcrumbSchema([{ name: "Home", url: "https://www.echelonpropertygroup.com/" }, { name: "Sell Your Home", url: "https://www.echelonpropertygroup.com/sell" }])} />
       <SchemaMarkup schema={createFAQSchema(faqs)} />
@@ -156,9 +152,9 @@ const Sell = () => {
           <OptimizedImage src={mobileHero} alt="An exceptional Austin home overlooking the pool and grounds" width={1920} height={1080} priority className="ev-photo-media md:hidden" sizes="100vw" />
           <video ref={heroVideoRef} poster={sellHeroVideoPoster} muted playsInline loop preload="none" aria-hidden="true" className="ev-photo-media hidden md:block" width={1920} height={1080} />
           <div className="ev-container">
-            <p className="ev-label">Private Seller Representation</p>
+            <p className="ev-label">ECHELON PROPERTY GROUP</p>
             <h1 id="sell-title">The Art of Selling<br className="hidden md:block" /> Exceptional Homes.</h1>
-            <p className="ev-body">A boutique, founder-led approach for Austin's finest properties. Every listing is guided personally by <Link to="/taylor-sherwood" className="ev-link">Taylor Sherwood</Link>, with the global reach of Engel &amp; Völkers.</p>
+            <p className="ev-body">Founder-led representation for Austin's finest homes. Every sale is guided personally by <Link to="/taylor-sherwood" className="ev-link">Taylor Sherwood</Link>, from first walkthrough to closing table.</p>
             <div className="ev-actions">
               <Button asChild variant="outline" className="ev-button"><a href="#consultation" onClick={event => { event.preventDefault(); document.getElementById("consultation")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }}>Request a Private Consultation</a></Button>
               <Button asChild variant="outline" className="ev-button"><a href={valuationUrl}>Discover Your Home's Value</a></Button>
@@ -170,6 +166,16 @@ const Sell = () => {
             <div><p className="ev-serif ev-proof-number">{sellerProof.listToSalePercent}%</p><p className="ev-label">List to Sale Price</p></div>
             <div><p className="ev-serif ev-proof-number">{sellerProof.averageDaysOnMarket}</p><p className="ev-label">Average Days on Market</p></div>
             <div><p className="ev-serif ev-proof-number">${sellerProof.careerSalesMillions}M+</p><p className="ev-label">Career Sales</p></div>
+            <div><p className="ev-serif ev-proof-number">{sellerProof.transactions}+</p><p className="ev-label">Transactions</p></div>
+          </div>
+        </section>
+        <section className="ev-section ev-meet" aria-labelledby="meet-taylor-title">
+          <div className="ev-container">
+            <div className="ev-meet-grid">
+              <OptimizedImage src={taylorPortrait} alt="Taylor Sherwood, Founder, Echelon Property Group" width={800} height={1000} className="ev-taylor-portrait" sizes="(max-width: 767px) 100vw, 45vw" />
+              <div><p className="ev-label">FOUNDER, ECHELON PROPERTY GROUP</p><h2 id="meet-taylor-title">Your sale, in Taylor's hands.</h2><p className="ev-body">For more than eleven years, Taylor Sherwood has represented Austin's most discerning sellers across Travis, Williamson, and Hays counties. The majority of his career volume has come from private, relationship-driven, and off-market transactions, a network that quietly works for every home he represents. When you list with Echelon Property Group, you are not handed to a team of strangers. You work with Taylor.</p><p className="mt-8"><Link to="/taylor-sherwood" className="ev-link">About Taylor →</Link></p></div>
+            </div>
+            <figure className="ev-statement-panel ev-taylor-statement"><blockquote className="ev-serif">One advisor. <em>Complete attention.</em></blockquote></figure>
           </div>
         </section>
         <section className="ev-section ev-philosophy">
@@ -179,14 +185,6 @@ const Sell = () => {
           </div>
           <figure className="ev-lifestyle-lake"><OptimizedImage src={lakeLifestyle} alt="Lake Austin outdoor living with an infinity pool, shaded terraces, and Hill Country views" width={1536} height={1024} sizes="100vw" /></figure>
         </section>
-        <section className="ev-section ev-advantage">
-          <div className="ev-container">
-            <p className="ev-label">THE ENGEL &amp; VÖLKERS ADVANTAGE</p>
-            <h2>What our brand means for your sale.</h2>
-            <ul className="ev-advantage-grid">{brandAdvantages.map(([label, benefit]) => <li key={label}><h3>{label}</h3><p className="ev-body">{benefit}</p></li>)}</ul>
-            <figure className="ev-statement-panel"><blockquote className="ev-serif">Every feature of our brand, tailored <em>to your home.</em></blockquote></figure>
-          </div>
-        </section>
         <section className="ev-section ev-standard">
           <div className="ev-container ev-standard-grid">
             <OptimizedImage src={standardImage} alt="Austin estate with a pool, covered terrace, and sunset views" width={1000} height={1300} className="ev-standard-image" sizes="(max-width: 767px) 100vw, 45vw" />
@@ -195,27 +193,33 @@ const Sell = () => {
             </div>
           </div>
         </section>
-        <section className="ev-section ev-panel">
+        <section className="ev-section ev-off-market" aria-labelledby="off-market-advantage-title">
+          <div className="ev-container ev-split">
+            <div><p className="ev-label">PRIVATE NETWORK</p><h2 id="off-market-advantage-title">Many of Austin's best homes trade quietly.</h2></div>
+            <div><p className="ev-body">Taylor's private buyer relationships, broker networks, and investor contacts give your home an audience before it ever reaches the MLS, and an option to never reach it at all.</p><p className="mt-8"><a href="#private-sale" className="ev-link" onClick={event => { event.preventDefault(); document.getElementById("private-sale")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }}>Explore the private sale approach →</a></p></div>
+          </div>
+        </section>
+        <section id="private-sale" className="ev-section ev-private ev-photo">
+          <OptimizedImage src={privateImage} alt="Private Spanish Oaks estate with a pool and landscaped grounds" width={1920} height={1080} className="ev-photo-media" sizes="100vw" />
+          <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>
+        </section>
+        <section className="ev-section"><div className="ev-container"><p className="ev-label">The Process</p><h2>A clear path, personally guided.</h2><ol className="ev-process-grid">{sellingSteps.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p className="ev-body">{description}</p></li>)}</ol></div></section>
+        <section className="ev-section ev-platform" aria-labelledby="platform-title">
           <div className="ev-container">
+            <p className="ev-label">BACKED BY ENGEL &amp; VÖLKERS</p><h2 id="platform-title">A global platform behind a local advisor.</h2>
+            <ul className="ev-advantage-grid">{brandAdvantages.map(([label, benefit]) => <li key={label}><h3>{label}</h3><p className="ev-body">{benefit}</p></li>)}</ul>
+            <div className="ev-partners" aria-label="Media partners">{["Robb Report", "Mansion Global", "The Wall Street Journal", "Barron's", "JamesEdition", "Unique Homes", "LuxuryEstate"].map(name => <span className="ev-label" key={name}>{name}</span>)}</div>
+            <div className="ev-reach-stats">{[["1.6B", "Monthly Media Impressions"], ["7.3M", "Property Views"], ["30+", "Countries"], ["5", "Language Editions"]].map(([value, label]) => <div key={label}><p className="ev-serif">{value}</p><p className="ev-label">{label}</p></div>)}</div>
             <figure className="ev-brand-statement ev-statement-panel">
               <blockquote className="ev-serif"><span>We link together the aspirations of people around the world.</span><span><em>With total passion.</em></span></blockquote>
               <div className="ev-brand-rule" aria-hidden="true" />
               <figcaption className="ev-label">ENGEL &amp; VÖLKERS</figcaption>
             </figure>
-            <div className="ev-reach-intro"><p className="ev-label">Engel &amp; Völkers Network</p><h2>Local discretion.<br />Global audience.</h2><p className="ev-body">Austin expertise, connected to a worldwide audience. Through Engel &amp; Völkers, your home reaches discerning buyers and trusted advisors across borders, supported by a considered presence in leading property and lifestyle publications.</p></div>
-            <div className="ev-partners" aria-label="Media partners">{["Robb Report", "Mansion Global", "The Wall Street Journal", "Barron's", "JamesEdition", "Unique Homes", "LuxuryEstate"].map(name => <span className="ev-label" key={name}>{name}</span>)}</div>
-            <div className="ev-reach-stats">{[["1.6B", "Monthly Media Impressions"], ["7.3M", "Property Views"], ["30+", "Countries"], ["5", "Language Editions"]].map(([value, label]) => <div key={label}><p className="ev-serif">{value}</p><p className="ev-label">{label}</p></div>)}</div>
           </div>
         </section>
-        <SellerListingJourney />
-        <section className="ev-section ev-private ev-photo">
-          <OptimizedImage src={privateImage} alt="Private Spanish Oaks estate with a pool and landscaped grounds" width={1920} height={1080} className="ev-photo-media" sizes="100vw" />
-          <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>
-        </section>
-        <section className="ev-section"><div className="ev-container"><p className="ev-label">The Process</p><h2>A clear path, personally guided.</h2><ol className="ev-process-grid">{sellingSteps.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p className="ev-body">{description}</p></li>)}</ol></div></section>
         <figure className="ev-lifestyle-interior"><OptimizedImage src={interiorLifestyle} alt="Austin living room with warm wood ceilings, floor-to-ceiling windows, and skyline views" width={1600} height={1206} sizes="100vw" /></figure>
         <section className="ev-section ev-reviews" aria-labelledby="seller-perspectives">
-          <div className="ev-container"><p className="ev-label">Client Perspectives</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
+          <div className="ev-container"><p className="ev-label">WHAT CLIENTS SAY ABOUT TAYLOR</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
             <div role="region" aria-roledescription="carousel" aria-label="Client perspectives" tabIndex={0} onKeyDown={event => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); moveReview(event.key === "ArrowLeft" ? -1 : 1); } }}>
               {testimonials.map((review, index) => <figure key={review.name} className="ev-review" hidden={index !== activeReview} aria-label={`${index + 1} of ${testimonials.length}`}><blockquote>“{review.quote.replace(/[—–]/g, ",")}”</blockquote><figcaption>{review.name}<br />{review.type} · {review.context}</figcaption></figure>)}
               <div className="ev-review-controls"><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(-1)} aria-label="Previous client review">Previous</Button><span className="ev-label !m-0" aria-live="polite">{String(activeReview + 1).padStart(2, "0")} / {String(testimonials.length).padStart(2, "0")}</span><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(1)} aria-label="Next client review">Next</Button></div>
@@ -226,7 +230,7 @@ const Sell = () => {
         <section id="consultation" className="ev-section">
           <div className="ev-container">
             <div className="ev-split">
-              <div><p className="ev-label">Private Consultation</p><h2>Begin with a conversation.</h2><p className="ev-body">Share a few details and Taylor will personally reach out within one business day. Every inquiry is confidential.</p><p className="mt-8"><a className="ev-link" href={valuationUrl}>Discover your home's value →</a></p></div>
+              <div><p className="ev-label">Private Consultation</p><h2>Begin with a conversation with Taylor.</h2><div className="ev-consult-advisor"><OptimizedImage src={taylorPortrait} alt="Taylor Sherwood" width={80} height={100} className="ev-consult-headshot" sizes="80px" /><p className="ev-serif ev-signature">Taylor Sherwood, Founder, Echelon Property Group</p></div><p className="ev-body">Share a few details and Taylor will personally reach out within one business day. Every inquiry is confidential.</p><p className="mt-8"><a className="ev-link" href={valuationUrl}>Discover your home's value →</a></p></div>
               <form onSubmit={handleConSubmit} noValidate className="ev-form" aria-label="Request a listing consultation">
                 <div><label htmlFor="con-name" className="ev-label">Full name</label><input id="con-name" name="name" type="text" autoComplete="name" maxLength={100} placeholder="Your full name" value={conForm.name} onChange={handleConChange} aria-invalid={!!conErrors.name} aria-describedby={conErrors.name ? "con-name-error" : undefined} />{conErrors.name && <p id="con-name-error" role="alert" className="ev-form-error">{conErrors.name}</p>}</div>
                 <div><label htmlFor="con-email" className="ev-label">Email</label><input id="con-email" name="email" type="email" autoComplete="email" maxLength={255} placeholder="Your email address" value={conForm.email} onChange={handleConChange} aria-invalid={!!conErrors.email} aria-describedby={conErrors.email ? "con-email-error" : undefined} />{conErrors.email && <p id="con-email-error" role="alert" className="ev-form-error">{conErrors.email}</p>}</div>

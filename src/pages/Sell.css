@@ -91,7 +91,8 @@
 .ev-sell .ev-market * { font-family: "Jost", sans-serif !important; color: hsl(var(--ev-secondary)) !important; border-color: hsl(var(--ev-rule)) !important; }
 .ev-sell .ev-market h3, .ev-sell .ev-market .font-display { font-family: Georgia, "Times New Roman", serif !important; color: hsl(var(--ev-ink)) !important; }
 .ev-sell .ev-market [role='img'], .ev-sell .ev-market [role='img'] > div { background: hsl(var(--ev-rule)) !important; }
-.ev-sell .ev-market .gauge-dot-pulse { background: hsl(var(--ev-ink)) !important; animation: none !important; }
+.ev-sell .ev-market .gauge-dot-pulse { background: hsl(var(--ev-marker)) !important; animation: none !important; }
+.ev-sell .ev-market .gauge-dot-pulse::after { background: hsl(var(--ev-marker)); }
 .ev-sell .ev-market .whitespace-pre-line { white-space: normal; }
 .ev-sell-footer > footer > section { --ev-ink: 0 0% 5.098%; --ev-secondary: 0 0% 40%; --ev-paper: 0 0% 100%; --ev-rule: 0 0% 83.922%; background: hsl(var(--ev-paper)) !important; padding: 80px 24px 120px !important; }
 .ev-sell-footer > footer > section::before, .ev-sell-footer > footer > section::after { display: none !important; }

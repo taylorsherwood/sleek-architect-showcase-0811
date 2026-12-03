@@ -1,5 +1,5 @@
 import blogHomeInspectionHero from "@/assets/blog/austin-home-inspection-option-period.webp.asset.json";
-import blogLivingInAustinHero from "@/assets/blog/austin-skyline-auditorium-shores.webp.asset.json";
+import blogLivingInAustinHero from "@/assets/blog/living-austin-lady-bird-lake.webp.asset.json";
 import blogAustinCompetitiveHero from "@/assets/blog/austin-housing-market-competitive.webp.asset.json";
 import blogTheHillsHero from "@/assets/blog/the-hills-lakeway-golf-aerial.webp.asset.json";
 import blogTarrytownHero from "@/assets/blog/tarrytown-shopping-center.webp.asset.json";
@@ -2606,7 +2606,7 @@ This article is for general information only. It is not legal advice, not a prop
     category: "RELOCATION",
     keywords: "living in Austin TX, what is it like to live in Austin, pros and cons of living in Austin, cost of living Austin, Austin property taxes, Austin weather, moving to Austin 2026",
     aboutPlaces: ["Austin, Texas", "Travis County, Texas"],
-    imageAlt: "Downtown Austin skyline at dusk seen from the lawn at Auditorium Shores, with people picnicking on the grass",
+    imageAlt: "Downtown Austin skyline above Lady Bird Lake, with kayakers on the water and trees lining the shore",
     relatedPostIds: ["moving-to-austin-texas-complete-relocation-guide", "austin-housing-market-competitive", "austin-property-taxes-explained", "living-in-westlake-hills-austin"],
     image: blogLivingInAustinHero.url,
     heroImage: blogLivingInAustinHero.url,

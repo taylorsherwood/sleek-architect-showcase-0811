@@ -12,6 +12,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import MarketBalanceGauge from "@/components/market-intel/MarketBalanceGauge";
 import { testimonials } from "@/components/Testimonials";
 import { sellerProof } from "@/config/sellerProof";
+import SellerMarketingMotion from "@/components/SellerMarketingMotion";
 import sellHeroVideo from "@/assets/sell-hero-video.mp4";
 import sellHeroVideoPoster from "@/assets/sell-hero-video-poster.webp";
 import mobileHero from "@/assets/sell-hero-luxury-home.webp";
@@ -193,6 +194,7 @@ const Sell = () => {
             </div>
           </div>
         </section>
+        <SellerMarketingMotion />
         <section className="ev-section ev-off-market" aria-labelledby="off-market-advantage-title">
           <div className="ev-container ev-split">
             <div><p className="ev-label">PRIVATE NETWORK</p><h2 id="off-market-advantage-title">Many of Austin's best homes trade quietly.</h2></div>

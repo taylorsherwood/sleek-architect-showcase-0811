@@ -178,6 +178,23 @@
 .ev-sell .ev-taylor-statement { margin-top: 72px; padding-block: 52px; }
 .ev-sell .ev-meet + .ev-philosophy { padding-top: 0; }
 .ev-sell .ev-off-market { padding-top: 0; }
+.ev-sell .ev-marketing-motion { min-height: 560px; height: 95svh; display: flex; align-items: center; padding-block: 80px 128px; margin-bottom: 140px; overflow: hidden; }
+.ev-sell .ev-marketing-motion::after { background: linear-gradient(to right, hsl(var(--ev-ink) / .72), hsl(var(--ev-ink) / .45) 40%, hsl(var(--ev-ink) / .1) 100%); }
+.ev-sell .ev-marketing-motion .ev-label { color: hsl(var(--gold)); }
+.ev-sell .ev-marketing-motion h2 { max-width: 660px; font-size: 46px; line-height: 1.2; }
+.ev-sell .ev-marketing-motion h2 span { font-size: 40px; }
+.ev-sell .ev-marketing-motion em { font-style: italic; }
+.ev-sell .ev-marketing-motion .ev-body { max-width: 440px; }
+.ev-sell .ev-motion-position { font-size: 15px; margin-bottom: 20px; }
+.ev-sell .ev-motion-link { height: auto; white-space: normal; padding: 0 0 6px; text-align: left; justify-content: flex-start; font-size: 11px; text-transform: uppercase; font-weight: 400; gap: 12px; border-bottom: 1px solid hsl(var(--gold)); text-decoration: none; }
+.ev-sell .ev-motion-link:hover { color: hsl(var(--gold)) !important; text-decoration: none; }
+@media (max-width: 767px) {
+ .ev-sell .ev-marketing-motion { min-height: 560px; padding-block: 64px 96px; margin-bottom: 80px; }
+ .ev-sell .ev-marketing-motion::after { background: var(--ev-photo-overlay); }
+ .ev-sell .ev-marketing-motion h2 { font-size: 30px; }
+ .ev-sell .ev-marketing-motion h2 span { font-size: 28px; }
+ .ev-sell .ev-motion-link { font-size: 10px; }
+}
 .ev-sell #private-sale { scroll-margin-top: 110px; }
 .ev-sell .ev-platform { padding-top: 0; }
 .ev-sell .ev-platform .ev-brand-statement { margin: 72px 0 0; }

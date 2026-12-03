@@ -10,6 +10,7 @@ import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import MarketBalanceGauge from "@/components/market-intel/MarketBalanceGauge";
+import SellerListingJourney from "@/components/SellerListingJourney";
 import { testimonials } from "@/components/Testimonials";
 import { sellerProof } from "@/config/sellerProof";
 import sellHeroVideo from "@/assets/sell-hero-video.mp4";
@@ -206,6 +207,7 @@ const Sell = () => {
             <div className="ev-reach-stats">{[["1.6B", "Monthly Media Impressions"], ["7.3M", "Property Views"], ["30+", "Countries"], ["5", "Language Editions"]].map(([value, label]) => <div key={label}><p className="ev-serif">{value}</p><p className="ev-label">{label}</p></div>)}</div>
           </div>
         </section>
+        <SellerListingJourney />
         <section className="ev-section ev-private ev-photo">
           <OptimizedImage src={privateImage} alt="Private Spanish Oaks estate with a pool and landscaped grounds" width={1920} height={1080} className="ev-photo-media" sizes="100vw" />
           <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>

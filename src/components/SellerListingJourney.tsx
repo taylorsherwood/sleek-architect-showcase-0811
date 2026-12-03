@@ -1,0 +1,74 @@
+import { useEffect, useRef } from "react";
+import digitalVideo from "@/assets/marketing-digital.mp4.asset.json";
+import digitalPoster from "@/assets/marketing-digital-poster.webp.asset.json";
+import printImage from "@/assets/gg-magazine-editorial.webp.asset.json";
+import localImage from "@/assets/local-presence-sold-sign.webp.asset.json";
+
+const pillars = [
+  {
+    title: "Digital Experience",
+    image: digitalPoster.url,
+    description: "Architectural photography, cinematic film, and a considered digital presence bring your home to a qualified audience.",
+    stats: [["1.6B", "Monthly Media Impressions"], ["5.7M", "Monthly Search Impressions"], ["7.3M", "Monthly Property Views"], ["21,000", "Monthly Online Client Inquiries"]],
+    source: "Sources: Multiple media sources. Engel & Völkers Americas 2025-2026 data.",
+  },
+  {
+    title: "Print & Editorial",
+    image: printImage.url,
+    description: "High-design collateral and editorial-quality materials that elevate perception.",
+    stats: [["275K", "Readers Per Issue"], ["4", "Issues Per Year"], ["30+", "Countries In Print"], ["5", "Language Editions"]],
+    source: "Sources: GG Magazine editorial data, 2026.",
+  },
+  {
+    title: "Local Presence",
+    image: localImage.url,
+    description: "Strategic on-the-ground marketing that creates visibility and momentum where it matters.",
+    stats: [["50", "Austin Neighborhood Guides"], ["145+", "Market Intelligence Reports"], ["21+", "Years in Austin"], ["200+", "Transactions Closed"]],
+    source: "Sources: Echelon Property Group market library and transaction record, 2026.",
+  },
+];
+
+export default function SellerListingJourney() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let visible = false;
+    const update = () => {
+      if (visible && !motion.matches) void video.play().catch(() => {});
+      else video.pause();
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      update();
+    }, { threshold: 0.2 });
+    observer.observe(video);
+    motion.addEventListener("change", update);
+    return () => { observer.disconnect(); motion.removeEventListener("change", update); video.pause(); };
+  }, []);
+
+  return (
+    <section className="ev-section ev-journey" aria-labelledby="listing-journey-title">
+      <div className="ev-container">
+        <header className="ev-journey-heading">
+          <p className="ev-label">The Journey of a Listing</p>
+          <h2 id="listing-journey-title">Three Pillars of Premium Presentation</h2>
+        </header>
+        <div className="ev-journey-grid">
+          {pillars.map((pillar, index) => (
+            <article key={pillar.title}>
+              <div className="ev-journey-media">
+                {index === 0 ? <video ref={videoRef} src={digitalVideo.url} poster={pillar.image} muted loop playsInline controls preload="none" aria-label="Digital Experience listing film" /> : <img src={pillar.image} alt={pillar.title === "Print & Editorial" ? "Engel & Völkers GG Magazine editorial presentation" : "Engel & Völkers sold sign outside an Austin home"} loading="lazy" decoding="async" width={800} height={600} sizes="(max-width: 767px) 100vw, 33vw" />}
+              </div>
+              <h3>{pillar.title}</h3>
+              <p className="ev-body ev-journey-description">{pillar.description}</p>
+              <dl className="ev-journey-stats">{pillar.stats.map(([value, label]) => <div key={label}><dt className="ev-label">{label}</dt><dd className="ev-serif">{value}</dd></div>)}</dl>
+              <p className="ev-footnote">{pillar.source}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

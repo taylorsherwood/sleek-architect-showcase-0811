@@ -67,6 +67,7 @@ const consultSchema = z.object({
 const Sell = () => {
   const { toast } = useToast();
   const heroVideoRef = useRef<HTMLVideoElement>(null);
+  const [heroVideoPlaying, setHeroVideoPlaying] = useState(false);
   const [activeReview, setActiveReview] = useState(0);
   const moveReview = (direction: number) => setActiveReview(current => (current + direction + testimonials.length) % testimonials.length);
   useEffect(() => {
@@ -75,8 +76,13 @@ const Sell = () => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const desktop = window.matchMedia("(min-width: 768px)");
     const update = () => {
+      setHeroVideoPlaying(false);
       if (motion.matches || !desktop.matches) { video.pause(); video.removeAttribute("src"); video.load(); }
-      else { if (!video.getAttribute("src")) video.src = sellHeroVideo; void video.play().catch(() => {}); }
+      else {
+        video.muted = true;
+        if (!video.getAttribute("src")) { video.src = sellHeroVideo; video.load(); }
+        void video.play().catch(() => setHeroVideoPlaying(false));
+      }
     };
     update();
     motion.addEventListener("change", update); desktop.addEventListener("change", update);
@@ -152,7 +158,8 @@ const Sell = () => {
       <div className="ev-sell">
         <section className="ev-hero ev-photo" aria-labelledby="sell-title">
           <OptimizedImage src={mobileHero} alt="An exceptional Austin home overlooking the pool and grounds" width={1920} height={1080} priority className="ev-photo-media md:hidden" sizes="100vw" />
-          <video ref={heroVideoRef} poster={sellHeroVideoPoster} muted playsInline loop preload="none" aria-hidden="true" className="ev-photo-media hidden md:block" width={1920} height={1080} />
+          <OptimizedImage src={sellHeroVideoPoster} alt="Austin skyline overlooking Lady Bird Lake" width={1920} height={1080} priority className="ev-photo-media hidden md:block" sizes="100vw" />
+          <video ref={heroVideoRef} poster={sellHeroVideoPoster} muted playsInline loop preload="metadata" onPlaying={() => setHeroVideoPlaying(true)} onPause={() => setHeroVideoPlaying(false)} onWaiting={() => setHeroVideoPlaying(false)} onError={() => setHeroVideoPlaying(false)} aria-hidden="true" className={`ev-photo-media hidden md:block ${heroVideoPlaying ? "ev-hero-video-playing" : "ev-hero-video-pending"}`} width={1920} height={1080} />
           <div className="ev-container">
             <p className="ev-label">ECHELON PROPERTY GROUP</p>
             <h1 id="sell-title">The Art of Selling<br className="hidden md:block" /> Exceptional Homes.</h1>

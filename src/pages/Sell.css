@@ -63,6 +63,11 @@
 .ev-sell .ev-photo .ev-label, .ev-sell .ev-photo .ev-body { color: inherit; }
 .ev-sell .ev-photo .ev-button { color: hsl(var(--ev-paper)) !important; border-color: hsl(var(--ev-paper)); background: transparent; }
 .ev-sell .ev-hero { min-height: 760px; height: min(880px, 92svh); display: flex; align-items: center; padding-top: 150px; padding-bottom: 96px; }
+.ev-sell .ev-hero > .ev-photo-media { z-index: 0; }
+.ev-sell .ev-hero::after { z-index: 1; }
+.ev-sell .ev-hero > .ev-container { position: relative; z-index: 2; }
+.ev-sell .ev-hero-video-pending { visibility: hidden; }
+.ev-sell .ev-hero-video-playing { visibility: visible; }
 .ev-sell .ev-hero .ev-body { max-width: 600px; font-size: 18px; }
 .ev-sell .ev-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
 .ev-sell .ev-proof { border-block: 1px solid hsl(var(--ev-rule)); padding-block: 48px; }

@@ -87,9 +87,9 @@
 .ev-sell .ev-brand-rule { width: 64px; height: 1px; background: hsl(var(--ev-rule)); margin: 36px auto 24px; }
 .ev-sell .ev-brand-statement .ev-label { margin-bottom: 0; }
 .ev-sell .ev-reach-intro { max-width: 640px; }
-.ev-sell .ev-partners { display: flex; flex-wrap: wrap; gap: 20px 32px; padding-block: 38px; margin-top: 24px; border-bottom: 1px solid hsl(var(--ev-rule)); }
+.ev-sell .ev-partners { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 32px; padding-block: 38px; margin-top: 24px; border-bottom: 1px solid hsl(var(--ev-rule)); }
 .ev-sell .ev-partners .ev-label { margin: 0; }
-.ev-sell .ev-reach-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; padding-top: 40px; }
+.ev-sell .ev-reach-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; padding-top: 40px; text-align: center; }
 .ev-sell .ev-reach-stats .ev-serif { font-size: 40px; }
 .ev-sell .ev-reach-stats .ev-label { margin: 10px 0 0; }
 .ev-sell .ev-private { min-height: 680px; display: flex; align-items: center; }

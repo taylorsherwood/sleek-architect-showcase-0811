@@ -212,17 +212,22 @@
 
 /* The three presentation pillars keep their own editorial grid. */
 .ev-sell .ev-journey-heading { max-width: 760px; margin: 0 auto 64px; text-align: center; }
-.ev-sell .ev-journey-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+.ev-sell .ev-journey-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px; }
 .ev-sell .ev-journey-grid article { display: flex; flex-direction: column; min-width: 0; }
 .ev-sell .ev-journey-media { aspect-ratio: 4 / 3; overflow: hidden; margin-bottom: 28px; border-bottom: 2px solid hsl(var(--gold)); }
 .ev-sell .ev-journey-media img, .ev-sell .ev-journey-media video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ev-sell .ev-journey-grid h3 { margin-bottom: 14px; }
 .ev-sell .ev-journey-description { font-size: 15px; min-height: 108px; }
-.ev-sell .ev-journey-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; margin: 0; padding-top: 32px; }
-.ev-sell .ev-journey-stats > div { display: flex; flex-direction: column-reverse; justify-content: end; }
-.ev-sell .ev-journey-stats dd { font-size: 28px; line-height: 1.2; margin-bottom: 10px; }
-.ev-sell .ev-journey-stats .ev-label { margin: 0; font-size: 9px; }
-.ev-sell .ev-journey-grid .ev-footnote { font-size: 10px; margin-top: 24px; }
+.ev-sell .ev-journey-stats { display: grid; grid-template-columns: 1fr; gap: 24px; margin: 0; padding-top: 40px; }
+.ev-sell .ev-journey-stats > div { display: flex; align-items: center; gap: 20px; min-height: 44px; }
+.ev-sell .ev-journey-stats dd { order: -1; flex: 0 0 84px; font-size: 24px; line-height: 1.2; margin: 0; }
+.ev-sell .ev-journey-stats .ev-label { margin: 0; font-size: 10px; line-height: 1.6; letter-spacing: 0; text-wrap: balance; }
+.ev-sell .ev-journey-grid .ev-footnote { font-size: 10px; line-height: 1.7; margin-top: 36px; }
+@media (min-width: 768px) and (max-width: 1199px) {
+ .ev-sell .ev-journey-grid { gap: 40px; }
+ .ev-sell .ev-journey-stats > div { gap: 12px; }
+ .ev-sell .ev-journey-stats dd { flex-basis: 72px; font-size: 22px; }
+}
 @media (max-width: 767px) {
  .ev-sell .ev-journey-heading { margin-bottom: 40px; }
  .ev-sell .ev-journey-grid { grid-template-columns: 1fr; gap: 56px; }

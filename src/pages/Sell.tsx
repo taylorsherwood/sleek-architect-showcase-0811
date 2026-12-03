@@ -17,7 +17,7 @@ import SellerListingJourney from "@/components/SellerListingJourney";
 import sellHeroVideo from "@/assets/sell-hero-video.mp4";
 import sellHeroVideoPoster from "@/assets/sell-hero-video-poster.webp";
 import mobileHero from "@/assets/sell-hero-luxury-home.webp";
-import standardImage from "@/assets/sell-private-approach-kitchen.webp";
+import standardImage from "@/assets/seller-standard-marble-kitchen.webp.asset.json";
 import privateImage from "@/assets/spanish-oaks-private-sale.avif";
 import lakeLifestyle from "@/assets/testimonial-split-lake-austin.webp";
 import interiorLifestyle from "@/assets/testimonial-westlake-living-room.webp";
@@ -189,7 +189,7 @@ const Sell = () => {
         </section>
         <section className="ev-section ev-standard">
           <div className="ev-container ev-standard-grid">
-            <OptimizedImage src={standardImage} alt="Austin estate with a pool, covered terrace, and sunset views" width={1000} height={1300} className="ev-standard-image" sizes="(max-width: 767px) 100vw, 45vw" />
+            <OptimizedImage src={standardImage.url} alt="Kitchen detail with veined marble, wood cabinetry, a brass wall light, and a professional range" width={1280} height={1920} className="ev-standard-image" sizes="(max-width: 767px) 100vw, 45vw" />
             <div><p className="ev-label">A Considered Standard</p><h2>The Echelon Property Group Standard</h2>
               <ol>{standards.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p className="ev-body">{description}</p></div></li>)}</ol>
             </div>

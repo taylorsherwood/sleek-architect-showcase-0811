@@ -4132,7 +4132,7 @@ Echelon Property Group, brokered by Engel & Völkers Austin (Turnquist Partners 
     excerpt: "Should you build or buy a house in Austin? Compare cost, timeline and risk, plus SOS, tree, septic and permit rules and a lot due diligence checklist.",
     author: "Taylor Sherwood",
     date: "2026-11-19",
-    dateModified: "2026-11-19",
+    dateModified: "2026-12-03",
     readTime: "14 min read",
     category: "BUYER STRATEGY",
     keywords: "build or buy a house in Austin, is it cheaper to build or buy a house in Texas, how long does it take to build a house in Austin, buying a lot to build a house in Austin, building a home in Westlake Hills, buying a lot in Lake Travis, Austin teardown lot, lot due diligence checklist Austin, building a custom home in Austin",
@@ -4237,6 +4237,8 @@ State law since September 1, 2023 also lets owners petition out of Austin's ETJ 
 
 Confirm water, wastewater and electric providers before you buy. Where there is no sewer, Travis County requires at least one acre per home on septic, per [Chapter 448](https://www.traviscountytx.gov/images/commissioners_court/Doc/county-code/subtitle19/Ch448_Rules_On-Site_Sewage_Facilities.pdf). Near Lake Travis, LCRA permits septic within 2,000 feet of the lake and inside Lakeway's city limits, per [LCRA](https://www.lcra.org/water/permits-contracts/on-site-sewage/), and its [Highland Lakes Watershed Ordinance](https://www.lcra.org/water/permits-contracts/watershed-management-ordinance/) can require a development permit above 10,000 square feet of impervious cover or one acre of disturbance.
 
+Permit fees are separate from the cost of the system. [Travis County Transportation and Natural Resources' FY2027 Development Related Fees Schedule](https://www.traviscountytx.gov/images/health_human_services/Docs/DR-Fee_Schedule-Effective-0127.pdf), effective October 1, 2026, lists a private sewage permit at $819 for a system up to 500 gallons per day and an engineered construction permit at $1,452 for a system up to 500 gallons per day, plus a $10 TCEQ state fee per application. Systems over 500 gallons per day add $144 per additional 500 gallons per day. Those amounts appear in the schedule's column for properties outside the City of Austin ETJ. In LCRA's jurisdiction, LCRA's [on-site sewage facility fee schedule](https://www.lcra.org/water/permits-contracts/on-site-sewage/sewage-fee-schedule/) (viewed December 3, 2026) lists $260 for a conventional system and $410 for a professionally designed system, and it adds a $10 payment to TCEQ. The $10 state fee is required by [Texas Health and Safety Code Section 367.010](https://statutes.capitol.texas.gov/Docs/HS/htm/HS.367.htm#367.010). Fees change, so confirm the current amount and which authority permits the property before you budget.
+
 Some emergency services districts require fire sprinklers. Travis County ESD 9, the Westlake Fire Department, requires them in all new residences in its unincorporated area, per its [permit notice](https://www.westlakefd.org/wp-content/uploads/2026/03/ESD-9-Residential-Fire-Sprinkler-Requirement.pdf). Wooded lots should also be checked for [wildfire risk](/blog/austin-wildfire-risk-luxury-homes).
 
 ### Do HOA, ACC and deed restrictions matter?
@@ -4293,6 +4295,9 @@ A: Inside Austin city limits, trees 19 inches in diameter or larger measured 4.5
 Q: What is the minimum lot size for septic in Travis County?
 A: In Travis County's septic jurisdiction, the minimum is one acre for each home served by an on-site sewage facility, whether or not the lot has public water. Some older lots are exempt under state rules. Near Lake Travis and in Lakeway, LCRA handles septic permitting instead, so confirm the right agency first.
 
+Q: How much does a septic permit cost in Travis County?
+A: Travis County's FY2027 schedule, effective October 1, 2026, lists a private sewage permit at $819 up to 500 gallons per day and an engineered construction permit at $1,452, plus a $10 TCEQ state fee. LCRA lists $260 for a conventional system and $410 for a professionally designed system, plus the $10 fee. Confirm the current amount with the permitting authority.
+
 Q: Who issues building permits in West Lake Hills, Rollingwood and Lakeway?
 A: Each is its own city with its own building code, tree rules and review process, so the City of Austin does not issue their permits. West Lake Hills says first comments can take up to four weeks. Unincorporated areas go through Travis County, and ESDs and LCRA may add reviews.
 
@@ -4322,6 +4327,9 @@ A: Get a survey with topography and trees, a geotechnical report, title and deed
 18. LCRA, On-Site Sewage Facilities Program: https://www.lcra.org/water/permits-contracts/on-site-sewage/
 19. LCRA, Highland Lakes Watershed Ordinance: https://www.lcra.org/water/permits-contracts/watershed-management-ordinance/
 20. Travis County ESD No. 9 (Westlake Fire Department), Residential Fire Sprinkler Requirement: https://www.westlakefd.org/wp-content/uploads/2026/03/ESD-9-Residential-Fire-Sprinkler-Requirement.pdf
+21. Travis County Transportation and Natural Resources, FY2027 Development Related Fees Schedule (Effective: 10/01/2026): https://www.traviscountytx.gov/images/health_human_services/Docs/DR-Fee_Schedule-Effective-0127.pdf
+22. LCRA, On-site sewage facility fees (viewed December 3, 2026): https://www.lcra.org/water/permits-contracts/on-site-sewage/sewage-fee-schedule/
+23. Texas Health and Safety Code Section 367.010 (Fees): https://statutes.capitol.texas.gov/Docs/HS/htm/HS.367.htm#367.010
 
 ## Thinking about building or buying in Austin?
 

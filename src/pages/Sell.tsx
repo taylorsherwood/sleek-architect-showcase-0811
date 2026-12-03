@@ -20,7 +20,7 @@ import mobileHero from "@/assets/sell-hero-luxury-home.webp";
 import standardImage from "@/assets/seller-standard-marble-kitchen.webp.asset.json";
 import privateImage from "@/assets/seller-discretion-pool-home.webp.asset.json";
 import lakeLifestyle from "@/assets/testimonial-split-lake-austin.webp";
-import missionSkyline from "@/assets/sell-mission-austin-rail-bridge.webp.asset.json";
+import missionSkyline from "@/assets/sell-mission-austin-sunset-bridge.webp.asset.json";
 import taylorPortrait from "@/assets/taylor-headshot.webp";
 import "./Sell.css";
 const Footer = lazy(() => import("@/components/Footer"));
@@ -240,7 +240,7 @@ const Sell = () => {
             </figure>
           </div>
         </section>
-        <figure className="ev-lifestyle-interior"><OptimizedImage src={missionSkyline.url} alt="Downtown Austin skyline above the railroad bridge and paddlers on Lady Bird Lake" width={1920} height={1253} sizes="100vw" /></figure>
+        <figure className="ev-lifestyle-interior"><OptimizedImage src={missionSkyline.url} alt="Silhouetted paddlers on Lady Bird Lake beneath an arched bridge at sunset in Austin" width={1920} height={1376} sizes="100vw" /></figure>
         <section className="ev-section ev-reviews" aria-labelledby="seller-perspectives">
           <div className="ev-container"><p className="ev-label">WHAT OUR CLIENTS SAY</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
             <div role="region" aria-roledescription="carousel" aria-label="Client perspectives" tabIndex={0} onKeyDown={event => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); moveReview(event.key === "ArrowLeft" ? -1 : 1); } }}>

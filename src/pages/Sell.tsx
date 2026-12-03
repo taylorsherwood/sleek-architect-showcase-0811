@@ -196,6 +196,15 @@ const Sell = () => {
           </div>
         </section>
         <SellerMarketingMotion />
+        <section className="ev-section ev-reviews" aria-labelledby="seller-perspectives">
+          <div className="ev-container"><p className="ev-label">WHAT OUR CLIENTS SAY</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
+            <div role="region" aria-roledescription="carousel" aria-label="Client perspectives" tabIndex={0} onKeyDown={event => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); moveReview(event.key === "ArrowLeft" ? -1 : 1); } }}>
+              {testimonials.map((review, index) => <figure key={review.name} className="ev-review" hidden={index !== activeReview} aria-label={`${index + 1} of ${testimonials.length}`}><blockquote>“{review.quote.replace(/[—–]/g, ",")}”</blockquote><figcaption>{review.name}<br />{review.type} · {review.context}</figcaption></figure>)}
+              <div className="ev-review-controls"><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(-1)} aria-label="Previous client review">Previous</Button><span className="ev-label !m-0" aria-live="polite">{String(activeReview + 1).padStart(2, "0")} / {String(testimonials.length).padStart(2, "0")}</span><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(1)} aria-label="Next client review">Next</Button></div>
+            </div>
+            <Link to="/reviews" className="ev-link">Read more reviews</Link>
+          </div>
+        </section>
         <SellerListingJourney />
         <section className="ev-section ev-off-market" aria-labelledby="off-market-advantage-title">
           <div className="ev-container ev-split">
@@ -241,15 +250,6 @@ const Sell = () => {
           </div>
         </section>
         <figure className="ev-lifestyle-interior"><OptimizedImage src={missionSkyline.url} alt="Silhouetted paddlers on Lady Bird Lake beneath an arched bridge at sunset in Austin" width={1920} height={1376} sizes="100vw" /></figure>
-        <section className="ev-section ev-reviews" aria-labelledby="seller-perspectives">
-          <div className="ev-container"><p className="ev-label">WHAT OUR CLIENTS SAY</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
-            <div role="region" aria-roledescription="carousel" aria-label="Client perspectives" tabIndex={0} onKeyDown={event => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); moveReview(event.key === "ArrowLeft" ? -1 : 1); } }}>
-              {testimonials.map((review, index) => <figure key={review.name} className="ev-review" hidden={index !== activeReview} aria-label={`${index + 1} of ${testimonials.length}`}><blockquote>“{review.quote.replace(/[—–]/g, ",")}”</blockquote><figcaption>{review.name}<br />{review.type} · {review.context}</figcaption></figure>)}
-              <div className="ev-review-controls"><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(-1)} aria-label="Previous client review">Previous</Button><span className="ev-label !m-0" aria-live="polite">{String(activeReview + 1).padStart(2, "0")} / {String(testimonials.length).padStart(2, "0")}</span><Button variant="ghost" className="ev-text-button" onClick={() => moveReview(1)} aria-label="Next client review">Next</Button></div>
-            </div>
-            <Link to="/reviews" className="ev-link">Read more reviews</Link>
-          </div>
-        </section>
         <section id="consultation" className="ev-section">
           <div className="ev-container">
             <div className="ev-split">

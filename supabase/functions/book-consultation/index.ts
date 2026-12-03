@@ -48,7 +48,9 @@ function utf8ToBase64(str: string): string {
 
 // RFC 2047 encoded-word for headers (Subject, display names) so non-ASCII
 // characters like em-dashes render correctly in every mail client.
-function encodeHeader(str: string): string {
+function encodeHeader(input: string): string {
+  // eslint-disable-next-line no-control-regex
+  const str = input.replace(/[\r\n\x00-\x1F\x7F]+/g, " ");
   // eslint-disable-next-line no-control-regex
   if (/^[\x00-\x7F]*$/.test(str)) return str;
   return `=?UTF-8?B?${utf8ToBase64(str)}?=`;
@@ -351,7 +353,9 @@ Deno.serve(async (req) => {
   const ip = req.headers.get("cf-connecting-ip") || req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
   if (rateLimited(ip)) return json({ ok: false, error: "Too many booking attempts. Please try again later." }, 429);
 
-  const name = String(payload.name || "").trim().slice(0, 200);
+  // Strip control characters (CR/LF etc.) so names cannot inject email headers.
+  // eslint-disable-next-line no-control-regex
+  const name = String(payload.name || "").replace(/[\x00-\x1F\x7F]+/g, " ").trim().slice(0, 200);
   const email = String(payload.email || "").trim().slice(0, 255);
   const phone = String(payload.phone || "").trim().slice(0, 30);
   const startDate = new Date(String(payload.startISO || ""));

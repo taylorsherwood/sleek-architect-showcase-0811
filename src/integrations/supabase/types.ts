@@ -29,6 +29,7 @@ export type Database = {
           start_at: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           decided_at?: string | null
@@ -65,65 +66,66 @@ export type Database = {
           city: string
           county: string | null
           created_at: string
-          demographics: Json
-          faqs: Json
+          demographics: NonNullable<Json>
+          faqs: NonNullable<Json>
           full_overview: string | null
           gate_enabled: boolean
           gate_headline: string | null
           gate_subheadline: string | null
           hero_image_url: string | null
           hero_overlay_opacity: number
-          highlights: Json
+          highlights: NonNullable<Json>
           id: string
-          local_highlights: Json
-          market_stats: Json
+          local_highlights: NonNullable<Json>
+          market_stats: NonNullable<Json>
           meta_description: string | null
           name: string
           our_take: string | null
           published: boolean
           realscout_reference: string | null
-          related_communities: Json
-          schools: Json
+          related_communities: NonNullable<Json>
+          schools: NonNullable<Json>
           seo_title: string | null
           slug: string
           sort_order: number
           tagline: string | null
           teaser_summary: string | null
           thank_you_message: string | null
-          transit: Json
+          transit: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           canonical_url?: string | null
           city?: string
           county?: string | null
           created_at?: string
-          demographics?: Json
-          faqs?: Json
+          demographics?: NonNullable<Json>
+          faqs?: NonNullable<Json>
           full_overview?: string | null
           gate_enabled?: boolean
           gate_headline?: string | null
           gate_subheadline?: string | null
           hero_image_url?: string | null
           hero_overlay_opacity?: number
-          highlights?: Json
+          highlights?: NonNullable<Json>
           id?: string
-          local_highlights?: Json
-          market_stats?: Json
+          local_highlights?: NonNullable<Json>
+          market_stats?: NonNullable<Json>
           meta_description?: string | null
           name: string
           our_take?: string | null
           published?: boolean
           realscout_reference?: string | null
-          related_communities?: Json
-          schools?: Json
+          related_communities?: NonNullable<Json>
+          schools?: NonNullable<Json>
           seo_title?: string | null
           slug: string
           sort_order?: number
           tagline?: string | null
           teaser_summary?: string | null
           thank_you_message?: string | null
-          transit?: Json
+          transit?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
@@ -131,32 +133,32 @@ export type Database = {
           city?: string
           county?: string | null
           created_at?: string
-          demographics?: Json
-          faqs?: Json
+          demographics?: NonNullable<Json>
+          faqs?: NonNullable<Json>
           full_overview?: string | null
           gate_enabled?: boolean
           gate_headline?: string | null
           gate_subheadline?: string | null
           hero_image_url?: string | null
           hero_overlay_opacity?: number
-          highlights?: Json
+          highlights?: NonNullable<Json>
           id?: string
-          local_highlights?: Json
-          market_stats?: Json
+          local_highlights?: NonNullable<Json>
+          market_stats?: NonNullable<Json>
           meta_description?: string | null
           name?: string
           our_take?: string | null
           published?: boolean
           realscout_reference?: string | null
-          related_communities?: Json
-          schools?: Json
+          related_communities?: NonNullable<Json>
+          schools?: NonNullable<Json>
           seo_title?: string | null
           slug?: string
           sort_order?: number
           tagline?: string | null
           teaser_summary?: string | null
           thank_you_message?: string | null
-          transit?: Json
+          transit?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -182,6 +184,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           community_name: string
           community_slug: string
@@ -234,6 +237,7 @@ export type Database = {
           last_accessed_at: string | null
           token_hash: string
         }
+        ComputedFields: never
         Insert: {
           community_slug: string
           created_at?: string
@@ -258,7 +262,7 @@ export type Database = {
         Row: {
           created_at: string
           email: string
-          extra: Json
+          extra: NonNullable<Json>
           id: string
           message: string | null
           name: string
@@ -275,10 +279,11 @@ export type Database = {
           zapier_error: string | null
           zapier_status: Database["public"]["Enums"]["lead_zapier_status"]
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
-          extra?: Json
+          extra?: NonNullable<Json>
           id?: string
           message?: string | null
           name: string
@@ -298,7 +303,7 @@ export type Database = {
         Update: {
           created_at?: string
           email?: string
-          extra?: Json
+          extra?: NonNullable<Json>
           id?: string
           message?: string | null
           name?: string
@@ -330,6 +335,7 @@ export type Database = {
           phone: string | null
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           cta_clicked?: string | null
@@ -377,6 +383,7 @@ export type Database = {
           media_type: string
           media_url: string
         }
+        ComputedFields: never
         Insert: {
           alt_text?: string | null
           caption?: string | null
@@ -443,6 +450,7 @@ export type Database = {
           year_built: number | null
           zip: string | null
         }
+        ComputedFields: never
         Insert: {
           acres?: number | null
           address?: string | null
@@ -518,6 +526,7 @@ export type Database = {
           lead_id: string | null
           token_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           edition_slug: string
@@ -556,7 +565,7 @@ export type Database = {
           market: string
           pdf_url: string | null
           published_at: string
-          sections: Json
+          sections: NonNullable<Json>
           sign_off: Json | null
           slug: string
           sort_order: number
@@ -566,6 +575,7 @@ export type Database = {
           volume: string | null
           watermark: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           closing_note?: string | null
@@ -581,7 +591,7 @@ export type Database = {
           market: string
           pdf_url?: string | null
           published_at?: string
-          sections?: Json
+          sections?: NonNullable<Json>
           sign_off?: Json | null
           slug: string
           sort_order?: number
@@ -606,7 +616,7 @@ export type Database = {
           market?: string
           pdf_url?: string | null
           published_at?: string
-          sections?: Json
+          sections?: NonNullable<Json>
           sign_off?: Json | null
           slug?: string
           sort_order?: number
@@ -638,6 +648,7 @@ export type Database = {
           updated_at: string
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           animation_style?: string | null
           background_style?: string | null
@@ -693,6 +704,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -734,6 +746,7 @@ export type Database = {
           thank_you_message: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           canonical_url?: string | null
           city?: string | null
@@ -803,6 +816,7 @@ export type Database = {
           volume: string | null
           watermark: string | null
         }
+        ComputedFields: never
         Insert: {
           active?: boolean | null
           dek?: string | null

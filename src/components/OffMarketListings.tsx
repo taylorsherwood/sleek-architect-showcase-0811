@@ -50,6 +50,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [consent, setConsent] = useState(false);
+  const [sent, setSent] = useState(false);
 
   useEffect(() => {
     if (!open) return;
@@ -80,7 +81,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
         source: "Off-Market Listings Gate (/search)",
         extra: { consent: consent ? "Yes" : "No" },
       }),
-      supabase.functions.invoke<{ properties: OffMarketProperty[] }>(
+      supabase.functions.invoke<{ ok: boolean }>(
         "offmarket-listings",
         { body: { name, email, phone, consent } },
       ),
@@ -93,14 +94,13 @@ const OffMarketListings = ({ className }: { className?: string }) => {
       return;
     }
 
-    if (listingsResult.error || !listingsResult.data?.properties) {
+    if (listingsResult.error || !listingsResult.data?.ok) {
       setError("Something went wrong. Please try again.");
       return;
     }
 
-    setProperties(listingsResult.data.properties);
-    setUnlocked(true);
-    setOpen(false);
+    // Listing details are delivered privately to the submitted inbox.
+    setSent(true);
   };
 
 
@@ -579,6 +579,11 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 placeholder="Phone"
                 style={inputStyle}
               />
+              {sent && (
+                <p role="status" style={{ marginTop: "16px", fontSize: "0.9rem", color: "#0C0F24" }}>
+                  Thank you. The private listing details are on their way to {email}.
+                </p>
+              )}
               {error && (
                 <p style={{ color: "#a23a3a", fontSize: "0.8rem", fontFamily: '"Jost", sans-serif' }}>
                   {error}

@@ -25,7 +25,7 @@
   --accent-foreground: var(--ev-ink);
   --border: var(--ev-rule);
   --ring: var(--ev-ink);
-  --gold: var(--ev-secondary);
+  --gold: 41 34% 57%;
 }
 
 /* ── Global mobile overflow guard ── */

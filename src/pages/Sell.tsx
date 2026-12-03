@@ -17,6 +17,8 @@ import sellHeroVideoPoster from "@/assets/sell-hero-video-poster.webp";
 import mobileHero from "@/assets/sell-hero-luxury-home.webp";
 import standardImage from "@/assets/sell-private-approach-kitchen.webp";
 import privateImage from "@/assets/spanish-oaks-private-sale.avif";
+import lakeLifestyle from "@/assets/testimonial-split-lake-austin.webp";
+import interiorLifestyle from "@/assets/testimonial-westlake-living-room.webp";
 import "./Sell.css";
 const Footer = lazy(() => import("@/components/Footer"));
 const valuationUrl = "https://taylorsherwood.lofty.me/propertyvalue";
@@ -162,6 +164,7 @@ const Sell = () => {
             <div><p className="ev-label">Our Approach</p><h2>Fewer clients.<br />Deeper attention.</h2></div>
             <p className="ev-body">Echelon Property Group intentionally limits the number of homes we represent at any one time. You work directly with Taylor from first walkthrough to closing table, never handed off to a junior agent. The result is a sale that is positioned, not simply listed.</p>
           </div>
+          <figure className="ev-lifestyle-lake"><OptimizedImage src={lakeLifestyle} alt="Lake Austin outdoor living with an infinity pool, shaded terraces, and Hill Country views" width={1536} height={1024} sizes="100vw" /></figure>
         </section>
         <section className="ev-section ev-standard">
           <div className="ev-container ev-standard-grid">
@@ -183,6 +186,7 @@ const Sell = () => {
           <div className="ev-container"><p className="ev-label">Discretion</p><h2>Some homes are never publicly listed.</h2><p className="ev-body">For clients who value privacy, we offer a quiet sale to a qualified audience of buyers and agents, with no open houses, no public photography, and no days on market.</p><div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/sell-private">Explore Private Sale</Link></Button></div></div>
         </section>
         <section className="ev-section"><div className="ev-container"><p className="ev-label">The Process</p><h2>A clear path, personally guided.</h2><ol className="ev-process-grid">{sellingSteps.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><h3>{title}</h3><p className="ev-body">{description}</p></li>)}</ol></div></section>
+        <figure className="ev-lifestyle-interior"><OptimizedImage src={interiorLifestyle} alt="Austin living room with warm wood ceilings, floor-to-ceiling windows, and skyline views" width={1600} height={1206} sizes="100vw" /></figure>
         <section className="ev-section ev-reviews" aria-labelledby="seller-perspectives">
           <div className="ev-container"><p className="ev-label">Client Perspectives</p><h2 id="seller-perspectives" className="sr-only">Client perspectives</h2>
             <div role="region" aria-roledescription="carousel" aria-label="Client perspectives" tabIndex={0} onKeyDown={event => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); moveReview(event.key === "ArrowLeft" ? -1 : 1); } }}>

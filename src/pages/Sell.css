@@ -1,24 +1,19 @@
-/* Licensed font drop-in filenames. Swap rendering keeps the page readable until supplied. */
-@font-face { font-family: 'Engel Voelkers Headline'; src: url('/fonts/ev/EngelVoelkersHeadline-Regular.woff2') format('woff2'), url('/fonts/ev/EngelVoelkersHeadline-Regular.woff') format('woff'); font-style: normal; font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Engel Voelkers Text'; src: url('/fonts/ev/EngelVoelkersText-Light.woff2') format('woff2'), url('/fonts/ev/EngelVoelkersText-Light.woff') format('woff'); font-style: normal; font-weight: 300; font-display: swap; }
-@font-face { font-family: 'Engel Voelkers Text'; src: url('/fonts/ev/EngelVoelkersText-Regular.woff2') format('woff2'), url('/fonts/ev/EngelVoelkersText-Regular.woff') format('woff'); font-style: normal; font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Engel Voelkers Text'; src: url('/fonts/ev/EngelVoelkersText-Bold.woff2') format('woff2'), url('/fonts/ev/EngelVoelkersText-Bold.woff') format('woff'); font-style: normal; font-weight: 700; font-display: swap; }
-.ev-sell { --ev-headline: 'Engel Voelkers Headline', 'Times New Roman', serif; --ev-text: 'Engel Voelkers Text', 'Helvetica Neue', Arial, sans-serif; background: hsl(var(--ev-paper)); color: hsl(var(--ev-ink)); font-family: var(--ev-text); font-weight: 300; letter-spacing: 0; }
+.ev-sell { background: hsl(var(--ev-paper)); color: hsl(var(--ev-ink)); font-family: "Jost", sans-serif; font-weight: 300; letter-spacing: 0; }
 .ev-sell *, .ev-sell *::before, .ev-sell *::after { box-shadow: none !important; text-shadow: none !important; border-radius: 0 !important; letter-spacing: 0; }
-.ev-sell h1, .ev-sell h2, .ev-sell h3, .ev-sell .ev-serif { font-family: var(--ev-headline) !important; font-weight: 400 !important; font-style: normal; text-transform: none; color: inherit; }
-.ev-sell h1 { font-size: 64px; line-height: 1.06; max-width: 800px; margin-bottom: 28px; }
-.ev-sell h2 { font-size: 48px; line-height: 1.12; margin-bottom: 28px; }
+.ev-sell h1, .ev-sell h2, .ev-sell h3, .ev-sell .ev-serif { font-family: "Cinzel", serif !important; font-weight: 400 !important; font-style: normal; letter-spacing: .025em; text-transform: none; color: inherit; }
+.ev-sell h1 { font-size: 56px; line-height: 1.06; max-width: 800px; margin-bottom: 28px; }
+.ev-sell h2 { font-size: 40px; line-height: 1.12; margin-bottom: 28px; }
 .ev-sell h3 { font-size: 24px; line-height: 1.25; }
 .ev-sell p { line-height: 1.8; }
 .ev-sell .ev-container { width: min(1280px, 100%); margin-inline: auto; padding-inline: 56px; }
 .ev-sell .ev-section { padding-block: 140px; }
-.ev-sell .ev-label { color: hsl(var(--ev-secondary)); font-family: var(--ev-text) !important; font-weight: 400; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; line-height: 1.6; margin-bottom: 24px; }
+.ev-sell .ev-label { color: hsl(var(--ev-secondary)); font-family: "Jost", sans-serif !important; font-weight: 400; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; line-height: 1.6; margin-bottom: 24px; }
 .ev-sell .ev-body { color: hsl(var(--ev-secondary)); font-size: 17px; max-width: 640px; }
 .ev-sell a { color: inherit; }
 .ev-sell a:hover { color: inherit !important; }
 .ev-sell .ev-link { text-decoration: underline; text-decoration-color: hsl(var(--ev-rule)); text-underline-offset: 6px; font-size: 13px; }
 .ev-sell .ev-link:hover { text-decoration-color: currentColor; }
-.ev-sell .ev-button { height: auto; min-height: 52px; padding: 17px 25px; background: hsl(var(--ev-ink)); border: 1px solid hsl(var(--ev-ink)); color: hsl(var(--ev-paper)) !important; font-family: var(--ev-text); font-size: 11px; font-weight: 400; letter-spacing: .1em; white-space: normal; text-align: center; text-transform: uppercase; line-height: 1.5; transition: opacity 180ms ease; }
+.ev-sell .ev-button { height: auto; min-height: 52px; padding: 17px 25px; background: hsl(var(--ev-ink)); border: 1px solid hsl(var(--ev-ink)); color: hsl(var(--ev-paper)) !important; font-family: "Jost", sans-serif; font-size: 11px; font-weight: 400; letter-spacing: .16em; white-space: normal; text-align: center; text-transform: uppercase; line-height: 1.5; transition: opacity 180ms ease; }
 .ev-sell .ev-button:hover { opacity: .8; }
 .ev-sell .ev-button-outline { background: transparent; border-color: currentColor; color: hsl(var(--ev-ink)) !important; }
 .ev-sell .ev-photo { color: hsl(var(--ev-paper)); background: hsl(var(--ev-ink)); isolation: isolate; position: relative; }
@@ -36,8 +31,8 @@
 .ev-sell .ev-split { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: start; }
 .ev-sell .ev-philosophy .ev-body { padding-top: 46px; }
 .ev-sell .ev-standard { padding-top: 0; }
-.ev-sell .ev-standard-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 90px; align-items: center; }
-.ev-sell .ev-standard-image { width: 100%; height: 760px; object-fit: cover; }
+.ev-sell .ev-standard-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 90px; align-items: center; }
+.ev-sell .ev-standard-image { width: 100%; height: 820px; object-fit: cover; }
 .ev-sell .ev-standard ol { list-style: none; margin: 36px 0 0; padding: 0; }
 .ev-sell .ev-standard li { display: grid; grid-template-columns: 30px 1fr; gap: 20px; border-top: 1px solid hsl(var(--ev-rule)); padding-block: 22px; }
 .ev-sell .ev-standard li .ev-label { margin: 4px 0 0; }
@@ -51,7 +46,7 @@
 .ev-sell .ev-reach-stats .ev-serif { font-size: 40px; }
 .ev-sell .ev-reach-stats .ev-label { margin: 10px 0 0; }
 .ev-sell .ev-private { min-height: 680px; display: flex; align-items: center; }
-.ev-sell .ev-private h2 { max-width: 640px; font-size: 56px; }
+.ev-sell .ev-private h2 { max-width: 700px; font-size: 46px; }
 .ev-sell .ev-private .ev-body { max-width: 550px; }
 .ev-sell .ev-process-grid { list-style: none; margin: 64px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; position: relative; }
 .ev-sell .ev-process-grid::before { content: ''; position: absolute; top: 9px; left: 0; right: 0; height: 1px; background: hsl(var(--ev-rule)); }
@@ -60,15 +55,15 @@
 .ev-sell .ev-process-grid .ev-body { font-size: 14px; }
 .ev-sell .ev-reviews { border-top: 1px solid hsl(var(--ev-rule)); text-align: center; }
 .ev-sell .ev-review { max-width: 900px; margin-inline: auto; }
-.ev-sell .ev-review blockquote { font-family: var(--ev-headline); font-size: 34px; font-style: normal; line-height: 1.4; margin-bottom: 32px; }
-.ev-sell .ev-review figcaption { color: hsl(var(--ev-secondary)); font-size: 11px; text-transform: uppercase; line-height: 1.8; letter-spacing: .1em; }
+.ev-sell .ev-review blockquote { font-family: "Cinzel", serif; font-size: 28px; font-style: normal; line-height: 1.4; margin-bottom: 32px; }
+.ev-sell .ev-review figcaption { color: hsl(var(--ev-secondary)); font-size: 11px; text-transform: uppercase; line-height: 1.8; letter-spacing: .16em; }
 .ev-sell .ev-review-controls { display: flex; justify-content: center; align-items: center; gap: 24px; margin: 32px 0 20px; }
-.ev-sell .ev-text-button { background: transparent !important; color: hsl(var(--ev-secondary)); font-family: var(--ev-text); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; font-weight: 400; padding: 12px 0; height: 44px; }
+.ev-sell .ev-text-button { background: transparent !important; color: hsl(var(--ev-secondary)); font-family: "Jost", sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: .16em; font-weight: 400; padding: 12px 0; height: 44px; }
 .ev-sell .ev-text-button:hover { color: hsl(var(--ev-ink)); }
 .ev-sell #consultation { scroll-margin-top: 110px; }
 .ev-sell .ev-form { display: flex; flex-direction: column; gap: 28px; }
 .ev-sell .ev-form label { display: block; margin-bottom: 8px; }
-.ev-sell .ev-form input, .ev-sell .ev-form textarea { width: 100%; border: none; border-bottom: 1px solid hsl(var(--ev-rule)); padding: 12px 0; outline: none; background: transparent; font-family: var(--ev-text); font-size: 16px; font-weight: 300; color: hsl(var(--ev-ink)); }
+.ev-sell .ev-form input, .ev-sell .ev-form textarea { width: 100%; border: none; border-bottom: 1px solid hsl(var(--ev-rule)); padding: 12px 0; outline: none; background: transparent; font-family: "Jost", sans-serif; font-size: 16px; font-weight: 300; color: hsl(var(--ev-ink)); }
 .ev-sell .ev-form input:focus, .ev-sell .ev-form textarea:focus { border-color: hsl(var(--ev-ink)); }
 .ev-sell .ev-form input::placeholder, .ev-sell .ev-form textarea::placeholder { color: hsl(var(--ev-secondary)); opacity: 1; }
 .ev-sell .ev-form-error, .ev-sell .ev-footnote { font-size: 12px; color: hsl(var(--ev-secondary)); margin-top: 12px; }
@@ -79,19 +74,19 @@
 .ev-sell .ev-insight { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; }
 .ev-sell .ev-insight p + p { margin-top: 20px; }
 .ev-sell .ev-faq [data-state] { border-color: hsl(var(--ev-rule)); }
-.ev-sell .ev-faq button { font-family: var(--ev-text); font-size: 15px; font-weight: 400; text-align: left; line-height: 1.6; padding-block: 24px; color: hsl(var(--ev-ink)); }
+.ev-sell .ev-faq button { font-family: "Jost", sans-serif; font-size: 15px; font-weight: 400; text-align: left; line-height: 1.6; padding-block: 24px; color: hsl(var(--ev-ink)); }
 .ev-sell .ev-faq button:hover { text-decoration: none; }
-.ev-sell .ev-faq h3 { font-family: var(--ev-text) !important; }
+.ev-sell .ev-faq h3 { font-family: "Jost", sans-serif !important; }
 .ev-sell .ev-text-links { display: flex; flex-wrap: wrap; gap: 24px 36px; }
-.ev-sell .ev-text-links a { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; line-height: 1.8; color: hsl(var(--ev-secondary)); }
+.ev-sell .ev-text-links a { font-size: 11px; text-transform: uppercase; letter-spacing: .16em; line-height: 1.8; color: hsl(var(--ev-secondary)); }
 .ev-sell .ev-market section { background: transparent !important; padding: 0; }
 .ev-sell .ev-market .container, .ev-sell .ev-market .max-w-3xl { padding: 0; max-width: none; }
-.ev-sell .ev-market * { font-family: var(--ev-text) !important; color: hsl(var(--ev-secondary)) !important; border-color: hsl(var(--ev-rule)) !important; }
-.ev-sell .ev-market h3, .ev-sell .ev-market .font-display { font-family: var(--ev-headline) !important; color: hsl(var(--ev-ink)) !important; }
+.ev-sell .ev-market * { font-family: "Jost", sans-serif !important; color: hsl(var(--ev-secondary)) !important; border-color: hsl(var(--ev-rule)) !important; }
+.ev-sell .ev-market h3, .ev-sell .ev-market .font-display { font-family: "Cinzel", serif !important; color: hsl(var(--ev-ink)) !important; }
 .ev-sell .ev-market [role='img'], .ev-sell .ev-market [role='img'] > div { background: hsl(var(--ev-rule)) !important; }
 .ev-sell .ev-market .gauge-dot-pulse { background: hsl(var(--ev-ink)) !important; animation: none !important; }
 .ev-sell .ev-market .whitespace-pre-line { white-space: normal; }
-.ev-sell-footer > footer > section { --ev-headline: 'Engel Voelkers Headline', 'Times New Roman', serif; --ev-text: 'Engel Voelkers Text', 'Helvetica Neue', Arial, sans-serif; --ev-ink: 0 0% 5.098%; --ev-secondary: 0 0% 40%; --ev-paper: 0 0% 100%; --ev-rule: 0 0% 83.922%; background: hsl(var(--ev-paper)) !important; padding: 80px 24px 120px !important; }
+.ev-sell-footer > footer > section { --ev-ink: 0 0% 5.098%; --ev-secondary: 0 0% 40%; --ev-paper: 0 0% 100%; --ev-rule: 0 0% 83.922%; background: hsl(var(--ev-paper)) !important; padding: 80px 24px 120px !important; }
 .ev-sell-footer > footer > section::before, .ev-sell-footer > footer > section::after { display: none !important; }
 .ev-sell-footer > footer > section * { border-radius: 0 !important; box-shadow: none !important; }
 .ev-sell-footer > footer > section .echelon-insider-grid { grid-template-columns: 1fr !important; max-width: 640px; margin-inline: auto; }
@@ -100,8 +95,8 @@
 .ev-sell-footer > footer > section input::placeholder { color: hsl(var(--ev-secondary)); opacity: 1; }
 .ev-sell-footer > footer > section .echelon-insider-grid > div > div > div:first-child { font-size: 11px !important; letter-spacing: .1em !important; }
 .ev-sell-footer > footer > section { background: hsl(var(--ev-paper)) !important; }
-.ev-sell-footer > footer > section * { color: hsl(var(--ev-secondary)) !important; font-family: var(--ev-text) !important; background: transparent !important; border-color: hsl(var(--ev-rule)) !important; font-size: 16px !important; letter-spacing: 0 !important; }
-.ev-sell-footer > footer > section h2 { color: hsl(var(--ev-ink)) !important; font-family: var(--ev-headline) !important; font-size: 36px !important; }
+.ev-sell-footer > footer > section * { color: hsl(var(--ev-secondary)) !important; font-family: "Jost", sans-serif !important; background: transparent !important; border-color: hsl(var(--ev-rule)) !important; font-size: 16px !important; letter-spacing: 0 !important; }
+.ev-sell-footer > footer > section h2 { color: hsl(var(--ev-ink)) !important; font-family: "Cinzel", serif !important; font-size: 36px !important; }
 .ev-sell-footer > footer > section label, .ev-sell-footer > footer > section button { font-size: 11px !important; letter-spacing: .1em !important; }
 .ev-sell-footer > footer > section button { background: hsl(var(--ev-ink)) !important; color: hsl(var(--ev-paper)) !important; padding: 16px 24px !important; align-self: stretch !important; min-height: 52px; }
 .ev-sell-footer > footer > section .max-w-2xl { max-width: 640px; }
@@ -120,15 +115,15 @@
 @media (max-width: 767px) {
  .ev-sell .ev-container { padding-inline: 24px; }
  .ev-sell .ev-section { padding-block: 80px; }
- .ev-sell h1 { font-size: 42px; }
- .ev-sell h2 { font-size: 36px; }
+ .ev-sell h1 { font-size: 34px; }
+ .ev-sell h2 { font-size: 30px; }
  .ev-sell .ev-hero { min-height: 730px; height: 90svh; padding-top: 140px; padding-bottom: 64px; }
  .ev-sell .ev-hero .ev-body { font-size: 16px; }
  .ev-sell .ev-actions { flex-direction: column; align-items: stretch; gap: 12px; margin-top: 28px; }
  .ev-sell .ev-proof { padding-block: 36px; }
  .ev-sell .ev-proof-grid { gap: 14px; }
  .ev-sell .ev-proof-number { font-size: 32px; }
- .ev-sell .ev-proof .ev-label { font-size: 10px; letter-spacing: .1em; }
+ .ev-sell .ev-proof .ev-label { font-size: 10px; letter-spacing: .16em; }
  .ev-sell .ev-split, .ev-sell .ev-standard-grid, .ev-sell .ev-insight { grid-template-columns: 1fr; gap: 28px; }
  .ev-sell .ev-philosophy .ev-body { padding-top: 0; }
  .ev-sell .ev-standard { padding-top: 0; }
@@ -137,10 +132,32 @@
  .ev-sell .ev-reach-stats { grid-template-columns: 1fr 1fr; gap: 32px; }
  .ev-sell .ev-reach-stats .ev-serif { font-size: 34px; }
  .ev-sell .ev-private { min-height: 630px; }
- .ev-sell .ev-private h2 { font-size: 40px; }
- .ev-sell .ev-review blockquote { font-size: 26px; }
+ .ev-sell .ev-private h2 { font-size: 34px; }
+ .ev-sell .ev-review blockquote { font-size: 22px; }
  .ev-sell .ev-reference-block { padding-block: 40px; }
  .ev-sell .ev-text-links { gap: 20px 28px; }
  .ev-sell .ev-reference h2 { font-size: 28px; }
 }
 @media (prefers-reduced-motion: reduce) { .ev-sell *, .ev-sell *::before, .ev-sell *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Image pauses within the existing editorial sequence, not additional service sections. */
+.ev-sell .ev-lifestyle-lake { margin: 88px 0 0; width: 92%; }
+.ev-sell .ev-lifestyle-lake img { display: block; width: 100%; height: 600px; object-fit: cover; }
+.ev-sell .ev-lifestyle-interior { margin: 0 0 0 auto; width: 86%; }
+.ev-sell .ev-lifestyle-interior img { display: block; width: 100%; height: 660px; object-fit: cover; }
+.ev-sell .ev-standard li > .ev-label { color: hsl(var(--gold)); }
+.ev-sell .ev-philosophy > .ev-container > div > .ev-label::before { content: ''; display: inline-block; width: 32px; height: 1px; background: hsl(var(--gold)); vertical-align: middle; margin-right: 14px; }
+@media (max-width: 1023px) {
+ .ev-sell .ev-standard-grid { grid-template-columns: 1fr; }
+ .ev-sell .ev-standard-image { height: 580px; }
+ .ev-sell .ev-lifestyle-lake img { height: 480px; }
+ .ev-sell .ev-lifestyle-interior img { height: 520px; }
+}
+@media (max-width: 767px) {
+ .ev-sell .ev-lifestyle-lake { margin-top: 48px; width: 100%; }
+ .ev-sell .ev-lifestyle-lake img { height: 340px; }
+ .ev-sell .ev-lifestyle-interior { width: 100%; }
+ .ev-sell .ev-lifestyle-interior img { height: 360px; }
+ .ev-sell .ev-standard-image { height: 440px; }
+ .ev-sell .ev-hero { min-height: 760px; }
+}

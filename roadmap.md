@@ -1,5 +1,6 @@
 # Seller boutique redesign
-- [x] Redesign only /sell with scoped E&V presentation, consolidated editorial sections, preserved forms and SEO; licensed fonts await upload with readable fallbacks wired.
+- [x] Apply lifestyle course correction with existing fonts and larger lake/interior images; verified three screen sizes, image rendering, reviews, and safely intercepted consultation success.
+- [x] Redesign only /sell with scoped E&V presentation, consolidated editorial sections, preserved forms and SEO; site fonts restored with lighter editorial styling.
 - [x] Verify 375px, 768px, 1440px, consultation validation and safely intercepted success, reviews, FAQs, reduced motion, and same-tab valuation navigation.
 
 # Clarksville neighborhood guide

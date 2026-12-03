@@ -1,19 +1,60 @@
-.ev-sell { background: hsl(var(--ev-paper)); color: hsl(var(--ev-ink)); font-family: "Jost", sans-serif; font-weight: 300; letter-spacing: 0; }
+@font-face {
+  font-family: "Engel Voelkers Head";
+  src: url("/__l5e/assets-v1/d60cfd55-54a2-4082-9714-6d6265793575/EngelVoelkersHead_Rg.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Engel Voelkers Head";
+  src: url("/__l5e/assets-v1/774e6946-5faa-41b9-8525-f7a096f36fef/EngelVoelkersHead_Bd.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Engel Voelkers Text";
+  src: url("/__l5e/assets-v1/f052c71f-dd88-45c6-a344-3c4d0135dc3f/EngelVoelkersText_Lt.woff") format("woff");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Engel Voelkers Text";
+  src: url("/__l5e/assets-v1/0144bb8d-8373-4f7e-b5e9-281660db5aee/EngelVoelkersText_Rg.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Engel Voelkers Text";
+  src: url("/__l5e/assets-v1/0721bb57-bc88-4bde-b111-fc12c6d7180e/EngelVoelkersText_Bd.woff") format("woff");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+.ev-sell { background: hsl(var(--ev-paper)); color: hsl(var(--ev-ink)); font-family: "Engel Voelkers Text", "Jost", sans-serif; font-weight: 300; letter-spacing: 0; }
+.ev-sell p, .ev-sell li, .ev-sell a, .ev-sell button, .ev-sell label, .ev-sell input, .ev-sell textarea, .ev-sell figcaption, .ev-sell dt, .ev-sell .font-sans { font-family: "Engel Voelkers Text", "Jost", sans-serif !important; }
 .ev-sell *, .ev-sell *::before, .ev-sell *::after { box-shadow: none !important; text-shadow: none !important; border-radius: 0 !important; letter-spacing: 0; }
-.ev-sell h1, .ev-sell h2, .ev-sell h3, .ev-sell .ev-serif { font-family: Georgia, "Times New Roman", serif !important; font-weight: 400 !important; font-style: normal; letter-spacing: .025em; text-transform: none; color: inherit; }
+.ev-sell h1, .ev-sell h2, .ev-sell h3, .ev-sell .ev-serif { font-family: "Engel Voelkers Head", "Jost", sans-serif !important; font-weight: 400 !important; font-style: normal; letter-spacing: .025em; text-transform: none; color: inherit; }
 .ev-sell h1 { font-size: 56px; line-height: 1.06; max-width: 800px; margin-bottom: 28px; }
 .ev-sell h2 { font-size: 40px; line-height: 1.12; margin-bottom: 28px; }
 .ev-sell h3 { font-size: 24px; line-height: 1.25; }
 .ev-sell p { line-height: 1.8; }
 .ev-sell .ev-container { width: min(1280px, 100%); margin-inline: auto; padding-inline: 56px; }
 .ev-sell .ev-section { padding-block: 140px; }
-.ev-sell .ev-label { color: hsl(var(--ev-secondary)); font-family: "Jost", sans-serif !important; font-weight: 400; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; line-height: 1.6; margin-bottom: 24px; }
+.ev-sell .ev-label { color: hsl(var(--ev-secondary)); font-family: "Engel Voelkers Text", "Jost", sans-serif !important; font-weight: 400; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; line-height: 1.6; margin-bottom: 24px; }
 .ev-sell .ev-body { color: hsl(var(--ev-secondary)); font-size: 17px; max-width: 640px; }
 .ev-sell a { color: inherit; }
 .ev-sell a:hover { color: inherit !important; }
 .ev-sell .ev-link { text-decoration: underline; text-decoration-color: hsl(var(--ev-rule)); text-underline-offset: 6px; font-size: 13px; }
 .ev-sell .ev-link:hover { text-decoration-color: currentColor; }
-.ev-sell .ev-button { height: auto; min-height: 52px; padding: 17px 25px; background: hsl(var(--ev-ink)); border: 1px solid hsl(var(--ev-ink)); color: hsl(var(--ev-paper)) !important; font-family: "Jost", sans-serif; font-size: 11px; font-weight: 400; letter-spacing: .16em; white-space: normal; text-align: center; text-transform: uppercase; line-height: 1.5; transition: opacity 180ms ease; }
+.ev-sell .ev-button { height: auto; min-height: 52px; padding: 17px 25px; background: hsl(var(--ev-ink)); border: 1px solid hsl(var(--ev-ink)); color: hsl(var(--ev-paper)) !important; font-family: "Engel Voelkers Text", "Jost", sans-serif; font-size: 11px; font-weight: 400; letter-spacing: .16em; white-space: normal; text-align: center; text-transform: uppercase; line-height: 1.5; transition: opacity 180ms ease; }
 .ev-sell .ev-button:hover { opacity: .8; }
 .ev-sell .ev-button-outline { background: transparent; border-color: currentColor; color: hsl(var(--ev-ink)) !important; }
 .ev-sell .ev-photo { color: hsl(var(--ev-paper)); background: hsl(var(--ev-ink)); isolation: isolate; position: relative; }
@@ -62,15 +103,15 @@
 .ev-sell .ev-process-grid .ev-body { font-size: 14px; }
 .ev-sell .ev-reviews { border-top: 1px solid hsl(var(--ev-rule)); text-align: center; }
 .ev-sell .ev-review { max-width: 900px; margin-inline: auto; }
-.ev-sell .ev-review blockquote { font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-style: normal; line-height: 1.4; margin-bottom: 32px; }
+.ev-sell .ev-review blockquote { font-family: "Engel Voelkers Head", "Jost", sans-serif; font-size: 28px; font-style: normal; line-height: 1.4; margin-bottom: 32px; }
 .ev-sell .ev-review figcaption { color: hsl(var(--ev-secondary)); font-size: 11px; text-transform: uppercase; line-height: 1.8; letter-spacing: .16em; }
 .ev-sell .ev-review-controls { display: flex; justify-content: center; align-items: center; gap: 24px; margin: 32px 0 20px; }
-.ev-sell .ev-text-button { background: transparent !important; color: hsl(var(--ev-secondary)); font-family: "Jost", sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: .16em; font-weight: 400; padding: 12px 0; height: 44px; }
+.ev-sell .ev-text-button { background: transparent !important; color: hsl(var(--ev-secondary)); font-family: "Engel Voelkers Text", "Jost", sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: .16em; font-weight: 400; padding: 12px 0; height: 44px; }
 .ev-sell .ev-text-button:hover { color: hsl(var(--ev-ink)); }
 .ev-sell #consultation { scroll-margin-top: 110px; }
 .ev-sell .ev-form { display: flex; flex-direction: column; gap: 28px; }
 .ev-sell .ev-form label { display: block; margin-bottom: 8px; }
-.ev-sell .ev-form input, .ev-sell .ev-form textarea { width: 100%; border: none; border-bottom: 1px solid hsl(var(--ev-rule)); padding: 12px 0; outline: none; background: transparent; font-family: "Jost", sans-serif; font-size: 16px; font-weight: 300; color: hsl(var(--ev-ink)); }
+.ev-sell .ev-form input, .ev-sell .ev-form textarea { width: 100%; border: none; border-bottom: 1px solid hsl(var(--ev-rule)); padding: 12px 0; outline: none; background: transparent; font-family: "Engel Voelkers Text", "Jost", sans-serif; font-size: 16px; font-weight: 300; color: hsl(var(--ev-ink)); }
 .ev-sell .ev-form input:focus, .ev-sell .ev-form textarea:focus { border-color: hsl(var(--ev-ink)); }
 .ev-sell .ev-form input::placeholder, .ev-sell .ev-form textarea::placeholder { color: hsl(var(--ev-secondary)); opacity: 1; }
 .ev-sell .ev-form-error, .ev-sell .ev-footnote { font-size: 12px; color: hsl(var(--ev-secondary)); margin-top: 12px; }
@@ -81,15 +122,15 @@
 .ev-sell .ev-insight { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; }
 .ev-sell .ev-insight p + p { margin-top: 20px; }
 .ev-sell .ev-faq [data-state] { border-color: hsl(var(--ev-rule)); }
-.ev-sell .ev-faq button { font-family: "Jost", sans-serif; font-size: 15px; font-weight: 400; text-align: left; line-height: 1.6; padding-block: 24px; color: hsl(var(--ev-ink)); }
+.ev-sell .ev-faq button { font-family: "Engel Voelkers Text", "Jost", sans-serif; font-size: 15px; font-weight: 400; text-align: left; line-height: 1.6; padding-block: 24px; color: hsl(var(--ev-ink)); }
 .ev-sell .ev-faq button:hover { text-decoration: none; }
-.ev-sell .ev-faq h3 { font-family: "Jost", sans-serif !important; }
+.ev-sell .ev-faq h3 { font-family: "Engel Voelkers Head", "Jost", sans-serif !important; }
 .ev-sell .ev-text-links { display: flex; flex-wrap: wrap; gap: 24px 36px; }
 .ev-sell .ev-text-links a { font-size: 11px; text-transform: uppercase; letter-spacing: .16em; line-height: 1.8; color: hsl(var(--ev-secondary)); }
 .ev-sell .ev-market section { background: transparent !important; padding: 0; }
 .ev-sell .ev-market .container, .ev-sell .ev-market .max-w-3xl { padding: 0; max-width: none; }
-.ev-sell .ev-market * { font-family: "Jost", sans-serif !important; color: hsl(var(--ev-secondary)) !important; border-color: hsl(var(--ev-rule)) !important; }
-.ev-sell .ev-market h3, .ev-sell .ev-market .font-display { font-family: Georgia, "Times New Roman", serif !important; color: hsl(var(--ev-ink)) !important; }
+.ev-sell .ev-market * { font-family: "Engel Voelkers Text", "Jost", sans-serif !important; color: hsl(var(--ev-secondary)) !important; border-color: hsl(var(--ev-rule)) !important; }
+.ev-sell .ev-market h3, .ev-sell .ev-market .font-display { font-family: "Engel Voelkers Head", "Jost", sans-serif !important; color: hsl(var(--ev-ink)) !important; }
 .ev-sell .ev-market [role='img'], .ev-sell .ev-market [role='img'] > div { background: hsl(var(--ev-rule)) !important; }
 .ev-sell .ev-market .gauge-dot-pulse { background: hsl(var(--ev-marker)) !important; animation: none !important; }
 .ev-sell .ev-market .gauge-dot-pulse::after { background: hsl(var(--ev-marker)); }
@@ -103,8 +144,8 @@
 .ev-sell-footer > footer > section input::placeholder { color: hsl(var(--ev-secondary)); opacity: 1; }
 .ev-sell-footer > footer > section .echelon-insider-grid > div > div > div:first-child { font-size: 11px !important; letter-spacing: .1em !important; }
 .ev-sell-footer > footer > section { background: hsl(var(--ev-paper)) !important; }
-.ev-sell-footer > footer > section * { color: hsl(var(--ev-secondary)) !important; font-family: "Jost", sans-serif !important; background: transparent !important; border-color: hsl(var(--ev-rule)) !important; font-size: 16px !important; letter-spacing: 0 !important; }
-.ev-sell-footer > footer > section h2 { color: hsl(var(--ev-ink)) !important; font-family: Georgia, "Times New Roman", serif !important; font-size: 36px !important; }
+.ev-sell-footer > footer > section * { color: hsl(var(--ev-secondary)) !important; font-family: "Engel Voelkers Text", "Jost", sans-serif !important; background: transparent !important; border-color: hsl(var(--ev-rule)) !important; font-size: 16px !important; letter-spacing: 0 !important; }
+.ev-sell-footer > footer > section h2 { color: hsl(var(--ev-ink)) !important; font-family: "Engel Voelkers Head", "Jost", sans-serif !important; font-size: 36px !important; }
 .ev-sell-footer > footer > section label, .ev-sell-footer > footer > section button { font-size: 11px !important; letter-spacing: .1em !important; }
 .ev-sell-footer > footer > section button { background: hsl(var(--ev-ink)) !important; color: hsl(var(--ev-paper)) !important; padding: 16px 24px !important; align-self: stretch !important; min-height: 52px; }
 .ev-sell-footer > footer > section .max-w-2xl { max-width: 640px; }
@@ -240,12 +281,12 @@
 .ev-sell .ev-advantage-grid li { position: relative; padding-left: 22px; }
 .ev-sell .ev-advantage-grid li::before, .ev-sell .ev-standard li::before { content: ''; width: 6px; height: 6px; transform: rotate(45deg); background: hsl(var(--ev-marker)); }
 .ev-sell .ev-advantage-grid li::before { position: absolute; top: 10px; left: 0; }
-.ev-sell .ev-advantage-grid h3 { font-family: "Jost", sans-serif !important; font-size: 17px; font-weight: 400 !important; line-height: 1.5; margin-bottom: 8px; letter-spacing: 0; color: hsl(var(--ev-secondary)); }
+.ev-sell .ev-advantage-grid h3 { font-family: "Engel Voelkers Head", "Jost", sans-serif !important; font-size: 17px; font-weight: 400 !important; line-height: 1.5; margin-bottom: 8px; letter-spacing: 0; color: hsl(var(--ev-secondary)); }
 .ev-sell .ev-advantage-grid .ev-body { font-size: 15px; line-height: 1.8; }
 .ev-sell .ev-standard li { grid-template-columns: 8px 1fr; gap: 18px; }
 .ev-sell .ev-standard li::before { margin-top: 11px; }
 .ev-sell .ev-standard li > .ev-label { display: none; }
-.ev-sell .ev-standard li h3 { font-family: "Jost", sans-serif !important; font-size: 18px; color: hsl(var(--ev-secondary)); letter-spacing: 0; }
+.ev-sell .ev-standard li h3 { font-family: "Engel Voelkers Head", "Jost", sans-serif !important; font-size: 18px; color: hsl(var(--ev-secondary)); letter-spacing: 0; }
 .ev-sell .ev-statement-panel { background: hsl(var(--ev-panel)); width: 100%; padding: 88px 48px; text-align: center; }
 .ev-sell .ev-statement-panel blockquote { max-width: 960px; margin-inline: auto; font-size: 40px; line-height: 1.4; }
 .ev-sell .ev-statement-panel em { font-style: italic; font-weight: 400; }

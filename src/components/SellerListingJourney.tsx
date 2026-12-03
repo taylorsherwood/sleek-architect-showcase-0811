@@ -8,21 +8,24 @@ const pillars = [
   {
     title: "Digital Experience",
     image: digitalPoster.url,
-    description: "Architectural photography, cinematic film, and a considered digital presence bring your home to a qualified audience.",
+    description: "Your home, seen through film, photography, and a tailored digital campaign.",
+    highlight: 0,
     stats: [["1.6B", "Monthly Media Impressions"], ["5.7M", "Monthly Search Impressions"], ["7.3M", "Monthly Property Views"], ["21,000", "Monthly Online Client Inquiries"]],
     source: "Sources: Multiple media sources. Engel & Völkers Americas 2025-2026 data.",
   },
   {
     title: "Print & Editorial",
     image: printImage.url,
-    description: "High-design collateral and editorial-quality materials that elevate perception.",
+    description: "Editorial storytelling. Beautiful print. A lasting impression.",
+    highlight: 0,
     stats: [["275K", "Readers Per Issue"], ["4", "Issues Per Year"], ["30+", "Countries In Print"], ["5", "Language Editions"]],
     source: "Sources: GG Magazine editorial data, 2026.",
   },
   {
     title: "Local Presence",
     image: localImage.url,
-    description: "Strategic on-the-ground marketing that creates visibility and momentum where it matters.",
+    description: "Austin knowledge and personal relationships, working for your sale.",
+    highlight: 3,
     stats: [["50", "Austin Neighborhood Guides"], ["145+", "Market Intelligence Reports"], ["21+", "Years in Austin"], ["200+", "Transactions Closed"]],
     source: "Sources: Echelon Property Group market library and transaction record, 2026.",
   },
@@ -63,8 +66,12 @@ export default function SellerListingJourney() {
               </div>
               <h3>{pillar.title}</h3>
               <p className="ev-body ev-journey-description">{pillar.description}</p>
-              <dl className="ev-journey-stats">{pillar.stats.map(([value, label]) => <div key={label}><dt className="ev-label">{label}</dt><dd className="ev-serif">{value}</dd></div>)}</dl>
-              <p className="ev-footnote">{pillar.source}</p>
+              <dl className="ev-journey-highlight">{pillar.stats.filter((_, statIndex) => statIndex === pillar.highlight).map(([value, label]) => <div key={label}><dt className="ev-label">{label}</dt><dd className="ev-serif">{value}</dd></div>)}</dl>
+              <details className="ev-journey-details">
+                <summary>Explore the reach <span aria-hidden="true">+</span></summary>
+                <dl className="ev-journey-stats">{pillar.stats.filter((_, statIndex) => statIndex !== pillar.highlight).map(([value, label]) => <div key={label}><dt className="ev-label">{label}</dt><dd className="ev-serif">{value}</dd></div>)}</dl>
+                <p className="ev-footnote">{pillar.source}</p>
+              </details>
             </article>
           ))}
         </div>

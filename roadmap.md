@@ -97,3 +97,7 @@
 
 # Austin buying timing guide
 - [x] Add supplied draft and Capitol photo, 12 tables, eight FAQs, four article and two community backlinks and sitemap; desktop/phone article and blog-card navigation verified, payment tests passed.
+
+# Seller three pillars and marketing film
+- [x] Restore the three presentation pillars on /sell with the film in column one; verify desktop and phone.
+- [x] Confirm the "Marketing in motion" background film is the Barton Creek home footage; verified playback on desktop.

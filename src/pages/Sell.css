@@ -97,8 +97,9 @@
 .ev-sell .ev-private .ev-body { max-width: 550px; }
 .ev-sell .ev-process-grid { list-style: none; margin: 64px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; position: relative; }
 .ev-sell .ev-process-grid li { position: relative; }
-.ev-sell .ev-process-grid li::before { content: ''; position: absolute; top: 9px; left: 38px; right: 0; height: 1px; background: hsl(var(--ev-rule)); }
-.ev-sell .ev-process-grid .ev-label { position: relative; display: inline-block; background: hsl(var(--ev-paper)); padding-right: 20px; margin-bottom: 30px; }
+.ev-sell .ev-process-grid li::before { content: ''; position: absolute; top: 16px; left: 38px; right: 0; height: 1px; background: hsl(var(--ev-rule)); }
+.ev-sell .ev-process-grid li:last-child::before { display: none; }
+.ev-sell .ev-process-grid .ev-label { position: relative; display: inline-block; background: hsl(var(--ev-paper)); padding-right: 20px; margin-bottom: 30px; color: hsl(var(--ev-marker)); }
 .ev-sell .ev-process-grid h3 { font-size: 22px; min-height: 56px; margin-bottom: 16px; }
 .ev-sell .ev-process-grid .ev-body { font-size: 14px; }
 .ev-sell .ev-reviews { border-top: 1px solid hsl(var(--ev-rule)); text-align: center; }
@@ -155,8 +156,9 @@
  .ev-sell .ev-split, .ev-sell .ev-standard-grid { gap: 48px; }
  .ev-sell .ev-standard-image { height: 650px; }
  .ev-sell .ev-process-grid { grid-template-columns: 1fr; gap: 32px; margin-top: 40px; }
- .ev-sell .ev-process-grid::before { content: ''; position: absolute; background: hsl(var(--ev-rule)); left: 10px; right: auto; width: 1px; height: 100%; top: 0; }
- .ev-sell .ev-process-grid li::before { display: none; }
+ .ev-sell .ev-process-grid::before { display: none; }
+ .ev-sell .ev-process-grid li::before { display: block; content: ''; position: absolute; top: 26px; bottom: -32px; left: 10px; right: auto; width: 1px; height: auto; }
+ .ev-sell .ev-process-grid li:last-child::before { display: none; }
  .ev-sell .ev-process-grid li { padding-left: 48px; position: relative; }
  .ev-sell .ev-process-grid .ev-label { position: absolute; left: 0; top: 0; padding: 4px 0; }
  .ev-sell .ev-process-grid h3 { min-height: 0; margin-bottom: 10px; }

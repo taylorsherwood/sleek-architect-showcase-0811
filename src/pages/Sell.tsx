@@ -166,7 +166,7 @@ const Sell = () => {
             <div><p className="ev-serif ev-proof-number">{sellerProof.listToSalePercent}%</p><p className="ev-label">List to Sale Price</p></div>
             <div><p className="ev-serif ev-proof-number">{sellerProof.averageDaysOnMarket}</p><p className="ev-label">Average Days on Market</p></div>
             <div><p className="ev-serif ev-proof-number">${sellerProof.careerSalesMillions}M+</p><p className="ev-label">Career Sales</p></div>
-            <div><p className="ev-serif ev-proof-number">{sellerProof.transactions}+</p><p className="ev-label">Transactions</p></div>
+            <div><p className="ev-serif ev-proof-number">{sellerProof.transactions}+</p><p className="ev-label">TRANSACTIONS CLOSED</p></div>
           </div>
         </section>
         <section className="ev-section ev-meet" aria-labelledby="meet-taylor-title">

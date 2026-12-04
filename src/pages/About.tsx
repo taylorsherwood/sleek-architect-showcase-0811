@@ -114,8 +114,6 @@ const About = () => (
         </div>
       </section>
 
-      <LakeBand />
-
       <section className="ev-wrap ev-section" aria-labelledby="about-services-title">
         <div className="ev-split-head">
           <h2 id="about-services-title">Three jobs. All of them done like it's our money.</h2>
@@ -133,6 +131,8 @@ const About = () => (
           ))}
         </div>
       </section>
+
+      <LakeBand />
 
       <section className="ev-panel" aria-labelledby="about-founder-title">
         <div className="ev-wrap ev-section ev-founder">

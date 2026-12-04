@@ -114,6 +114,7 @@
 - [x] Replace the /sell portraits with the supplied headshot using a separate asset; leave all other headshots unchanged.
 
 # About photo-led brand story
+- [x] Make the four principle numbers and About-only link hover states Engel & Völkers red.
 - [x] Rework /about with prominent existing photography, concise team-led copy, and unchanged headshots and shared navigation.
 - [x] Combine the photo-led direction with the team’s story and Taylor’s leadership.
 - [x] Verify desktop and phone layout, photography, and consultation navigation.

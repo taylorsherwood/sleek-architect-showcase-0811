@@ -1,59 +1,100 @@
-.about-story {
-  --about-photo-shade: hsl(var(--primary) / .48);
-  background: hsl(var(--background));
-  color: hsl(var(--foreground));
-}
-.about-story .about-hero { position: relative; height: min(760px, 86svh); min-height: 550px; }
-.about-story .about-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
-.about-story .about-hero::after { content: ""; position: absolute; inset: 0; background: var(--about-photo-shade); }
-.about-story .about-hero-copy { position: relative; z-index: 1; color: hsl(var(--primary-foreground)); }
-.about-story .about-hero h1 { font-size: 64px; line-height: 1.12; max-width: 850px; }
-.about-story .about-hero p { max-width: 430px; line-height: 1.8; }
-.about-story .about-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0; color: hsl(var(--gold)); margin-bottom: 24px; }
-.about-story h2 { font-size: 42px; line-height: 1.2; font-weight: 400; }
-.about-story h3 { font-size: 24px; line-height: 1.25; font-weight: 400; }
-.about-story .about-body { font-size: 17px; line-height: 1.85; color: hsl(var(--muted-foreground)); }
-.about-story .about-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: start; }
-.about-story .about-intro h2 { max-width: 520px; }
-.about-story .about-intro p + p { margin-top: 24px; }
-.about-story .about-photo-spread { display: grid; grid-template-columns: 1.35fr 1fr; gap: 32px; align-items: start; }
-.about-story .about-photo-spread img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-.about-story .about-photo-spread figure:nth-child(2) { margin-top: 100px; }
-.about-story figcaption { font-size: 12px; color: hsl(var(--muted-foreground)); margin-top: 16px; }
-.about-story .about-founder { display: grid; grid-template-columns: .85fr 1fr; gap: 100px; align-items: center; }
-.about-story .about-founder img { display: block; width: 100%; height: auto; object-fit: cover; }
-.about-story .about-founder h2 { margin-bottom: 16px; }
-.about-story .about-founder .about-body { margin-top: 28px; }
-.about-story .about-link { display: inline-flex; align-items: center; gap: 14px; font-size: 12px; text-transform: uppercase; letter-spacing: 0; padding-bottom: 7px; border-bottom: 1px solid hsl(var(--gold)); transition: color 300ms ease; }
-.about-story .about-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 56px; }
-.about-story .about-services article { border-top: 1px solid hsl(var(--gold)); padding-top: 26px; }
-.about-story .about-services h3 { margin: 24px 0 20px; }
-.about-story .about-services .about-link { margin-top: 28px; }
-.about-story .about-place-photo { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
-.about-story .about-place-copy { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; margin-top: 44px; }
-.about-story .about-neighborhoods { display: flex; flex-wrap: wrap; gap: 14px 24px; margin-top: 28px; }
-.about-story .about-neighborhoods a { font-size: 14px; border-bottom: 1px solid hsl(var(--gold)); padding-bottom: 4px; }
-.about-story .about-quote { max-width: 850px; margin-inline: auto; text-align: center; }
-.about-story .about-quote blockquote { font-size: 30px; line-height: 1.6; margin-top: 32px; }
-.about-story .about-quote cite { display: block; font-size: 13px; font-style: normal; margin-top: 28px; color: hsl(var(--muted-foreground)); }
-.about-story .about-closing { text-align: center; }
-.about-story .about-closing .about-body { max-width: 480px; margin: 24px auto 32px; }
+@font-face { font-family: "Engel Voelkers Head"; src: url("/__l5e/assets-v1/d60cfd55-54a2-4082-9714-6d6265793575/EngelVoelkersHead_Rg.woff") format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Engel Voelkers Text"; src: url("/__l5e/assets-v1/f052c71f-dd88-45c6-a344-3c4d0135dc3f/EngelVoelkersText_Lt.woff") format("woff"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "Engel Voelkers Text"; src: url("/__l5e/assets-v1/0144bb8d-8373-4f7e-b5e9-281660db5aee/EngelVoelkersText_Rg.woff") format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Engel Voelkers Text"; src: url("/__l5e/assets-v1/0721bb57-bc88-4bde-b111-fc12c6d7180e/EngelVoelkersText_Bd.woff") format("woff"); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* Scoped to the /about page body only. Navigation and Footer are untouched. */
+.ev-about { background: #FFFFFF; color: #0D0D0D; font-family: "Engel Voelkers Text", Helvetica, Arial, sans-serif; font-weight: 300; }
+.ev-about h1, .ev-about h2, .ev-about h3, .ev-about blockquote, .ev-about .ev-num { font-family: "Engel Voelkers Head", Helvetica, Arial, sans-serif; font-weight: 400; color: #0D0D0D; margin: 0; }
+.ev-about p { margin: 0; }
+.ev-about .ev-wrap { max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
+.ev-about .ev-section { padding-top: 128px; padding-bottom: 128px; }
+.ev-about .ev-kicker { font-weight: 700; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #666666; }
+.ev-about .ev-muted { color: #666666; font-size: 16px; line-height: 1.7; }
+.ev-about .ev-body { font-size: 18px; line-height: 1.7; margin-bottom: 20px; }
+.ev-about .ev-link { display: inline-block; font-weight: 400; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #0D0D0D; border-bottom: 1px solid #0D0D0D; padding-bottom: 4px; transition: color .2s ease, border-color .2s ease; }
+.ev-about .ev-link:hover { color: #666666; border-color: #666666; }
+.ev-about .ev-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; background: #0D0D0D; color: #FFFFFF; border: 1px solid #0D0D0D; font-weight: 400; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
+.ev-about .ev-btn:hover { background: #FFFFFF; color: #0D0D0D; }
+.ev-about .ev-btn-outline { background: #FFFFFF; color: #0D0D0D; }
+.ev-about .ev-btn-outline:hover { background: #0D0D0D; color: #FFFFFF; }
+.ev-about .ev-redline { width: 40px; height: 2px; background: #E60000; margin-bottom: 24px; }
+.ev-about .ev-panel { background: #F4F4F4; }
+.ev-about h2 { font-size: 48px; line-height: 1.1; }
+
+.ev-about .ev-hero { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 32px; align-items: end; padding-top: 96px; padding-bottom: 96px; }
+.ev-about .ev-hero-head { grid-column: span 8; min-width: 0; }
+.ev-about .ev-hero-head .ev-kicker { margin-bottom: 28px; }
+.ev-about .ev-hero h1 { font-size: 76px; line-height: 1.04; letter-spacing: -.01em; }
+.ev-about .ev-hero-side { grid-column: span 4; min-width: 0; padding-bottom: 10px; }
+.ev-about .ev-lede { font-size: 19px; line-height: 1.6; margin-bottom: 32px; }
+.ev-about .ev-photo-band { padding: 0 32px; }
+.ev-about .ev-photo-band img { display: block; width: 100%; height: 560px; object-fit: cover; }
+
+.ev-about .ev-split-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 64px; }
+.ev-about .ev-split-head h2 { max-width: 640px; }
+.ev-about .ev-split-head p { max-width: 340px; }
+.ev-about .ev-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
+.ev-about .ev-services .ev-kicker { margin-bottom: 12px; }
+.ev-about .ev-services h3 { font-size: 28px; line-height: 1.2; margin-bottom: 16px; }
+.ev-about .ev-services .ev-muted { margin-bottom: 24px; }
+
+.ev-about .ev-founder { display: grid; grid-template-columns: 5fr 1fr 6fr; gap: 32px; align-items: center; }
+.ev-about .ev-founder > img { grid-column: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.ev-about .ev-founder > div { grid-column: 3; }
+.ev-about .ev-founder .ev-kicker { margin-bottom: 20px; }
+.ev-about .ev-founder h2 { margin-bottom: 28px; }
+.ev-about .ev-founder .ev-muted.ev-body { font-size: 18px; margin-bottom: 32px; }
+
+.ev-about .ev-h2-gap { max-width: 720px; margin-bottom: 64px; }
+.ev-about .ev-principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+.ev-about .ev-principle { border-top: 1px solid #D6D6D6; padding: 32px 0 40px; display: flex; gap: 24px; }
+.ev-about .ev-num { font-size: 20px; color: #666666; min-width: 32px; }
+.ev-about .ev-principle h3 { font-size: 24px; margin-bottom: 10px; }
+
+.ev-about .ev-rules { border-top: 1px solid #D6D6D6; border-bottom: 1px solid #D6D6D6; }
+.ev-about .ev-quote { max-width: 960px; margin: 0 auto; padding: 120px 32px; text-align: center; }
+.ev-about .ev-quote blockquote { font-size: 34px; line-height: 1.35; }
+.ev-about .ev-quote figcaption { margin: 32px 0 28px; }
+
+.ev-about .ev-place { display: grid; grid-template-columns: 5fr 1fr 6fr; gap: 32px; }
+.ev-about .ev-place > div:first-child { grid-column: 1; }
+.ev-about .ev-place h2 { margin-bottom: 24px; }
+.ev-about .ev-place .ev-body { font-size: 17px; margin-bottom: 40px; }
+.ev-about .ev-hoods { list-style: none; margin: 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; border-bottom: 1px solid #D6D6D6; }
+.ev-about .ev-hoods li { border-top: 1px solid #D6D6D6; padding: 14px 0; }
+.ev-about .ev-hoods a { font-size: 17px; color: #0D0D0D; }
+.ev-about .ev-hoods a:hover { color: #666666; }
+.ev-about .ev-place-photos { grid-column: 3; display: flex; flex-direction: column; gap: 16px; }
+.ev-about .ev-place-photos img:first-child { display: block; width: 100%; height: 340px; object-fit: cover; }
+.ev-about .ev-place-photos img:last-child { display: block; width: 100%; height: 240px; object-fit: cover; }
+
+.ev-about .ev-cta { max-width: 880px; padding-top: 120px; padding-bottom: 120px; text-align: center; }
+.ev-about .ev-cta h2 { font-size: 52px; margin-bottom: 20px; }
+.ev-about .ev-cta .ev-body { max-width: 600px; margin: 0 auto; }
+.ev-about .ev-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 40px; }
+
 @media (max-width: 1023px) {
-  .about-story .about-intro, .about-story .about-place-copy { gap: 48px; }
-  .about-story .about-founder { gap: 56px; }
-  .about-story .about-services { gap: 28px; }
-  .about-story .about-hero h1 { font-size: 54px; }
+  .ev-about .ev-hero h1 { font-size: 56px; }
+  .ev-about .ev-hero-head, .ev-about .ev-hero-side { grid-column: span 12; }
+  .ev-about .ev-services { gap: 32px; }
+  .ev-about .ev-section { padding-top: 96px; padding-bottom: 96px; }
 }
 @media (max-width: 767px) {
-  .about-story .about-hero { min-height: 540px; height: 80svh; }
-  .about-story .about-hero h1 { font-size: 36px; }
-  .about-story h2 { font-size: 30px; }
-  .about-story .about-body { font-size: 16px; }
-  .about-story .about-intro, .about-story .about-founder, .about-story .about-place-copy { grid-template-columns: 1fr; gap: 32px; }
-  .about-story .about-photo-spread { grid-template-columns: 1fr; gap: 32px; }
-  .about-story .about-photo-spread figure:nth-child(2) { margin-top: 0; }
-  .about-story .about-services { grid-template-columns: 1fr; gap: 40px; margin-top: 32px; }
-  .about-story .about-quote blockquote { font-size: 23px; }
-  .about-story .about-place-photo { aspect-ratio: 4 / 3; }
+  .ev-about .ev-wrap { padding-left: 24px; padding-right: 24px; }
+  .ev-about .ev-section { padding-top: 72px; padding-bottom: 72px; }
+  .ev-about .ev-hero { padding-top: 48px; padding-bottom: 56px; gap: 24px; }
+  .ev-about .ev-hero h1 { font-size: 40px; }
+  .ev-about h2, .ev-about .ev-cta h2 { font-size: 32px; }
+  .ev-about .ev-photo-band { padding: 0; }
+  .ev-about .ev-photo-band img { height: 320px; }
+  .ev-about .ev-services, .ev-about .ev-principles { grid-template-columns: 1fr; gap: 40px; }
+  .ev-about .ev-principles { gap: 0; }
+  .ev-about .ev-founder, .ev-about .ev-place { grid-template-columns: 1fr; gap: 40px; }
+  .ev-about .ev-founder > img, .ev-about .ev-founder > div, .ev-about .ev-place > div:first-child, .ev-about .ev-place-photos { grid-column: 1; }
+  .ev-about .ev-quote { padding: 72px 24px; }
+  .ev-about .ev-quote blockquote { font-size: 24px; }
+  .ev-about .ev-place-photos img:first-child { height: 260px; }
+  .ev-about .ev-place-photos img:last-child { height: 200px; }
 }
-@media (prefers-reduced-motion: reduce) { .about-story .about-link { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .ev-about .ev-link, .ev-about .ev-btn { transition: none; } }

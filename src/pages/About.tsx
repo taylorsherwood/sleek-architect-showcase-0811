@@ -1,86 +1,149 @@
 import { lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import OptimizedImage from "@/components/OptimizedImage";
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { createFAQSchema, createBreadcrumbSchema } from "@/components/SchemaMarkup";
-import { Button } from "@/components/ui/button";
 import { testimonials } from "@/components/Testimonials";
 import taylorAboutHeadshot from "@/assets/taylor-about-headshot.jpg.asset.json";
-import heroPhoto from "@/assets/hero-luxury-austin.webp";
-import lakePhoto from "@/assets/testimonial-split-lake-austin.webp";
-import architecturePhoto from "@/assets/luxury-homes-austin-kitchen.webp";
-import skylinePhoto from "@/assets/austin-skyline-parallax.webp";
+import lakePhoto from "@/assets/lake-austin-aerial.jpg";
+import homePhoto from "@/assets/luxury-homes-austin-kitchen.webp";
+import landPhoto from "@/assets/community-hill-country.jpg";
 import "./About.css";
 
 const Footer = lazy(() => import("@/components/Footer"));
+
 const services = [
-  { title: "A considered purchase.", copy: "Neighborhood insight, careful due diligence, and access to opportunities beyond the public search. A clear view of what fits, and what does not.", link: "/buy", label: "Buying in Austin" },
-  { title: "A purposeful sale.", copy: "Positioning, presentation, and negotiation built around your property. Taylor guides the strategy; the team carries it through with care.", link: "/sell", label: "Our selling approach" },
-  { title: "An informed investment.", copy: "Acquisition guidance across residential, commercial, and land. We look beyond the asking price to the fundamentals that shape long-term value.", link: "/invest", label: "Investment advisory" },
+  { num: "01", label: "Buying", title: "We find it before Zillow does. Then we tell you what's wrong with it.", copy: "Private inventory, real due diligence, and an honest read on whether the house is worth the number. Sometimes the best advice is \"keep looking.\"", link: "/buy", cta: "Buying in Austin" },
+  { num: "02", label: "Selling", title: "Pricing backed by comps, not compliments.", copy: "We'll tell you what the market will pay, not what you want to hear. Then we put your home in front of buyers who don't scroll listing sites, on MLS or off it.", link: "/sell", cta: "Our selling approach" },
+  { num: "03", label: "Investing", title: "Multifamily, land, commercial. Underwritten, not guessed.", copy: "Rent rolls, cap rates, and highest and best use, run before you fall in love with the brochure. If the numbers don't work, you'll hear it first from us.", link: "/invest", cta: "Investment advisory" },
 ];
+
+const principles = [
+  ["01", "Straight answers.", "If the price is wrong, you'll hear it from us before you hear it from the market."],
+  ["02", "One phone number.", "Taylor runs the strategy, the team runs the details, and you always know exactly who to call."],
+  ["03", "Quiet when it counts.", "Private sales stay private. Your move is not our next Instagram post."],
+  ["04", "Local, with reach.", "We know Westlake from West Lake Hills, and Engel & Völkers puts your property in front of buyers far beyond Texas."],
+];
+
 const neighborhoods = [
   ["Barton Creek", "barton-creek"], ["West Lake Hills", "westlake-hills"],
   ["Lake Austin", "lake-austin"], ["Tarrytown", "tarrytown"],
   ["Rollingwood", "rollingwood"], ["Spanish Oaks", "spanish-oaks"],
 ];
-const clientQuote = testimonials[2];
-const Spacer = () => <div className="h-12 md:h-20" aria-hidden="true" />;
+
+const clientQuote = testimonials.find((t) => t.name === "Cameron Miller") ?? testimonials[0];
 
 const About = () => (
-  <div className="min-h-screen">
-    <SEOHead fullTitle="About Echelon Property Group | Austin Real Estate Advisory" description="Meet Echelon Property Group, a Taylor Sherwood-led Austin real estate team bringing considered strategy, local insight, and personal attention to buyers, sellers, and investors." canonical="/about" />
+  <div className="min-h-screen bg-white">
+    <SEOHead fullTitle="About Echelon Property Group | Austin Real Estate Advisory" description="Meet Echelon Property Group, a Taylor Sherwood-led Austin real estate team at Engel & Völkers Austin. Off-market access, straight answers, and advisory for buyers, sellers, and investors." canonical="/about" />
     <SchemaMarkup schema={createBreadcrumbSchema([
       { name: "Home", url: "https://www.echelonpropertygroup.com/" },
       { name: "About", url: "https://www.echelonpropertygroup.com/about" },
     ])} />
     <SchemaMarkup schema={createFAQSchema([
-      { question: "Who leads Echelon Property Group?", answer: "Echelon Property Group was founded by Taylor Sherwood, who leads the Austin real estate team and oversees its advisory strategy for buyers, sellers, and investors." },
-      { question: "Where does Echelon Property Group work?", answer: "Echelon Property Group serves Austin and the Texas Hill Country, including Barton Creek, West Lake Hills, Lake Austin, Tarrytown, Rollingwood, and Spanish Oaks." },
-      { question: "What services does Echelon Property Group offer?", answer: "The team provides buyer representation, seller advisory, off-market property sourcing, investment acquisitions, commercial representation, and land brokerage." },
+      { question: "Who leads Echelon Property Group?", answer: "Echelon Property Group was founded by Taylor Sherwood, who leads the Austin real estate team and sets the strategy on every client engagement for buyers, sellers, and investors." },
+      { question: "Where does Echelon Property Group work?", answer: "Echelon Property Group serves Austin and the Texas Hill Country across Travis, Williamson, and Hays counties, including Barton Creek, West Lake Hills, Lake Austin, Tarrytown, Rollingwood, and Spanish Oaks." },
+      { question: "What services does Echelon Property Group offer?", answer: "The team provides buyer representation, seller advisory, off-market property sourcing, investment acquisitions, multifamily and commercial representation, and land brokerage." },
       { question: "Which brokerage supports Echelon Property Group?", answer: "Echelon Property Group is brokered by Engel & Völkers Austin, pairing local advisory with a global real estate network." },
     ])} />
     <Navigation />
-    <main className="about-story">
+    <main className="ev-about">
       <div className="h-12 md:h-20" aria-hidden="true" />
-      <section className="about-hero" aria-labelledby="about-title">
-        <OptimizedImage src={heroPhoto} alt="Contemporary Hill Country home overlooking the water" width={1366} height={768} priority />
-        <div className="about-hero-copy flex h-full items-center pb-16 md:pb-24 lg:pb-32">
-          <div className="container mx-auto px-6">
-            <p className="about-kicker">OUR STORY</p>
-            <h1 id="about-title" className="font-display font-normal">Echelon<br />Property Group</h1>
-            <p className="mt-6 text-base md:text-lg">Rooted in Austin. Led by Taylor Sherwood.<br />Built around the people we represent.</p>
+
+      <section className="ev-wrap ev-hero" aria-labelledby="about-title">
+        <div className="ev-hero-head">
+          <p className="ev-kicker">About Echelon Property Group</p>
+          <h1 id="about-title">The best houses in Austin don't get listed. They get introduced.</h1>
+        </div>
+        <div className="ev-hero-side">
+          <p className="ev-lede">Echelon Property Group is a founder-led team at Engel &amp; Völkers Austin. We work the part of the market you can't search for, and we tell you the truth about the part you can.</p>
+          <Link to="/contact" className="ev-btn">Start a conversation</Link>
+        </div>
+      </section>
+
+      <div className="ev-photo-band">
+        <OptimizedImage src={lakePhoto} alt="Lake Austin winding through the hills west of downtown" width={2000} height={1337} priority />
+      </div>
+
+      <section className="ev-wrap ev-section" aria-labelledby="about-services-title">
+        <div className="ev-split-head">
+          <h2 id="about-services-title">Three jobs. All of them done like it's our money.</h2>
+          <p className="ev-muted">Most clients show up with one goal and leave with a plan for the next two. That's fine. We cover all three.</p>
+        </div>
+        <div className="ev-services">
+          {services.map((s) => (
+            <article key={s.link}>
+              <div className="ev-redline" aria-hidden="true" />
+              <p className="ev-kicker">{s.num} {s.label}</p>
+              <h3>{s.title}</h3>
+              <p className="ev-muted">{s.copy}</p>
+              <Link to={s.link} className="ev-link">{s.cta}</Link>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="ev-panel" aria-labelledby="about-founder-title">
+        <div className="ev-wrap ev-section ev-founder">
+          <OptimizedImage src={taylorAboutHeadshot.url} alt="Taylor Sherwood, founder of Echelon Property Group" width={800} height={1000} />
+          <div>
+            <p className="ev-kicker">Taylor Sherwood, Founder</p>
+            <h2 id="about-founder-title">The hat is real. So is the spreadsheet.</h2>
+            <p className="ev-body">Taylor has spent more than a decade in Austin real estate across luxury homes, multifamily, land, fix-and-flips, and commercial deals. That range matters. It means the person pricing your Westlake home also knows what a developer would pay for the lot.</p>
+            <p className="ev-body ev-muted">Most of the biggest deals he's closed never touched the MLS. That isn't a sales line. It's how the top of this market works: quietly, between people who trust each other. Taylor sets the strategy on every deal. The team makes sure nothing gets dropped.</p>
+            <Link to="/taylor-sherwood" className="ev-link">Meet Taylor Sherwood</Link>
           </div>
         </div>
       </section>
-      <Spacer />
-      <section className="container mx-auto px-6" aria-labelledby="about-story-title">
-        <div className="about-intro">
-          <div><p className="about-kicker">THE IDEA BEHIND THE TEAM</p><h2 id="about-story-title" className="font-display">Personal by design.<br /><span className="italic">Considered at every step.</span></h2></div>
-          <div className="about-body"><p>Taylor Sherwood founded Echelon Property Group to bring thoughtful strategy and personal attention to Austin real estate. Not a one-size-fits-all process, but advice shaped by the person, the property, and what comes next.</p><p>Today, that idea is carried forward by a growing, founder-led team. Taylor sets the direction. The team keeps the details moving. Our clients have a clear point of contact and a shared commitment behind every decision.</p></div>
+
+      <section className="ev-wrap ev-section" aria-labelledby="about-principles-title">
+        <h2 id="about-principles-title" className="ev-h2-gap">How we work, in four sentences.</h2>
+        <div className="ev-principles">
+          {principles.map(([n, t, c]) => (
+            <div key={n} className="ev-principle">
+              <p className="ev-num">{n}</p>
+              <div><h3>{t}</h3><p className="ev-muted">{c}</p></div>
+            </div>
+          ))}
         </div>
       </section>
-      <Spacer />
-      <div className="container mx-auto px-6 about-photo-spread">
-        <figure><OptimizedImage src={lakePhoto} alt="Waterfront homes and tree-lined shores on Lake Austin" width={1200} height={900} /><figcaption>Austin, from a different perspective.</figcaption></figure>
-        <figure><OptimizedImage src={architecturePhoto} alt="Thoughtfully designed kitchen in an Austin home" width={900} height={675} /><figcaption>The details that make a place your own.</figcaption></figure>
-      </div>
-      <Spacer />
-      <section className="container mx-auto px-6 about-founder" aria-labelledby="about-founder-title">
-        <figure><OptimizedImage src={taylorAboutHeadshot.url} alt="Taylor Sherwood, founder of Echelon Property Group" width={800} height={1000} /><figcaption>Taylor Sherwood · Founder</figcaption></figure>
-        <div><p className="about-kicker">FOUNDER-LED. TEAM-DELIVERED.</p><h2 id="about-founder-title" className="font-display">The standard starts<br /><span className="italic">with Taylor.</span></h2><p className="text-xs text-muted-foreground">REALTOR® · CLHMS · ABR · GRI</p><div className="about-body"><p>More than a decade of residential, commercial, land, and off-market experience informs Taylor's approach: listen carefully, understand the market, and give clients a clear reason behind every recommendation.</p><p className="mt-6">As founder, he stays close to the strategy and the relationships. Echelon Property Group brings a team's coordination to that personal standard, from the first conversation through the closing table.</p></div><Link to="/taylor-sherwood" className="about-link mt-8">Meet Taylor Sherwood <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></div>
+
+      <section className="ev-rules" aria-label="Client review">
+        <figure className="ev-quote">
+          <blockquote>"{clientQuote.quote}"</blockquote>
+          <figcaption className="ev-kicker">{clientQuote.name}, {clientQuote.context.replace(/^Sold/, "sold")}</figcaption>
+          <Link to="/reviews" className="ev-link">More client reviews</Link>
+        </figure>
       </section>
-      <Spacer />
-      <section className="bg-secondary py-12 md:py-20" aria-labelledby="about-services-title"><div className="container mx-auto px-6"><p className="about-kicker">ONE TEAM. YOUR NEXT CHAPTER.</p><h2 id="about-services-title" className="font-display">Different goals.<br /><span className="italic">The same care.</span></h2><div className="about-services">{services.map((service, index) => <article key={service.link}><p className="text-xs text-gold">0{index + 1}</p><h3 className="font-display">{service.title}</h3><p className="about-body">{service.copy}</p><Link to={service.link} className="about-link">{service.label} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></article>)}</div></div></section>
-      <Spacer />
-      <section className="container mx-auto px-6" aria-labelledby="about-place-title"><OptimizedImage src={skylinePhoto} alt="Austin skyline beside Lady Bird Lake" width={1600} height={900} className="about-place-photo" /><div className="about-place-copy"><div><p className="about-kicker">OUR PLACE IN AUSTIN</p><h2 id="about-place-title" className="font-display">A city of neighborhoods.<br /><span className="italic">A network of relationships.</span></h2></div><div><p className="about-body">A waterfront address, a quiet central street, a stretch of Hill Country land. Each comes with its own questions. Our local relationships and neighborhood knowledge help clients see beyond the listing and understand the place.</p><nav className="about-neighborhoods" aria-label="Explore Austin neighborhoods">{neighborhoods.map(([name, slug]) => <Link key={slug} to={`/communities/${slug}`}>{name}</Link>)}</nav><Link to="/off-market-real-estate-austin" className="about-link mt-8">Explore private opportunities <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></div></div></section>
-      <Spacer />
-      <section className="bg-secondary py-12 md:py-20" aria-labelledby="about-platform-title"><div className="container mx-auto px-6 about-intro"><div><p className="about-kicker">LOCAL ADVISORY. GLOBAL CONNECTION.</p><h2 id="about-platform-title" className="font-display">Our team.<br /><span className="italic">A wider reach.</span></h2></div><div><p className="about-body">Echelon Property Group is brokered by Engel & Völkers Austin. Our clients work with a local team that knows their goals, supported by an international network that connects properties and people beyond Austin.</p><Link to="/why-engel-volkers" className="about-link mt-8">Our brokerage platform <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></div></div></section>
-      <Spacer />
-      <section className="container mx-auto px-6 about-quote" aria-labelledby="about-clients-title"><p className="about-kicker">THE RELATIONSHIPS BEHIND THE WORK</p><h2 id="about-clients-title" className="font-display">In our clients' words.</h2>{clientQuote && <figure><blockquote className="font-light">“{clientQuote.quote}”</blockquote><figcaption><cite>{clientQuote.name} · {clientQuote.context}</cite></figcaption></figure>}<Link to="/reviews" className="about-link mt-8">More client experiences <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link></section>
-      <Spacer />
-      <section className="about-closing bg-secondary py-12 md:py-20"><div className="container mx-auto px-6"><p className="about-kicker">YOUR NEXT CHAPTER</p><h2 className="font-display">It starts with a conversation.</h2><p className="about-body">Tell us what you're considering. We'll listen, ask the right questions, and help you see the next step clearly.</p><Button asChild variant="outline" className="rounded-none"><Link to="/contact">Connect with our team <ArrowRight className="ml-3 h-4 w-4" aria-hidden="true" /></Link></Button></div></section>
+
+      <section className="ev-wrap ev-section ev-place" aria-labelledby="about-place-title">
+        <div>
+          <h2 id="about-place-title">From Tarrytown bungalows to Hill Country acreage.</h2>
+          <p className="ev-body ev-muted">Travis, Williamson, and Hays counties. Every pocket has its own rules, its own buyers, and at least one street that sells for more than it should. We know which one.</p>
+          <ul className="ev-hoods">
+            {neighborhoods.map(([name, slug]) => (
+              <li key={slug}><Link to={`/communities/${slug}`}>{name}</Link></li>
+            ))}
+          </ul>
+          <Link to="/off-market-real-estate-austin" className="ev-link">Explore private opportunities</Link>
+        </div>
+        <div className="ev-place-photos">
+          <OptimizedImage src={homePhoto} alt="Thoughtfully designed Austin luxury home interior" width={1200} height={800} />
+          <OptimizedImage src={landPhoto} alt="Texas Hill Country land at sunset" width={1024} height={1024} />
+        </div>
+      </section>
+
+      <section className="ev-panel">
+        <div className="ev-wrap ev-cta">
+          <h2>Got a real estate question? Ask it.</h2>
+          <p className="ev-body ev-muted">You'll get a straight answer, even if the answer is "don't sell yet."</p>
+          <div className="ev-cta-row">
+            <Link to="/contact" className="ev-btn">Connect with our team</Link>
+            <a href="tel:+15126613843" className="ev-btn ev-btn-outline">Call 512.661.3843</a>
+          </div>
+        </div>
+      </section>
     </main>
     <Suspense fallback={<div className="min-h-[100px]" />}><Footer /></Suspense>
   </div>

@@ -31,12 +31,14 @@
 .ev-about .ev-photo-band { padding: 0 32px; }
 .ev-about .ev-photo-band img { display: block; width: 100%; height: 560px; object-fit: cover; }
 
-.ev-about .ev-split-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 64px; }
+.ev-about .ev-split-head { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 48px; margin-bottom: 56px; }
 .ev-about .ev-split-head h2 { max-width: 640px; }
 .ev-about .ev-split-head p { max-width: 340px; }
-.ev-about .ev-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
+.ev-about .ev-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto 1fr auto; column-gap: 40px; row-gap: 0; }
+.ev-about .ev-services article { display: grid; grid-template-rows: subgrid; grid-row: span 5; min-width: 0; }
+.ev-about .ev-services .ev-link { justify-self: start; align-self: start; }
 .ev-about .ev-services .ev-kicker { margin-bottom: 12px; }
-.ev-about .ev-services h3 { font-size: 28px; line-height: 1.2; margin-bottom: 16px; }
+.ev-about .ev-services h3 { font-size: 26px; line-height: 1.25; letter-spacing: 0; margin-bottom: 20px; text-wrap: pretty; }
 .ev-about .ev-services .ev-muted { margin-bottom: 24px; }
 
 .ev-about .ev-founder { display: grid; grid-template-columns: 5fr 1fr 6fr; gap: 32px; align-items: center; }
@@ -89,6 +91,9 @@
   .ev-about .ev-photo-band { padding: 0; }
   .ev-about .ev-photo-band img { height: 320px; }
   .ev-about .ev-services, .ev-about .ev-principles { grid-template-columns: 1fr; gap: 40px; }
+  .ev-about .ev-split-head { grid-template-columns: 1fr; gap: 24px; margin-bottom: 40px; }
+  .ev-about .ev-services { grid-template-rows: none; }
+  .ev-about .ev-services article { grid-template-rows: none; grid-row: auto; }
   .ev-about .ev-principles { gap: 0; }
   .ev-about .ev-founder, .ev-about .ev-place { grid-template-columns: 1fr; gap: 40px; }
   .ev-about .ev-founder > img, .ev-about .ev-founder > div, .ev-about .ev-place > div:first-child, .ev-about .ev-place-photos { grid-column: 1; }

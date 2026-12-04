@@ -16,7 +16,7 @@ import "./About.css";
 const Footer = lazy(() => import("@/components/Footer"));
 
 const services = [
-  { num: "01", label: "Buying", title: "We find it before Zillow does. Then we tell you what's wrong with it.", copy: "Private inventory, real due diligence, and an honest read on whether the house is worth the number. Sometimes the best advice is \"keep looking.\"", link: "/buy", cta: "Buying in Austin" },
+  { num: "01", label: "Buying", title: "We find it before Zillow does. Then we tell you what we'd do.", copy: "Private inventory, real due diligence, and an honest read on whether the house is worth the number. Sometimes the best advice is \"keep looking.\"", link: "/buy", cta: "Buying in Austin" },
   { num: "02", label: "Selling", title: "Pricing backed by comps, not compliments.", copy: "We'll tell you what the market will pay, not what you want to hear. Then we put your home in front of buyers who don't scroll listing sites, on MLS or off it.", link: "/sell", cta: "Our selling approach" },
   { num: "03", label: "Investing", title: "Multifamily, land, commercial. Underwritten, not guessed.", copy: "Rent rolls, cap rates, and highest and best use, run before you fall in love with the brochure. If the numbers don't work, you'll hear it first from us.", link: "/invest", cta: "Investment advisory" },
 ];

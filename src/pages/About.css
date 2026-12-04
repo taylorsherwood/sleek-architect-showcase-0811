@@ -34,7 +34,7 @@
 .ev-about .ev-hero-side { grid-column: span 5; min-width: 0; padding-bottom: 6px; }
 .ev-about .ev-hero-side .ev-lede { padding-top: .18em; color: rgba(255,255,255,.86); }
 .ev-about .ev-btn-light { background: #FFFFFF; color: #0D0D0D; border-color: #FFFFFF; }
-.ev-about .ev-btn-light:hover { background: #0D0D0D; color: #FFFFFF !important; border-color: #0D0D0D; }
+.ev-about .ev-btn-light:hover { background: #FFFFFF; color: hsl(var(--ev-about-red)) !important; border-color: #FFFFFF; }
 .ev-about .ev-lede { font-size: 19px; line-height: 1.7; margin-bottom: 44px; max-width: 400px; }
 .ev-about .ev-photo-band { width: 100%; padding: 0; }
 .ev-about .ev-photo-band img { display: block; width: 100%; height: 560px; object-fit: cover; }

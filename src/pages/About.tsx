@@ -8,6 +8,7 @@ import { testimonials } from "@/components/Testimonials";
 import taylorAboutHeadshot from "@/assets/taylor-about-headshot.jpg.asset.json";
 import lakeBandVideo from "@/assets/about-lake-band.mp4.asset.json";
 import lakeBandPoster from "@/assets/about-lake-band-poster.jpg.asset.json";
+import heroPhoto from "@/assets/about-hero-dusk-house.webp";
 import homePhoto from "@/assets/luxury-homes-austin-kitchen.webp";
 import landPhoto from "@/assets/community-hill-country.jpg";
 import "./About.css";
@@ -98,16 +99,18 @@ const About = () => (
     ])} />
     <Navigation />
     <main className="ev-about">
-      <div className="h-12 md:h-20" aria-hidden="true" />
-
-      <section className="ev-wrap ev-hero" aria-labelledby="about-title">
-        <div className="ev-hero-head">
-          <p className="ev-kicker">About Echelon Property Group</p>
-          <h1 id="about-title">The best houses in Austin don't get listed. <em>They get introduced.</em></h1>
-        </div>
-        <div className="ev-hero-side">
-          <p className="ev-lede">Echelon Property Group is a founder-led team at Engel &amp; Völkers Austin. We work the part of the market you can't search for, and we tell you the truth about the part you can.</p>
-          <Link to="/contact" className="ev-btn">Start a conversation</Link>
+      <section className="ev-hero" aria-labelledby="about-title">
+        <OptimizedImage src={heroPhoto} alt="A modern Austin home at dusk with a lit glass facade and pool" width={1920} height={1279} priority sizes="100vw" className="ev-hero-media" />
+        <div className="ev-hero-scrim" aria-hidden="true" />
+        <div className="ev-wrap ev-hero-inner">
+          <div className="ev-hero-head">
+            <p className="ev-kicker">About Echelon Property Group</p>
+            <h1 id="about-title">The best houses in Austin don't get listed. <em>They get introduced.</em></h1>
+          </div>
+          <div className="ev-hero-side">
+            <p className="ev-lede">Echelon Property Group is a founder-led team at Engel &amp; Völkers Austin. We work the part of the market you can't search for, and we tell you the truth about the part you can.</p>
+            <Link to="/contact" className="ev-btn ev-btn-light">Start a conversation</Link>
+          </div>
         </div>
       </section>
 

@@ -118,3 +118,6 @@
 - [x] Rework /about with prominent existing photography, concise team-led copy, and unchanged headshots and shared navigation.
 - [x] Combine the photo-led direction with the team’s story and Taylor’s leadership.
 - [x] Verify desktop and phone layout, photography, and consultation navigation.
+
+# About page hero spacing
+- [x] Open the About hero with more breathing room: looser headline leading, wider kicker and column gaps, aligned side column, and no clipping at phone, tablet, or desktop.

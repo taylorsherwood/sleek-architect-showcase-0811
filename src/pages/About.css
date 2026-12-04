@@ -23,12 +23,13 @@
 .ev-about .ev-panel { background: #F4F4F4; }
 .ev-about h2 { font-size: 48px; line-height: 1.1; }
 
-.ev-about .ev-hero { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 32px; align-items: end; padding-top: 96px; padding-bottom: 96px; }
-.ev-about .ev-hero-head { grid-column: span 8; min-width: 0; }
-.ev-about .ev-hero-head .ev-kicker { margin-bottom: 28px; }
-.ev-about .ev-hero h1 { font-size: 76px; line-height: 1.04; letter-spacing: -.01em; }
-.ev-about .ev-hero-side { grid-column: span 4; min-width: 0; padding-bottom: 10px; }
-.ev-about .ev-lede { font-size: 19px; line-height: 1.6; margin-bottom: 32px; }
+.ev-about .ev-hero { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 72px; align-items: end; padding-top: 120px; padding-bottom: 120px; }
+.ev-about .ev-hero-head { grid-column: span 7; min-width: 0; }
+.ev-about .ev-hero-head .ev-kicker { margin-bottom: 40px; }
+.ev-about .ev-hero h1 { font-size: 66px; line-height: 1.18; letter-spacing: -.01em; text-wrap: balance; }
+.ev-about .ev-hero-side { grid-column: span 5; min-width: 0; padding-bottom: 6px; }
+.ev-about .ev-hero-side .ev-lede { padding-top: .18em; }
+.ev-about .ev-lede { font-size: 19px; line-height: 1.7; margin-bottom: 44px; max-width: 400px; }
 .ev-about .ev-photo-band { padding: 0 32px; }
 .ev-about .ev-photo-band img { display: block; width: 100%; height: 560px; object-fit: cover; }
 
@@ -78,7 +79,9 @@
 .ev-about .ev-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 40px; }
 
 @media (max-width: 1023px) {
-  .ev-about .ev-hero h1 { font-size: 56px; }
+  .ev-about .ev-hero h1 { font-size: 46px; }
+  .ev-about .ev-hero { grid-template-columns: 1fr; gap: 0; }
+  .ev-about .ev-hero-side { margin-top: 48px; padding-bottom: 0; }
   .ev-about .ev-hero-head, .ev-about .ev-hero-side { grid-column: span 12; }
   .ev-about .ev-services { gap: 32px; }
   .ev-about .ev-section { padding-top: 96px; padding-bottom: 96px; }
@@ -86,8 +89,11 @@
 @media (max-width: 767px) {
   .ev-about .ev-wrap { padding-left: 24px; padding-right: 24px; }
   .ev-about .ev-section { padding-top: 72px; padding-bottom: 72px; }
-  .ev-about .ev-hero { padding-top: 48px; padding-bottom: 56px; gap: 24px; }
-  .ev-about .ev-hero h1 { font-size: 40px; }
+  .ev-about .ev-hero { padding-top: 152px; padding-bottom: 56px; grid-template-columns: 1fr; gap: 0; }
+  .ev-about .ev-hero-side { margin-top: 36px; padding-bottom: 0; }
+  .ev-about .ev-hero h1 { font-size: 34px; line-height: 1.24; }
+  .ev-about .ev-hero-head .ev-kicker { margin-bottom: 28px; }
+  .ev-about .ev-lede { max-width: none; margin-bottom: 36px; }
   .ev-about h2, .ev-about .ev-cta h2 { font-size: 32px; }
   .ev-about .ev-photo-band { padding: 0; }
   .ev-about .ev-photo-band img { height: 320px; }

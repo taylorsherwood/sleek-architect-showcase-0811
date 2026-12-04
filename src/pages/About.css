@@ -1,0 +1,59 @@
+.about-story {
+  --about-photo-shade: hsl(var(--primary) / .48);
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+.about-story .about-hero { position: relative; height: min(760px, 86svh); min-height: 550px; }
+.about-story .about-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.about-story .about-hero::after { content: ""; position: absolute; inset: 0; background: var(--about-photo-shade); }
+.about-story .about-hero-copy { position: relative; z-index: 1; color: hsl(var(--primary-foreground)); }
+.about-story .about-hero h1 { font-size: 64px; line-height: 1.12; max-width: 850px; }
+.about-story .about-hero p { max-width: 430px; line-height: 1.8; }
+.about-story .about-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0; color: hsl(var(--gold)); margin-bottom: 24px; }
+.about-story h2 { font-size: 42px; line-height: 1.2; font-weight: 400; }
+.about-story h3 { font-size: 24px; line-height: 1.25; font-weight: 400; }
+.about-story .about-body { font-size: 17px; line-height: 1.85; color: hsl(var(--muted-foreground)); }
+.about-story .about-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: start; }
+.about-story .about-intro h2 { max-width: 520px; }
+.about-story .about-intro p + p { margin-top: 24px; }
+.about-story .about-photo-spread { display: grid; grid-template-columns: 1.35fr 1fr; gap: 32px; align-items: start; }
+.about-story .about-photo-spread img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.about-story .about-photo-spread figure:nth-child(2) { margin-top: 100px; }
+.about-story figcaption { font-size: 12px; color: hsl(var(--muted-foreground)); margin-top: 16px; }
+.about-story .about-founder { display: grid; grid-template-columns: .85fr 1fr; gap: 100px; align-items: center; }
+.about-story .about-founder img { display: block; width: 100%; height: auto; object-fit: cover; }
+.about-story .about-founder h2 { margin-bottom: 16px; }
+.about-story .about-founder .about-body { margin-top: 28px; }
+.about-story .about-link { display: inline-flex; align-items: center; gap: 14px; font-size: 12px; text-transform: uppercase; letter-spacing: 0; padding-bottom: 7px; border-bottom: 1px solid hsl(var(--gold)); transition: color 300ms ease; }
+.about-story .about-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 56px; }
+.about-story .about-services article { border-top: 1px solid hsl(var(--gold)); padding-top: 26px; }
+.about-story .about-services h3 { margin: 24px 0 20px; }
+.about-story .about-services .about-link { margin-top: 28px; }
+.about-story .about-place-photo { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.about-story .about-place-copy { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; margin-top: 44px; }
+.about-story .about-neighborhoods { display: flex; flex-wrap: wrap; gap: 14px 24px; margin-top: 28px; }
+.about-story .about-neighborhoods a { font-size: 14px; border-bottom: 1px solid hsl(var(--gold)); padding-bottom: 4px; }
+.about-story .about-quote { max-width: 850px; margin-inline: auto; text-align: center; }
+.about-story .about-quote blockquote { font-size: 30px; line-height: 1.6; margin-top: 32px; }
+.about-story .about-quote cite { display: block; font-size: 13px; font-style: normal; margin-top: 28px; color: hsl(var(--muted-foreground)); }
+.about-story .about-closing { text-align: center; }
+.about-story .about-closing .about-body { max-width: 480px; margin: 24px auto 32px; }
+@media (max-width: 1023px) {
+  .about-story .about-intro, .about-story .about-place-copy { gap: 48px; }
+  .about-story .about-founder { gap: 56px; }
+  .about-story .about-services { gap: 28px; }
+  .about-story .about-hero h1 { font-size: 54px; }
+}
+@media (max-width: 767px) {
+  .about-story .about-hero { min-height: 540px; height: 80svh; }
+  .about-story .about-hero h1 { font-size: 36px; }
+  .about-story h2 { font-size: 30px; }
+  .about-story .about-body { font-size: 16px; }
+  .about-story .about-intro, .about-story .about-founder, .about-story .about-place-copy { grid-template-columns: 1fr; gap: 32px; }
+  .about-story .about-photo-spread { grid-template-columns: 1fr; gap: 32px; }
+  .about-story .about-photo-spread figure:nth-child(2) { margin-top: 0; }
+  .about-story .about-services { grid-template-columns: 1fr; gap: 40px; margin-top: 32px; }
+  .about-story .about-quote blockquote { font-size: 23px; }
+  .about-story .about-place-photo { aspect-ratio: 4 / 3; }
+}
+@media (prefers-reduced-motion: reduce) { .about-story .about-link { transition: none; } }

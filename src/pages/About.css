@@ -27,6 +27,7 @@
 .ev-about .ev-hero-head { grid-column: span 7; min-width: 0; }
 .ev-about .ev-hero-head .ev-kicker { margin-bottom: 40px; }
 .ev-about .ev-hero h1 { font-size: 66px; line-height: 1.18; letter-spacing: -.01em; text-wrap: balance; }
+.ev-about .ev-hero h1 em { font-style: italic; }
 .ev-about .ev-hero-side { grid-column: span 5; min-width: 0; padding-bottom: 6px; }
 .ev-about .ev-hero-side .ev-lede { padding-top: .18em; }
 .ev-about .ev-lede { font-size: 19px; line-height: 1.7; margin-bottom: 44px; max-width: 400px; }

@@ -103,7 +103,7 @@ const About = () => (
       <section className="ev-wrap ev-hero" aria-labelledby="about-title">
         <div className="ev-hero-head">
           <p className="ev-kicker">About Echelon Property Group</p>
-          <h1 id="about-title">The best houses in Austin don't get listed. They get introduced.</h1>
+          <h1 id="about-title">The best houses in Austin don't get listed. <em>They get introduced.</em></h1>
         </div>
         <div className="ev-hero-side">
           <p className="ev-lede">Echelon Property Group is a founder-led team at Engel &amp; Völkers Austin. We work the part of the market you can't search for, and we tell you the truth about the part you can.</p>

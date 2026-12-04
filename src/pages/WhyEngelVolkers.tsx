@@ -169,7 +169,7 @@ export default function WhyEngelVolkers() {
               <div className="order-2 lg:order-1 lg:col-span-7 lg:pr-6">
                 <p className={label}>Our Perspective</p>
                 <h2 className={`${h2} mt-5 mb-8 max-w-xl`}>The right home for our clients.</h2>
-                <p className="text-lg font-light leading-[1.7] max-w-2xl">With more than a decade in Austin real estate, over $155 million in career sales, and 200+ transactions closed, Taylor Sherwood brings experience across residential, commercial, land, and investment properties. That breadth informs how Echelon Property Group evaluates opportunities, positions properties, and negotiates for its clients.</p>
+                <p className="text-lg font-light leading-[1.7] max-w-2xl">With more than a decade in Austin real estate, over $160 million in career sales, and 200+ transactions closed, Taylor Sherwood brings experience across residential, commercial, land, and investment properties. That breadth informs how Echelon Property Group evaluates opportunities, positions properties, and negotiates for its clients.</p>
               </div>
               <div className="order-1 lg:order-2 lg:col-span-5 lg:col-start-8">
                 <img src={advisorPortrait.url} alt="Taylor Sherwood outside an Engel & Völkers shop" className="w-full aspect-[4/3] object-cover" width={1152} height={864} loading="lazy" />

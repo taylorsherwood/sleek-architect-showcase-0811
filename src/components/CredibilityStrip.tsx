@@ -19,7 +19,7 @@ const CredibilityStrip = () => {
             className="text-[11px] uppercase font-medium text-center"
             style={{ letterSpacing: "0.16em" }}
           >
-            $155M+ Career Sales Volume
+            $160M+ Career Sales Volume
           </span>
         </div>
       </div>

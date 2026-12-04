@@ -6156,7 +6156,7 @@ A: A recast applies a lump sum to principal and re-amortizes the remaining balan
 - [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin)
 - [Texas as a non-disclosure state](/blog/texas-non-disclosure-state)
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #734520), with $155 million-plus in career sales across 200-plus transactions. He holds the CLHMS Guild, GRI and ABR designations. Read more on the [Taylor Sherwood](/taylor-sherwood) page or reach him at [512.661.3843](tel:+15126613843).`
+**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #734520), with $160 million-plus in career sales across 200-plus transactions. He holds the CLHMS Guild, GRI and ABR designations. Read more on the [Taylor Sherwood](/taylor-sherwood) page or reach him at [512.661.3843](tel:+15126613843).`
   },
   {
     id: "austin-home-prices-by-zip-code",
@@ -7465,7 +7465,7 @@ A: A reservation is required every day of the week and is currently available th
 
 ### About the author
 
-[Taylor Sherwood](/taylor-sherwood) is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #734520). Over 11 years and more than 200 transactions totaling more than $155 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or 512.661.3843.
+[Taylor Sherwood](/taylor-sherwood) is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #734520). Over 11 years and more than 200 transactions totaling more than $160 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or 512.661.3843.
 
 ## Sources
 
@@ -7895,7 +7895,7 @@ Q: Is Austin a buyer's market or a seller's market right now?
 A: Balanced leaning buyer's, and tightening. The city of Austin had 4.6 months of inventory in August 2026 and the metro 5.1, both below the 6-month line that marks a balanced market. Redfin counted 128 percent more sellers than buyers in December 2025 and named Austin the slowest of the 50 largest metros. Since then active listings have fallen 8 to 12 percent year over year each month and the success rate has climbed to 61 percent, so buyers still have leverage but less of it than they had in the spring.
 :::
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #734520). Over 11 years and more than 200 transactions totaling more than $155 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or [512.661.3843](tel:+15126613843).
+**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #734520). Over 11 years and more than 200 transactions totaling more than $160 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or [512.661.3843](tel:+15126613843).
 
 This article is general information, not investment, lending or tax advice. Forecasts are scenario analyses based on data available as of September 22, 2026; mortgage rates and MLS data change. Confirm every rate and figure for the specific property before you transact.`,
   },
@@ -8235,7 +8235,7 @@ Spec builders also dislike public price cuts as much as production builders do, 
 
 If you are weighing a new build against a resale anywhere in Travis, Williamson or Hays County, send the address and the incentive sheet to Echelon Property Group and we will build the side-by-side.
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #734520), with more than eleven years in Austin real estate and over $155 million in career sales across more than 200 transactions. He holds the CLHMS, GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, investment and off-market transactions. Reach him at [512.661.3843](tel:+15126613843) or [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com).
+**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #734520), with more than eleven years in Austin real estate and over $160 million in career sales across more than 200 transactions. He holds the CLHMS, GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, investment and off-market transactions. Reach him at [512.661.3843](tel:+15126613843) or [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com).
 
 This article is general information, not legal, tax or lending advice. Builder promotions change monthly and vary by community and home. Confirm every rate, tax figure and contract term for the specific property before you sign.
 
@@ -8905,7 +8905,7 @@ Every investment acquisition Echelon Property Group underwrites carries a deprec
 
 Send the address, the TCAD land split, and the bracket you expect to be in this year, and Echelon Property Group will underwrite the deal with the depreciation line in it, then hand the file to your CPA and study provider with the assumptions already documented. [Start a conversation](/contact) or review [Austin investment strategy](/austin-real-estate-investment).
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers (TREC #734520), an Austin luxury and investment practice working across Travis, Williamson, and Hays counties. Over 11 years and more than 200 transactions totaling $155 million in career sales, the overwhelming majority of the volume has come from private, relationship-driven, and off-market opportunities, and every deal above $2 million has closed entirely off the MLS. Taylor holds the CLHMS (Guild), GRI, and ABR designations, focuses on multifamily investment and expired-listing repositioning, and is the owner of Open2Close, a real estate transaction management platform. This article is general education, not tax or legal advice.
+**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers (TREC #734520), an Austin luxury and investment practice working across Travis, Williamson, and Hays counties. Over 11 years and more than 200 transactions totaling $160 million in career sales, the overwhelming majority of the volume has come from private, relationship-driven, and off-market opportunities, and every deal above $2 million has closed entirely off the MLS. Taylor holds the CLHMS (Guild), GRI, and ABR designations, focuses on multifamily investment and expired-listing repositioning, and is the owner of Open2Close, a real estate transaction management platform. This article is general education, not tax or legal advice.
 
 ## Related Reading
 
@@ -9504,7 +9504,7 @@ A: For an Austin home, a comparative market analysis built by an agent with acce
 - [Private listings in Austin](/blog/private-listings-austin)
 - [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin)
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers. Over 11+ years and more than $155 million in closed volume across 200+ transactions, the overwhelming majority of his business has come through off-market and private-channel deals, including every transaction over $2 million he has ever closed. He holds the CLHMS (Guild), GRI, and ABR designations and serves Travis, Williamson, and Hays counties.`,
+**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers. Over 11+ years and more than $160 million in closed volume across 200+ transactions, the overwhelming majority of his business has come through off-market and private-channel deals, including every transaction over $2 million he has ever closed. He holds the CLHMS (Guild), GRI, and ABR designations and serves Travis, Williamson, and Hays counties.`,
   },
   {
     id: "texas-homestead-exemption-2026",
@@ -9722,7 +9722,7 @@ A: Four usual suspects: your assessed value rose (the 10 percent cap limits the 
 
 *Tax figures use tax year 2025 adopted rates published by each taxing entity and are for planning purposes, not tax advice. Confirm your specific parcel's entities and exemption status with the appropriate appraisal district or a licensed tax professional.*
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers, TREC #734520. Over 11 plus years and more than $155 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers, TREC #734520. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.
 
 
 An exemption lowers the taxable value. A protest can lower the value itself. Our [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide) covers that process.
@@ -9916,7 +9916,7 @@ If you are hunting a low rate assumable note in Austin, or you own one and want 
 
 ## About the author
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #734520), with 11+ years of experience and more than $155 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #734520), with 11+ years of experience and more than $160 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
 
 *This article is general information, not legal, tax, or lending advice. Assumption eligibility and processing are servicer specific. Sources: Freddie Mac Primary Mortgage Market Survey, August 13, 2026; Unlock MLS via Agent Intel, City of Austin, trailing twelve months ending July 31, 2026; Roam live counts, August 2026; Realtor.com and Redfin analyses of the FHFA National Mortgage Database; Veterans United analysis of Ginnie Mae data; HUD Handbook 4000.1; VA Circulars 26-24-5 and 26-24-17; H.R. 10028 (MOVE Act).*`,
   },
@@ -10161,7 +10161,7 @@ If the house is the asset the two of you cannot agree on, the fastest way forwar
 
 ## About the author
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #734520), with 11+ years of experience and more than $155 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #734520), with 11+ years of experience and more than $160 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
 
 *This article is general information, not legal, tax, or financial advice. Divorce outcomes in Texas are fact-specific. Consult a board-certified family law attorney and a CPA about your situation. Market data: Unlock MLS, City of Austin, trailing twelve months ending July 31, 2026. Rate data: Freddie Mac Primary Mortgage Market Survey, August 13, 2026. Tax thresholds: IRS Rev. Proc. 2025-32. Loan limits: FHFA, 2026.*`,
   },
@@ -10343,7 +10343,7 @@ Q: Will a new custom home appraise for what it cost to build?
 A: Often not in 2026. With resale trading below replacement cost across much of the Austin market, appraisals anchored to comparable sales frequently come in under total project cost at completion. Build for the product and the hold period, and underwrite your equity on comparable sales, not invoices.
 :::
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group (brokered by Engel & Völkers), with 11+ years of experience, more than $155 million in career sales across 200+ transactions, and CLHMS (Guild), GRI, and ABR designations. Every transaction over $2 million in his career has closed off-MLS.`,
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group (brokered by Engel & Völkers), with 11+ years of experience, more than $160 million in career sales across 200+ transactions, and CLHMS (Guild), GRI, and ABR designations. Every transaction over $2 million in his career has closed off-MLS.`,
   },
 
 
@@ -10583,7 +10583,7 @@ A: The resale certificate required under Texas Property Code Chapter 82, which d
 - [Texas Property Code Chapter 82, Uniform Condominium Act](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm)
 - City of Austin, short term rental ordinance and platform enforcement effective July 1, 2026.
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers, TREC #734520. Over 11 plus years and more than $155 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions, including every deal over $2 million he has ever closed. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.`,
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers, TREC #734520. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions, including every deal over $2 million he has ever closed. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.`,
   },
 
   {
@@ -10803,7 +10803,7 @@ A: Pull the address on the county appraisal district website and read the taxing
 
 - [Texas homestead exemption 2026: the new $140,000 rules](/blog/texas-homestead-exemption-2026)
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers. Over 11 plus years and more than $155 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, Taylor has underwritten district taxes on everything from entry level rentals to off market luxury estates. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com. This article is general information, not legal or tax advice.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, Taylor has underwritten district taxes on everything from entry level rentals to off market luxury estates. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com. This article is general information, not legal or tax advice.
 
 Your appraised value still drives most of the bill. Our [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide) shows how to challenge it, and our [Austin homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) covers the other big carrying cost.
 `,
@@ -11098,7 +11098,7 @@ Q: Can I sell an ADU separately from the main house in Austin?
 A: Yes, through a Texas condominium regime that gives each unit its own deed, or on qualifying lots through a HOME Phase 2 subdivision that creates separate fee-simple small lots. Both paths add legal, survey, and documentation costs, and condo-regime units can involve extra lender and appraisal friction, so build that into pricing.
 :::
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas, with over $155 million in career sales across 200+ transactions, including luxury residential, multifamily, and land development deals across Travis, Williamson, and Hays counties. This article is general information about city code and market data, not legal or tax advice. Verify current rules and fees with the City of Austin before acting.`,
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas, with over $160 million in career sales across 200+ transactions, including luxury residential, multifamily, and land development deals across Travis, Williamson, and Hays counties. This article is general information about city code and market data, not legal or tax advice. Verify current rules and fees with the City of Austin before acting.`,
   },
 
   {
@@ -11860,7 +11860,7 @@ Read all seven rows and a pattern emerges that neither Zillow's press releases n
 
 **For the typical home, the market is the marketing.** A median-priced home in Pflugerville or Manor has thousands of plausible buyers, and the only way to find the one who will pay the most is to let all of them see it. Zillow's numbers, Bright's numbers, and basic economics all agree here. Restricting exposure on a mass-market home is how you donate 1% to 2% of your equity to a stranger.
 
-**At the top of the market, the math genuinely changes.** The one independent study in the pile found the largest private-sale premium, more than 8%, exactly where the buyer pool is thinnest: luxury. When there are perhaps a dozen realistic buyers for a property in the entire country, broad exposure adds less value, and the costs of public listing (days on market stigma, price cut history, privacy loss, lookie-loo traffic through your home) add more. This matches what Echelon Property Group sees in practice. Every transaction over $2 million this team has ever closed happened entirely off the MLS, and the overwhelming majority of our career volume, out of $155M+ in closed sales, came from private opportunities and relationship-driven sourcing rather than portal traffic.
+**At the top of the market, the math genuinely changes.** The one independent study in the pile found the largest private-sale premium, more than 8%, exactly where the buyer pool is thinnest: luxury. When there are perhaps a dozen realistic buyers for a property in the entire country, broad exposure adds less value, and the costs of public listing (days on market stigma, price cut history, privacy loss, lookie-loo traffic through your home) add more. This matches what Echelon Property Group sees in practice. Every transaction over $2 million this team has ever closed happened entirely off the MLS, and the overwhelming majority of our career volume, out of $160M+ in closed sales, came from private opportunities and relationship-driven sourcing rather than portal traffic.
 
 **Pre-marketing and never-marketing are different products.** Compass's own data shows about 94% of its private listings eventually sold publicly. The quiet phase mostly functions as a pricing laboratory and momentum builder before a public launch, not as a replacement for one. The sellers who get hurt in Zillow's data are largely the ones who never reached the full market at all, on homes where the full market was the whole point.
 
@@ -12466,7 +12466,7 @@ Meanwhile, an active ag valuation on that same tract could hold annual carrying 
 
 ## The Part Nobody Puts in a Guide: The Best Tracts Never Hit the Market
 
-Here is what eleven years and $155 million in closed volume have taught me about Central Texas land: the MLS shows you the inventory that has to advertise. Legacy tracts, assemblage opportunities, and the properties with the water, the access, and the ag history already solved tend to trade quietly, seller to buyer, through relationships. The overwhelming majority of my career volume has come through [off-market and private channels](/blog/off-market-homes-austin), and land is the most off-market asset class of all. Nobody puts a sign on the family ranch. The same dynamic governs the residential side, where [Austin's most expensive neighborhoods](/blog/most-expensive-neighborhoods-in-austin) trade quietly at the top end.
+Here is what eleven years and $160 million in closed volume have taught me about Central Texas land: the MLS shows you the inventory that has to advertise. Legacy tracts, assemblage opportunities, and the properties with the water, the access, and the ag history already solved tend to trade quietly, seller to buyer, through relationships. The overwhelming majority of my career volume has come through [off-market and private channels](/blog/off-market-homes-austin), and land is the most off-market asset class of all. Nobody puts a sign on the family ranch. The same dynamic governs the residential side, where [Austin's most expensive neighborhoods](/blog/most-expensive-neighborhoods-in-austin) trade quietly at the top end.
 
 That Southeast Austin assemblage I mentioned did not exist as a listing. We created the deal parcel by parcel, seller by seller, through the broker network, then spent nine months in due diligence proving out water, zoning, and soils. That is the actual job. If you are serious about Hill Country acreage, whether it is a 10-acre homesite with a wildlife plan or a development-scale assemblage, the search should start before the inventory goes public.
 
@@ -12925,7 +12925,7 @@ A: It fits more often than not. Estates typically value privacy, as-is terms, an
 
 - [Texas homestead exemption 2026: the new $140,000 rules](/blog/texas-homestead-exemption-2026)
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas, with more than $155 million in career sales across 200 plus transactions. The majority of his transaction volume has come through private and off-market channels, including estate and inherited property sales. This article is general information, not legal or tax advice. Consult a Texas probate attorney and a CPA about your specific situation.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas, with more than $160 million in career sales across 200 plus transactions. The majority of his transaction volume has come through private and off-market channels, including estate and inherited property sales. This article is general information, not legal or tax advice. Consult a Texas probate attorney and a CPA about your specific situation.
 
 :::cta-anchor
 :::
@@ -13220,7 +13220,7 @@ Taylor Sherwood | Echelon Property Group | 512.661.3843 | taylor@echelonproperty
     imageAlt: "Modern Rollingwood, Austin luxury home with standing-seam metal roof, floor-to-ceiling glass, and infinity pool overlooking the Hill Country",
     content: `Austin is running two housing markets at once. Citywide, the median price has been drifting down for over a year and now sits in the mid $500Ks. West of MoPac, the luxury corridor never got the memo. Westlake area medians are up year over year, Eanes ISD neighborhoods keep absorbing inventory, and the top of the market keeps printing eight figure sales that most buyers never see listed anywhere.
 
-That last part matters more than any ranking. After 11 years and more than $155 million in closed volume, every transaction over $2 million I have personally closed traded entirely off the MLS. So when you read published medians for the neighborhoods below, understand that they are a floor, not a ceiling. The most significant sales in these markets often happen privately, between represented parties, before a sign ever goes in the yard.
+That last part matters more than any ranking. After 11 years and more than $160 million in closed volume, every transaction over $2 million I have personally closed traded entirely off the MLS. So when you read published medians for the neighborhoods below, understand that they are a floor, not a ceiling. The most significant sales in these markets often happen privately, between represented parties, before a sign ever goes in the yard.
 
 Here is where Austin's wealth actually lives in 2026, what it costs to join, and how the real market works behind the published numbers.
 
@@ -13572,7 +13572,7 @@ A: Supply and financing. Austin is carrying just over five months of inventory, 
 
 If your home just came off the market, the most valuable thing you can do this week is find out why, with data instead of theories. Echelon Property Group will run the forensic review, show you what the market is actually paying right now, and give you an honest read on whether your best path is a repriced relaunch or a private sale. Start with a [complimentary valuation](/home-value-austin), and we will take it from there.
 
-Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and investment real estate practice, with more than 11 years of experience and over $155M in career sales across 200+ transactions.
+Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and investment real estate practice, with more than 11 years of experience and over $160M in career sales across 200+ transactions.
 
 *Market statistics: Unlock MLS, City of Austin residential, trailing 12 months through June 30, 2026. Mortgage rates: Freddie Mac Primary Mortgage Market Survey, July 9, 2026. National concession data: industry reporting on 2025 to 2026 seller concession share.*`,
   },
@@ -13688,7 +13688,7 @@ A: Yes, but less than pricing does. Spring (March through June) brings the deepe
 
 Thinking about selling and want a realistic timeline for your specific property and price tier? Request a [private valuation](/home-value-austin) or [talk to us about strategy](/sell) before you list. The decisions that determine your days on market all happen before day one.
 
-Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and investment real estate practice, with more than 11 years of experience and over $155M in career sales across 200+ transactions.
+Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and investment real estate practice, with more than 11 years of experience and over $160M in career sales across 200+ transactions.
 
 *Data sources: Unlock MLS/ABoR June 2026 market reports, Redfin Data Center, RPR market statistics, and Echelon Property Group transaction data. All figures as reported July 2026. Agent Intel (Unlock MLS via MLS Grid), June 2026 data, pulled November 25, 2026.*`,
   },
@@ -19153,7 +19153,7 @@ Off-market isn't magic, and anyone selling it as such is selling something. The 
 
 ## Why this is Echelon's home turf
 
-I'll say this plainly, because it's the reason to trust this article over the fifty generic ones: the overwhelming majority of my transaction volume across 11+ years and $155M+ in sales has come from private opportunities, relationship-driven sourcing, and off-market transactions. Every deal I've closed above $2M, every one, was entirely off-MLS. This isn't a service line we added because it's trendy. It's how the business was built. More on my approach and background at [Taylor Sherwood](/taylor-sherwood).
+I'll say this plainly, because it's the reason to trust this article over the fifty generic ones: the overwhelming majority of my transaction volume across 11+ years and $160M+ in sales has come from private opportunities, relationship-driven sourcing, and off-market transactions. Every deal I've closed above $2M, every one, was entirely off-MLS. This isn't a service line we added because it's trendy. It's how the business was built. More on my approach and background at [Taylor Sherwood](/taylor-sherwood).
 
 If you're a buyer who wants access to Austin inventory before it's public, or an owner weighing a quiet sale, [that's exactly the conversation to have](/contact).
 
@@ -22994,7 +22994,7 @@ If you are weighing a move up in 2026, what your current home nets, what the tax
 
 ## About the Author
 
-Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group in Austin, Texas (brokered by Engel & Völkers), with 11+ years in Central Texas real estate and more than $155 million in closed volume across 200+ transactions. He holds the CLHMS designation as a Guild member of the Institute for Luxury Home Marketing, along with GRI and ABR. His practice centers on private and off-market transactions across Austin's western luxury corridor, and every deal over $2 million he has closed has traded entirely off-MLS. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.`,
+Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group in Austin, Texas (brokered by Engel & Völkers), with 11+ years in Central Texas real estate and more than $160 million in closed volume across 200+ transactions. He holds the CLHMS designation as a Guild member of the Institute for Luxury Home Marketing, along with GRI and ABR. His practice centers on private and off-market transactions across Austin's western luxury corridor, and every deal over $2 million he has closed has traded entirely off-MLS. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.`,
     author: "Taylor Sherwood",
     date: "2026-08-10",
     readTime: "13 min read",

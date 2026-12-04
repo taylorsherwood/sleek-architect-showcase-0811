@@ -25,7 +25,7 @@
 
 .ev-about .ev-hero { position: relative; isolation: isolate; display: flex; align-items: center; min-height: 720px; height: min(860px, 92svh); padding-top: 150px; padding-bottom: 96px; color: #FFFFFF; }
 .ev-about .ev-hero-media { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.ev-about .ev-hero-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(13,13,13,.62) 0%, rgba(13,13,13,.34) 42%, rgba(13,13,13,.76) 100%); }
+.ev-about .ev-hero-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(13,13,13,.78) 0%, rgba(13,13,13,.60) 42%, rgba(13,13,13,.84) 100%); }
 .ev-about .ev-hero-inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 72px; align-items: end; width: 100%; }
 .ev-about .ev-hero-head { grid-column: span 7; min-width: 0; }
 .ev-about .ev-hero-head .ev-kicker { margin-bottom: 40px; color: rgba(255,255,255,.72); }
@@ -97,7 +97,7 @@
   .ev-about .ev-wrap { padding-left: 24px; padding-right: 24px; }
   .ev-about .ev-section { padding-top: 72px; padding-bottom: 72px; }
   .ev-about .ev-hero { padding-top: 172px; padding-bottom: 56px; min-height: 640px; height: auto; }
-  .ev-about .ev-hero-scrim { background: linear-gradient(180deg, rgba(13,13,13,.74) 0%, rgba(13,13,13,.52) 45%, rgba(13,13,13,.84) 100%); }
+  .ev-about .ev-hero-scrim { background: linear-gradient(180deg, rgba(13,13,13,.80) 0%, rgba(13,13,13,.66) 45%, rgba(13,13,13,.86) 100%); }
   .ev-about .ev-hero-inner { grid-template-columns: 1fr; gap: 0; }
   .ev-about .ev-hero-side { margin-top: 36px; padding-bottom: 0; }
   .ev-about .ev-hero h1 { font-size: 34px; line-height: 1.24; }

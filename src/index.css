@@ -1658,7 +1658,41 @@ body.hcs-immersive nav.fixed {
   color: #0C0F24 !important;
 }
 
-/* Homepage overlapping community deck */
+/* Homepage neighborhood atlas: clear landscape images and editorial captions. */
+.home-atlas-rail {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 64px) / 3);
+  gap: 32px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-block: 4px;
+}
+.home-atlas-rail::-webkit-scrollbar { display: none; }
+.home-atlas-card {
+  min-width: 0;
+  scroll-snap-align: start;
+  color: hsl(var(--foreground));
+}
+.home-atlas-card:focus-visible { outline: 2px solid hsl(var(--gold)); outline-offset: -2px; }
+.home-atlas-image { aspect-ratio: 4 / 3; overflow: hidden; background: hsl(var(--muted)); }
+.home-atlas-caption { padding-top: 20px; border-top: 1px solid hsl(var(--gold)); margin-top: 20px; }
+.home-atlas-card h3 { letter-spacing: 0; transition: color 300ms ease; }
+.home-atlas-card:hover h3 { color: hsl(var(--gold)); }
+@media (max-width: 1023px) {
+  .home-atlas-rail { grid-auto-columns: calc((100% - 24px) / 2.15); gap: 24px; }
+}
+@media (max-width: 639px) {
+  .home-atlas-rail { grid-auto-columns: 88%; gap: 20px; }
+  .home-atlas-caption { margin-top: 16px; padding-top: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-atlas-card img, .home-atlas-card h3 { transition: none; }
+}
+
+/* Homepage featured listing deck */
 .home-deck-card {
   transform-origin: left center;
   transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1), opacity 700ms ease, filter 700ms ease;

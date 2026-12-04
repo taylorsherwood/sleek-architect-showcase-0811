@@ -1,7 +1,8 @@
-import { useState, type MouseEvent } from "react";
+import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NeighborhoodMedian from "@/components/NeighborhoodMedian";
+import { Button } from "@/components/ui/button";
 
 import card78746 from "@/assets/barton-creek-estate-new.webp";
 import cardRollingwood from "@/assets/community-rollingwood.webp";
@@ -20,46 +21,70 @@ const NEIGHBORHOODS = [
 ];
 const N = NEIGHBORHOODS.length;
 
-/** Overlapping card deck; every community link stays in the DOM and keyboard-reachable. */
+/** An unframed neighborhood atlas, separate from the featured property deck. */
 const HomeCommunitiesScroll = () => {
+  const rail = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
-  const go = (d: number) => setActive((a) => (a + d + N) % N);
+  const [canAdvance, setCanAdvance] = useState(true);
+  const go = (direction: number) => {
+    const element = rail.current;
+    if (!element) return;
+    const next = Math.max(0, Math.min(N - 1, active + direction));
+    const card = element.children[next];
+    if (!(card instanceof HTMLElement)) return;
+    element.scrollTo({
+      left: card.offsetLeft - element.offsetLeft,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+    });
+  };
 
   return (
-    <div className="container mx-auto px-6 lg:flex lg:items-center lg:gap-12">
-      <div className="home-deck relative lg:flex-1 lg:order-2 h-[460px] sm:h-[520px] lg:h-[600px]" aria-label="Featured Austin communities">
+    <div className="container mx-auto px-6">
+      <div
+        ref={rail}
+        className="home-atlas-rail"
+        aria-label="Featured Austin communities"
+        onScroll={() => {
+          const element = rail.current;
+          const first = element?.firstElementChild;
+          if (!element || !(first instanceof HTMLElement)) return;
+          const gap = parseFloat(getComputedStyle(element).columnGap) || 0;
+          setActive(Math.min(N - 1, Math.round(element.scrollLeft / (first.offsetWidth + gap))));
+          setCanAdvance(element.scrollLeft + element.clientWidth < element.scrollWidth - 2);
+        }}
+      >
         {NEIGHBORHOODS.map((n, i) => {
-          const pos = (i - active + N) % N;
-          const front = pos === 0;
-          const onClick = (e: MouseEvent) => { if (!front) { e.preventDefault(); setActive(i); } };
           return (
             <Link
               key={n.slug}
               to={`/communities/${n.slug}`}
-              onClick={onClick}
-              onFocus={() => setActive(i)}
-              data-pos={pos > 3 ? "hidden" : pos}
               aria-label={`Explore ${n.name}, Austin community`}
-              className="home-deck-card group absolute top-0 left-0 lg:left-[10%] h-full w-[78%] sm:w-[62%] lg:w-[52%] overflow-hidden bg-primary"
+              className="home-atlas-card group"
             >
-              <img src={n.image} alt={`${n.name} Austin neighborhood`} className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out motion-safe:group-hover:scale-[1.04]" loading="lazy" decoding="async" />
-              <div className="home-community-shade absolute inset-0 pointer-events-none" />
-              <span className="absolute top-6 left-6 md:top-8 md:left-8 font-display text-sm text-primary-foreground/80 tracking-[0.2em]">{String(i + 1).padStart(2, "0")}</span>
-              <div className="home-deck-copy absolute inset-x-0 bottom-0 p-6 md:p-10 text-primary-foreground">
-                <NeighborhoodMedian area={n.slug} />
-                <span className="block w-10 h-px bg-gold mb-4" aria-hidden="true" />
-                <h3 className="font-display font-normal leading-tight mb-2 text-3xl md:text-5xl">{n.name}</h3>
-                <p className="text-sm font-light text-primary-foreground/80 mb-5 max-w-xs">{n.note}</p>
-                <span className="text-[11px] tracking-[0.2em] uppercase inline-block border-b border-gold pb-1">Explore Community →</span>
+              <div className="home-atlas-image">
+                <img src={n.image} alt={`${n.name} Austin neighborhood`} className="w-full h-full object-cover transition-transform duration-700 motion-safe:group-hover:scale-[1.02]" loading="lazy" decoding="async" />
+              </div>
+              <div className="home-atlas-caption">
+                <div className="flex items-baseline justify-between gap-4 mb-3">
+                  <span className="text-xs text-gold">{String(i + 1).padStart(2, "0")}</span>
+                  <NeighborhoodMedian area={n.slug} className="text-xs text-muted-foreground text-right" />
+                </div>
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="font-display font-normal text-xl md:text-2xl leading-tight">{n.name}</h3>
+                  <ArrowRight className="w-5 h-5 shrink-0 text-gold mt-1" aria-hidden="true" />
+                </div>
+                <p className="text-sm text-muted-foreground mt-3 leading-relaxed">{n.note}</p>
               </div>
             </Link>
           );
         })}
       </div>
-      <div className="mt-8 lg:mt-0 lg:order-1 flex lg:flex-col items-center justify-center gap-6 lg:shrink-0">
-        <button type="button" onClick={() => go(1)} aria-label="Next community" className="home-deck-arrow"><ArrowRight className="w-4 h-4" /></button>
-        <button type="button" onClick={() => go(-1)} aria-label="Previous community" className="home-deck-arrow"><ArrowLeft className="w-4 h-4" /></button>
-        <span className="font-display text-sm tracking-[0.2em] text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(N).padStart(2, "0")}</span>
+      <div className="mt-7 flex items-center justify-between gap-6">
+        <span className="text-xs text-muted-foreground" aria-live="polite">{String(active + 1).padStart(2, "0")} / {String(N).padStart(2, "0")}</span>
+        <div className="flex gap-2">
+          <Button type="button" variant="ghost" size="icon" onClick={() => go(-1)} disabled={active === 0} aria-label="Previous community" title="Previous community" className="rounded-none text-foreground hover:text-gold"><ArrowLeft /></Button>
+          <Button type="button" variant="ghost" size="icon" onClick={() => go(1)} disabled={!canAdvance} aria-label="Next community" title="Next community" className="rounded-none text-foreground hover:text-gold"><ArrowRight /></Button>
+        </div>
       </div>
     </div>
   );

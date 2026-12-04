@@ -121,3 +121,6 @@
 
 # About page hero spacing
 - [x] Open the About hero with more breathing room: looser headline leading, wider kicker and column gaps, aligned side column, and no clipping at phone, tablet, or desktop.
+
+# About page hero spacing
+- [x] Increase the height of the lake film band under the About hero on desktop and phone.

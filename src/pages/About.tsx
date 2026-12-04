@@ -1,4 +1,4 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import OptimizedImage from "@/components/OptimizedImage";
@@ -6,7 +6,8 @@ import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { createFAQSchema, createBreadcrumbSchema } from "@/components/SchemaMarkup";
 import { testimonials } from "@/components/Testimonials";
 import taylorAboutHeadshot from "@/assets/taylor-about-headshot.jpg.asset.json";
-import lakePhoto from "@/assets/lake-austin-aerial.jpg";
+import lakeBandVideo from "@/assets/about-lake-band.mp4.asset.json";
+import lakeBandPoster from "@/assets/about-lake-band-poster.jpg.asset.json";
 import homePhoto from "@/assets/luxury-homes-austin-kitchen.webp";
 import landPhoto from "@/assets/community-hill-country.jpg";
 import "./About.css";
@@ -33,6 +34,54 @@ const neighborhoods = [
 ];
 
 const clientQuote = testimonials.find((t) => t.name === "Cameron Miller") ?? testimonials[0];
+
+const LakeBand = () => {
+  const ref = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => { if (entry.isIntersecting) { setVisible(true); obs.disconnect(); } },
+      { threshold: 0.15 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!visible || !video) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const attemptPlay = () => { video.play().catch(() => {}); };
+    if (video.readyState >= 2) {
+      attemptPlay();
+    } else {
+      video.addEventListener("canplay", attemptPlay, { once: true });
+      video.load();
+      return () => video.removeEventListener("canplay", attemptPlay);
+    }
+  }, [visible]);
+
+  return (
+    <div className="ev-photo-band" ref={ref}>
+      <video
+        ref={videoRef}
+        className="ev-band-video"
+        poster={lakeBandPoster.url}
+        muted
+        loop
+        playsInline
+        preload="none"
+        aria-label="Aerial film of Lake Austin winding through the hills"
+      >
+        {visible && <source src={lakeBandVideo.url} type="video/mp4" />}
+      </video>
+    </div>
+  );
+};
 
 const About = () => (
   <div className="min-h-screen bg-white">
@@ -62,9 +111,7 @@ const About = () => (
         </div>
       </section>
 
-      <div className="ev-photo-band">
-        <OptimizedImage src={lakePhoto} alt="Lake Austin winding through the hills west of downtown" width={2000} height={1337} priority />
-      </div>
+      <LakeBand />
 
       <section className="ev-wrap ev-section" aria-labelledby="about-services-title">
         <div className="ev-split-head">

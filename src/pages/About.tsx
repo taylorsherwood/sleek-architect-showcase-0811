@@ -69,7 +69,7 @@ const About = () => (
       <section className="ev-wrap ev-section" aria-labelledby="about-services-title">
         <div className="ev-split-head">
           <h2 id="about-services-title">Three jobs. All of them done like it's our money.</h2>
-          <p className="ev-muted">Most clients show up with one goal and leave with a plan for the next two. That's fine. We cover all three.</p>
+          <p className="ev-muted">{"\n"}</p>
         </div>
         <div className="ev-services">
           {services.map((s) => (

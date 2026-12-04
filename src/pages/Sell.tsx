@@ -21,7 +21,8 @@ import standardImage from "@/assets/seller-standard-marble-kitchen.webp.asset.js
 import privateImage from "@/assets/seller-discretion-pool-home.webp.asset.json";
 import lakeLifestyle from "@/assets/testimonial-split-lake-austin.webp";
 import missionSkyline from "@/assets/sell-mission-austin-sunset-bridge.webp.asset.json";
-import taylorPortrait from "@/assets/taylor-headshot.webp";
+import sellerPortrait from "@/assets/sell-taylor-portrait.webp.asset.json";
+const taylorPortrait = sellerPortrait.url;
 import "./Sell.css";
 const Footer = lazy(() => import("@/components/Footer"));
 const valuationUrl = "https://taylorsherwood.lofty.me/propertyvalue";

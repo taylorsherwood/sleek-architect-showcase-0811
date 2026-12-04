@@ -109,3 +109,6 @@
 
 # Seller market gauge marker
 - [x] Make the buyer/seller slider's red marker the same diamond as the seller bullet points; verified desktop and phone.
+
+# Seller portrait
+- [x] Replace the /sell portraits with the supplied headshot using a separate asset; leave all other headshots unchanged.

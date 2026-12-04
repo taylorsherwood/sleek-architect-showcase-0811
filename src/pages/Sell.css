@@ -241,7 +241,7 @@
 .ev-sell .ev-meet .ev-body { max-width: 560px; line-height: 1.7; }
 .ev-sell .ev-meet .ev-body p { font-size: 17px; line-height: 1.7; }
 .ev-sell .ev-meet .ev-body p + p { margin-top: 24px; }
-.ev-sell .ev-taylor-portrait { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; }
+.ev-sell .ev-taylor-portrait { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; }
 .ev-sell .ev-taylor-statement { margin-top: 72px; padding-block: 52px; }
 .ev-sell .ev-meet + .ev-philosophy { padding-top: 0; }
 .ev-sell .ev-off-market { padding-top: 0; }

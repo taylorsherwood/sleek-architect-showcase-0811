@@ -26,5 +26,5 @@
 - Use BrokerageLogoBand for shared and private-seller footer marks, with background variants defined in global CSS; keep logo presentation synchronized without page seams.
 - Scope reference-inspired homepage presentation through homepage classes and the optional Navigation editorialHome prop so other routes keep their styling.
 - Switch the homepage opening mark and standard header lockup with scroll-state CSS inside Navigation; shared markup keeps prerendering stable and other pages unchanged.
-- Render the homepage neighborhood atlas as a native horizontal rail with landscape photos and unframed captions; keep every link focusable and crawlable while visually separating communities from listings.
+- Render the homepage neighborhood atlas as a native horizontal rail with landscape photos and unframed captions; auto-advance only while visible, pause for interaction or reduced motion, and retain manual controls and crawlable links so motion never blocks browsing.
 - Keep featured listings on the existing home-deck classes independently of the neighborhood atlas; this preserves property sizing, layering, and motion when community presentation changes.

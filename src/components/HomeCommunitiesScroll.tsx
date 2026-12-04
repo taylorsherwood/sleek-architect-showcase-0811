@@ -1,6 +1,6 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
 import NeighborhoodMedian from "@/components/NeighborhoodMedian";
 import { Button } from "@/components/ui/button";
 
@@ -26,7 +26,37 @@ const HomeCommunitiesScroll = () => {
   const rail = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
   const [canAdvance, setCanAdvance] = useState(true);
+  const [paused, setPaused] = useState(false);
+  const interacting = useRef(false);
+  const resumeAt = useRef(0);
+
+  useEffect(() => {
+    const element = rail.current;
+    if (!element || paused) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let visible = false;
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry?.isIntersecting ?? false;
+    }, { threshold: 0.5 });
+    observer.observe(element);
+    const timer = window.setInterval(() => {
+      if (!visible || document.hidden || motion.matches || interacting.current || Date.now() < resumeAt.current) return;
+      const first = element.firstElementChild;
+      if (!(first instanceof HTMLElement)) return;
+      const gap = parseFloat(getComputedStyle(element).columnGap) || 0;
+      const step = first.offsetWidth + gap;
+      const atEnd = element.scrollLeft + element.clientWidth >= element.scrollWidth - 2;
+      element.scrollTo({ left: atEnd ? 0 : (Math.round(element.scrollLeft / step) + 1) * step, behavior: "smooth" });
+    }, 4500);
+    return () => {
+      observer.disconnect();
+      window.clearInterval(timer);
+    };
+  }, [paused]);
+
+  const holdScrolling = () => { resumeAt.current = Date.now() + 6500; };
   const go = (direction: number) => {
+    holdScrolling();
     const element = rail.current;
     if (!element) return;
     const next = Math.max(0, Math.min(N - 1, active + direction));
@@ -39,7 +69,20 @@ const HomeCommunitiesScroll = () => {
   };
 
   return (
-    <div className="container mx-auto px-6">
+    <div
+      className="container mx-auto px-6"
+      onMouseEnter={() => { interacting.current = true; }}
+      onMouseLeave={() => { interacting.current = false; holdScrolling(); }}
+      onFocusCapture={() => { interacting.current = true; }}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          interacting.current = false;
+          holdScrolling();
+        }
+      }}
+      onPointerDown={holdScrolling}
+      onWheel={holdScrolling}
+    >
       <div
         ref={rail}
         className="home-atlas-rail"
@@ -80,8 +123,9 @@ const HomeCommunitiesScroll = () => {
         })}
       </div>
       <div className="mt-7 flex items-center justify-between gap-6">
-        <span className="text-xs text-muted-foreground" aria-live="polite">{String(active + 1).padStart(2, "0")} / {String(N).padStart(2, "0")}</span>
+        <span className="text-xs text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(N).padStart(2, "0")}</span>
         <div className="flex gap-2">
+          <Button type="button" variant="ghost" size="icon" onClick={() => setPaused((value) => !value)} aria-label={paused ? "Resume community scrolling" : "Pause community scrolling"} title={paused ? "Resume community scrolling" : "Pause community scrolling"} className="rounded-none text-foreground hover:text-gold motion-reduce:hidden">{paused ? <Play /> : <Pause />}</Button>
           <Button type="button" variant="ghost" size="icon" onClick={() => go(-1)} disabled={active === 0} aria-label="Previous community" title="Previous community" className="rounded-none text-foreground hover:text-gold"><ArrowLeft /></Button>
           <Button type="button" variant="ghost" size="icon" onClick={() => go(1)} disabled={!canAdvance} aria-label="Next community" title="Next community" className="rounded-none text-foreground hover:text-gold"><ArrowRight /></Button>
         </div>

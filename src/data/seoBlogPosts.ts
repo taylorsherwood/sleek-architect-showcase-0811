@@ -3460,7 +3460,7 @@ Source: [City of Austin park directory](https://www.austintexas.gov/parks/locati
 
 Lions Municipal Golf Course opened in 1924 on University of Texas land, and the city has operated it since taking over the lease in the 1930s, per the [City of Austin](https://www.austintexas.gov/communications/news/city-austin-and-ut-close-agreement-preserve-muny). In 1950, Muny became the first public golf course in the South to integrate, and it is listed on the National Register of Historic Places, the city says.
 
-Muny's future is in the news right now. Under a proposed deal, UT would convey the golf course to the city, while UT keeps nearly 200 acres of the surrounding Brackenridge tract, [KUT reported](https://www.kut.org/austin/2026-11-18/austin-city-council-muny-golf-course-tx-development) on November 18, 2026. The City Council is set to decide on December 3, and the UT System Board of Regents must also agree, KUT said.
+Muny's future took a major step forward on December 3, 2026, when the Austin City Council voted to approve amendments to its agreement with the University of Texas that will transfer ownership of the course to the city and preserve it as public green space, according to the [City of Austin](https://www.austintexas.gov/communications/news/city-austin-and-ut-reach-landmark-agreement-preserve-muny) and [KUT](https://www.kut.org/austin/2026-12-03/austin-city-council-vote-muny-lions-municipal-golf-course). The deal is not final. It still needs approval from the UT System Board of Regents, followed by the creation of a tax increment reinvestment zone and a regulating plan for any future development nearby.
 
 ### What is Deep Eddy Pool?
 
@@ -3616,6 +3616,8 @@ A: Often, yes. Austin's HOME rules allow up to three housing units on SF-1, SF-2
 - [Austin Parks and Recreation, Park Directory](https://www.austintexas.gov/parks/locations/park-directory), [Deep Eddy Pool](https://www.austintexas.gov/parks/locations/deep-eddy-pool), [Mayfield Park](https://www.austintexas.gov/parks/locations/mayfield-park), [Reed Pool](https://www.austintexas.gov/parks/locations/reed-pool), [Walsh Boat Landing](https://www.austintexas.gov/parks/locations/walsh-boat-landing), [Lady Bird Lake](https://www.austintexas.gov/parks/locations/lady-bird-lake) and [Dog Parks: Off-Leash Areas](https://www.austintexas.gov/parks/programs/dog-parks-leash-areas)
 - [City of Austin, City of Austin and UT Close to Agreement to Preserve Muny (Oct. 14, 2026)](https://www.austintexas.gov/communications/news/city-austin-and-ut-close-agreement-preserve-muny)
 - [KUT, Austin City Council considers future of Muny golf course (Nov. 18, 2026)](https://www.kut.org/austin/2026-11-18/austin-city-council-muny-golf-course-tx-development)
+- [City of Austin, City of Austin and UT Reach Landmark Agreement to Preserve Muny (Dec. 3, 2026)](https://www.austintexas.gov/communications/news/city-austin-and-ut-reach-landmark-agreement-preserve-muny)
+- [KUT, Austin City Council votes to take over Muny golf course (Dec. 3, 2026)](https://www.kut.org/austin/2026-12-03/austin-city-council-vote-muny-lions-municipal-golf-course)
 - [The Contemporary Austin, About](https://thecontemporaryaustin.org/about/)
 - [Friends of Reed Park, About](https://www.reed-park.org/about)
 - [Austin Public Library, Howson Branch](https://library.austintexas.gov/howson-branch)

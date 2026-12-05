@@ -228,7 +228,433 @@ import blogBuyAustinHero from "@/assets/blog/austin-buying-capitol.webp.asset.js
 
 import blogAustinVsDallasHero from "@/assets/blog/austin-vs-dallas.webp.asset.json";
 
+import blogFirstTimeBuyerHero from "@/assets/blog/first-time-home-buyer-austin.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "first-time-home-buyer-austin",
+    title: "First-Time Home Buyer Austin: 2026 Programs and Costs",
+    metaTitle: "First-Time Home Buyer Austin: 2026 Guide | Echelon Property Group",
+    excerpt: "Austin first-time buyer programs for 2026: City of Austin assistance up to $40,000, TDHCA and TSAHC options, income and price limits, down payments, closing costs and taxes.",
+    author: "Taylor Sherwood",
+    date: "2026-12-05",
+    dateModified: "2026-12-05",
+    readTime: "28 min read",
+    category: "BUYER STRATEGY",
+    keywords: "first-time home buyer Austin, Austin down payment assistance, first time home buyer programs Texas, TDHCA My First Texas Home, TSAHC Home Sweet Texas, City of Austin homebuyer assistance, buying first home Austin 2026",
+    aboutPlaces: ["Austin, Texas", "Travis County, Texas"],
+    imageAlt: "Couple holding the key to their first home outside a front door with moving boxes",
+    imageCaption: "First-time home buyers with their new key. AI-generated image supplied by Echelon Property Group.",
+    relatedPostIds: ["how-to-buy-home-austin-buyers-market-2026", "is-it-a-good-time-to-buy-a-house-in-austin", "cost-of-living-in-austin", "texas-homestead-exemption-2026", "austin-home-inspection-checklist"],
+    image: blogFirstTimeBuyerHero.url,
+    heroImage: blogFirstTimeBuyerHero.url,
+    content: `Three public programs do most of the work for a first-time home buyer Austin purchase: the [City of Austin's](https://www.austintexas.gov/housing/homebuyer-resources) up to $40,000 assistance loan, TDHCA's My First Texas Home, and TSAHC's assistance of up to 5% of the loan. The City of Austin median sale price is $566,485 (Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026).
+
+This article is general information for people buying their first home in the Austin area. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Program terms change often, so confirm eligibility, rates, and funding with the program and a licensed lender, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- **"First-time" usually means no ownership in three years.** The City of Austin, TDHCA, and Fannie Mae's 97% loan option all treat you as a first-time buyer if you have not owned a home you lived in during the last three years, with listed exceptions ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources); [TDHCA Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf)).
+- **The City of Austin offers up to $40,000, with tight limits.** The home must sit inside Austin's full purpose city limits, the price cannot exceed $440,000, and income must be at or below 80% of area median income (MFI), for example $106,800 for a four-person household ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources)).
+- **State programs reach higher incomes and prices.** TDHCA's My First Texas Home allows income up to $134,400 (one or two people) or $154,560 (three or more) and prices up to $598,019 in Travis County outside targeted tracts ([TDHCA limits](https://welcomehome.tdhca.texas.gov/uploads/Limits.pdf)). TSAHC's Austin limits are $201,600 and $228,480 ([TSAHC](https://www.tsahc.org/blog/what-higher-income-limits-mean-for-texas-home-buyers/)).
+- **About one in three recent Austin sales fit the City's price cap.** Of 10,597 closed residential sales in Austin from December 2025 through November 2026, 3,605 (34.0%) closed at $440,000 or less, and 5,672 (53.5%) closed at or under TDHCA's $598,019 cap (Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026; my arithmetic).
+- **At today's rates, a $440,000 home is a stretch on a median income.** With 3.5% down on an FHA loan at Freddie Mac's 7.21% average, my illustrative payment before insurance is about $3,720 a month, which is 30% of roughly $148,800 a year ([Freddie Mac](https://www.freddiemac.com/pmms); my arithmetic).
+
+## What counts as a first-time home buyer in Austin?
+
+Most programs use a three-year test, not a lifetime test. If you owned a home years ago but have not owned and lived in one for the last three years, you may count as a first-time buyer again.
+
+The City of Austin's program says you qualify if you are a first-time buyer, have not owned a home in the last three years, or have been displaced or divorced ([City of Austin, Homebuyer Resources](https://www.austintexas.gov/housing/homebuyer-resources)). TDHCA's guide uses the same three-year rule and lists an exception for qualified veterans and for homes in targeted areas ([TDHCA Lender Guide, effective November 1, 2026](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf); [My First Texas Home](https://welcomehome.tdhca.texas.gov/programs/my-first-texas-home)).
+
+Not every program requires first-time status. TSAHC says the majority of its down payment assistance options do not have a first-time requirement ([TSAHC Path Finder](https://www.tsahc.org/resource/path-finder-quiz/)). TDHCA's My Choice Texas Home also has no first-time requirement ([TDHCA limits table](https://welcomehome.tdhca.texas.gov/uploads/Limits.pdf)).
+
+Federal loan types differ too. FHA markets its 3.5% minimum down payment to first-time buyers but does not limit FHA loans to them ([HUD](https://www.hud.gov/helping-americans/loans)). Fannie Mae's standard 97% loan-to-value option, which means 3% down, requires at least one borrower to be a first-time buyer ([Fannie Mae](https://singlefamily.fanniemae.com/originating-underwriting/mortgage-products/97-loan-value-options)).
+
+## What does a starter home cost in Austin right now?
+
+The honest answer depends on where you draw the line. The City of Austin median sale price is $566,485 for the 12 months ending November 30, 2026, and the Austin metro median is $420,000 (Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026).
+
+:::compare-table
+12 months ending Nov 30, 2026 | City of Austin | Austin metro
+Median sale price | $566,485 | $420,000
+Change vs prior 12 months | -1.48% | -3.45%
+Median price per square foot | $294 | $207
+Closed sales | 10,597 | 31,084
+Active listings | 3,985 | 12,448
+Months of inventory | 4.98 | 5.12
+Median days on market | 42 | 56
+Median sale price vs list price | 3.07% below | 2.73% below
+Listings with a price reduction | 9,932 | 31,083
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026.
+
+For a first-time buyer, the useful signals are the last three rows. Homes are selling a few percent under list, and price reductions are common, which gives you room to ask for repairs or closing cost help. For the bigger picture, see my analysis of [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) and my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027).
+
+### Which Austin ZIP codes have the lowest median prices?
+
+Inside the City of Austin market, the lowest 12-month medians are in these ZIP codes. A low median often reflects more condos and townhomes in the mix, not cheaper houses of the same size, so treat this as a starting list for research.
+
+:::compare-table
+ZIP code | Median sale price, 12 months ending Nov 30, 2026
+78705 | $308,250
+78617 | $318,240
+78741 | $330,000
+78753 | $340,000
+78754 | $360,000
+78724 | $363,310
+78747 | $365,000
+78758 | $382,450
+78752 | $399,000
+78744 | $400,000
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), ZIP codes ranked within the City of Austin market, pulled December 5, 2026.
+
+A ZIP code is not the same as city limits. Part of a ZIP code can sit outside Austin's full purpose jurisdiction, which matters for the City's assistance program. For prices across the whole city, see my [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code) guide.
+
+### Which nearby cities have lower medians?
+
+Across the Austin metro, Agent Intel ranks 34 cities by 12-month median sale price. These are the lower-priced cities with large markets, alongside Austin for comparison.
+
+:::compare-table
+City | Median sale price, 12 months ending Nov 30, 2026
+Elgin | $280,000
+Lockhart | $289,995
+Taylor | $298,000
+San Marcos | $305,000
+Kyle | $315,000
+Hutto | $333,115
+Manor | $335,000
+Buda | $349,000
+Pflugerville | $375,000
+Round Rock | $397,880
+Georgetown | $438,873
+Leander | $454,900
+Cedar Park | $489,500
+Austin | $566,485
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), cities ranked within the Austin metro market, pulled December 5, 2026.
+
+The City of Austin's assistance only works inside Austin's full purpose limits, but the state programs from TDHCA and TSAHC work across Texas. That is why a buyer priced out of the City program may still have help in Kyle, Hutto, or Pflugerville. My guide to the [best Austin suburbs for 2026](/blog/best-austin-suburbs-2026) covers trade-offs beyond price.
+
+## How many Austin homes fit the program price caps?
+
+Program price caps only help if there are homes under them. I counted Austin listings in Unlock MLS on December 5, 2026, using the MLS city field "Austin" and residential homes for sale.
+
+:::compare-table
+Austin residential listings | Count | Share
+Active listings, all prices | 3,863 | 100%
+Active at or under $440,000 (City cap) | 1,598 | 41.4%
+Of those, single-family homes | 828 | 51.8% of the 1,598
+Active at or under $598,019 (TDHCA cap, non-targeted) | 2,285 | 59.2%
+Closed Dec 1, 2025 to Nov 30, 2026, all prices | 10,597 | 100%
+Closed at or under $440,000 | 3,605 | 34.0%
+Closed at or under $598,019 | 5,672 | 53.5%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), listing counts pulled December 5, 2026 at 12:09 p.m. CT. Shares are my arithmetic.
+
+Two caveats matter. The MLS city field reflects the mailing city, so some "Austin" listings sit outside the full purpose city limits the City program requires. Also, about half of the active listings under $440,000 are condos, townhomes, and other non-single-family homes, which brings HOA dues into your budget. My [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin) explains what to review.
+
+## Which down payment assistance programs can Austin buyers use?
+
+Here is how the main public programs compare for a purchase in Travis County. These are the published limits I could verify; each program adds lender and credit rules on top.
+
+:::compare-table
+Program | Who runs it | Assistance | First-time required? | Income limit (Austin area) | Price limit
+Down Payment Assistance | City of Austin Housing | Up to $40,000 | Yes, with listed exceptions | 80% of area median income (MFI), e.g. $74,800 (1 person) to $115,350 (5) | $440,000
+My First Texas Home | TDHCA (state agency) | Up to 5% of the mortgage loan | Yes, with veteran and targeted-area exceptions | $134,400 (1 to 2 people), $154,560 (3 or more) | $598,019 ($730,912 targeted)
+My Choice Texas Home | TDHCA | Assistance options per daily rate notice | No | Up to $228,480 (170% of area median) | No program price limit stated
+Home Sweet Texas | TSAHC | Up to 5% of the loan | Most options no | $201,600 | Not verified here
+Homes for Texas Heroes | TSAHC | Up to 5% of the loan | No (first-time and repeat buyers) | $228,480 | Not verified here
+:::
+
+Sources: [City of Austin, Homebuyer Resources](https://www.austintexas.gov/housing/homebuyer-resources); [TDHCA income and purchase price limits, effective July 13, 2026](https://welcomehome.tdhca.texas.gov/uploads/Limits.pdf); [TDHCA Lender Guide, effective November 1, 2026](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf); [TSAHC income limits, July 10, 2026](https://www.tsahc.org/blog/what-higher-income-limits-mean-for-texas-home-buyers/); [TSAHC Homes for Texas Heroes](https://www.tsahc.org/program/homes-for-texas-heroes/).
+
+### How does the City of Austin program work?
+
+The City of Austin's Down Payment Assistance covers down payment and closing costs, including prepaid expenses, up to $40,000 ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources)). The home must be a single-family home or condominium inside Austin's full purpose city limits, and the City asks you to confirm the address on its jurisdictions map first.
+
+You must complete a homebuyer education course and earn a certificate. The City's listed courses cost $99, plus a required handbook ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources)). You also need a mortgage from a loan officer on the City's participating lender list, who submits the assistance application for you.
+
+The paperwork is real. The City asks for two months of pay stubs for household members over 18, two years of W-2s or 1099s, and six months of checking and savings statements ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources)). The City page also describes the Austin Community Land Trust, where buyers purchase the home and lease the land, which lowers the price in exchange for resale limits.
+
+:::compare-table
+Household size | City of Austin maximum income (80% MFI)
+1 person | $74,800
+2 people | $85,450
+3 people | $96,150
+4 people | $106,800
+5 people | $115,350
+:::
+
+Source: [City of Austin, Homebuyer Resources](https://www.austintexas.gov/housing/homebuyer-resources), accessed December 5, 2026.
+
+### How do TDHCA's programs work?
+
+TDHCA's My First Texas Home pairs a 30-year mortgage with down payment and closing cost assistance of up to 5% of the mortgage loan ([TDHCA Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf)). The assistance comes as a 0% second lien, either 30-year deferred and repayable or 3-year deferred and forgivable.
+
+The repayable version is due when you sell, refinance, pay off the first mortgage, or stop living in the home ([TDHCA Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf)). Every buyer must complete a pre-purchase HUD-certified homebuyer course, and the guide lists a 620 minimum credit score for government and agency loans.
+
+Income counts more people than you might expect. TDHCA counts a non-purchasing spouse's income and anyone else who will sign the deed of trust ([TDHCA Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf)). Higher limits apply in targeted census tracts, which TDHCA defines as areas of economic distress ([TDHCA limits](https://welcomehome.tdhca.texas.gov/uploads/Limits.pdf)).
+
+### How do TSAHC's programs work?
+
+TSAHC offers a fixed-rate mortgage with assistance of up to 5% of the loan amount, as either a grant that never has to be repaid or a second lien forgiven after three years if you do not sell or refinance ([TSAHC Homes for Texas Heroes](https://www.tsahc.org/program/homes-for-texas-heroes/)). TSAHC lists a 620 minimum credit score on government loans and 640 on conventional loans.
+
+Homes for Texas Heroes serves educators, police officers, firefighters, EMS personnel, county jailers, correctional officers, and veterans. Home Sweet Texas serves buyers who do not fit those professions ([TSAHC](https://www.tsahc.org/program/homes-for-texas-heroes/)). TSAHC says most of its assistance is not funded from a limited pool, so it does not expect to run out ([TSAHC](https://www.tsahc.org/blog/what-higher-income-limits-mean-for-texas-home-buyers/)).
+
+### What is a Mortgage Credit Certificate?
+
+A Mortgage Credit Certificate, or MCC, is a non-refundable federal income tax credit equal to a set percentage of the mortgage interest you pay each year ([TDHCA Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf)). You only benefit in years you owe federal income tax, so ask a tax professional whether it fits your situation.
+
+TDHCA publishes the current credit rate on its daily rate notice, so I am not quoting a rate here. TSAHC notes that MCC income limits are set at 115% of area median income, which is lower than its assistance limits ([TSAHC](https://www.tsahc.org/blog/what-higher-income-limits-mean-for-texas-home-buyers/)).
+
+### Can you combine assistance programs?
+
+Sometimes, but not freely. Fannie Mae permits down payment and closing cost assistance from third parties on its 97% loans ([Fannie Mae](https://singlefamily.fanniemae.com/originating-underwriting/mortgage-products/97-loan-value-options)), but each program sets its own rules on stacking. Ask a participating lender to show you the combinations in writing on a Loan Estimate before you commit.
+
+## How much do you need for a down payment in Austin?
+
+Less than many first-time buyers assume. The minimum depends on the loan type, and assistance can cover part or all of it.
+
+:::compare-table
+Loan type | Minimum down payment | Mortgage insurance | Source
+FHA | 3.5% of the price | Upfront premium of 1.75% of the base loan, plus an annual premium (0.55% for most 30-year loans over 95% loan-to-value at or under $726,200) | [HUD](https://www.hud.gov/helping-americans/loans); [HUD Mortgagee Letter 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)
+Conventional 97% (Fannie Mae) | 3% | Private mortgage insurance until it can be removed | [Fannie Mae](https://singlefamily.fanniemae.com/originating-underwriting/mortgage-products/97-loan-value-options); [CFPB](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/)
+VA | None if the price does not exceed the appraised value | No monthly mortgage insurance; a one-time funding fee may apply | [VA](https://www.va.gov/housing-assistance/home-loans/loan-types/purchase-loan/)
+Conventional, 20% down | 20% | None | [CFPB](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/)
+:::
+
+On FHA loans above 90% loan-to-value, the annual premium lasts for the life of the loan, according to HUD's premium table ([HUD Mortgagee Letter 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)). On conventional loans, the CFPB says you can request private mortgage insurance cancellation when your balance is scheduled to reach 80% of the original value, and it generally ends automatically at 78%.
+
+Loan size limits matter at Austin prices. The 2027 baseline conforming loan limit for a one-unit home is $855,400, up from $832,750 in 2026 ([FHFA](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027); [Freddie Mac](https://sf.freddiemac.com/articles/news/loan-limit-values-for-2027)). FHA's 2027 one-unit floor is $556,010, and each county's limit is published by HUD ([HUD](https://www.hud.gov/news/hud-no-26-103)).
+
+### What do buyers in Austin actually use?
+
+Austin's closed sales show how financing really breaks down. Of 10,597 closed residential sales in Austin from December 2025 through November 2026, the MLS records 6,675 as conventional, 2,893 as cash, 520 as FHA, and 349 as VA (Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026).
+
+That works out to about 63% conventional, 27% cash, 4.9% FHA, and 3.3% VA by my arithmetic. A sale can carry more than one financing tag, so the shares are approximate. The takeaway is that you will often compete with cash, so a clean, well-documented offer matters.
+
+## How much income do you need to buy a house in Austin?
+
+There is no single number, but HUD gives a useful yardstick. HUD treats a household as cost burdened when monthly housing costs, including utilities, exceed 30% of monthly income ([HUD USER, CHAS definitions](https://www.huduser.gov/portal/datasets/cp/CHAS/bg_chas.html)).
+
+I used that 30% line to estimate the income each payment below would need. These are illustrations, not loan approvals: lenders use their own ratios, and the figures leave out insurance, HOA dues, utilities, and private mortgage insurance on conventional loans.
+
+:::compare-table
+Price | Loan scenario | Down payment | Principal and interest | Mortgage insurance | Property tax with homestead | Monthly subtotal | Income where subtotal is 30%
+$350,000 | FHA, 3.5% down | $12,250 | $2,335 | $155 | $447 | $2,937 | about $117,500
+$440,000 | FHA, 3.5% down | $15,400 | $2,935 | $195 | $590 | $3,720 | about $148,800
+$440,000 | Conventional, 3% down | $13,200 | $2,900 | Not included | $590 | $3,490 | about $139,600
+$566,485 | Conventional, 3% down | $16,995 | $3,734 | Not included | $790 | $4,523 | about $180,900
+$566,485 | Conventional, 20% down | $113,297 | $3,079 | None | $790 | $3,869 | about $154,800
+:::
+
+Assumptions, all mine: 30-year fixed at 7.21%, the [Freddie Mac PMMS](https://www.freddiemac.com/pmms) average for December 3, 2026 (actual FHA and assistance-program rates differ); FHA upfront premium of 1.75% financed and first-year annual premium of 0.55% of the base loan ([HUD ML 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)); appraised value equal to price; 2026 City of Austin, Austin ISD, Travis County, Central Health, and ACC rates with homestead exemptions applied (see the tax section below).
+
+Compare those incomes with the [Census QuickFacts](https://www.census.gov/quickfacts/austincitytexas) median household income for the City of Austin, $93,658. On these assumptions, the median income falls short of the $350,000 scenario at the 30% line, before insurance.
+
+There is also a gap inside the City program itself. The City's four-person income limit is $106,800, yet my illustrative $440,000 FHA payment needs about $148,800 to stay at 30%. In my opinion, the City program fits best on lower-priced condos and townhomes, or when its $40,000 is used to reduce the loan rather than only the cash to close.
+
+## What will assistance change in the monthly payment?
+
+Assistance mainly shrinks the cash you bring to closing. Whether it lowers the payment depends on how it is used.
+
+Take the $440,000 FHA example. TDHCA's assistance of up to 5% of the mortgage loan would be up to about $21,602 on the $432,031 loan in my scenario (my arithmetic), which covers the $15,400 down payment with roughly $6,200 left toward closing costs. The payment stays about the same, because the first mortgage is unchanged and the second lien carries 0% interest.
+
+The City's up to $40,000 can do more. If part of it goes toward a larger down payment, the first mortgage gets smaller. Each $10,000 less borrowed at 7.21% on a 30-year loan lowers principal and interest by about $68 a month (my arithmetic). Ask your lender to model both ways on paper.
+
+Seller money is the other lever. In a market where homes close below list, you can ask the seller to pay closing costs or fund a rate buydown. My guide to a [seller-paid rate buydown in Austin](/blog/seller-paid-rate-buydown-austin) shows how that math works, and [builder incentives in Austin](/blog/builder-incentives-austin) covers new construction.
+
+## What other options can lower a first payment?
+
+Assistance is not the only tool. These options can lower the payment or the cash needed, and each has trade-offs to review with a licensed lender.
+
+- **A seller-paid rate buydown.** The seller pays to reduce your rate, often for the first years of the loan. With most City of Austin homes selling below list, asking is reasonable.
+- **An assumable loan.** Some FHA and VA loans can be taken over by a qualified buyer at the seller's existing rate. You must cover the seller's equity in cash or other financing. My guide to an [assumable mortgage in Austin](/blog/assumable-mortgage-austin) explains the process.
+- **A smaller first home.** A condo or townhome can fit program caps, though HOA dues offset part of the savings.
+- **A shorter loan, if the budget allows.** Freddie Mac's 15-year fixed average was 6.50% on December 3, 2026, versus 7.21% for the 30-year ([Freddie Mac](https://www.freddiemac.com/pmms)). The payment is higher, but you build equity faster and pay less interest overall.
+- **A co-borrower.** Adding a co-borrower can help with approval, but program income limits may count their income too, as TDHCA's guide explains for anyone who signs the deed of trust ([TDHCA Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf)).
+
+In my experience, the best results come from combining two levers, such as state assistance for the cash to close plus a seller credit or buydown for the payment.
+
+## What closing costs should a first-time buyer expect in Austin?
+
+Closing costs are the fees and prepaid items due at closing on top of the down payment. Your lender must give you a Loan Estimate within three business days of your application, with estimated closing costs ([CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/)).
+
+Title insurance is one cost you can price exactly in Texas, because the Texas Department of Insurance sets the basic premium. For a policy over $100,000, the 2026 premium is $780 plus 0.494% of the amount above $100,000 ([TDI, rates effective March 1, 2026](https://tdi.texas.gov/title/titlerates2026.html)).
+
+:::compare-table
+Policy amount | Owner's title policy basic premium
+$350,000 | $2,015
+$440,000 | $2,460
+$566,485 | $3,084
+$598,019 | $3,240
+:::
+
+Source: [Texas Department of Insurance, Title Insurance Basic Premium Rates, effective March 1, 2026](https://tdi.texas.gov/title/titlerates2026.html); calculations are mine using TDI's formula.
+
+Who pays for the owner's policy is negotiable and written into the TREC contract ([TREC contract forms](https://www.trec.texas.gov/agency-information/contracts)). Other common costs include:
+
+- **Lender charges:** origination, underwriting, appraisal, and credit report fees, all itemized on the Loan Estimate.
+- **Prepaid items:** daily interest to the end of the month, and the first year of homeowners insurance.
+- **Escrow deposits:** a cushion for future property tax and insurance bills.
+- **Upfront mortgage insurance:** 1.75% of the base loan on FHA, usually added to the loan ([HUD ML 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)).
+- **Survey, HOA transfer, and resale certificate fees** where they apply.
+- **Option fee and earnest money:** amounts you negotiate in the TREC contract. Earnest money is generally credited to you at closing.
+
+The lender must give you a Closing Disclosure at least three business days before closing so you can compare it with the Loan Estimate ([CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/)). I tell buyers to put both documents side by side and ask about every line that changed.
+
+## How do property taxes affect a first home in Austin?
+
+Property tax is often the second-largest part of an Austin payment. The 2026 combined rate for a home in the City of Austin and Austin ISD is $2.121064 per $100 of value across City, Austin ISD, Travis County, Central Health, and ACC ([Travis County Tax Office, 2026 rates](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)).
+
+Your homestead exemption cuts that bill once you live in the home. In 2026, Austin ISD exempts $140,000 of value, the City, Travis County, and Central Health each exempt 20%, and ACC exempts 1% ([TCAD 2026 Exemption Listing](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)).
+
+:::compare-table
+Taxable value | Estimated tax without exemptions | Estimated tax with homestead | Monthly with homestead
+$350,000 | $7,424 | $5,365 | $447
+$440,000 | $9,333 | $7,075 | $590
+$566,485 | $12,016 | $9,479 | $790
+:::
+
+Source: 2026 rates from the [Travis County Tax Office](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls) and exemptions from [TCAD](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf). Illustrative: my arithmetic, assuming appraised value equals price.
+
+Your first year can differ. Your escrow may be set from the seller's taxes, which can reflect different exemptions. Outside Austin ISD or city limits, the rate changes, and some suburbs add MUD or PID taxes. My guides to the [Texas homestead exemption for 2026](/blog/texas-homestead-exemption-2026), [Travis County homestead filing](/blog/texas-homestead-exemption-travis-county), and [MUD and PID taxes](/blog/mud-pid-taxes-austin) go deeper.
+
+## What are the steps to buy your first home in Texas?
+
+The order matters, because some steps unlock others. Here is the sequence I walk first-time buyers through.
+
+1.  **Take a homebuyer education course early.** The City of Austin and TDHCA both require one, and Fannie Mae requires education on 97% loans when all occupying borrowers are first-time buyers ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources); [TDHCA](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf); [Fannie Mae](https://singlefamily.fanniemae.com/originating-underwriting/mortgage-products/97-loan-value-options)).
+2.  **Get preapproved with a lender who handles the program you want.** Assistance runs through approved or participating lenders, so ask first.
+3.  **Compare Loan Estimates.** The standard form makes it easier to compare rates, fees, and cash to close ([CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/)).
+4.  **Sign a written agreement before you tour.** Since January 1, 2026, Texas law requires a license holder to have a written agreement with a buyer before showing residential property ([TREC](https://www.trec.texas.gov/article/what-changes-2026-about-buyertenant-representation-texas)). My guide to the [buyer representation agreement in Texas](/blog/buyer-representation-agreement-texas) explains your options.
+5.  **Confirm program fit for each home.** Check the price cap, the city limits map for the City program, and HOA rules for condos.
+6.  **Make an offer on the TREC contract.** Price, seller contributions, the option period, and earnest money are all negotiable ([TREC contract forms](https://www.trec.texas.gov/agency-information/contracts)).
+7.  **Inspect during the option period.** Use my [Austin home inspection checklist](/blog/austin-home-inspection-checklist) and check flood risk with my [Austin flood zones guide](/blog/austin-flood-zones-homebuyers).
+8.  **Lock your rate and shop insurance.** Get quotes early, because insurance affects your payment and approval.
+9.  **Review the Closing Disclosure.** It arrives at least three business days before closing ([CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/)).
+10. **Close, move in, and file your homestead exemption.** Then keep your program documents for any repayment or forgiveness terms.
+
+## How does a first-time buyer compete with cash offers?
+
+Cash is a real part of the Austin market. About 27% of closed Austin sales in the past year were tagged as cash in the MLS (Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026; my arithmetic). That does not mean financed buyers lose, especially with a median of 42 days on market in the City of Austin over the same period.
+
+Here is how I help first-time buyers write offers that sellers take seriously. This is my opinion based on how I negotiate.
+
+- **Send a full preapproval, not a prequalification.** A letter from a lender who has reviewed income, assets, and credit carries more weight.
+- **Explain the program up front.** Some sellers worry that assistance slows closing. A short note from your lender on the expected timeline helps.
+- **Keep the option period and inspection focused.** Ask for repairs that matter for safety, systems, and insurability rather than cosmetic items.
+- **Use timing.** Homes that have sat past 60 days, or that have had a price reduction, often have sellers more open to credits. The City of Austin market logged 9,932 listings with a price reduction over the past year (Agent Intel (Unlock MLS via MLS Grid), pulled December 5, 2026).
+- **Ask for closing cost help instead of a lower price when cash is tight.** A seller credit reduces the cash you need at closing, which is often the real barrier for a first purchase.
+
+## What should you have ready before you call a lender?
+
+Preparation shortens the path from preapproval to closing. The City of Austin's document list is a good checklist even if you use a state program instead ([City of Austin](https://www.austintexas.gov/housing/homebuyer-resources)).
+
+- Government photo identification and Social Security card
+- The last two months of pay stubs for each borrower
+- Two years of W-2s or 1099s, and two years of tax returns plus a recent profit and loss statement if self-employed
+- Six months of checking and savings statements
+- Your homebuyer education certificate, if you have finished the course
+- A list of monthly debts, such as car, student, and credit card payments
+
+Lenders will pull credit and verify each item, and program rules may ask for more. Gather these early so a good house does not slip away while you search for paperwork.
+
+## What mistakes do first-time buyers make in Austin?
+
+These are patterns I see, so treat this section as my opinion.
+
+- **Assuming an Austin address means Austin city limits.** The City program requires full purpose city limits, and the mailing city does not prove that. Check the City's jurisdictions map before you fall for a house.
+- **Budgeting only principal and interest.** Property tax alone adds $447 to $790 a month in my illustrations above, before insurance, HOA dues, and mortgage insurance.
+- **Skipping the forgiveness terms.** A 3-year forgivable second lien and a 30-year repayable one look similar at closing but differ if you sell or refinance early.
+- **Waiting on a perfect rate.** Freddie Mac's average was 7.21% on December 3, 2026, versus 6.19% a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). Rates can move either way, so buy a payment you can carry now.
+- **Ignoring resale and HOA rules on condos.** Lower-priced condos can carry dues and rental limits. Read the documents during the option period.
+
+If you are also comparing renting with buying, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide shows how housing fits the whole budget, and [how to buy a home in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026) covers negotiation tactics.
+
+## What does this guide not tell you?
+
+This guide does not tell you whether you qualify. Credit, debts, income type, and household details drive approval, and only a licensed lender can review them.
+
+The payment tables leave out homeowners insurance, HOA dues, utilities, and private mortgage insurance, so real payments will be higher. Program funding, rates, and limits change, and the City of Austin's page is the authority on its current terms. My listing counts use the MLS city field, which is broader than city limits, and they reflect one day.
+
+## Frequently asked questions
+
+:::faq
+Q: What is the first-time home buyer Austin program?
+A: The City of Austin's Down Payment Assistance program offers up to $40,000 toward down payment and closing costs. The home must be inside full purpose city limits and cost $440,000 or less, and income must be at or below 80% of area median income (MFI). You also need homebuyer education and a participating lender.
+
+Q: Who counts as a first-time home buyer in Texas?
+A: Most Texas programs count you as a first-time buyer if you have not owned and lived in a home during the last three years. The City of Austin also lists displaced or divorced buyers, and TDHCA lists exceptions for qualified veterans and homes in targeted areas. Some TSAHC options have no first-time requirement.
+
+Q: How much down payment do I need to buy a house in Austin?
+A: The minimum depends on the loan. FHA requires 3.5% down, Fannie Mae's 97% loan option allows 3% for first-time buyers, and VA loans can require nothing if the price does not exceed the appraisal. A 20% down payment avoids mortgage insurance. Assistance programs can cover some or all of it.
+
+Q: What income do I need to buy a house in Austin?
+A: It depends on price, rate, and debts. In my illustration at 7.21%, a $440,000 home with 3.5% down on an FHA loan costs about $3,720 a month before insurance. Keeping that at 30% of income, HUD's cost burden line, takes roughly $148,800 a year. Lenders apply their own ratios.
+
+Q: Can I use down payment assistance outside Austin city limits?
+A: Yes, through state programs. The City of Austin's assistance only applies inside its full purpose city limits. TDHCA's My First Texas Home and TSAHC's Home Sweet Texas and Homes for Texas Heroes programs work statewide, with Travis County income limits from $134,400 to $228,480 depending on the program and household size.
+
+Q: What closing costs do first-time buyers pay in Austin?
+A: Expect lender fees, an appraisal, prepaid interest and insurance, escrow deposits, and title charges. Texas sets title premiums: the 2026 basic owner's policy premium on a $440,000 home is $2,460, and who pays is negotiable in the TREC contract. Your Loan Estimate lists your expected costs within three business days of applying.
+
+Q: Do I have to repay down payment assistance in Texas?
+A: Sometimes. TDHCA offers a 30-year deferred 0% second lien repaid when you sell, refinance, or move out, or a 3-year forgivable option. TSAHC offers a grant or a second lien forgiven after three years if you keep the home. The City of Austin's assistance has its own terms, so read them before closing.
+
+Q: Is it a good time for a first-time buyer to buy in Austin?
+A: The data favors negotiation. City of Austin homes sold a median 3.07% below list over the past year, with 4.98 months of inventory and prices down 1.48%. Rates averaged 7.21% on December 3, 2026, which keeps payments high. In my opinion, buy when the payment fits your budget and plans.
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), City of Austin and Austin metro housing statistics, ZIP code and city rankings, and listing counts, pulled December 5, 2026
+- [City of Austin Housing, Homebuyer Resources](https://www.austintexas.gov/housing/homebuyer-resources), accessed December 5, 2026
+- [TDHCA, My First Texas Home income and purchase price limits](https://welcomehome.tdhca.texas.gov/uploads/Limits.pdf), effective July 13, 2026
+- [TDHCA, Lender Guide](https://welcomehome.tdhca.texas.gov/uploads/Lender-Guide.pdf), effective November 1, 2026
+- [TDHCA, My First Texas Home](https://welcomehome.tdhca.texas.gov/programs/my-first-texas-home)
+- [TSAHC, What Higher Income Limits Mean for Texas Home Buyers](https://www.tsahc.org/blog/what-higher-income-limits-mean-for-texas-home-buyers/), July 10, 2026
+- [TSAHC, Homes for Texas Heroes](https://www.tsahc.org/program/homes-for-texas-heroes/) and [Path Finder Quiz](https://www.tsahc.org/resource/path-finder-quiz/)
+- [HUD, Let FHA Loans Help You](https://www.hud.gov/helping-americans/loans)
+- [HUD, Mortgagee Letter 2023-05, FHA annual mortgage insurance premiums](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)
+- [HUD, FHA 2027 loan limits announcement](https://www.hud.gov/news/hud-no-26-103), December 4, 2026
+- [HUD USER, CHAS background and definitions](https://www.huduser.gov/portal/datasets/cp/CHAS/bg_chas.html)
+- [FHFA, Conforming Loan Limit for 2027](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027), November 24, 2026, and [Freddie Mac, 2027 loan limits](https://sf.freddiemac.com/articles/news/loan-limit-values-for-2027)
+- [Fannie Mae, 97% Loan to Value Options](https://singlefamily.fanniemae.com/originating-underwriting/mortgage-products/97-loan-value-options)
+- [U.S. Department of Veterans Affairs, VA-backed purchase loan](https://www.va.gov/housing-assistance/home-loans/loan-types/purchase-loan/)
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), release of December 3, 2026
+- Consumer Financial Protection Bureau: [Loan Estimate](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/), [Closing Disclosure](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/), and [removing PMI](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/)
+- [Texas Department of Insurance, Title Insurance Basic Premium Rates](https://tdi.texas.gov/title/titlerates2026.html), effective March 1, 2026
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+- [U.S. Census Bureau QuickFacts, Austin city, Texas](https://www.census.gov/quickfacts/austincitytexas)
+- [Texas Real Estate Commission, What Changes in 2026 About Buyer/Tenant Representation in Texas](https://www.trec.texas.gov/article/what-changes-2026-about-buyertenant-representation-texas), January 7, 2026
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+## Buying your first home in Austin?
+
+If you are planning a first purchase, I can help you match homes to the programs you qualify for, check city limits and tax units at an address, and build a list of questions for your lender. [Contact me](/contact) for a private consult, or start with my guide to [living in Austin](/blog/living-in-austin-tx).
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, program terms, taxes, and premiums change, and every property and household is different. Confirm program eligibility with the administering agency, loan terms with a licensed lender, taxes with the appraisal district or a licensed tax professional, and coverage with a licensed insurance agent, and consult a licensed Texas attorney about contract rights. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+:::cta
+heading: Find Your First Austin Home
+subheading: Browse homes and neighborhoods that fit your budget and the programs you qualify for.
+button: Browse Austin homes
+href: /luxury-homes
+:::
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "austin-vs-dallas",
     title: "Austin vs Dallas for Homebuyers: 2026 Data Comparison",
@@ -997,6 +1423,8 @@ A confident answer without limits is not a service, so here are the limits.
 - **I did not pull foreclosure counts or insurance costs.** Either could change a specific decision.
 - **Unlock MLS had not published its November report as of December 3.** I used the October report and will update this post when November's arrives.
 
+Buying your first home? My [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin) lays out the 2026 assistance programs, income and price limits, and the cash you need to close.
+
 :::faq
 Q: Is it a good time to buy a house in Austin?
 A: It can be, if the payment fits at today's 7.21% rate and you plan to stay several years. Buyers have negotiating room, with City homes closing about 3.07% below asking and 4.98 months of supply (Agent Intel, pulled December 3, 2026). If the numbers only work at a lower rate, waiting is a bet.
@@ -1408,6 +1836,8 @@ Start with the line you control most, which is where you live, then confirm the 
 7.  **Compare against your take-home pay.** A licensed tax professional can model the effect of Texas having no state income tax.
 
 For relocation timing and logistics, my [Austin relocation guide](/blog/austin-relocation-guide-plan-research-settle) walks through the plan, and [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026) covers the buying process.
+
+If housing is the cost you are weighing first, my [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin) covers down payment assistance, closing costs, and property taxes for a first purchase.
 
 :::faq
 Q: What is the cost of living in Austin in 2026?
@@ -8470,7 +8900,7 @@ VA | Any down payment | 4%, not counting normal closing costs
 
 Sources: Fannie Mae Selling Guide B3-4.1-02; Freddie Mac Guide 5501.6; HUD Handbook 4000.1; VA Lenders Handbook chapter 8.
 
-A resale seller's buydown counts against those caps. A builder's forward commitment does not. Both Fannie Mae and Freddie Mac exclude forward commitment costs from the contribution limits as long as the commitment was obtained before the builder had a contract with the borrower and was not arranged for that specific deal. A first-time buyer putting 5 percent down on a resale can receive at most 3 percent from the seller, which buys perhaps three quarters of a point of rate. The same buyer at a production builder can be handed a rate two points under the market with the cap untouched. AEI has argued that the exemption props up new-home prices and should be phased out, and the agencies tightened their contribution and disclosure rules effective September 3, 2025. As of this writing the exemption stands.
+A resale seller's buydown counts against those caps. A builder's forward commitment does not. Both Fannie Mae and Freddie Mac exclude forward commitment costs from the contribution limits as long as the commitment was obtained before the builder had a contract with the borrower and was not arranged for that specific deal. A first-time buyer putting 5 percent down on a resale can receive at most 3 percent from the seller, which buys perhaps three quarters of a point of rate. The same buyer at a production builder can be handed a rate two points under the market with the cap untouched. AEI has argued that the exemption props up new-home prices and should be phased out, and the agencies tightened their contribution and disclosure rules effective September 3, 2025. As of this writing the exemption stands. If you are buying your first home, my [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin) covers the assistance programs that can stack with seller credits.
 
 ## Two offers that both say 4.99 percent
 

@@ -2,6 +2,7 @@ import { lazy, Suspense, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import InlineEditorialCTA from "@/components/blog/InlineEditorialCTA";
+import CityMarketComparison from "@/components/blog/CityMarketComparison";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { pathwayForCategory } from "@/lib/articlePathways";
 
@@ -756,7 +757,12 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
             );
           }
           case "compare-table":
-            return <CompareTable key={idx} body={block.body} refined={articleId === "new-appraisal-report-2026-austin"} />;
+            return (
+              <div key={idx}>
+                <CompareTable body={block.body} refined={articleId === "new-appraisal-report-2026-austin"} />
+                {articleId === "austin-vs-dallas" && block.body.startsWith("Measure (12 months") && <CityMarketComparison body={block.body} />}
+              </div>
+            );
           case "carry-calculator":
             return <CarryCalculator key={idx} />;
           case "zip-table":

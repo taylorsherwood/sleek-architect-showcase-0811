@@ -19,6 +19,7 @@
 - Keep relocation guide PDFs in private Cloud storage and issue short-lived access only after successful server-side lead capture; render original pages with PDF.js and react-pageflip without exposing a public PDF asset.
 - Keep editorial posts in the existing blog data collections and use BlogContent blocks for tables, callouts, CTAs, and FAQs so index, prerender, and schema consumers share the same content.
 - Scope specialized table presentation and expandable FAQs to the requesting article; preserve existing articles' rendering defaults.
+- Derive dated Austin/Dallas article gauges from its matched city comparison table using the shared market-balance calculation; this prevents duplicate figures, mixed periods and misleading live-data claims.
 - Keep current neighborhood price summaries in `src/data/neighborhoodStats.ts` and render them through its formatters and `NeighborhoodMedian`; missing verified values are hidden, preventing unsourced duplicates across pages.
 - Render statistic-counter values as final, stable DOM text from the first render; homepage and seller hero counters may animate an aria-hidden visual value each time they scroll into view from either direction, while retaining the final accessible value and respecting reduced motion.
 - Use literal relative asset paths with `new URL(..., import.meta.url)`, not the `@/` import alias, so browser URL resolution and Vite asset rewriting work in both development and production.

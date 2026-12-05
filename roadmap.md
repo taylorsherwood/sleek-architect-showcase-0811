@@ -135,3 +135,10 @@
 # Austin vs Dallas homebuyer guide
 - [x] Add supplied draft and comparison image with source links, 12 tables and eight FAQs.
 - [x] Add three article and two community backlinks, refresh sitemap and verify desktop/phone article, image, FAQ schema and blog-list navigation.
+
+# Austin vs Dallas market conditions
+- [x] Add paired buyer/seller indicators to the Austin vs Dallas article using matched city data and clear dates.
+- [x] Test city values and scoring; verify both indicators on desktop and phone.
+
+# Homepage IDX row limit
+- [ ] Show only four listing rows without cutting off cards on desktop or phone. Blocked: Lofty controls the cross-origin content and returns HTTP 403 to verification; awaiting an embed configured for four rows.

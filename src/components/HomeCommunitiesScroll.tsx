@@ -63,7 +63,7 @@ const HomeCommunitiesScroll = () => {
     const card = element.children[next];
     if (!(card instanceof HTMLElement)) return;
     element.scrollTo({
-      left: card.offsetLeft - element.offsetLeft,
+      left: card.offsetLeft,
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
     });
   };

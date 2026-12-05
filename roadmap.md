@@ -137,6 +137,7 @@
 - [x] Add three article and two community backlinks, refresh sitemap and verify desktop/phone article, image, FAQ schema and blog-list navigation.
 
 # Austin vs Dallas market conditions
+- [x] Move both existing indicators to the article opening; verified both readings on desktop and phone with three passing data tests.
 - [x] Add paired buyer/seller indicators to the Austin vs Dallas article using matched city data and clear dates.
 - [x] Test city values and scoring; verify both indicators on desktop and phone.
 

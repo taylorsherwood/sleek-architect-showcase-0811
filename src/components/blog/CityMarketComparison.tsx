@@ -6,7 +6,7 @@ export default function CityMarketComparison({ body }: { body: string }) {
   return (
     <section className="my-10 border-y border-border/50 py-8 md:my-14 md:py-10" aria-label="Austin and Dallas market conditions">
       <p className="mb-3 text-xs uppercase text-gold">Market conditions</p>
-      <h3 className="mb-8 font-display text-2xl font-normal text-foreground">Austin &amp; Dallas: the buyer-seller balance</h3>
+      <h2 className="mb-8 font-display text-2xl font-normal text-foreground">Austin &amp; Dallas: the buyer-seller balance</h2>
       <div className="grid gap-10 md:grid-cols-2 md:gap-12">
         {markets.map(({ name, balance, signals }) => (
           <div key={name}>

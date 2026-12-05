@@ -659,6 +659,9 @@ const IntelInsert = ({ children, tight = false }: { children: ReactNode; tight?:
 
 const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentProps) => {
   const blocks = parseBlocks(content.replace(/^#{2,3}\s+Frequently asked questions\s*\n+(?=:::faq)/gim, ""));
+  const cityComparisonTable = articleId === "austin-vs-dallas"
+    ? blocks.find(block => block.type === "compare-table" && block.body.startsWith("Measure (12 months"))
+    : undefined;
   let glanceRendered = false;
 
   // ── Mid-article CTA insertion ──────────────────────────────────────
@@ -743,6 +746,7 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
 
   return (
     <div className="prose prose-lg max-w-none">
+      {cityComparisonTable && <CityMarketComparison body={cityComparisonTable.body} />}
       {blocks.map((block, idx) => {
         const rendered = (() => {
         switch (block.type) {
@@ -760,7 +764,6 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
             return (
               <div key={idx}>
                 <CompareTable body={block.body} refined={articleId === "new-appraisal-report-2026-austin"} />
-                {articleId === "austin-vs-dallas" && block.body.startsWith("Measure (12 months") && <CityMarketComparison body={block.body} />}
               </div>
             );
           case "carry-calculator":

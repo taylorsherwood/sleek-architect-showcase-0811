@@ -24,16 +24,6 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
     return () => window.removeEventListener("message", onMessage);
   }, []);
 
-  return () => window.removeEventListener("message", onMessage);
-  }, []);
-
-  return () => {
-      if (widget.parentNode === widgetRef.current) {
-        widgetRef.current.removeChild(widget);
-      }
-    };
-  }, []);
-
   return (
     <section aria-label="Current Austin property listings" className={`bg-secondary ${topSpacing} pb-20 md:pb-28`}>
       <div className="container mx-auto px-6 mb-12">

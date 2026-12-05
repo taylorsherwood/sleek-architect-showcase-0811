@@ -6,22 +6,25 @@ type HomeOfficeListingsProps = {
 };
 
 const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsProps) => {
-  const widgetRef = useRef<HTMLDivElement>(null);
+  const frameRef = useRef<HTMLIFrameElement>(null);
 
   useEffect(() => {
-    if (!widgetRef.current) return;
+    const onMessage = (e: MessageEvent) => {
+      if (!frameRef.current || e.source !== frameRef.current.contentWindow) return;
+      try {
+        const data = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
+        if (data?.from === "chimeSite" && data.event === "updateBodyRect" && data.data?.height) {
+          frameRef.current.style.height = `${data.data.height}px`;
+        }
+      } catch {
+        /* ignore unrelated messages */
+      }
+    };
+    window.addEventListener("message", onMessage);
+    return () => window.removeEventListener("message", onMessage);
+  }, []);
 
-    const widget = document.createElement("realscout-office-listings");
-    widget.setAttribute("agent-encoded-id", "QWdlbnQtMjg5NDU2");
-    widget.setAttribute("sort-order", "PRICE_HIGH");
-    widget.setAttribute("listing-status", "For Sale,In Contract");
-    widget.setAttribute("property-types", "SFR,MF,TC,LAL,MOBILE,OTHER");
-    widget.setAttribute("include-seller-listings", "true");
-    widget.style.setProperty("--rs-listing-divider-color", "#b9a06c");
-    widget.style.width = "100%";
-    widgetRef.current.replaceChildren(widget);
-
-    return () => {
+  return () => {
       if (widget.parentNode === widgetRef.current) {
         widgetRef.current.removeChild(widget);
       }
@@ -40,11 +43,19 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
       </div>
       <div className="container mx-auto px-6">
         <div className="max-w-[1200px] mx-auto">
-          <div ref={widgetRef} className="w-full min-h-[320px]" />
+          <iframe
+            ref={frameRef}
+            id="chimeWidget"
+            title="Featured Austin listings"
+            src="https://www.austinareahomesearch.com/api-site/widget/94998"
+            loading="lazy"
+            className="block w-full border-0"
+            style={{ height: 720 }}
+          />
           <noscript>
             <p className="text-center text-muted-foreground">
               View current listings in{" "}
-              <a href="https://taylorsherwood.realscout.com/" className="underline">
+              <a href="https://www.austinareahomesearch.com/" className="underline">
                 our property search portal
               </a>
               .

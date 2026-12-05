@@ -141,4 +141,5 @@
 - [x] Test city values and scoring; verify both indicators on desktop and phone.
 
 # Homepage IDX row limit
-- [ ] Show only four listing rows without cutting off cards on desktop or phone. Blocked: Lofty controls the cross-origin content and returns HTTP 403 to verification; awaiting an embed configured for four rows.
+- [x] Replace the homepage feed with the supplied Lofty widget 95018, preserving automatic height adjustment.
+- [ ] Confirm the new feed shows four rows. Blocked: Lofty controls the cross-origin content and blocks verification from the sandbox network.

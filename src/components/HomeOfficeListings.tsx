@@ -24,6 +24,9 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
     return () => window.removeEventListener("message", onMessage);
   }, []);
 
+  return () => window.removeEventListener("message", onMessage);
+  }, []);
+
   return () => {
       if (widget.parentNode === widgetRef.current) {
         widgetRef.current.removeChild(widget);

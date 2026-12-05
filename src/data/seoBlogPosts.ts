@@ -226,7 +226,455 @@ import blogCostOfLivingHero from "@/assets/blog/austin-cost-of-living-skyline.we
 
 import blogBuyAustinHero from "@/assets/blog/austin-buying-capitol.webp.asset.json";
 
+import blogAustinVsDallasHero from "@/assets/blog/austin-vs-dallas.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "austin-vs-dallas",
+    title: "Austin vs Dallas for Homebuyers: 2026 Data Comparison",
+    metaTitle: "Austin vs Dallas for Homebuyers: 2026 | Echelon Property Group",
+    excerpt: "Compare Austin and Dallas home prices, 2026 property taxes, monthly payments, living costs, jobs and commutes, with matched sources and clearly labeled assumptions.",
+    author: "Taylor Sherwood",
+    date: "2026-12-04",
+    dateModified: "2026-12-04",
+    readTime: "27 min read",
+    category: "RELOCATION",
+    keywords: "Austin vs Dallas, Austin vs Dallas home prices, Austin vs Dallas cost of living, moving to Austin or Dallas, Austin Dallas property taxes, Austin Dallas housing market 2026",
+    aboutPlaces: ["Austin, Texas", "Dallas, Texas", "West Lake Hills, Texas", "Highland Park, Texas", "University Park, Texas"],
+    imageAlt: "Illustrated comparison of the Austin skyline beside Lady Bird Lake and the Dallas skyline with Reunion Tower",
+    imageCaption: "Austin and Dallas skyline comparison. AI-generated illustration supplied by Echelon Property Group.",
+    relatedPostIds: ["cost-of-living-in-austin", "living-in-austin-tx", "is-it-a-good-time-to-buy-a-house-in-austin", "austin-property-taxes-explained", "best-austin-suburbs-2026"],
+    image: blogAustinVsDallasHero.url,
+    heroImage: blogAustinVsDallasHero.url,
+    content: `Austin vs Dallas comes down to price, taxes, and pace. Dallas is cheaper to buy: the City of Dallas median sale price is $453,895 versus $533,639 in the City of Austin (Agent Intel (Redfin Data Center), pulled December 4, 2026). Austin has the lower overall price level on the [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index: 98.1 versus 103.1.
+
+This article is general information for people choosing between the Austin and Dallas metros. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- **Dallas costs less to buy, and the gap has narrowed.** The City of Dallas median is $453,895 and the City of Austin median is $533,639 for the 12 months ending October 31, 2026, so Austin is about 17.6% higher. In the window ending October 2022, Austin was about 44.7% higher (Agent Intel (Redfin Data Center), pulled December 4, 2026; my arithmetic).
+
+- **The two markets moved in opposite directions.** The City of Austin median is 9.9% below its October 2022 window. The City of Dallas median is 12.7% above its September 2022 window and up 4.34% over the past year.
+
+- **Everyday prices favor Austin, and housing rents favor Dallas.** On BEA's 2024 Regional Price Parities, Austin's all-items index is 98.1 versus 103.1 for Dallas, while Austin's housing rents index is 120.4 versus 117.9.
+
+- **Taxes look similar on the surface.** Both cities charge 8.25% sales tax, Texas has no state personal income tax, and the 2026 property tax stacks are $2.121064 per $100 in Austin and Austin ISD and $2.226760 per $100 in Dallas and Dallas ISD (my sums of official rates).
+
+- **Austin's job market is smaller and its unemployment rate is lower.** BLS reports 3.7% unemployment in the Austin metro and 4.1% in Dallas-Fort Worth for October 2026 (preliminary). DFW has about three times as many payroll jobs.
+
+- **Buyers have room to negotiate in both.** Homes sold at 96.8% of the final list price in both cities, per Agent Intel's national data.
+
+If you are leaning toward Austin, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide breaks down the budget line by line, and my [living in Austin guide](/blog/living-in-austin-tx) covers neighborhoods and daily life. This post is the head-to-head.
+
+## How do you compare Austin and Dallas fairly?
+
+You compare like with like: the same data source, the same geography level, and the same dates. That sounds obvious, but it is where most Austin vs Dallas comparisons go wrong, so here is how I set this one up.
+
+**Geography.** Each metro has a core city and a ring of suburbs. The City of Austin and the City of Dallas are the core cities. I compare city to city and metro to metro, and I do not mix them.
+
+**Sources.** I use three kinds of data in this guide:
+
+- **Agent Intel national data**, which Agent Intel attributes to the Redfin Data Center. It covers both Austin and Dallas the same way, so I use it for every head-to-head housing table. I pulled it on December 4, 2026, and its latest 12-month window ends October 31, 2026.
+
+- **Agent Intel MLS data (Unlock MLS via MLS Grid)**, which covers the Austin area only. It is more current, through November 30, 2026, and has more detail. I use it for the Austin-only section and do not compare it directly with Dallas.
+
+- **Government and neutral sources:** the Bureau of Economic Analysis, the Bureau of Labor Statistics, the Census Bureau, the Texas Comptroller, the Travis County Tax Office, the Dallas Central Appraisal District, ERCOT, and Freddie Mac.
+
+**Metro definitions.** In Agent Intel's national data, Dallas and Fort Worth are separate metro markets. "Dallas metro" in my housing tables therefore does not include the Fort Worth side. I show Fort Worth separately for context. The BLS and Census figures, by contrast, use the full Dallas-Fort Worth-Arlington metropolitan area. I label each table so you can see which is which.
+
+## How do Austin and Dallas home prices compare?
+
+Dallas is less expensive to buy at both the city and metro level, and the difference is much larger between the core cities than between the metros. Here are the 12 months ending October 31, 2026.
+
+:::compare-table
+Measure (12 months to Oct 31, 2026) | City of Austin | City of Dallas | Austin metro | Dallas metro | Fort Worth metro
+Median sale price | $533,639 | $453,895 | $421,987 | $402,278 | $352,772
+Change vs prior 12 months | -1.56% | +4.34% | -3.21% | -2.54% | -1.22%
+Median price per square foot | $302 | $245 | $208 | $189 | $182
+Homes sold | 9,473 | 9,497 | 31,377 | 61,240 | 28,762
+Active listings | 4,585 | 4,564 | 14,879 | 25,673 | 10,202
+Months of inventory | 5.70 | 5.55 | 5.72 | 5.08 | 4.31
+Median days on market | 69 | 53 | 84 | 65 | 57
+Sale price as % of final list price | 96.8% | 96.8% | 97.2% | 97.3% | 97.9%
+Share sold above final list price | 12.5% | 14.5% | 12.0% | 13.1% | 16.8%
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 4, 2026. All residential property types. Agent Intel lists Dallas and Fort Worth as separate metro markets in its national data.
+
+What the table says:
+
+- **Core city prices.** The City of Austin median is $79,744 higher than the City of Dallas median, about 17.6% (my arithmetic). Per square foot, Austin is $302 and Dallas is $245, about 23.3% higher in Austin (my arithmetic), so a Dallas buyer typically gets more space for the same budget.
+
+- **Metro prices.** At the metro level the gap shrinks to $19,709, about 4.9% (my arithmetic). Many of Austin's suburbs are priced closer to Dallas than the City of Austin is.
+
+- **Market size.** The two core cities each closed roughly 9,500 sales. The Dallas metro, even without Fort Worth, closed nearly twice as many sales as the Austin metro, which means more choice across more submarkets.
+
+- **Direction.** Austin prices fell over the past year at both levels. The City of Dallas rose 4.34% while the Dallas metro fell 2.54%, which tells me the core city and its suburbs are behaving differently.
+
+Medians describe what sold, not what any one house is worth. A city median can rise because more higher-priced homes closed, not because the same house got more valuable. For a ZIP-level view of Austin, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+### What does the Austin MLS data show?
+
+The Austin-area MLS data is more current and adds detail Agent Intel's national data does not have. I pulled it on December 4, 2026 for the 12 months ending November 30, 2026.
+
+:::compare-table
+Austin area (12 months to Nov 30, 2026) | City of Austin | Austin metro (5 counties)
+Median sale price | $566,493 | $420,000
+Change vs prior 12 months | -1.48% | -3.45%
+Closed sales | 10,588 | 30,977
+Active listings | 3,985 | 12,452
+Months of inventory | 4.98 | 5.13
+Median days on market | 42 | 56
+Sale price vs asking | 3.07% below | 2.73% below
+Listings with a price reduction | 9,971 | 31,239
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 4, 2026. Residential property. The metro covers Bastrop, Caldwell, Hays, Travis, and Williamson counties.
+
+The City of Austin median here ($566,493) is higher than the national-data figure ($533,639). The two sources define the market differently, cover different months, and count property types differently. That is exactly why I compare Dallas only against the national-data Austin figures. The metro medians from the two sources are close: $420,000 and $421,987.
+
+For what these numbers mean for timing, see my post on [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) and my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027).
+
+## Which market has fallen more since 2022?
+
+Austin has corrected much more than Dallas. The Austin metro's 12-month median is 16.4% below its October 2022 peak window, while the Dallas metro is 5.3% below its February 2023 peak window. The City of Dallas is at the high point of the series I pulled.
+
+:::compare-table
+12 months ending | City of Austin | City of Dallas | Austin metro | Dallas metro
+Sep 30, 2022 | $591,250 | $402,663 | $503,156 | $414,933
+Oct 31, 2022 | $592,219 | $409,250 | $504,656 | $418,475
+Feb 28, 2023 | $583,500 | $405,125 | $494,823 | $424,621
+Oct 31, 2023 | $548,250 | $396,250 | $456,875 | $417,806
+Oct 31, 2024 | $540,203 | $426,810 | $442,103 | $419,097
+Oct 31, 2025 | $542,078 | $435,000 | $435,997 | $412,775
+Oct 31, 2026 | $533,639 | $453,895 | $421,987 | $402,278
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 4, 2026. Median sale price, rolling 12-month windows. The earliest window available in my pull ends September 30, 2022, so earlier highs are not shown.
+
+Reading the history:
+
+- **Austin's correction came first and lasted longer.** The City of Austin fell from $592,219 to $548,250 between the October 2022 and October 2023 windows, about 7.4% (my arithmetic), and has drifted lower since.
+
+- **Dallas barely corrected.** The Dallas metro's median has stayed between roughly $400,000 and $425,000 across the whole period, and the City of Dallas dipped in 2023 before climbing to $453,895.
+
+- **The premium shrank.** In the October 2022 window, the City of Austin median was about 44.7% above the City of Dallas, and the Austin metro was about 20.6% above the Dallas metro. Today those gaps are about 17.6% and 4.9% (my arithmetic).
+
+Both metros also cooled. Months of inventory in the Dallas metro rose from 1.81 to 5.08 between the October 2022 and October 2026 windows, and in the Austin metro from 2.64 to 5.72 (Agent Intel (Redfin Data Center)). Median days on market rose from 21 to 65 in the Dallas metro and from 34 to 84 in the Austin metro.
+
+None of this predicts what happens next. A market that fell more is not guaranteed to rise more, and a market that held up is not guaranteed to keep rising. It does mean an Austin buyer today is paying less relative to 2022 than a Dallas buyer is.
+
+## Which city gives buyers more room to negotiate?
+
+Both cities give buyers room, and Austin homes take longer to sell. In the City of Austin, the median home took 69 days to sell versus 53 in the City of Dallas, and both closed at 96.8% of the final list price. That 3.2% average gap to the final list price is the same in both cities.
+
+A few more signals from the same Agent Intel national data, 12 months to October 31, 2026:
+
+:::compare-table
+Negotiation signal | City of Austin | City of Dallas
+Sale price as % of original list price | 93.0% | 93.8%
+Share sold below final list price | 72.2% | 67.7%
+Share of active inventory listed over 60 days | 60.2% | 54.7%
+Age of inventory (days) | 80 | 69
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 4, 2026. "Age of inventory" and "inventory over 60 days" are Agent Intel's national-data measures.
+
+My read: an Austin buyer is more likely to find a seller who has already cut the price and waited, because 72.2% of City of Austin sales closed below the final list price, compared with 67.7% in Dallas. A Dallas buyer is more likely to compete on a well-priced home, because 14.5% of City of Dallas sales closed above the final list price, compared with 12.5% in Austin. Those are averages. The house you want may behave differently.
+
+If you buy in Austin, my [Austin home inspection checklist](/blog/austin-home-inspection-checklist) covers the option period, and my guide to [seller-paid rate buydowns in Austin](/blog/seller-paid-rate-buydown-austin) shows another way to negotiate. Both rely on Texas contract terms, so most of the mechanics apply in Dallas too. The TREC contract forms are the same statewide.
+
+## How do the top-priced enclaves compare?
+
+At the top of each market, the price levels are closer than the city medians suggest. Agent Intel's national data ranks Highland Park and University Park as the highest-priced cities in the Dallas metro by median sale price, and West Lake Hills is among the highest in the Austin metro.
+
+:::compare-table
+12 months to Oct 31, 2026 | West Lake Hills (Austin metro) | Highland Park (Dallas metro) | University Park (Dallas metro)
+Median sale price | $2,434,405 | $2,863,708 | $2,711,441
+Change vs prior 12 months | -0.72% | -2.55% | +17.9%
+Median price per square foot | $702 | $789 | $691
+Homes sold | 48 | 103 | 171
+Months of inventory | 5.33 | 4.10 | 4.03
+Median days on market | 82 | 51 | 43
+Sale price as % of final list price | 93.7% | 95.3% | 97.7%
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 4, 2026.
+
+These are small markets. With 48 sales a year in West Lake Hills, a handful of large closings can move the median sharply, and University Park's 17.9% change should be read with the same caution. What the table does show is pace: West Lake Hills homes took longer to sell and closed further below list than either Dallas enclave. For the Austin side in more depth, see my [Rollingwood vs West Lake Hills comparison](/blog/rollingwood-vs-westlake-hills) and my [Austin luxury market trends for 2026](/blog/austin-luxury-market-trends-2026).
+
+## How do property taxes compare in Austin and Dallas?
+
+The 2026 combined rate is slightly higher in Dallas, but Dallas also offers a larger homestead exemption on school taxes, so the bill on a homestead can come out lower. Texas has no state property tax. Each local taxing unit sets its own rate, so the address matters more than the city name.
+
+:::compare-table
+City of Austin and Austin ISD (2026) | Rate per $100 | City of Dallas and Dallas ISD (2026) | Rate per $100
+City of Austin | $0.579948 | City of Dallas | $0.697800
+Austin ISD | $0.918400 | Dallas ISD | $0.985735
+Travis County | $0.386210 | Dallas County | $0.224650
+Travis Central Health | $0.132863 | Parkland Hospital | $0.212000
+Austin Community College | $0.103643 | Dallas College | $0.106575
+Combined | $2.121064 | Combined | $2.226760
+:::
+
+Sources: [Travis County Tax Office, 2026 jurisdiction tax rates](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls); [Dallas Central Appraisal District, 2026 Ad Valorem Tax Rates for Dallas County](https://www.dallascad.org/ViewPDFs.aspx?id=%5C%5CDCAD.ORG%5CWEB%5CWEBDATA%5CWEBFORMS%5CTAX+RATES%5C2026TaxRate.pdf&type=1), revised November 17, 2026. Combined rates are my sums. Special districts such as a MUD, PID, or flood control district can add to either total.
+
+The homestead exemptions on a primary residence differ:
+
+- **Austin:** Austin ISD $140,000 off school taxable value; City of Austin, Travis County, and Travis Central Health 20% of value; Austin Community College 1% of value ([Travis Central Appraisal District, 2026 Exemption Listing](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)).
+
+- **Dallas:** Dallas ISD $140,000 plus a 10% optional exemption; City of Dallas, Dallas County, Parkland Hospital, and Dallas College 20% of value (Dallas Central Appraisal District 2026 rate sheet).
+
+The $140,000 school exemption is a statewide amount, so it is the same in both. The local optional exemptions are where the cities differ. You must apply for a homestead exemption, and it does not transfer automatically from the seller. My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) explains the process, and [Austin property taxes explained](/blog/austin-property-taxes-explained) covers protests, caps, and special districts.
+
+### Illustrative annual property tax on each city's median
+
+:::compare-table
+Scenario | City of Austin ($533,639) | City of Dallas ($453,895)
+No exemptions | $11,319 a year | $10,107 a year
+With the 2026 homestead exemptions listed above | $8,855 a year ($738 a month) | $7,153 a year ($596 a month)
+Effective rate with homestead, as a share of the median | about 1.66% | about 1.58%
+:::
+
+Illustration only. My arithmetic, using each city's Agent Intel (Redfin Data Center) median as the taxable value. That is a simplification, because each appraisal district sets taxable value and it often differs from a sale price. Austin: Austin ISD on value minus $140,000; City, County, and Central Health on 80% of value; Austin Community College on 99% of value. Dallas: Dallas ISD on 90% of value minus $140,000; City, County, Parkland, and Dallas College on 80% of value. It excludes special districts, the homestead appraisal cap, over-65 and disability exemptions, and protest results.
+
+## What would the monthly payment be in each city?
+
+On my illustrative math, the monthly cost of a median-priced home is about $576 lower in Dallas than in Austin. The difference comes mostly from the lower price, with a smaller part from the lower tax bill.
+
+:::compare-table
+Illustrative monthly cost | City of Austin | City of Dallas
+Median sale price (Agent Intel (Redfin Data Center)) | $533,639 | $453,895
+Down payment at 20% | $106,728 | $90,779
+Loan amount | $426,911 | $363,116
+Principal and interest at 7.21%, 30-year fixed | $2,901 | $2,467
+Property tax with homestead exemptions | $738 | $596
+Subtotal before insurance and HOA dues | $3,639 | $3,063
+:::
+
+Illustration only. My arithmetic. The rate is Freddie Mac's 30-year national average of 7.21% from its [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) of December 3, 2026, the latest release as of this writing. It is not a quote, and your rate depends on your loan, credit, and lender. It excludes homeowners insurance, mortgage insurance, HOA dues, and utilities, which can change the comparison. Get insurance quotes for the specific address in either city before you decide.
+
+How that compares with local income: the Census Bureau's QuickFacts lists a median household income of $93,658 in the City of Austin and $70,518 in the City of Dallas (2020 to 2024, in 2024 dollars). By that measure the Austin median price is about 5.7 times the local median household income, and the Dallas median is about 6.4 times (my arithmetic). The illustrative monthly subtotal is about 46.6% of the median household income in Austin and about 52.1% in Dallas, before tax (my arithmetic). Dallas is cheaper in dollars, but it is not more affordable relative to local incomes on this measure. Your own income is what matters, and a lender will apply its own standards.
+
+## Is the cost of living lower in Austin or Dallas?
+
+Overall prices are lower in Austin, and housing rents are slightly lower in Dallas. The Bureau of Economic Analysis Regional Price Parities compare price levels across places in the same year, with the U.S. at 100. The latest data year is 2024.
+
+:::compare-table
+BEA Regional Price Parities, 2024 (U.S. = 100) | Austin metro | Dallas-Fort Worth metro | Difference
+All items | 98.066 | 103.090 | Austin about 4.9% lower
+Housing rents | 120.361 | 117.874 | Austin about 2.1% higher
+:::
+
+Source: [BEA Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2024 data, via FRED ([Austin all items](https://fred.stlouisfed.org/data/RPPALL12420), [Dallas all items](https://fred.stlouisfed.org/data/RPPALL19100), [Austin housing](https://fred.stlouisfed.org/data/RPPSERVERENT12420), [Dallas housing](https://fred.stlouisfed.org/data/RPPSERVERENT19100)). Differences are my arithmetic.
+
+The housing index reflects rents paid by tenants, not purchase prices, so it is not a home-price measure. The all-items index blends housing with goods and other services. Austin's lower all-items score means non-housing prices sit lower in Austin than in Dallas on BEA's measure.
+
+A second view comes from the [MIT Living Wage Calculator](https://livingwage.mit.edu/metros/12420), updated February 15, 2026, which estimates what one adult with no children needs before taxes to cover basic needs:
+
+:::compare-table
+MIT Living Wage, one adult, no children | Austin metro | Dallas-Fort Worth metro
+Hourly living wage | $23.71 | $24.14
+Annual pre-tax income needed | $49,322 | $50,205
+Annual housing cost in the model | $17,779 | $18,416
+Annual transportation cost in the model | $9,016 | $9,103
+:::
+
+Source: MIT Living Wage Calculator for [Austin](https://livingwage.mit.edu/metros/12420) and [Dallas-Fort Worth](https://livingwage.mit.edu/metros/19100), updated February 15, 2026. It is a basic-needs budget model, not a survey of what people spend, and it assumes renting.
+
+Taxes on spending and income are the same in both cities:
+
+- **Sales tax:** 8.25% in both. The [Texas Comptroller's transit tax page](https://comptroller.texas.gov/taxes/sales/mta.php) lists a 1% Austin MTA and a 1% Dallas MTA, and each city levies 1% on top of the 6.25% state rate ([Comptroller city sales tax rates](https://comptroller.texas.gov/taxes/sales/city.php)).
+
+- **Income tax:** Texas has no state personal income tax ([Texas.gov](https://www.texas.gov/business-taxes/taxes)).
+
+For the full Austin budget, including utilities, vehicle fees, and transit, see my [cost of living in Austin](/blog/cost-of-living-in-austin) guide.
+
+## How do jobs and wages compare?
+
+Dallas-Fort Worth is the much larger job market, and Austin has the lower unemployment rate and higher average weekly wages in the latest quarter. These are BLS figures for the full metropolitan areas.
+
+:::compare-table
+BLS measure | Austin-Round Rock-San Marcos | Dallas-Fort Worth-Arlington
+Nonfarm payroll jobs, Oct 2026 (preliminary, not seasonally adjusted) | 1,432,600 | 4,402,800
+Change from Oct 2025 | up 1.8% | up 1.6%
+Unemployment rate, Oct 2026 (preliminary, not seasonally adjusted) | 3.7% | 4.1%
+Average weekly wage, 2nd quarter 2026 | $1,808 (up 7.0%) | $1,588 (up 4.4%)
+Information sector jobs, change from Oct 2025 | down 3.0% | down 4.7%
+Professional and business services jobs, change from Oct 2025 | up 3.3% | up 5.7%
+:::
+
+Sources: BLS metropolitan area data tables for [Austin](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm) and [Dallas-Fort Worth](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_dallasfortworth_table.htm), accessed December 4, 2026. Weekly wages come from the Quarterly Census of Employment and Wages for workers covered by unemployment insurance. For comparison, Texas is $1,487 and the U.S. is $1,500 for the same quarter.
+
+Inside DFW, BLS splits the data into two divisions. Dallas-Plano-Irving added jobs at 1.5% and Fort Worth-Arlington-Grapevine at 1.7% over the year to October 2026 (preliminary). At the county level, Dallas County's average weekly wage was $1,763 and Travis County's was $1,958 in the second quarter of 2026.
+
+What this means for a relocator: if your work ties you to a particular employer or industry, that matters more than these averages. A larger metro can mean more employers in your field. A higher average wage does not mean your pay will be higher, and I cannot advise on career decisions.
+
+## Which metro is growing faster?
+
+Dallas-Fort Worth adds more people each year, and Austin grows faster as a percentage. The Census Bureau's Vintage 2025 estimates, released March 26, 2026, show:
+
+:::compare-table
+Census Vintage 2025 estimates | Austin-Round Rock-San Marcos | Dallas-Fort Worth-Arlington
+Population, July 1, 2025 | 2,620,945 | 8,477,157
+Growth, July 2024 to July 2025 | 53,796 (about 2.1%) | 123,557 (about 1.5%)
+Growth since the April 2020 estimates base | about 14.8% | about 11.0%
+Core city population, July 1, 2025 | 1,002,632 (City of Austin) | 1,329,491 (City of Dallas)
+Core city growth since April 2020 base | 4.6% | 1.9%
+:::
+
+Sources: [Census Bureau, Vintage 2025 metro and county estimates release](https://www.census.gov/newsroom/press-releases/2026/2025-popest-metro-micro-counties.html), March 26, 2026; Census QuickFacts for [Austin city](https://www.census.gov/quickfacts/austincitytexas) and [Dallas city](https://www.census.gov/quickfacts/dallascitytexas). Percentages for the metros are my arithmetic.
+
+In both metros, most of the growth is in the suburbs rather than the core city. That is one reason suburban supply and new construction shape both markets. For where Austin-area owners are moving, see my post on [where Austin homeowners are moving](/blog/where-austin-homeowners-are-moving), and for the suburbs themselves, my guide to the [best Austin suburbs](/blog/best-austin-suburbs-2026).
+
+## How do commutes and utilities compare?
+
+Average commutes are a little shorter in Austin, and electricity works differently in the two cities.
+
+**Commute.** Census QuickFacts lists a mean travel time to work of 23.7 minutes in the City of Austin and 25.7 minutes in the City of Dallas (2020 to 2024, workers age 16 and older). Those are city-wide averages. A suburban home with a downtown job can mean a much longer drive in either metro, so test the drive at rush hour before you buy.
+
+**Electricity.** According to [ERCOT's retail market overview](https://www.ercot.com/files/docs/2025/11/17/ERCOT-Grid-Insights-Retail-Market.pdf) (November 2025), Austin is a non-opt-in area, so customers there do not choose their electricity provider. Dallas is in the competitive retail market, where customers choose a retail electric provider while the wires company delivers the power. ERCOT says about 85% of Texas electricity consumers have that choice. In practice, an Austin buyer inherits the city utility's rate structure, and a Dallas buyer shops for a plan. Neither is automatically cheaper. It depends on the plan, the home, and usage.
+
+**Other services.** Water, trash, and drainage fees are set by each city and can vary by address. Ask the seller for recent utility bills in either city.
+
+## Austin or Dallas: which fits which buyer? (My view)
+
+This section is my opinion, based on the data above and my work as an Austin agent. I do not have a stake in which city you choose, and I only represent buyers in the Austin area.
+
+Based on the data, Dallas may fit better if:
+
+- **Your top priority is the most house for the money.** Price per square foot is about 19% lower in the City of Dallas ($245 versus $302) on Agent Intel's national data. That gap has a direct effect on what you can buy.
+
+- **Your career is tied to a sector or employer that is concentrated in DFW.** The DFW job market is about three times as large by payroll count.
+
+- **You want to shop for an electricity plan.** Dallas is in the competitive retail market.
+
+Austin may fit better if:
+
+- **You want to buy after a larger correction.** The Austin metro median is 16.4% below its October 2022 peak window, while the Dallas metro is 5.3% below its peak window.
+
+- **You expect to spend a lot on goods and services other than housing.** BEA's all-items index is about 4.9% lower in Austin.
+
+- **You value a slower pace in the buying process.** Austin homes took longer to sell and more closed below the final list price, which can mean more time to inspect and negotiate.
+
+Both cities share the same state taxes, the same TREC contract forms, and the same statewide homestead school exemption. The differences that will matter most are the property tax units at the address, the commute you will actually drive, and the payment at today's rate. If I had to name one assumption behind this view, it is that both markets stay roughly balanced in 2027. If either market tightens or softens sharply, the trade-off changes.
+
+## What should you check before choosing between Austin and Dallas?
+
+Use this as a planning list, not as advice.
+
+- **Price the same kind of home in both.** Compare a specific size, age, and location in each metro, not the medians.
+
+- **Run the payment at today's rate.** Get a quote from a licensed lender for each price point.
+
+- **Look up the tax units at each address.** Check the appraisal district for the property, including any MUD, PID, or special district, and confirm the homestead exemptions.
+
+- **Get insurance quotes for each address.** Premiums vary by home, location, and coverage, and they are not in my payment table.
+
+- **Check flood risk.** Review the FEMA flood map and the seller's disclosure. For Austin, my [flood zones guide](/blog/austin-flood-zones-homebuyers) explains the local rules.
+
+- **Read HOA documents.** Dues and rules vary widely in both metros. My [HOA and POA guide](/blog/hoa-poa-guide-austin) explains what to request.
+
+- **Test the commute.** Drive it at the hours you will drive it.
+
+- **Review the contract forms.** TREC publishes the forms used in both cities at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts). Have a licensed Texas attorney explain anything unclear.
+
+If you choose Dallas, work with a licensed Texas agent who knows that market well. If you choose Austin, my [complete guide to moving to Austin](/blog/moving-to-austin-texas-complete-relocation-guide) and my [Austin relocation planning guide](/blog/austin-relocation-guide-plan-research-settle) are good next steps.
+
+## What does this comparison not tell you?
+
+These are the limits of the data I used:
+
+- **Medians are not appraisals.** They describe a group of sales, not a specific home.
+
+- **The national data runs through October 31, 2026.** The Austin MLS data runs through November 30, 2026. Neither captures every private sale.
+
+- **"Dallas metro"** **in the housing tables excludes Fort Worth**, while the BLS and Census tables cover the full Dallas-Fort Worth-Arlington area.
+
+- **BEA's latest year is 2024**, and its housing index covers rents.
+
+- **I did not compare insurance premiums, school ratings, or crime statistics.** Insurance varies by address, and I leave the other topics to official sources you can check directly.
+
+- **Nothing here predicts prices.** No one can promise that either market will rise or fall.
+
+:::faq
+Q: Is Austin or Dallas cheaper to buy a house in?
+A: Dallas is cheaper. The City of Dallas median sale price was $453,895 versus $533,639 in the City of Austin for the 12 months ending October 31, 2026, per Agent Intel (Redfin Data Center), pulled December 4, 2026. At the metro level the gap is smaller: $402,278 in Dallas versus $421,987 in Austin.
+
+Q: Is the cost of living lower in Austin vs Dallas?
+A: On overall prices, yes. BEA's 2024 Regional Price Parities put Austin's all-items index at 98.1 and Dallas-Fort Worth's at 103.1, about 4.9% lower in Austin. Housing rents run the other way, 120.4 in Austin versus 117.9 in Dallas. Home prices, taxes, and insurance at a specific address matter most.
+
+Q: Are property taxes higher in Austin or Dallas?
+A: The 2026 rate stack is slightly higher in Dallas, $2.226760 per $100 versus $2.121064 in Austin. Dallas ISD adds a 10% homestead exemption, so on my illustrative math the homestead tax on each city's median is about $596 a month in Dallas and $738 in Austin. Rates vary by address.
+
+Q: Do Austin and Dallas have the same sales tax?
+A: Yes. Both cities charge 8.25%: the 6.25% state rate, 1% for the city, and 1% for the transit authority, per the Texas Comptroller. Texas also has no state personal income tax in either city. Property tax is the main local tax that differs, and it depends on the taxing units at the address.
+
+Q: Which housing market has fallen more, Austin or Dallas?
+A: Austin has fallen more. The Austin metro's 12-month median is 16.4% below its October 2022 peak window, while the Dallas metro is 5.3% below its February 2023 peak window. The City of Dallas is up 4.34% over the past year, per Agent Intel (Redfin Data Center), pulled December 4, 2026.
+
+Q: Does Austin or Dallas have a stronger job market?
+A: Dallas-Fort Worth is much larger, with about 4.4 million payroll jobs versus about 1.4 million in Austin. Austin had lower unemployment, 3.7% versus 4.1%, and higher average weekly wages, $1,808 versus $1,588, in the latest BLS data. Your own field and employer matter more than these metro averages.
+
+Q: Is it easier to negotiate on a house in Austin or Dallas?
+A: Both cities closed at 96.8% of the final list price. Austin homes took longer to sell, 69 days versus 53, and 72.2% sold below the final list price versus 67.7% in Dallas, per Agent Intel (Redfin Data Center). That suggests slightly more room in Austin, but each home and seller is different.
+
+Q: Should I move to Austin or Dallas?
+A: It depends on your priorities. Dallas offers lower prices per square foot and a larger job market. Austin offers lower overall prices on BEA's index, a larger price correction since 2022, and lower unemployment. Compare the same kind of home, the payment at today's rate, and the commute you would drive.
+:::
+
+## Sources
+
+- Agent Intel (Redfin Data Center), national housing data for the City of Austin, City of Dallas, Austin metro, Dallas metro, Fort Worth metro, West Lake Hills, Highland Park, and University Park, 12-month windows from September 30, 2022 through October 31, 2026, pulled December 4, 2026
+
+- Agent Intel (Unlock MLS via MLS Grid), residential market statistics for the City of Austin and the Austin metro (Bastrop, Caldwell, Hays, Travis, and Williamson counties), 12 months ending November 30, 2026, pulled December 4, 2026
+
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), release of December 3, 2026
+
+- [U.S. Bureau of Economic Analysis, Regional Price Parities by State and Metro Area](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2024 data, via FRED: [Austin all items](https://fred.stlouisfed.org/data/RPPALL12420), [Dallas all items](https://fred.stlouisfed.org/data/RPPALL19100), [Austin housing rents](https://fred.stlouisfed.org/data/RPPSERVERENT12420), [Dallas housing rents](https://fred.stlouisfed.org/data/RPPSERVERENT19100)
+
+- U.S. Bureau of Labor Statistics, metropolitan area data tables for [Austin-Round Rock-San Marcos](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm) and [Dallas-Fort Worth-Arlington](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_dallasfortworth_table.htm), accessed December 4, 2026
+
+- [U.S. Census Bureau, Vintage 2025 metro and county population estimates](https://www.census.gov/newsroom/press-releases/2026/2025-popest-metro-micro-counties.html), March 26, 2026
+
+- U.S. Census Bureau QuickFacts: [Austin city, Texas](https://www.census.gov/quickfacts/austincitytexas) and [Dallas city, Texas](https://www.census.gov/quickfacts/dallascitytexas)
+
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+
+- [Dallas Central Appraisal District, 2026 Ad Valorem Tax Rates for Dallas County](https://www.dallascad.org/ViewPDFs.aspx?id=%5C%5CDCAD.ORG%5CWEB%5CWEBDATA%5CWEBFORMS%5CTAX+RATES%5C2026TaxRate.pdf&type=1), revised November 17, 2026
+
+- Texas Comptroller: [City Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/city.php) and [Transit Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/mta.php)
+
+- [Texas.gov, Taxes](https://www.texas.gov/business-taxes/taxes)
+
+- [ERCOT, Grid Insights: ERCOT Retail Market](https://www.ercot.com/files/docs/2025/11/17/ERCOT-Grid-Insights-Retail-Market.pdf), November 2025
+
+- MIT Living Wage Calculator: [Austin](https://livingwage.mit.edu/metros/12420) and [Dallas-Fort Worth](https://livingwage.mit.edu/metros/19100), updated February 15, 2026
+
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+## Weighing a move to Austin?
+
+If you are deciding between Austin and Dallas and want a second set of eyes on the Austin side, I can compare specific homes, walk through the tax units and exemptions at an address, and list the questions to take to your lender and insurance agent. [Contact me](/contact) for a private consult, or start with my [cost of living in Austin](/blog/cost-of-living-in-austin) guide.
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, utility charges, and premiums change, and every property and household is different. Confirm costs and taxes with the relevant agency or a licensed tax professional, confirm loan terms with a licensed lender, confirm coverage and price with a licensed insurance agent, and consult a licensed Texas attorney about contract rights. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+:::cta
+heading: Explore Austin Luxury Real Estate
+subheading: Explore available homes and neighborhood options for your Austin move.
+button: Browse Austin homes
+href: /luxury-homes
+:::
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
+
   {
     id: "is-it-a-good-time-to-buy-a-house-in-austin",
     title: "Is It a Good Time to Buy a House in Austin? 2026 Data",
@@ -256,6 +704,8 @@ This article is general information, not financial, tax, insurance, or legal adv
 - **Supply is rising, not flooding.** Months of inventory in the City was 5.63 in November alone and 4.98 over 12 months, below the 6 to 6.5 month range that Texas A&M's real estate research center describes as balanced.
 - **Luxury and mid-market behave differently.** ZIP 78746 is up 2.93% over 12 months, Lakeway is down 2.58%, and the metro's $1M+ segment has 6.60 months of supply.
 - **Your timeline matters more than any forecast.** Fannie Mae's economists expect rates near 7.2% through 2027, and no one can promise otherwise. If the payment works at today's rate and you plan to stay, the market gives you room to negotiate. If it only works at a lower rate, waiting is a bet.
+
+Still deciding which city to buy in? My [Austin vs Dallas comparison](/blog/austin-vs-dallas) separates city and metro prices, tax bills and negotiating conditions before you choose a market.
 
 I wrote this to answer the "should I" question directly with current data. For the full 2027 outlook, read my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027). For how to compete once you decide, see [how to buy a home in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026). If you are on the other side, my guide on [whether to sell now or wait](/blog/should-i-sell-my-house-now-or-wait-austin) covers it.
 
@@ -634,6 +1084,8 @@ This article is general information for people weighing a move to Austin or a pu
 - Texas has no state personal income tax, but the City of Austin's combined sales tax is 8.25% and the 2026 property tax stack for a home in the City of Austin and Austin ISD is $2.121064 per $100 of taxable value before exemptions.
 - On my illustrative math (20% down, Freddie Mac's 7.21% rate, the median price, and the 2026 homestead exemptions), principal, interest, and property tax on a City of Austin median home come to roughly $3,871 a month, before insurance, HOA dues, and utilities.
 - MIT's Living Wage Calculator, updated February 15, 2026, puts the pre-tax income needed for one adult at $49,322 in Austin, the lowest of the six places in my comparison.
+
+If Dallas is also on your shortlist, my [Austin vs Dallas homebuyer comparison](/blog/austin-vs-dallas) compares prices, property taxes, payments and job markets using matched sources and dates.
 
 For neighborhood-level detail and lifestyle, see my [living in Austin guide](/blog/living-in-austin-tx). For price levels by ZIP, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code). This post focuses on what it costs to live here, by category, and how that compares with other places.
 
@@ -2612,7 +3064,7 @@ This article is for general information only. It is not legal advice, not a prop
     heroImage: blogLivingInAustinHero.url,
     content: `**Short answer:** Living in Austin, TX in 2026 means a city of just over one million people, no state personal income tax, long hot summers and a housing market that has cooled but is still expensive. City of Austin homes sold at a $570,000 median over the 12 months ending October 31, 2026, versus $423,850 across the metro.
 
-For a category-by-category budget, city comparisons, and a worked monthly ownership example, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin).
+For a category-by-category budget, city comparisons, and a worked monthly ownership example, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin). If you are deciding between two Texas cities, my [Austin vs Dallas comparison](/blog/austin-vs-dallas) puts housing, taxes, jobs and commutes side by side.
 
 ## Key takeaways
 

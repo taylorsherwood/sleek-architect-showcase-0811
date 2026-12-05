@@ -131,3 +131,7 @@
 # Homepage bands and featured rotation
 - [x] Match the bands around communities and private access to the adjoining background.
 - [x] Auto-rotate featured listings and verify rotation, pause, manual controls, reduced motion, and phone layout.
+
+# Austin vs Dallas homebuyer guide
+- [x] Add supplied draft and comparison image with source links, 12 tables and eight FAQs.
+- [x] Add three article and two community backlinks, refresh sitemap and verify desktop/phone article, image, FAQ schema and blog-list navigation.

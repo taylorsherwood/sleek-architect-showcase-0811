@@ -1,6 +1,6 @@
-import { useRef, useState, type MouseEvent } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
@@ -67,9 +67,37 @@ const listings = [...properties, {
 
 const FeaturedProperties = () => {
   const [active, setActive] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const deck = useRef<HTMLDivElement>(null);
+  const hovering = useRef(false);
+  const focusing = useRef(false);
+  const resumeAt = useRef(0);
   const touchStart = useRef<number | null>(null);
   const swiped = useRef(false);
-  const go = (direction: number) => setActive((current) => (current + direction + listings.length) % listings.length);
+  const holdRotation = () => { resumeAt.current = Date.now() + 6500; };
+  const go = (direction: number) => {
+    holdRotation();
+    setActive((current) => (current + direction + listings.length) % listings.length);
+  };
+
+  useEffect(() => {
+    const element = deck.current;
+    if (!element || paused) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let visible = false;
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = (entry?.intersectionRatio ?? 0) >= 0.5;
+    }, { threshold: 0.5 });
+    observer.observe(element);
+    const timer = window.setInterval(() => {
+      if (!visible || document.hidden || motion.matches || hovering.current || focusing.current || Date.now() < resumeAt.current) return;
+      setActive((current) => (current + 1) % listings.length);
+    }, 5000);
+    return () => {
+      observer.disconnect();
+      window.clearInterval(timer);
+    };
+  }, [paused]);
 
   return (
     <section id="featured-properties" className="home-white-band py-12 md:py-20 scroll-mt-32 md:scroll-mt-28" aria-labelledby="featured-listings-heading">
@@ -84,11 +112,24 @@ const FeaturedProperties = () => {
           </Button>
         </div>
       </div>
-      <div className="container mx-auto px-6 lg:flex lg:items-center lg:gap-12">
+      <div
+        className="container mx-auto px-6 lg:flex lg:items-center lg:gap-12"
+        onMouseEnter={() => { hovering.current = true; }}
+        onMouseLeave={() => { hovering.current = false; holdRotation(); }}
+        onFocusCapture={() => { focusing.current = true; }}
+        onBlurCapture={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget)) {
+            focusing.current = false;
+            holdRotation();
+          }
+        }}
+        onPointerDown={holdRotation}
+      >
         <div
+          ref={deck}
           className="home-deck relative lg:flex-1 lg:order-2 h-[460px] sm:h-[520px] lg:h-[600px] touch-pan-y"
           aria-label="Featured property listings"
-          onTouchStart={(event) => { touchStart.current = event.touches[0]?.clientX ?? null; swiped.current = false; }}
+          onTouchStart={(event) => { holdRotation(); touchStart.current = event.touches[0]?.clientX ?? null; swiped.current = false; }}
           onTouchEnd={(event) => {
             const end = event.changedTouches[0]?.clientX;
             if (touchStart.current !== null && end !== undefined && Math.abs(end - touchStart.current) > 50) {
@@ -142,7 +183,8 @@ const FeaturedProperties = () => {
         <div className="mt-8 lg:mt-0 lg:order-1 flex lg:flex-col items-center justify-center gap-6 lg:shrink-0 lg:w-16">
           <Button type="button" variant="ghost" size="icon" onClick={() => go(1)} aria-label="Next listing" title="Next listing" className="home-deck-arrow rounded-none"><ArrowRight className="w-4 h-4" /></Button>
           <Button type="button" variant="ghost" size="icon" onClick={() => go(-1)} aria-label="Previous listing" title="Previous listing" className="home-deck-arrow rounded-none"><ArrowLeft className="w-4 h-4" /></Button>
-          <span aria-live="polite" aria-atomic="true" className="font-display text-sm text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(listings.length).padStart(2, "0")}</span>
+          <Button type="button" variant="ghost" size="icon" onClick={() => setPaused((value) => !value)} aria-label={paused ? "Resume listing rotation" : "Pause listing rotation"} title={paused ? "Resume listing rotation" : "Pause listing rotation"} className="home-deck-arrow rounded-none motion-reduce:hidden">{paused ? <Play className="w-4 h-4" /> : <Pause className="w-4 h-4" />}</Button>
+          <span aria-live={paused ? "polite" : "off"} aria-atomic="true" className="font-display text-sm text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(listings.length).padStart(2, "0")}</span>
         </div>
       </div>
     </section>

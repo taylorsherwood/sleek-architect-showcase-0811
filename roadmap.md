@@ -127,3 +127,7 @@
 
 # Homepage white run
 - [x] Make Featured Echelon Listings, the brokerage mark, the listings feed, and the section beneath it one continuous white surface; shrink the mark by 30%.
+
+# Homepage bands and featured rotation
+- [x] Match the bands around communities and private access to the adjoining background.
+- [x] Auto-rotate featured listings and verify rotation, pause, manual controls, reduced motion, and phone layout.

@@ -63,21 +63,21 @@ const HomeBelowFold = () => (
     </Suspense>
 
     <FeaturedProperties />
-    <div className="h-12 md:h-20 bg-secondary" aria-hidden="true" />
-    <div className="flex justify-center bg-secondary pb-2 md:pb-4">
+    <div className="h-12 md:h-20 home-white-band" aria-hidden="true" />
+    <div className="flex justify-center home-white-band pb-2 md:pb-4">
       <img
         src={evVillaMark.url}
         alt="Engel & Völkers"
         title="Brokered by Engel & Völkers Austin"
         width={283}
         height={118}
-        className="w-[150px] sm:w-[180px] md:w-[210px] h-auto object-contain"
+        className="w-[105px] sm:w-[126px] md:w-[147px] h-auto object-contain"
         loading="lazy"
         decoding="async"
       />
     </div>
     <HomeOfficeListings />
-    <div className="flex items-center justify-center py-8 md:py-12 bg-secondary" aria-hidden="true">
+    <div className="flex items-center justify-center py-8 md:py-12 home-white-band" aria-hidden="true">
       <div className="flex items-center gap-4 max-w-[280px] w-full">
         <div className="flex-1 h-px bg-gradient-to-r from-transparent to-[#b9a06c]" />
         <div className="w-1.5 h-1.5 rotate-45 border border-[#b9a06c]" />

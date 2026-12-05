@@ -137,6 +137,12 @@ realscout-simple-search::part(container) {
   background: var(--brokerage-band-private-background);
 }
 
+/* Pure-white run on the homepage: brokerage mark, listings feed,
+   and the section beneath it, so the three read as one surface. */
+.home-white-band {
+  background-color: #FFFFFF;
+}
+
 /* ─────────────────────────────────────────────────────────
    Section blending, soft but controlled.
    Very faint cross-fade between warm-white (#FAF9F6) and

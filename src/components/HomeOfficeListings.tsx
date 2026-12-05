@@ -25,7 +25,7 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
   }, []);
 
   return (
-    <section aria-label="Current Austin property listings" className={`bg-secondary ${topSpacing} pb-20 md:pb-28`}>
+    <section aria-label="Current Austin property listings" className={`home-white-band ${topSpacing} pb-20 md:pb-28`}>
       <div className="container mx-auto px-6 mb-12">
         <div className="max-w-[1200px] mx-auto">
           <p className="text-minimal text-gold mb-4 font-extrabold">FROM THE SHOP</p>

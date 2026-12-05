@@ -124,3 +124,6 @@
 
 # About page hero spacing
 - [x] Increase the height of the lake film band under the About hero on desktop and phone.
+
+# Homepage white run
+- [x] Make Featured Echelon Listings, the brokerage mark, the listings feed, and the section beneath it one continuous white surface; shrink the mark by 30%.

@@ -25,7 +25,7 @@ const SellerTestimonials = () => {
   };
 
   return (
-    <section className="bg-secondary py-16 md:py-24" aria-labelledby="seller-experiences-heading">
+    <section className="home-white-band py-16 md:py-24" aria-labelledby="seller-experiences-heading">
       <div className="container mx-auto px-6">
         <div className="grid gap-6 sm:gap-12 lg:grid-cols-[1fr_2fr] lg:gap-12 lg:items-center">
           <div className="contents sm:flex sm:flex-col sm:items-start">

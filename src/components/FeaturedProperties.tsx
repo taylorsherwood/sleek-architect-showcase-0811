@@ -69,7 +69,6 @@ const FeaturedProperties = () => {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
   const deck = useRef<HTMLDivElement>(null);
-  const hovering = useRef(false);
   const focusing = useRef(false);
   const resumeAt = useRef(0);
   const touchStart = useRef<number | null>(null);
@@ -86,11 +85,11 @@ const FeaturedProperties = () => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let visible = false;
     const observer = new IntersectionObserver(([entry]) => {
-      visible = (entry?.intersectionRatio ?? 0) >= 0.5;
-    }, { threshold: 0.5 });
+      visible = (entry?.intersectionRatio ?? 0) >= 0.15;
+    }, { threshold: 0.15 });
     observer.observe(element);
     const timer = window.setInterval(() => {
-      if (!visible || document.hidden || motion.matches || hovering.current || focusing.current || Date.now() < resumeAt.current) return;
+      if (!visible || document.hidden || motion.matches || focusing.current || Date.now() < resumeAt.current) return;
       setActive((current) => (current + 1) % listings.length);
     }, 5000);
     return () => {
@@ -114,9 +113,9 @@ const FeaturedProperties = () => {
       </div>
       <div
         className="container mx-auto px-6 lg:flex lg:items-center lg:gap-12"
-        onMouseEnter={() => { hovering.current = true; }}
-        onMouseLeave={() => { hovering.current = false; holdRotation(); }}
-        onFocusCapture={() => { focusing.current = true; }}
+        onFocusCapture={(event) => {
+          focusing.current = event.target.matches(":focus-visible") && Boolean(event.target.closest(".home-deck-card"));
+        }}
         onBlurCapture={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) {
             focusing.current = false;
@@ -183,7 +182,7 @@ const FeaturedProperties = () => {
         <div className="mt-8 lg:mt-0 lg:order-1 flex lg:flex-col items-center justify-center gap-6 lg:shrink-0 lg:w-16">
           <Button type="button" variant="ghost" size="icon" onClick={() => go(1)} aria-label="Next listing" title="Next listing" className="home-deck-arrow rounded-none"><ArrowRight className="w-4 h-4" /></Button>
           <Button type="button" variant="ghost" size="icon" onClick={() => go(-1)} aria-label="Previous listing" title="Previous listing" className="home-deck-arrow rounded-none"><ArrowLeft className="w-4 h-4" /></Button>
-          <Button type="button" variant="ghost" size="icon" onClick={() => setPaused((value) => !value)} aria-label={paused ? "Resume listing rotation" : "Pause listing rotation"} title={paused ? "Resume listing rotation" : "Pause listing rotation"} className="home-deck-arrow rounded-none motion-reduce:hidden">{paused ? <Play className="w-4 h-4" /> : <Pause className="w-4 h-4" />}</Button>
+          <Button type="button" variant="ghost" size="icon" onClick={() => { resumeAt.current = 0; setPaused((value) => !value); }} aria-label={paused ? "Resume listing rotation" : "Pause listing rotation"} title={paused ? "Resume listing rotation" : "Pause listing rotation"} className="home-deck-arrow rounded-none motion-reduce:hidden">{paused ? <Play className="w-4 h-4" /> : <Pause className="w-4 h-4" />}</Button>
           <span aria-live={paused ? "polite" : "off"} aria-atomic="true" className="font-display text-sm text-muted-foreground">{String(active + 1).padStart(2, "0")} / {String(listings.length).padStart(2, "0")}</span>
         </div>
       </div>

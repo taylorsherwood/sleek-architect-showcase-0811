@@ -151,7 +151,7 @@ const About = () => (
           <div>
             <p className="ev-kicker">Heather Rupert, Advisor</p>
             <h2 id="about-heather-title">She spent a decade inside the builder's playbook.</h2>
-            <p className="ev-body">Heather joined Echelon Property Group after more than a decade selling new construction across Austin, from master-planned communities on the east side to custom lots in the Hill Country. She walked hundreds of model homes and learned which upgrades hold value and which ones are just marketing.</p>
+            <p className="ev-body">Heather joined Echelon Property Group after more than a decade selling new construction across Austin. She has walked hundreds of model homes and learned which upgrades hold value and which ones are just marketing.</p>
             <p className="ev-body ev-muted">That background is the point. She knows how a builder prices a lot, where a contract gives ground, and what a punch list is supposed to catch. She reads the fine print before you sign it.</p>
             <Link to="/contact" className="ev-link">Work with Heather</Link>
           </div>

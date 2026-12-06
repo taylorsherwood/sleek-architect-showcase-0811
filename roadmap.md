@@ -144,3 +144,7 @@
 # Homepage IDX row limit
 - [x] Replace the homepage feed with the supplied Lofty widget 95018, preserving automatic height adjustment.
 - [ ] Confirm the new feed shows four rows. Blocked: Lofty controls the cross-origin content and blocks verification from the sandbox network.
+
+# Texas closing costs buyer guide
+- [x] Add the supplied article and image with 12 complete tables, eight FAQs, source links and consultation invitation.
+- [x] Add four article and West Lake Hills backlinks, update the sitemap, test title premiums and worked examples; desktop and phone image, tables, FAQs and blog navigation verified.

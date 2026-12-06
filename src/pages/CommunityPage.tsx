@@ -59,6 +59,7 @@ const neighborhoodInsights: Record<string, { title: string; description: string;
     { title: "Best Luxury Neighborhoods in Austin", description: "Where Tarrytown ranks among Austin's most desirable addresses.", href: "/blog/best-luxury-neighborhoods-austin-texas" },
   ],
   "westlake-hills": [
+    { title: "Closing Costs in Texas: 2026 Austin Buyer's Guide", description: "A worked 78746 purchase example with title premiums, Eanes ISD tax reserves and seller credits.", href: "/blog/closing-costs-in-texas" },
     { title: "Austin vs Dallas for Homebuyers", description: "Compare West Lake Hills with Dallas enclaves, alongside city prices, property taxes and ownership costs.", href: "/blog/austin-vs-dallas" },
     { title: "Is It a Good Time to Buy a House in Austin?", description: "Compare current prices, payments, and negotiating room before deciding whether to buy or wait.", href: "/blog/is-it-a-good-time-to-buy-a-house-in-austin" },
     { title: "Cost of Living in Austin: 2026 Data Guide", description: "Compare West Lake Hills housing costs with Austin, plus taxes, utilities, and an ownership budget.", href: "/blog/cost-of-living-in-austin" },

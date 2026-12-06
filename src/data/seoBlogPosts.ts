@@ -230,7 +230,536 @@ import blogAustinVsDallasHero from "@/assets/blog/austin-vs-dallas.webp.asset.js
 
 import blogFirstTimeBuyerHero from "@/assets/blog/first-time-home-buyer-austin.webp.asset.json";
 
+import blogClosingCostsHero from "@/assets/blog/closing-costs-in-texas.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "closing-costs-in-texas",
+    title: "Closing Costs in Texas: 2026 Austin Buyer's Guide",
+    metaTitle: "Closing Costs in Texas: 2026 Guide | Echelon Property Group",
+    excerpt: "Texas buyer closing costs in 2026: title premiums, lender fees, tax reserves, seller credits and worked Austin and 78746 examples, with dated sources.",
+    author: "Taylor Sherwood",
+    date: "2026-12-06",
+    dateModified: "2026-12-06",
+    readTime: "34 min read",
+    category: "BUYER STRATEGY",
+    keywords: "closing costs in Texas, buyer closing costs Austin, Texas title insurance 2026, seller closing cost credits, cash to close Austin, escrow reserves Texas, 78746 closing costs",
+    aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Travis County, Texas"],
+    imageAlt: "Home buyers reviewing closing documents with a calculator and house keys on the table",
+    imageCaption: "Reviewing the costs and documents at closing. AI-generated image supplied by Echelon Property Group.",
+    relatedPostIds: ["first-time-home-buyer-austin", "cost-to-sell-a-house-austin", "seller-paid-rate-buydown-austin", "austin-property-taxes-explained", "how-to-buy-home-austin-buyers-market-2026"],
+    image: blogClosingCostsHero.url,
+    heroImage: blogClosingCostsHero.url,
+    content: `Closing costs in Texas for a buyer are lender charges, title insurance, half the escrow fee, recording fees, prepaid interest, and escrow reserves, minus any seller credit. Texas sets title premiums by rule, so on a $566,485 Austin home the owner's policy basic premium is $3,084 ([TDI, 2026 rates](https://tdi.texas.gov/title/titlerates2026.html)).
+
+This article is general information for buyers in Austin and elsewhere in Texas. I am a REALTOR® in Austin, not a lender, title agent, escrow officer, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, the math I show is labeled illustrative with its assumptions, and my own views are labeled as opinion. Fees, rates, and forms change, so confirm your numbers with your lender, your title company, and the current forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- **There is no official average for closing costs in Texas.** I could not find a government or neutral source that publishes a Texas average or a typical percentage, so this guide calculates the items that are set by rule and tells you which items you have to get quoted.
+
+- **Title premiums are the same at every Texas title company.** The Texas Department of Insurance sets the basic premium, which is $3,084 on a $566,485 owner's policy and $8,677 on $1,850,000, and the loan policy is $100 when both are issued together ([TDI rates](https://tdi.texas.gov/title/titlerates2026.html); [TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html); my arithmetic).
+
+- **The TREC contract decides most of who pays what.** The buyer pays loan costs, recording fees, prepaid items, and half the escrow fee, the seller pays lien releases, the tax certificate, deed preparation, and the other half, and the owner's title policy is a checkbox ([TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+- **Texas taxes are paid in arrears, so the seller usually credits you.** Taxes are prorated through the closing date, and Travis County bills are due by January 31 of the following year ([TREC No. 20-19, Paragraph 13](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf); [Travis County Tax Office](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)).
+
+- **Seller credits are capped by loan type.** Conventional caps run 3% to 9% by down payment, FHA allows 6%, and VA limits concessions to 4% while not limiting credits for loan closing costs ([Fannie Mae](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs); [HUD Handbook 4000.1](https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh.pdf); [VA](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)).
+
+- **Texas has no real estate transfer tax.** The Texas Constitution bars any new law that imposes a transfer tax on a sale of fee simple title to real property ([SJR 1, 84th Legislature](https://capitol.texas.gov/tlodocs/84R/billtext/html/SJ00001F.htm)).
+
+## What are closing costs in Texas?
+
+Closing costs are the charges paid at or before closing on top of your down payment. In a Texas resale, the list of expenses each side pays is written into Paragraph 12 of the TREC residential resale contract, form 20-19, dated May 4, 2026 ([TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+I group a buyer's closing costs into five buckets, because each one behaves differently:
+
+- **Lender charges.** Origination, underwriting, appraisal, credit report, and any discount points. Each lender sets these, and the Loan Estimate shows them.
+
+- **Title and escrow.** The owner's and loan title policies, endorsements, the escrow or settlement fee, and related charges. Premiums are set by the state; escrow fees are not.
+
+- **Government charges.** County recording fees and the tax certificate. Texas has no transfer tax.
+
+- **Prepaid items and reserves.** Daily interest to the end of the closing month, the first year of homeowners insurance, and the starting balance in your escrow account for taxes and insurance.
+
+- **Property and HOA items.** Survey, inspections, the HOA resale certificate, and association transfer charges where they apply.
+
+Then the credits come off: your earnest money, the option fee, any seller contribution, and your share of the seller's prorated taxes. The TREC contract says the earnest money is applied first to any cash down payment and then to the buyer's expenses, and the option fee is credited to the sales price at closing ([TREC No. 20-19, Paragraphs 5A and 18B](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+If you are buying your first home, my [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin) covers assistance programs that can help with these costs. This guide goes line by line through the costs themselves. If you are on the other side of the table, see my guide to the [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin).
+
+## How much are closing costs in Texas for a buyer?
+
+I want to be direct about this, because it is the most searched question on the topic. Many sites quote a percentage of the price. I could not find a government agency or neutral source that publishes an official average or typical percentage for Texas buyer closing costs, so I will not give you one.
+
+What I can do is split the bill into two parts:
+
+- **Costs you can calculate today.** Title premiums, title endorsements, the guaranty fee, county recording fees, the tax certificate cap, the HOA resale certificate cap, prepaid interest, tax reserves, and tax prorations all follow published rules or published rates.
+
+- **Costs you have to get quoted.** Lender fees, the appraisal, the survey, inspections, the escrow fee, and homeowners insurance vary by provider and property. TDI itself says you can shop around for escrow fees because they differ between agents ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)).
+
+My two worked examples below price the first group at the City of Austin median and at the 78746 median. On those assumptions, the calculable buyer items before credits come to about 1.0% of the price on the Austin example and about 0.9% on the 78746 example, before any lender, inspection, survey, escrow, or insurance quotes. That is a floor for those items, not an estimate of your total.
+
+Your real number arrives in writing. Your lender must deliver a Loan Estimate within three business days of receiving your application ([CFPB, Loan Estimate](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/)), and that is the first document I ask buyers to send me.
+
+## Who pays closing costs in Texas, the buyer or the seller?
+
+Both sides pay, and the contract spells out which costs go where. Here is how Paragraph 12A of the TREC resale contract assigns the common items, plus the items the contract leaves to a checkbox.
+
+:::compare-table
+Expense | Who pays under TREC No. 20-19
+Appraisal, loan application, origination, credit report, loan document preparation, underwriting | Buyer
+Interest from funding to one month before the first payment | Buyer
+Recording fees for the buyer's documents | Buyer
+Loan title policy and lender-required endorsements | Buyer
+Prepaid items: hazard and flood insurance premiums, reserves for insurance, taxes, and assessments | Buyer
+PMI, VA funding fee, or FHA mortgage insurance premium | Buyer
+Escrow fee | Split, one-half each
+Releases of the seller's liens, including the seller's recording fees | Seller
+Tax statements or certificates | Seller
+Preparation of the deed | Seller
+Owner's title policy | Checkbox: Seller's or Buyer's expense (Paragraph 6A)
+Survey amendment to "shortages in area" | Checkbox: Buyer or Seller (Paragraph 6A(8))
+New survey | Depends on the option chosen (Paragraph 6C)
+Seller contribution toward buyer's expenses | Any amount written in Paragraph 12A(1)(b)
+:::
+
+Source: [TREC residential resale contract, TREC No. 20-19, version 05-04-2026](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf), Paragraphs 6 and 12. Summarized by me; read the full form.
+
+Two other points from the same paragraph matter. First, brokerage compensation "is not set by law and is fully negotiable," and each party pays its own broker under separate written agreements, with optional contributions written into Paragraph 12B ([TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)). My guide to the [buyer representation agreement in Texas](/blog/buyer-representation-agreement-texas) explains how that works now. Second, Paragraph 12C says that if a government loan program prohibits the buyer from paying a charge, the seller's contribution is applied to that charge first.
+
+The title commitment comes within 20 days after the title company receives the contract, and copies of restrictions and exception documents are at the buyer's expense ([TREC No. 20-19, Paragraph 6B](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+## Does today's Austin market help buyers negotiate closing costs?
+
+In my opinion, yes, more than it did a few years ago. Here is what the last 12 months of closed sales show.
+
+:::compare-table
+12 months, Dec 1, 2025 to Nov 30, 2026 | City of Austin | ZIP 78746
+Median sale price | $566,485 | $1,850,000
+Change in median, year over year | -1.48% | +3.07%
+Closed sales | 10,597 | 319
+Median days on market | 42 | 46
+Months of inventory | 4.98 | 4.87
+Sales-to-list ratio, as reported | -3.07% | -5.0%
+Listings with a price reduction | 9,924 | 233
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 6, 2026. Residential sales; the sales-to-list ratio compares closed price with list price as reported by the data provider.
+
+Close to five months of inventory in both markets, and closed prices below list, tell me sellers are often willing to talk about terms. A seller contribution toward your closing costs is one of those terms. My guide to [buying in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026) covers negotiation in more detail, and [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code) shows how other areas compare.
+
+## How much is title insurance in Texas?
+
+Title insurance is the one big closing cost you can calculate exactly before you find a house. TDI sets the premium, and its FAQ says all title companies charge the same premium for a policy. It also says the premium includes the title search, the title examination, and closing the transaction, and that the buyer and seller may negotiate who pays it ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)).
+
+The 2026 basic premium schedule took effect March 1, 2026. For a policy from $100,001 to $1,000,000, the premium is $780 plus 0.494% of the amount over $100,000. From $1,000,001 to $5,000,000, it is $5,226 plus 0.406% of the amount over $1,000,000 ([TDI, Title Insurance Basic Premium Rates](https://tdi.texas.gov/title/titlerates2026.html)).
+
+:::compare-table
+Owner's policy amount | Basic premium
+$300,000 | $1,768
+$440,000 | $2,460
+$566,485 (City of Austin median) | $3,084
+$750,000 | $3,991
+$1,000,000 | $5,226
+$1,500,000 | $7,256
+$1,850,000 (78746 median) | $8,677
+$3,000,000 | $13,346
+:::
+
+Source: [Texas Department of Insurance, Title Insurance Basic Premium Rates, effective March 1, 2026](https://tdi.texas.gov/title/titlerates2026.html). Calculations are mine using TDI's formula, rounded to the dollar. Medians from Agent Intel (Unlock MLS via MLS Grid), pulled December 6, 2026.
+
+When the owner's policy and the loan policy are issued together, the loan policy costs $100 plus any endorsements, under TDI rate rule R-5, as long as the loan amount does not exceed the owner's policy amount ([TDI Basic Manual, Section III](https://www.tdi.texas.gov/title/titlem3b.html); [TDI, Loan Policy](https://tdi.texas.gov/title/loan-policy.html)). If you skip the owner's policy, TDI says you pay full price for the loan policy ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)).
+
+### Is title insurance required in Texas?
+
+TDI's answer is short: "Texas does not require title insurance. The lender will require you to buy a Loan Policy of Title Insurance to protect their interest" ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)).
+
+The owner's policy is the one you can decline, but there is a formal step. TDI procedural rule P-65 says that when improved residential property is sold and a lender's policy is issued, the title agent must also issue an owner's policy unless the person acquiring title rejects it in writing at or before closing on Form T-56 ([TDI Basic Manual, Section IV, P-65](https://tdi.texas.gov/title/titlem4m.html)).
+
+Here is the math I show buyers who ask about declining it. On the Austin example below, the owner's policy is $3,084 and the loan policy goes from $100 to a full $2,525 without it. Declining saves about $659, not $3,084. On the 78746 example, the owner's policy is $8,677 and the loan policy goes from $100 to $7,175, so declining saves about $1,602. (My arithmetic from the [TDI rates](https://tdi.texas.gov/title/titlerates2026.html), at 80% loans.) In my opinion, that small gap is rarely worth giving up your own coverage, and the contract can put the owner's policy on the seller.
+
+### Who pays for title insurance in Texas?
+
+By the contract, not by law. Paragraph 6A of the TREC resale contract has a checkbox for the owner's policy at the seller's or the buyer's expense, and Paragraph 12A(2) puts the loan policy and lender-required endorsements on the buyer ([TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)). TDI confirms the parties can negotiate the premium split ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)).
+
+### Which title endorsements will your lender ask for?
+
+Endorsements change or add coverage on a policy, and TDI promulgates their premiums too. Your lender decides which ones it needs for the loan policy. These are the residential ones I see questions about most.
+
+:::compare-table
+Endorsement | Who it is for | 2026 premium rule
+T-19, Restrictions, Encroachments, Minerals (residential) | Loan policy | 5% of the basic rate for a single-issue policy on the loan amount, minimum $50 (R-29)
+T-19.1, the owner's version (residential) | Owner's policy | 10% of the basic rate, or 5% if the area and boundary amendment is also bought, minimum $50 (R-29)
+T-17, Planned Unit Development | Loan policy | $25 (R-11)
+T-36, Environmental Protection Lien | Loan policy | $25 (R-11)
+T-33, Variable Rate Mortgage | Loan policy, adjustable loans | $20 (R-11)
+T-28, Condominium | Loan policy | $0 (R-11)
+T-23, Access | Either | $100 per endorsement (R-30)
+Area and boundary amendment ("shortages in area") | Owner's policy | 5% of the basic premium on the policy amount, minimum $20 (R-16); $0 on a loan policy
+:::
+
+Source: [TDI Basic Manual of Title Insurance, Section III rate rules](https://www.tdi.texas.gov/title/titlem3b.html) and [Section III continued](https://www.tdi.texas.gov/title/titlem3c.html), rules R-11, R-16, R-29, and R-30 (effective November 1, 2024).
+
+On the Austin example below, the T-19 on a $453,188 loan works out to $126.25. On the 78746 example, it is $358.75 on a $1,480,000 loan (my arithmetic from TDI's rules and rates). Check Schedule B of your title commitment and your lender's instructions to see which endorsements apply. A PUD endorsement, for example, only appears when the property is in a planned unit development.
+
+### What is the survey amendment, and is it worth it?
+
+The standard owner's policy excepts survey problems: "discrepancies, conflicts, shortages in area or boundary lines, encroachments or protrusions, or overlapping improvements." The TREC contract lets you leave that exception alone or amend it to read only "shortages in area," and it assigns that cost to the buyer or the seller by checkbox ([TREC No. 20-19, Paragraph 6A(8)](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+TDI prices the amendment at 5% of the owner's basic premium, so it is $154.20 at $566,485 and $433.85 at $1,850,000 (R-16; my arithmetic). In my opinion, on hillside lots, older Austin neighborhoods with fences that wander, and larger 78746 parcels, it is one of the best values on the settlement statement. Ask the title company what survey it needs before it will issue the amendment; the survey options are below.
+
+### What is the $3 guaranty fee?
+
+TDI's Basic Manual says a guaranty fee of $3.00 applies to each owner and lender title policy issued in Texas for closings after September 30, 2026 ([TDI Basic Manual, Section VI](https://www.tdi.texas.gov/title/titlemm6.html)). With both policies, that is $6 on the transaction. It funds the Texas Title Insurance Guaranty Association.
+
+## What are escrow and settlement fees in Texas?
+
+The escrow fee, often shown as a settlement or closing fee, pays the title company or escrow agent to handle the money and documents. The TREC resale contract splits it one-half to the buyer and one-half to the seller ([TREC No. 20-19, Paragraph 12A](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+Unlike premiums, escrow fees are not set by the state. TDI says: "You can shop around for cheaper escrow fees, or closing costs. These differ between agents." It adds that most title companies add charges for tax certificates, escrow fees, recording fees, and delivery, and suggests you review those charges and ask for documentation ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)). I do not have a neutral source for a typical escrow fee in Austin, so ask for a written fee sheet.
+
+Other charges you may see in the title section:
+
+- **Tax certificate.** Texas Tax Code Section 31.08 caps the collector's fee at $10 per certificate ([Texas Tax Code §31.08](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.31.htm#31.08)). The TREC contract makes tax certificates a seller expense.
+
+- **Recording fees.** The Travis County Clerk charges $25.00 for the first page of a document in the Official Public Records, $4.00 for each additional page, and $0.25 for each indexed name over five ([Travis County Clerk, fee information](https://countyclerk.traviscountytx.gov/departments/recording/fee-information/)). Your cost depends on page counts. As an illustration only, a 20-page deed of trust would cost $101 to record at those rates.
+
+- **Courier, wire, and copy charges.** These are on the TREC buyer list as courier fee, wire transfer fee, and copies of easements and restrictions. Amounts vary by company.
+
+## What lender fees should you expect?
+
+Lender fees are the biggest unknown in this guide, because every lender prices differently. The TREC buyer expense list names appraisal fees, loan application fees, origination charges, credit reports, preparation of loan documents, underwriting, loan-related inspection fees, photos, amortization schedules, and "expenses incident to any loan" ([TREC No. 20-19, Paragraph 12A(2)](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+I do not have a neutral source for typical amounts, so I will not guess. What I can tell you is how federal rules control changes between the estimate and the final numbers. Under Regulation Z, there are three tolerance groups ([12 CFR 1026.19(e)(3)](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/)):
+
+:::compare-table
+Tolerance group | What is in it | How much it can rise
+Zero tolerance | Fees paid to the lender, a mortgage broker, or their affiliates; third-party services you were not allowed to shop for; transfer taxes | Cannot increase, absent a valid changed circumstance
+10% cumulative | Recording fees and third-party services you were allowed to shop for and chose from the lender's list | Total can rise up to 10%
+No limit, good faith | Prepaid interest, property insurance premiums, escrow deposits, and services you chose from outside the lender's list | Can change, but must be based on the best information available
+:::
+
+Source: [Regulation Z, 12 CFR 1026.19(e)(3), CFPB](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/). Simplified by me; the rule has detailed conditions.
+
+That table is why I ask buyers to compare at least two Loan Estimates on the same day. Discount points are optional, and they belong in the same comparison. A seller-paid rate buydown is a different tool; see my guide to the [seller-paid rate buydown in Austin](/blog/seller-paid-rate-buydown-austin) and how [mortgage rates affect Austin buyers](/blog/austin-mortgage-rate-impact).
+
+Mortgage insurance is also a buyer cost when it applies. On an FHA loan, the upfront premium is 1.75% of the base loan ([HUD ML 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)). On conventional loans, CFPB explains you can ask to cancel PMI at 80% of the original value and it ends automatically at 78% under federal rules ([CFPB](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/)).
+
+## What do the appraisal, survey, and inspection cost?
+
+These are real costs, and I do not have a neutral, current Austin source for their price, so ask for quotes.
+
+**Appraisal.** The TREC contract lists appraisal fees as a buyer expense ([TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)). Your lender orders it, and the fee shows on the Loan Estimate.
+
+**Survey.** Paragraph 6C gives three options. The seller can deliver an existing survey with a TDI T-47 Affidavit or T-47.1 Declaration; if the title company or lender will not accept it, a new survey is at the seller's or buyer's expense, as checked. Or the buyer can get a new survey at the buyer's expense. Or the seller can provide a new survey at the seller's expense ([TREC No. 20-19, Paragraph 6C](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)). Using an acceptable existing survey can save a fee, and it often supports the survey amendment.
+
+**Inspections.** Your general inspection, and any specialist inspections, are separate from the lender's loan-related inspections. They are usually paid during the option period, not at closing. My [Austin home inspection checklist](/blog/austin-home-inspection-checklist) walks through what to order. If the home sits near a mapped floodplain, also read my guide to [Austin flood zones](/blog/austin-flood-zones-homebuyers), since flood insurance would become a required prepaid item if your lender requires it.
+
+**Option fee and earnest money.** These are not costs on top of the price if you close. Both go to the escrow agent within 3 days after the effective date; the option fee is credited to the sales price at closing, and earnest money is applied to your down payment and expenses ([TREC No. 20-19, Paragraphs 5A and 18B](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+## What is prepaid interest at closing?
+
+Mortgage interest is paid in arrears, so at closing you prepay the daily interest from funding through the end of that month. The TREC contract describes this as "interest on the notes from date of disbursement to one month prior to dates of first monthly payments" ([TREC No. 20-19, Paragraph 12A(2)](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+The math is simple: loan amount times the annual rate, divided by 365, times the number of days. Freddie Mac's 30-year average was 7.21% on December 3, 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). Your rate will differ.
+
+:::compare-table
+Loan amount | Daily interest at 7.21% | 17 days (closing March 15)
+$453,188 (80% of $566,485) | $89.52 | $1,521.84
+$1,480,000 (80% of $1,850,000) | $292.35 | $4,969.96
+:::
+
+Source: Rate from [Freddie Mac PMMS, December 3, 2026](https://www.freddiemac.com/pmms). Illustrative: my arithmetic, assuming 20% down, a 365-day year, and 17 days of interest for a March 15 closing; lenders may count days differently.
+
+Closing late in the month lowers this line. It does not make the loan cheaper; it moves interest from closing into your first payment period. A late-month closing is still a sensible choice when you are short on cash for closing.
+
+## How do escrow reserves for taxes and insurance work?
+
+Most lenders collect your property taxes and insurance monthly in an escrow account, and they fund it with a starting balance at closing. Federal rules limit that deposit. Under Regulation X, the servicer can collect enough to pay bills coming due, plus a cushion of no more than one-sixth of the estimated total annual escrow payments, which is two months, and then 1/12 of the annual total each month ([12 CFR 1024.17](https://www.consumerfinance.gov/rules-policy/regulations/1024/17/)).
+
+The size of the starting deposit depends on your closing month and when the bills are due. Travis County bills can be mailed starting October 1 and are due by January 31 of the next year ([Travis County Tax Office](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)).
+
+Property taxes drive this number in Austin. These are 2026 rates for two common tax unit combinations:
+
+:::compare-table
+Taxing unit | City of Austin with Austin ISD | West Lake Hills with Eanes ISD
+City | 0.579948 (City of Austin) | 0.174896 (West Lake Hills)
+School district | 0.918400 (Austin ISD) | 0.825400 (Eanes ISD)
+Travis County | 0.386210 | 0.386210
+Central Health | 0.132863 | 0.132863
+Austin Community College | 0.103643 | Not in ACC district
+**Total per $100 of value** | **2.121064** | **1.519369**
+:::
+
+Source: 2026 rates from the [Travis County Tax Office (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls). ACC's district includes the parts of Eanes ISD inside Austin city limits, not West Lake Hills ([ACC, Annexation](https://offices.austincc.edu/community-and-government-affairs/annexation/)). Totals are my arithmetic.
+
+Homestead exemptions for 2026: Austin ISD and Eanes ISD each exempt $140,000; the City of Austin, Travis County, and Central Health each exempt 20%; ACC exempts 1%; and West Lake Hills lists no general homestead exemption, only senior and disabled veteran exemptions ([TCAD 2026 Exemption Listing](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)).
+
+:::compare-table
+Example | Est. annual tax, no homestead | Est. annual tax, with homestead | Monthly escrow, with homestead | Maximum 2-month cushion, with homestead
+$566,485, City of Austin and Austin ISD | $12,016 | $9,479 | $790 | $1,580
+$1,850,000, West Lake Hills and Eanes ISD | $28,108 | $25,032 | $2,086 | $4,172
+:::
+
+Source: Rates from the [Travis County Tax Office](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls), exemptions from [TCAD](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf), cushion rule from [12 CFR 1024.17](https://www.consumerfinance.gov/rules-policy/regulations/1024/17/). Illustrative: my arithmetic, assuming appraised value equals price.
+
+Insurance works the same way. You usually pay the first year's homeowners premium at or before closing, and the lender may also collect reserve months. The TREC contract lists "required premiums for flood and hazard insurance" and "reserve deposits for insurance" as buyer expenses ([TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)). I do not have a neutral source for a typical Austin premium, so get a quote early. My [Austin luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) explains what moves premiums.
+
+## How does property tax proration work in Texas?
+
+This is the line that surprises buyers from other states. Texas property taxes are paid in arrears. The lien attaches on January 1, bills go out starting October 1, and payment is due by January 31 of the following year ([Travis County Tax Office](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)).
+
+The TREC contract says taxes for the current year are "prorated through the Closing Date," and the proration "may be calculated taking into consideration any change in exemptions." If the actual bill differs, the parties adjust when the statements are available. And "If taxes are not paid at or prior to closing, Buyer shall pay taxes for the current year" ([TREC No. 20-19, Paragraph 13](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+In plain terms, for most closings before the bill is paid, the seller credits you for the days they owned the home this year, and you pay the whole bill when it comes. Here is an illustration for a March 15, 2027 closing, using the 2026 tax as the estimate:
+
+:::compare-table
+Example | Seller's days, Jan 1 to Mar 15 | Estimated seller credit, seller had homestead | Estimated seller credit, no homestead
+$566,485, City of Austin and Austin ISD | 74 of 365 | $1,922 | $2,436
+$1,850,000, West Lake Hills and Eanes ISD | 74 of 365 | $5,075 | $5,699
+:::
+
+Source: Proration terms from [TREC No. 20-19, Paragraph 13](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf); tax estimates from the table above. Illustrative: my arithmetic, assuming appraised value equals price and that the 2027 tax equals the 2026 tax.
+
+The credit lowers your cash to close, but it is not a discount. It is the seller's share of a bill you will pay. Late-year closings can differ, since the current year's bill may be issued and paid at closing. Two more links help here: my explainer on [Austin property taxes](/blog/austin-property-taxes-explained) and my guide to filing a [homestead exemption in Travis County](/blog/texas-homestead-exemption-travis-county). If the home is in a MUD or PID, those taxes and assessments are prorated too; see [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin).
+
+## What HOA fees show up at a Texas closing?
+
+For homes in a property owners' association, three things can appear.
+
+**The resale certificate and subdivision information.** Texas Property Code Section 207.003 limits the association's fee to a reasonable and necessary amount not to exceed $375 for the subdivision information and resale certificate, and not to exceed $75 for an update ([Texas Property Code §207.003](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=207.003)). The same section gives the association 10 business days to deliver. This chapter does not apply to condominiums, which follow different statutes, so condo buyers should ask what their association charges.
+
+**Who orders and pays for it.** The TREC Addendum for Property Subject to Mandatory Membership in a Property Owners Association (TREC 36-11) has four options: the seller obtains and pays for the information, the buyer obtains it at the buyer's expense, the buyer already received it (with any updated certificate at the buyer's expense), or the buyer does not require it ([TREC 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)).
+
+**Transfer fees, deposits, and reserves.** Paragraph C of the same addendum says the buyer pays association fees, deposits, reserves, and other transfer charges up to a dollar amount written in the blank, and the seller pays any excess. Regular dues are not part of that cap; they are prorated under Paragraph 13 of the contract ([TREC 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)).
+
+In my opinion, that blank in Paragraph C is one of the most overlooked negotiating points in an Austin offer. Ask for the association's fee schedule before you fill it in. My [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin) covers the rest.
+
+## Can the seller pay your closing costs in Texas?
+
+Yes, if you negotiate it and your loan program allows the amount. In the TREC contract, the seller agrees to pay "an amount not to exceed" a written dollar figure toward the buyer's expenses other than brokerage compensation ([TREC No. 20-19, Paragraph 12A(1)(b)](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)). The loan program then caps how much of that credit you can use.
+
+:::compare-table
+Loan type | Seller and interested party contribution limit
+Conventional, primary home or second home, over 90% loan-to-value | 3%
+Conventional, primary home or second home, 75.01% to 90% | 6%
+Conventional, primary home or second home, 75% or less | 9%
+Conventional, investment property | 2%
+FHA | Up to 6% of the sales price
+VA | Concessions up to 4% of reasonable value; credits for loan closing costs not limited
+:::
+
+Source: [Fannie Mae Selling Guide B3-4.1-02](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs); [HUD Handbook 4000.1](https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh.pdf); [VA, funding fee and closing costs](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/). Conventional limits shown are Fannie Mae's.
+
+A few rules of thumb from those sources:
+
+- **A credit cannot exceed your actual costs.** Fannie Mae treats contributions above actual closing costs as a sales concession, which reduces the value used for the loan ([Fannie Mae](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs)). HUD treats FHA contributions over 6% as an inducement to purchase ([HUD Handbook 4000.1](https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh.pdf)).
+
+- **VA counts some items as concessions.** VA lists the funding fee, debt payoff, and prepaying hazard insurance among concessions subject to the 4% limit ([VA](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)).
+
+- **Jumbo loans follow the lender.** The 78746 example below is above the 2026 conforming limit of $832,750 and the 2027 limit of $855,400 ([FHFA](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)), so Fannie Mae's caps do not apply and the lender's own rules do.
+
+In my opinion, in today's market a seller credit often beats a price cut for a cash-tight buyer, because a dollar of credit lowers cash to close by a dollar, while a dollar off the price lowers your down payment by only your down payment percentage. Compare it with a rate buydown before you choose.
+
+## Does Texas have a transfer tax or a mortgage tax?
+
+Texas has no real estate transfer tax. In 2015, voters approved SJR 1, which added Article VIII, Section 29 to the Texas Constitution: "After January 1, 2016, no law may be enacted that imposes a transfer tax on a transaction that conveys fee simple title to real property" ([SJR 1, 84th Legislature](https://capitol.texas.gov/tlodocs/84R/billtext/html/SJ00001F.htm)). The amendment lists exceptions for a general business tax, a tax on mineral production, a tax on title insurance, and rate changes to existing taxes.
+
+I also do not see a state mortgage recording tax on Austin purchases I work on. The government charges that usually show up are the Travis County Clerk's per-page recording fees and the tax certificate. That is my experience, not a legal opinion, so confirm with your title company. On a Loan Estimate, the "Taxes and Other Government Fees" section should reflect this.
+
+## Worked example 1: what are closing costs on a City of Austin median home?
+
+Assumptions, all mine: a $566,485 purchase (the City of Austin median, Agent Intel (Unlock MLS via MLS Grid), pulled December 6, 2026), 20% down, a $453,188 conventional 30-year loan at 7.21% ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)), a home in the City of Austin and Austin ISD, a March 15, 2027 closing, a 20-page deed of trust, the seller paying the owner's policy, and a lender that collects five months of tax reserves including the cushion.
+
+:::compare-table
+Buyer line item | Amount | Basis
+Loan title policy, issued with owner's policy | $100.00 | TDI R-5
+T-19 endorsement on the loan policy | $126.25 | TDI R-29, 5% of $2,525
+Guaranty fee, loan policy | $3.00 | TDI Section VI
+Recording, 20-page deed of trust (assumed) | $101.00 | Travis County Clerk fees
+Prepaid interest, 17 days | $1,521.84 | Loan x 7.21% / 365 x 17
+Tax reserves, 5 months with homestead (assumed) | $3,950.00 | $9,479 / 12 x 5
+**Calculable subtotal** | **$5,802.09** | About 1.0% of price
+Less estimated seller tax credit, Jan 1 to Mar 15 | -$1,922.00 | TREC Paragraph 13; seller had homestead
+Not priced here: lender fees, appraisal, half the escrow fee, survey if new, insurance premium and reserves, PUD or other endorsements, HOA charges | Get quotes | No neutral source
+:::
+
+Sources: [TDI rates](https://tdi.texas.gov/title/titlerates2026.html), [TDI Section III rate rules](https://www.tdi.texas.gov/title/titlem3c.html), [TDI Section VI](https://www.tdi.texas.gov/title/titlemm6.html), [Travis County Clerk](https://countyclerk.traviscountytx.gov/departments/recording/fee-information/), [Freddie Mac PMMS](https://www.freddiemac.com/pmms), [Travis County Tax Office](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls), [TCAD](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf), [TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf). Illustrative: my arithmetic on my stated assumptions.
+
+If the contract makes the owner's policy your expense instead, add $3,084 plus a $3 guaranty fee. If you also take the survey amendment, add $154.20. Without the homestead, the five months of tax reserves would be about $5,007. Your down payment on these assumptions is $113,297, and your principal and interest payment would be about $3,079 a month before taxes and insurance (my arithmetic at 7.21%).
+
+## Worked example 2: what are closing costs on a 78746 luxury home?
+
+Assumptions, all mine: a $1,850,000 purchase (the 78746 median, Agent Intel (Unlock MLS via MLS Grid), pulled December 6, 2026), 20% down, a $1,480,000 jumbo 30-year loan at 7.21% for illustration only, a home in West Lake Hills and Eanes ISD, a March 15, 2027 closing, a 20-page deed of trust, the seller paying the owner's policy, and five months of tax reserves including the cushion. ZIP 78746 also includes parts of the City of Austin, Rollingwood, and unincorporated Travis County, each with a different tax stack, so your address matters.
+
+:::compare-table
+Buyer line item | Amount | Basis
+Loan title policy, issued with owner's policy | $100.00 | TDI R-5
+T-19 endorsement on the loan policy | $358.75 | TDI R-29, 5% of $7,175
+Guaranty fee, loan policy | $3.00 | TDI Section VI
+Recording, 20-page deed of trust (assumed) | $101.00 | Travis County Clerk fees
+Prepaid interest, 17 days | $4,969.96 | Loan x 7.21% / 365 x 17
+Tax reserves, 5 months with homestead (assumed) | $10,430.00 | $25,032 / 12 x 5
+**Calculable subtotal** | **$15,962.71** | About 0.9% of price
+Less estimated seller tax credit, Jan 1 to Mar 15 | -$5,075.00 | TREC Paragraph 13; seller had homestead
+Not priced here: jumbo lender fees, appraisal, half the escrow fee, survey if new, insurance premium and reserves, other endorsements, HOA charges | Get quotes | No neutral source
+:::
+
+Sources: Same as Example 1, using the West Lake Hills and Eanes ISD rates and exemptions above. Jumbo pricing is lender-specific, and Freddie Mac's average is for conforming loans, so treat the rate as a placeholder. Illustrative: my arithmetic on my stated assumptions.
+
+If you pay the owner's policy, add $8,677 plus $3. The survey amendment adds $433.85, and on a large or sloped lot I would want it. Without the homestead, five months of tax reserves would be about $11,712. Your down payment would be $370,000. For more on this market, read my [78746 luxury homes guide](/blog/78746-luxury-homes-guide-for-smart-buyers) and my [Westlake Hills community page](/communities/westlake-hills).
+
+## How are closing costs in Texas different for cash buyers, VA buyers, and new construction?
+
+**Cash buyers.** With no loan, there are no lender fees, no loan title policy, no lender-required endorsements, no prepaid interest, and no escrow reserves. The TREC resale contract still splits the escrow fee, still prorates taxes and dues, and still uses the owner's policy checkbox. P-65's owner's policy requirement applies when a lender's policy is issued, so a cash buyer is not forced into the rejection form, but in my opinion an owner's policy matters even more when you have no lender's title review alongside yours. A cash buyer's owner's policy is priced from the same TDI schedule ([TDI rates](https://tdi.texas.gov/title/titlerates2026.html); [TDI P-65](https://tdi.texas.gov/title/titlem4m.html)).
+
+**VA buyers.** The VA funding fee on a first-use purchase loan is 2.15% with less than 5% down, 1.5% with 5% or more, and 1.25% with 10% or more; after first use, the less-than-5% tier is 3.3% ([VA](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)). VA also says the buyer and seller can negotiate who pays closing costs, and the 4% concession limit discussed above applies.
+
+**New construction.** Builders often use their own contract or a different TREC form, so the expense, title, and survey paragraphs may read differently from the resale form I quote here. Read who pays the owner's policy and whether the builder requires its own escrow or title arrangements, and compare the builder's incentive as a closing cost credit against a price or rate offer.
+
+**Assumable loans.** If you take over a seller's FHA or VA loan, closing costs follow a different path. My guide to the [assumable mortgage in Austin](/blog/assumable-mortgage-austin) covers it.
+
+## How do you compare the Loan Estimate and the Closing Disclosure?
+
+The two federal forms are your best defense against surprises. The lender must give you a Loan Estimate within three business days of your application ([CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/)). You must receive the Closing Disclosure at least three business days before closing ([CFPB](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/)).
+
+My side-by-side routine:
+
+- **Origination charges (Section A).** These are zero tolerance. If they rose, ask what changed circumstance justified it.
+
+- **Services you cannot shop for (Section B).** Usually the appraisal and credit report. Also zero tolerance unless a valid change occurred.
+
+- **Services you can shop for (Section C).** Title and settlement services usually sit here. If you used the lender's list, the 10% rule applies to the group.
+
+- **Taxes and other government fees (Section E).** Recording fees, with no transfer tax line in Texas.
+
+- **Prepaids and initial escrow (Sections F and G).** No tolerance limit, so check the closing date, the daily interest, the insurance premium, and the number of reserve months.
+
+- **Credits and adjustments.** Find your earnest money, option fee, seller credit, and tax proration. If one is missing, call the escrow officer that day.
+
+Source for the tolerance groups: [Regulation Z, 12 CFR 1026.19(e)(3)](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/). Section letters reflect the standard federal forms.
+
+## How can you lower closing costs in Austin?
+
+These are my opinions, based on the rules above.
+
+- **Shop the lender, on the same day.** Lender fees are the largest variable, and two Loan Estimates pulled the same day are the only fair comparison.
+
+- **Ask for a written escrow fee sheet.** TDI says escrow fees differ between agents and invites you to shop ([TDI title FAQ](https://tdi.texas.gov/title/titlefaqs.html)). Premiums do not differ, so do not waste time shopping those.
+
+- **Negotiate the checkboxes.** Owner's policy, survey amendment, survey option, and the HOA transfer cap are all negotiable blanks in TREC forms.
+
+- **Ask for a seller credit sized to your loan's cap.** Know your program's limit before you write the number.
+
+- **Reuse the survey when you can.** An acceptable existing survey with a T-47 or T-47.1 can save the cost of a new one.
+
+- **Pick the closing date with intent.** A later closing in the month lowers prepaid interest; the closing date also sets the tax proration.
+
+- **Check assistance programs.** Some Austin and Texas programs help with closing costs; my [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin) lists them.
+
+## What does this guide not tell you?
+
+I did not give typical amounts for lender fees, appraisals, surveys, inspections, escrow fees, or homeowners insurance, because I could not find neutral, current sources for them in Austin. My worked examples use labeled assumptions for the closing date, loan structure, page counts, and reserve months; your lender and title company will use your facts. Title premiums use TDI's March 1, 2026 schedule, which can change. Tax estimates assume appraised value equals price, which is rarely exact, and condominium resale fees follow statutes I did not review. For a full picture of timing in today's market, my piece on [whether it is a good time to buy in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) adds context.
+
+## Frequently asked questions
+
+:::faq
+Q: How much are closing costs in Texas for a buyer?
+A: There is no official Texas average. On my illustrative Austin median example, the calculable items, including the title loan policy, endorsement, recording, prepaid interest, and tax reserves, total about $5,802, roughly 1.0% of price, before lender, appraisal, escrow, survey, and insurance quotes. Your Loan Estimate gives your real number within three business days.
+
+Q: Who pays closing costs in Texas, the buyer or the seller?
+A: Both. The TREC resale contract has the buyer pay loan costs, recording fees, prepaid items, and half the escrow fee, while the seller pays lien releases, the tax certificate, deed preparation, and the other half. The owner's title policy and any seller credit are negotiated in the contract.
+
+Q: Is title insurance required in Texas?
+A: Texas law does not require it, but TDI notes your lender will require a loan policy. When a lender's policy is issued on a home purchase, the title agent must also issue an owner's policy unless you reject it in writing on Form T-56 at or before closing.
+
+Q: Who pays for title insurance in Texas?
+A: The contract decides. The TREC resale form has a checkbox putting the owner's policy at the seller's or buyer's expense, and the buyer pays the loan policy and lender-required endorsements. TDI sets the premium, so every title company charges the same amount, and the parties negotiate who pays it.
+
+Q: Does Texas have a real estate transfer tax?
+A: No. Since SJR 1 passed in 2015, the Texas Constitution bars any law enacted after January 1, 2016 that imposes a transfer tax on a sale of fee simple title to real property. Government charges on a typical Austin purchase are mainly county recording fees and the tax certificate.
+
+Q: How much are closing costs in Texas for a cash buyer?
+A: Usually less than with a loan. A cash buyer skips lender fees, the loan title policy, prepaid interest, and escrow reserves. You still have your share of the escrow fee, tax and dues prorations, any HOA charges, and possibly the owner's policy, which costs $3,084 at $566,485 under TDI's 2026 rates.
+
+Q: Can the seller pay my closing costs in Texas?
+A: Yes, if you negotiate a credit in Paragraph 12A(1)(b) of the TREC contract and your loan allows it. Fannie Mae limits contributions to 3%, 6%, or 9% by loan-to-value, FHA allows up to 6%, and VA limits concessions to 4% without limiting credits for loan closing costs.
+
+Q: What is the difference between a Loan Estimate and a Closing Disclosure?
+A: The Loan Estimate comes within three business days of your application and estimates your rate and costs. The Closing Disclosure arrives at least three business days before closing with final numbers. Federal tolerance rules limit how much certain fees can rise between them, so compare the two line by line.
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), City of Austin and ZIP 78746 market statistics, 12 months ending November 30, 2026, pulled December 6, 2026
+
+- [Texas Department of Insurance, Title Insurance Basic Premium Rates](https://tdi.texas.gov/title/titlerates2026.html), effective March 1, 2026
+
+- [Texas Department of Insurance, Title insurance FAQ](https://tdi.texas.gov/title/titlefaqs.html) and [Loan Policy](https://tdi.texas.gov/title/loan-policy.html)
+
+- [TDI Basic Manual of Title Insurance, Section III rate rules](https://www.tdi.texas.gov/title/titlem3b.html) and [continued](https://www.tdi.texas.gov/title/titlem3c.html) (R-5, R-11, R-16, R-29, R-30)
+
+- [TDI Basic Manual, Section IV, P-65](https://tdi.texas.gov/title/titlem4m.html)
+
+- [TDI Basic Manual, Section VI, Guaranty Fee](https://www.tdi.texas.gov/title/titlemm6.html)
+
+- [TREC residential resale contract, TREC No. 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf), version 05-04-2026
+
+- [TREC Addendum for Property Subject to Mandatory Membership in a Property Owners Association, TREC 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)
+
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+- [Texas Property Code §207.003](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=207.003)
+
+- [Texas Tax Code §31.08](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.31.htm#31.08)
+
+- [SJR 1, 84th Texas Legislature, enrolled](https://capitol.texas.gov/tlodocs/84R/billtext/html/SJ00001F.htm)
+
+- [Travis County Clerk, recording fee information](https://countyclerk.traviscountytx.gov/departments/recording/fee-information/)
+
+- [Travis County Tax Office, important dates](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)
+
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+
+- [Austin Community College, Annexation](https://offices.austincc.edu/community-and-government-affairs/annexation/)
+
+- [CFPB, Regulation Z, 12 CFR 1026.19](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/) and [Regulation X, 12 CFR 1024.17](https://www.consumerfinance.gov/rules-policy/regulations/1024/17/)
+
+- CFPB: [Loan Estimate](https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/), [Closing Disclosure](https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/), and [removing PMI](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/)
+
+- [Fannie Mae Selling Guide B3-4.1-02, Interested Party Contributions](https://selling-guide.fanniemae.com/sel/b3-4.1-02/interested-party-contributions-ipcs)
+
+- [HUD Handbook 4000.1](https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh.pdf) and [HUD Mortgagee Letter 2023-05](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf)
+
+- [U.S. Department of Veterans Affairs, VA funding fee and loan closing costs](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)
+
+- [FHFA, conforming loan limit values for 2027](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)
+
+- [Freddie Mac Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), December 3, 2026
+
+## Planning a purchase in Austin?
+
+If you want a closing cost estimate built for a specific home, I can pull the tax units for the address, price the title items, and help you size a seller credit to your loan program before you write the offer. [Contact me](/contact) for a private consult, or browse homes on my [buy page](/buy).
+
+This article is not financial, tax, insurance, or legal advice. Fees, premiums, rates, taxes, and forms change, and every property and loan is different. Confirm loan costs with a licensed lender, title and escrow charges with your title company, taxes with the appraisal district or a licensed tax professional, and coverage with a licensed insurance agent, and consult a licensed Texas attorney about contract rights. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+:::cta
+heading: Plan Your Austin Purchase
+subheading: Review the property, the terms and the cash needed to close.
+button: Start a conversation
+href: /contact
+:::
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
+
   {
     id: "first-time-home-buyer-austin",
     title: "First-Time Home Buyer Austin: 2026 Programs and Costs",
@@ -576,6 +1105,8 @@ These are patterns I see, so treat this section as my opinion.
 - **Ignoring resale and HOA rules on condos.** Lower-priced condos can carry dues and rental limits. Read the documents during the option period.
 
 If you are also comparing renting with buying, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide shows how housing fits the whole budget, and [how to buy a home in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026) covers negotiation tactics.
+
+For a line-by-line cash-to-close budget, my [closing costs in Texas guide](/blog/closing-costs-in-texas) separates state-set title premiums from quoted fees, tax reserves and seller credits.
 
 ## What does this guide not tell you?
 
@@ -2259,6 +2790,8 @@ This article is general information for Austin sellers and buyers. It is not leg
 - A seller-paid buydown can cut early monthly principal and interest more than using the same dollars as a list-price reduction, but it does not automatically help a buyer who cannot qualify at the note rate, and unused funds are not automatically returned to the seller if the buyer refinances.
 
 For pricing and timing, see [how to prepare your house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin), [the cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin), and [the best time to sell a house in Austin](/blog/best-time-to-sell-a-house-austin). For rate and financing context I have already covered elsewhere, use [how mortgage rates affect the Austin market](/blog/austin-mortgage-rate-impact) and [assumable mortgages in Austin](/blog/assumable-mortgage-austin). This post focuses on seller-paid buydowns, not those topics.
+
+Before sizing a seller credit, compare it with the buyer's actual expenses in my [closing costs in Texas guide](/blog/closing-costs-in-texas), including title premiums, escrow reserves and loan-program limits.
 
 ## Where do mortgage rates actually stand in 2026?
 
@@ -12849,6 +13382,8 @@ Quick answer: Selling a house in Austin in 2026 typically costs 4.5 to 7 percent
 
 One line item that does not appear in that list is a seller-paid rate buydown, a financing concession that lowers the buyer's mortgage payment instead of the sale price. Funded from proceeds at closing, it typically runs under 2 percent of the price. See [seller-paid rate buydowns in Austin](/blog/seller-paid-rate-buydown-austin) for the worked examples and the loan-program caps.
 
+For the other side of the settlement statement, my [Texas buyer closing costs guide](/blog/closing-costs-in-texas) explains the contract's expense split and how a seller contribution affects cash to close.
+
 ## The Commission Is Still the Whole Ballgame
 
 Everything else in this article combined is smaller than the agent compensation decision. So start here.
@@ -21099,6 +21634,8 @@ For how property tax fits into the overall cost of daily life here, read my guid
 Property taxes are one of the most important financial considerations for homeowners and real estate investors in Austin, Texas. While Texas's absence of a state income tax is a major draw for relocating buyers, the state's reliance on property taxes to fund local services means that property tax rates in Austin are among the higher in the nation. Understanding how property taxes work, what exemptions are available, and how to manage your tax liability is essential for making informed real estate decisions.
 
 For a central Austin example with five taxing units and a worked annual estimate before exemptions, see the tax section in our [Clarksville neighborhood guide](/blog/living-in-clarksville-austin).
+
+Buying a home? My [closing costs in Texas guide](/blog/closing-costs-in-texas) shows how tax prorations and starting escrow reserves affect the cash you need at closing, with Austin and West Lake Hills examples.
 
 ## How Austin Property Taxes Are Calculated
 

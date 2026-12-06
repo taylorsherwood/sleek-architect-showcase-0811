@@ -59,7 +59,7 @@
 .ev-about .ev-team-rule { border-top: 1px solid #D6D6D6; }
 .ev-about .ev-founder-second { padding-top: 96px; }
 .ev-about .ev-founder-second > div { grid-column: 1; }
-.ev-about .ev-founder-second > img { grid-column: 3; }
+.ev-about .ev-founder-second > img { grid-column: 3; width: 78%; max-width: 520px; aspect-ratio: 1188 / 1370; object-fit: cover; object-position: center top; justify-self: center; }
 
 .ev-about .ev-h2-gap { max-width: 720px; margin-bottom: 64px; }
 .ev-about .ev-principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
@@ -119,7 +119,7 @@
   .ev-about .ev-founder, .ev-about .ev-place { grid-template-columns: 1fr; gap: 40px; }
   .ev-about .ev-founder > img, .ev-about .ev-founder > div, .ev-about .ev-place > div:first-child, .ev-about .ev-place-photos { grid-column: 1; }
   .ev-about .ev-founder-second { padding-top: 56px; }
-  .ev-about .ev-founder-second > img { order: -1; }
+  .ev-about .ev-founder-second > img { order: -1; width: 88%; max-width: 380px; }
   .ev-about .ev-quote { padding: 72px 24px; }
   .ev-about .ev-quote blockquote { font-size: 24px; }
   .ev-about .ev-place-photos img:first-child { height: 260px; }

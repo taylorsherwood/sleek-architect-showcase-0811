@@ -6,6 +6,7 @@ import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { createFAQSchema, createBreadcrumbSchema } from "@/components/SchemaMarkup";
 import { testimonials } from "@/components/Testimonials";
 import taylorAboutHeadshot from "@/assets/taylor-about-headshot.jpg.asset.json";
+import heatherAboutHeadshot from "@/assets/heather-rupert.webp.asset.json";
 import lakeBandVideo from "@/assets/about-lake-band.mp4.asset.json";
 import lakeBandPoster from "@/assets/about-lake-band-poster.jpg.asset.json";
 import heroPhoto from "@/assets/about-hero-dusk-house.webp";
@@ -144,6 +145,17 @@ const About = () => (
             <p className="ev-body ev-muted">Most of the biggest deals he's closed never touched the MLS. That isn't a sales line. It's how the top of this market works: quietly, between people who trust each other. Taylor sets the strategy on every deal. The team makes sure nothing gets dropped.</p>
             <Link to="/taylor-sherwood" className="ev-link">Meet Taylor Sherwood</Link>
           </div>
+        </div>
+        <div className="ev-wrap"><div className="ev-team-rule" aria-hidden="true" /></div>
+        <div className="ev-wrap ev-section ev-founder ev-founder-second">
+          <div>
+            <p className="ev-kicker">Heather Rupert, New Homes Advisor</p>
+            <h2 id="about-heather-title">She knows what the builder isn't telling you.</h2>
+            <p className="ev-body">Heather has spent more than a decade selling new construction across Austin, from master-planned communities on the east side to custom lots in the Hill Country. She has walked hundreds of model homes and knows which upgrades hold value and which ones are just marketing.</p>
+            <p className="ev-body ev-muted">Buying new is not buying resale. The lot premium, the builder's contract, the timeline, the punch list. Heather has sat on both sides of that table, and she reads the fine print before you sign it.</p>
+            <Link to="/contact" className="ev-link">Work with Heather</Link>
+          </div>
+          <OptimizedImage src={heatherAboutHeadshot.url} alt="Heather Rupert, new homes advisor at Echelon Property Group" width={1188} height={1230} />
         </div>
       </section>
 

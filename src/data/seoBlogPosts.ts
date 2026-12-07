@@ -232,7 +232,480 @@ import blogFirstTimeBuyerHero from "@/assets/blog/first-time-home-buyer-austin.w
 
 import blogClosingCostsHero from "@/assets/blog/closing-costs-in-texas.webp.asset.json";
 
+import blogAustinVsSanAntonioHero from "@/assets/blog/austin-vs-san-antonio.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "austin-vs-san-antonio",
+    title: "Austin vs San Antonio for Homebuyers: 2026 Data Comparison",
+    metaTitle: "Austin vs San Antonio Homebuyers 2026 | Echelon Property Group",
+    excerpt: "Compare Austin and San Antonio home prices, 2026 property taxes, monthly payments, living costs, wages and the I-35 corridor, with matched sources and labeled assumptions.",
+    author: "Taylor Sherwood",
+    date: "2026-12-07",
+    dateModified: "2026-12-07",
+    readTime: "26 min read",
+    category: "RELOCATION",
+    keywords: "Austin vs San Antonio, Austin vs San Antonio home prices, Austin vs San Antonio cost of living, moving to Austin or San Antonio, Austin San Antonio property taxes, Austin San Antonio corridor",
+    aboutPlaces: ["Austin, Texas", "San Antonio, Texas", "West Lake Hills, Texas", "Alamo Heights, Texas", "New Braunfels, Texas"],
+    imageAlt: "San Antonio River Walk stone bridge beside the Austin skyline over Lady Bird Lake",
+    imageCaption: "Austin and San Antonio comparison. AI-generated illustration supplied by Echelon Property Group.",
+    relatedPostIds: ["austin-vs-dallas", "cost-of-living-in-austin", "closing-costs-in-texas", "first-time-home-buyer-austin", "best-austin-suburbs-2026"],
+    image: blogAustinVsSanAntonioHero.url,
+    heroImage: blogAustinVsSanAntonioHero.url,
+    content: `Austin vs San Antonio is mostly a price question. The City of San Antonio median sale price is $260,144 versus $533,639 in the City of Austin, so Austin costs about twice as much (Agent Intel (Redfin Data Center), pulled December 7, 2026). San Antonio's overall price level is lower too: 94.7 versus 98.1 on [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index.
+
+This article is general information for people choosing between the Austin and San Antonio metros. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- **San Antonio costs about half as much to buy.** The City of San Antonio median is $260,144 and the City of Austin median is $533,639 for the 12 months ending October 31, 2026. At the metro level, Austin is about 38.2% higher, $421,987 versus $305,325 (Agent Intel (Redfin Data Center), pulled December 7, 2026; my arithmetic).
+
+- **Austin corrected more, and San Antonio barely moved.** The Austin metro median is 16.4% below its October 2022 window. The San Antonio metro is 4.8% below its February 2023 high point in the same data.
+
+- **San Antonio's tax rate is higher, but its bills are lower on typical homes.** The 2026 stack I priced is $2.329964 per $100 in San Antonio and Northside ISD versus $2.121064 in Austin and Austin ISD. On a same-priced $400,000 homestead, my illustrative San Antonio bill is higher, about $582 a month versus $526.
+
+- **Everyday costs are lower in San Antonio, and rents are much lower.** BEA's 2024 all-items index is 94.7 in San Antonio and 98.1 in Austin. The housing rents index is 94.6 versus 120.4.
+
+- **Austin pays more and has lower unemployment.** BLS reports average weekly wages of $1,808 in the Austin metro and $1,266 in San Antonio for the second quarter of 2026, and October 2026 unemployment of 3.7% versus 4.3% (preliminary).
+
+- **Buyers have room in both, and more of it in Austin.** In the City of Austin, 72.2% of homes sold below the final list price, compared with 60.8% in the City of San Antonio.
+
+I wrote a companion piece on [Austin vs Dallas](/blog/austin-vs-dallas) using the same method, so you can read the three Texas metros side by side. If you are leaning toward Austin, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide breaks down the local budget line by line.
+
+## How do you compare Austin and San Antonio fairly?
+
+You compare like with like: one data source, one geography level, and one set of dates. Here is how I set this comparison up.
+
+**Geography.** The City of Austin and the City of San Antonio are the core cities, each surrounded by suburbs. I compare city to city and metro to metro and do not mix the two.
+
+**Housing data.** Agent Intel's MLS data comes from Unlock MLS, which covers the Austin area. When I searched San Antonio on December 7, 2026, Agent Intel returned no Unlock MLS market for it. So for every head-to-head housing table I use Agent Intel's national data, which Agent Intel attributes to the Redfin Data Center and which covers both metros the same way. Its latest 12-month window ends October 31, 2026. I use the Unlock MLS data only in the Austin-only section.
+
+**Other data.** For prices, taxes, wages, and utilities I use the Bureau of Economic Analysis, the Bureau of Labor Statistics, the Texas Comptroller, the Travis County Tax Office, Bexar County, ERCOT, the MIT Living Wage Calculator, and Freddie Mac.
+
+**Metro names.** BLS and BEA call the metros Austin-Round Rock-San Marcos and San Antonio-New Braunfels. The BLS San Antonio tables cover Atascosa, Bandera, Bexar, Comal, Guadalupe, Kendall, Medina, and Wilson counties, and the Austin tables cover Bastrop, Caldwell, Hays, Travis, and Williamson ([BLS San Antonio](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_sanantonio_table.htm); [BLS Austin](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm)).
+
+## How do Austin and San Antonio home prices compare?
+
+San Antonio is much less expensive at both levels, and the gap is widest between the core cities. Here are the 12 months ending October 31, 2026.
+
+:::compare-table
+Measure (12 months to Oct 31, 2026) | City of Austin | City of San Antonio | Austin metro | San Antonio metro
+Median sale price | $533,639 | $260,144 | $421,987 | $305,325
+Change vs prior 12 months | -1.56% | -0.15% | -3.21% | -0.46%
+Median price per square foot | $302 | $152 | $208 | $159
+Homes sold | 9,473 | 10,922 | 31,377 | 32,468
+Active listings | 4,585 | 5,486 | 14,879 | 16,161
+Months of inventory | 5.70 | 6.03 | 5.72 | 6.07
+Median days on market | 69 | 75 | 84 | 87
+Sale price as % of final list price | 96.8% | 96.6% | 97.2% | 97.3%
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 7, 2026. All residential property types.
+
+What the table says:
+
+- **Core city prices.** The City of Austin median is $273,495 higher, about 105.1% (my arithmetic). Per square foot, Austin is $302 and San Antonio is $152, about 98.7% higher in Austin. That is the single biggest difference between these two markets.
+
+- **Metro prices.** The metro gap is $116,662, about 38.2% (my arithmetic). The San Antonio metro median sits above the City of San Antonio median, while Austin's sits below its city median. In plain terms, San Antonio's suburbs are pricier than its core city, and Austin's are cheaper than its core city.
+
+- **Market size.** The two metros closed a similar number of sales, about 31,000 to 32,000 each, and San Antonio had slightly more active listings. Neither market is thin.
+
+- **Direction.** All four medians fell slightly over the year. Austin's drops were larger.
+
+Medians describe what sold, not what any one house is worth. A median can move because a different mix of homes sold. For a ZIP-level view of Austin, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+### What does the Austin MLS data show?
+
+The Austin-area MLS data runs a month later and adds detail. I pulled it on December 7, 2026 for the 12 months ending November 30, 2026.
+
+:::compare-table
+Austin area (12 months to Nov 30, 2026) | City of Austin | Austin metro (5 counties)
+Median sale price | $565,833 | $420,000
+Change vs prior 12 months | -1.59% | -3.45%
+Closed sales | 10,598 | 31,090
+Active listings | 3,989 | 12,456
+Months of inventory | 4.98 | 5.12
+Median days on market | 42 | 56
+Sale price vs asking | 3.07% below | 2.73% below
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 7, 2026. Residential property. The metro covers Bastrop, Caldwell, Hays, Travis, and Williamson counties.
+
+The City of Austin median is higher here ($565,833) than in the national data ($533,639). The sources define markets differently, cover different months, and count property types differently, which is why I compare San Antonio only with the national-data Austin figures. For what these numbers mean for timing, read [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) and my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027).
+
+## How much house does the same budget buy?
+
+Price per square foot turns the medians into something you can picture. Here is what a fixed budget buys at each market's median price per square foot.
+
+:::compare-table
+Budget | City of Austin ($302/sq ft) | City of San Antonio ($152/sq ft) | Austin metro ($208/sq ft) | San Antonio metro ($159/sq ft)
+$400,000 | about 1,325 sq ft | about 2,632 sq ft | about 1,923 sq ft | about 2,516 sq ft
+$600,000 | about 1,987 sq ft | about 3,947 sq ft | about 2,885 sq ft | about 3,774 sq ft
+:::
+
+Source: Median sale price per square foot from Agent Intel (Redfin Data Center), pulled December 7, 2026, 12 months to October 31, 2026. Illustration only: budget divided by the median price per square foot (my arithmetic). Real homes vary with age, lot, condition, and location.
+
+In the core cities, the same budget buys roughly twice the space in San Antonio. At the metro level the difference is closer to 30%, because Austin's suburbs are priced much closer to San Antonio's. If space per dollar is your main goal and you are open to Austin's suburbs, the gap is smaller than the city medians suggest.
+
+## Which market has fallen more since 2022?
+
+Austin has corrected far more. San Antonio's medians have stayed in a narrow band for four years.
+
+:::compare-table
+12 months ending | City of Austin | City of San Antonio | Austin metro | San Antonio metro
+Sep 30, 2022 | $591,250 | $271,981 | $503,156 | $316,109
+Oct 31, 2022 | $592,219 | $274,138 | $504,656 | $317,775
+Feb 28, 2023 | $583,500 | $276,300 | $494,823 | $320,696
+Oct 31, 2023 | $548,250 | $269,988 | $456,875 | $313,722
+Oct 31, 2024 | $540,203 | $261,748 | $442,103 | $307,324
+Oct 31, 2025 | $542,078 | $260,543 | $435,997 | $306,734
+Oct 31, 2026 | $533,639 | $260,144 | $421,987 | $305,325
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 7, 2026. Median sale price, rolling 12-month windows. The earliest window in my pull ends September 30, 2022, so earlier highs are not shown.
+
+Reading the history:
+
+- **Austin fell from a higher peak.** The City of Austin median is 9.9% below its October 2022 window, and the Austin metro is 16.4% below (my arithmetic).
+
+- **San Antonio peaked later and fell less.** Both San Antonio series hit their highs in the February 2023 window. The city is 5.8% below that point and the metro is 4.8% below (my arithmetic).
+
+- **The Austin premium shrank.** In the October 2022 window, the City of Austin median was about 116.0% above San Antonio's, and the Austin metro was about 58.8% above. Today those gaps are about 105.1% and 38.2% (my arithmetic).
+
+None of this predicts what happens next. A market that fell more is not guaranteed to rise more. It does mean an Austin buyer today is paying less relative to 2022 than a San Antonio buyer is.
+
+## Which city gives buyers more room to negotiate?
+
+Both cities give buyers room. Austin sellers cut and wait more often, while San Antonio homes take slightly longer to sell.
+
+:::compare-table
+Negotiation signal (12 months to Oct 31, 2026) | City of Austin | City of San Antonio
+Sale price as % of original list price | 93.0% | 92.6%
+Share sold below final list price | 72.2% | 60.8%
+Share sold above final list price | 12.5% | 14.0%
+Share of active inventory listed over 60 days | 60.2% | 60.7%
+Age of inventory (days) | 80 | 81
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 7, 2026. "Age of inventory" and "inventory over 60 days" are Agent Intel's national-data measures.
+
+My read: the two markets have almost the same amount of stale inventory, but they discount differently. In Austin, about seven in ten sales closed under the final list price. In San Antonio, about six in ten did, and the original-list discount is slightly deeper. That pattern suggests San Antonio sellers tend to cut list prices earlier, so the final price is closer to what sells, while Austin sellers more often negotiate at the table. Those are averages. The house you want may behave differently.
+
+The TREC contract forms are the same statewide, so the option period, financing addendum, and seller credit terms work the same in both cities. My [Austin home inspection checklist](/blog/austin-home-inspection-checklist) and my guide to a [seller-paid rate buydown in Austin](/blog/seller-paid-rate-buydown-austin) apply on either side of the drive.
+
+## How do the top-priced enclaves compare?
+
+The luxury tiers are far apart. Agent Intel's national data ranks Rollingwood first among Austin metro cities by median sale price, at $3,707,998, and Hill Country Village first in the San Antonio metro, at $2,299,131. Both are very small markets. Here are two better-known enclaves with more sales.
+
+:::compare-table
+12 months to Oct 31, 2026 | West Lake Hills (Austin metro) | Alamo Heights (San Antonio metro)
+Median sale price | $2,434,405 | $701,830
+Change vs prior 12 months | -0.72% | -6.42%
+Median price per square foot | $702 | $313
+Homes sold | 48 | 96
+Months of inventory | 5.33 | 6.00
+Median days on market | 82 | 72
+Sale price as % of final list price | 93.7% | 95.5%
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 7, 2026. In the same data, West Lake Hills ranks third and Alamo Heights eighth by median sale price among cities in their metros.
+
+The depth of the top tier differs too. The 10th-ranked city by median price is Bee Cave at $865,974 in the Austin metro and Lake Dunlap at $679,711 in the San Antonio metro (Agent Intel (Redfin Data Center), pulled December 7, 2026). Small samples move medians sharply, so read these as price levels, not trends. For the Austin side, see my [Rollingwood vs West Lake Hills comparison](/blog/rollingwood-vs-westlake-hills), my [Westlake Hills community page](/communities/westlake-hills), and my [Austin luxury market trends for 2026](/blog/austin-luxury-market-trends-2026).
+
+## What about the I-35 corridor between the two?
+
+Many buyers search the "Austin San Antonio corridor" because they are looking between the cities. In the federal metro definitions, Hays County, which includes Kyle and San Marcos, is part of the Austin metro, and Comal County, which includes New Braunfels, is part of the San Antonio metro ([BLS Austin](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm); [BLS San Antonio](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_sanantonio_table.htm)).
+
+:::compare-table
+12 months to Oct 31, 2026 | Kyle (Austin metro) | San Marcos (Austin metro) | New Braunfels (San Antonio metro)
+Median sale price | $297,572 | $310,087 | $334,337
+Change vs prior 12 months | -4.18% | -11.6% | +0.01%
+Median price per square foot | $157 | $177 | $171
+Homes sold | 804 | 823 | 1,383
+Months of inventory | 5.50 | 6.68 | 6.28
+Median days on market | 98 | 98 | 92
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 7, 2026.
+
+Two things stand out to me. First, all three corridor cities have higher medians than the City of San Antonio and far lower medians than the City of Austin. Second, Kyle and San Marcos, on the Austin side, are priced below New Braunfels, on the San Antonio side. San Marcos also shows the largest one-year drop in this post, which I would treat with care because a city median can shift with the mix of new construction that closed.
+
+One caution on sources: Agent Intel's Unlock MLS data also covers these cities, and its figures differ, especially for New Braunfels, where much of the activity may not run through the Austin-area MLS. That is another reason I stick to one source for comparisons. For more on Austin's suburbs, see my guide to the [best Austin suburbs](/blog/best-austin-suburbs-2026) and [where Austin homeowners are moving](/blog/where-austin-homeowners-are-moving).
+
+## How do property taxes compare in Austin and San Antonio?
+
+The 2026 combined rate I priced is higher in San Antonio. Because San Antonio homes cost less, the typical bill is still much lower. Texas has no state property tax, and each local taxing unit sets its own rate, so the address matters more than the city name.
+
+:::compare-table
+City of Austin and Austin ISD (2026) | Rate per $100 | City of San Antonio and Northside ISD (2026) | Rate per $100
+City of Austin | $0.579948 | City of San Antonio | $0.562880
+Austin ISD | $0.918400 | Northside ISD | $1.004900
+Travis County | $0.386210 | Bexar County | $0.285963
+ |  | Bexar County Road and Flood | $0.014036
+Travis Central Health | $0.132863 | University Health (hospital district) | $0.276235
+Austin Community College | $0.103643 | Alamo Community College District | $0.166650
+ |  | San Antonio River Authority | $0.019300
+**Combined** | **$2.121064** | **Combined** | **$2.329964**
+:::
+
+Sources: [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls); [Bexar County, 2026 Official Tax Rates and Exemptions](https://www.bexar.org/4299/2026-Official-Tax-Rates-Exemptions). Combined rates are my sums. Special districts such as a MUD, PID, or emergency services district can add to either total.
+
+I used Northside ISD because it is one of several large districts inside San Antonio. Others carry different rates in 2026: North East ISD is $0.975400 and San Antonio ISD is $1.155200 per $100 ([Bexar County](https://www.bexar.org/4299/2026-Official-Tax-Rates-Exemptions)). Check the district for any address you consider.
+
+Homestead exemptions on a primary residence:
+
+- **Austin:** Austin ISD $140,000 off school taxable value; City of Austin, Travis County, and Travis Central Health 20% of value; Austin Community College 1% of value ([TCAD 2026 Exemption Listing](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)).
+
+- **San Antonio:** Northside ISD $140,000; City of San Antonio, Bexar County, and University Health 20% (at least $5,000); Road and Flood $3,000 and 20%; Alamo Colleges 1% (at least $5,000); San Antonio River Authority 4% (at least $5,000) ([Bexar County](https://www.bexar.org/4299/2026-Official-Tax-Rates-Exemptions)).
+
+The $140,000 school exemption is a statewide amount, so it is the same in both. You must apply for a homestead exemption; it does not transfer from the seller. My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) and [Austin property taxes explained](/blog/austin-property-taxes-explained) cover the process, protests, and special districts.
+
+**Illustrative annual property tax**
+
+:::compare-table
+Scenario | City of Austin | City of San Antonio
+Each city's median, no exemptions | $11,319 on $533,639 | $6,061 on $260,144
+Each city's median, with homestead | $8,855 ($738 a month) | $4,051 ($338 a month)
+Same $400,000 home, with homestead | $6,314 ($526 a month) | $6,990 ($582 a month)
+:::
+
+Illustration only. My arithmetic, using the rates and exemptions above and treating the price as taxable value, which is a simplification because each appraisal district sets value. It excludes special districts, the homestead appraisal cap, over-65 and disability exemptions, and protest results.
+
+The last row is the one I would focus on if you are comparing similar homes. At the same price, the San Antonio bill is about 10.7% higher on these assumptions (my arithmetic). San Antonio is cheaper because homes cost less, not because taxes are lower.
+
+## What would the monthly payment be in each city?
+
+On my illustrative math, a median-priced home costs about $1,887 less a month in San Antonio than in Austin, before insurance.
+
+:::compare-table
+Illustrative monthly cost | City of Austin | City of San Antonio
+Median sale price (Agent Intel (Redfin Data Center)) | $533,639 | $260,144
+Down payment at 20% | $106,728 | $52,029
+Loan amount | $426,911 | $208,115
+Principal and interest at 7.21%, 30-year fixed | $2,901 | $1,414
+Property tax with homestead | $738 | $338
+**Subtotal before insurance and HOA dues** | **$3,639** | **$1,752**
+:::
+
+Illustration only. My arithmetic. The rate is Freddie Mac's 30-year national average of 7.21% from its [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) of December 3, 2026, the latest release as of this writing. It is not a quote. It excludes homeowners insurance, mortgage insurance, HOA dues, and utilities. Get insurance quotes for the specific address in either city.
+
+The down payment gap may matter even more than the monthly gap. At 20% down, the Austin median needs about $54,699 more cash at closing (my arithmetic), before closing costs. My guide to [closing costs in Texas](/blog/closing-costs-in-texas) explains the title premiums and other line items, which follow the same state rules in both cities. If you are buying your first home, see my [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin).
+
+## Is the cost of living lower in Austin or San Antonio?
+
+San Antonio is lower on both measures I use, and the housing gap is large. The Bureau of Economic Analysis Regional Price Parities compare price levels across places in the same year, with the U.S. at 100. The latest data year is 2024.
+
+:::compare-table
+BEA Regional Price Parities, 2024 (U.S. = 100) | Austin metro | San Antonio metro | Difference
+All items | 98.066 | 94.716 | Austin about 3.5% higher
+Housing rents | 120.361 | 94.575 | Austin about 27.3% higher
+:::
+
+Source: [BEA Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2024 data, via FRED ([Austin all items](https://fred.stlouisfed.org/data/RPPALL12420), [San Antonio all items](https://fred.stlouisfed.org/data/RPPALL41700), [Austin housing](https://fred.stlouisfed.org/data/RPPSERVERENT12420), [San Antonio housing](https://fred.stlouisfed.org/data/RPPSERVERENT41700)). Differences are my arithmetic.
+
+The housing index reflects rents, not purchase prices, but it points the same way as the sales data. Outside housing, the two metros are close: the all-items gap is much smaller than the rent gap, which tells me most of Austin's higher cost of living is housing.
+
+A second view comes from the MIT Living Wage Calculator, updated February 15, 2026, which estimates what one adult with no children needs before taxes to cover basic needs.
+
+:::compare-table
+MIT Living Wage, one adult, no children | Austin metro | San Antonio metro
+Hourly living wage | $23.71 | $20.33
+Annual pre-tax income needed | $49,322 | $42,296
+Annual housing cost in the model | $17,779 | $12,943
+Annual transportation cost in the model | $9,016 | $8,782
+:::
+
+Source: MIT Living Wage Calculator for [Austin](https://livingwage.mit.edu/metros/12420) and [San Antonio](https://livingwage.mit.edu/metros/41700), updated February 15, 2026. It is a basic-needs model, not a survey of spending, and it assumes renting.
+
+On that model, Austin needs about $7,026 more a year, and $4,836 of that difference is housing (my arithmetic).
+
+Taxes on spending and income are the same in both cities:
+
+- **Sales tax:** 8.25% in both. Austin adds 1% for the city and 1% for its transit authority to the 6.25% state rate. San Antonio adds 1.125% for the city, 0.5% for its transit authority, and 0.375% for its Advanced Transportation District, which rose from 0.25% on January 1, 2026 ([Comptroller, city rates](https://comptroller.texas.gov/taxes/sales/city.php); [Comptroller, transit rates](https://comptroller.texas.gov/taxes/sales/mta.php)).
+
+- **Income tax:** Texas has no state personal income tax ([Texas.gov](https://www.texas.gov/business-taxes/taxes)).
+
+## How do jobs and wages compare?
+
+Austin is the larger job market by payroll count, with higher wages and lower unemployment. These are BLS figures for the full metropolitan areas.
+
+:::compare-table
+BLS measure | Austin-Round Rock-San Marcos | San Antonio-New Braunfels
+Nonfarm payroll jobs, Oct 2026 (preliminary, not seasonally adjusted) | 1,432,600 | 1,199,800
+Change from Oct 2025 | up 1.8% | up 1.1%
+Unemployment rate, Oct 2026 (preliminary, not seasonally adjusted) | 3.7% | 4.3%
+Average weekly wage, 2nd quarter 2026 | $1,808 (up 7.0%) | $1,266 (up 3.8%)
+Professional and business services jobs, change from Oct 2025 | up 3.3% | up 6.4%
+Information sector jobs, change from Oct 2025 | down 3.0% | down 4.5%
+:::
+
+Sources: BLS metropolitan area data tables for [Austin](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm) and [San Antonio](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_sanantonio_table.htm), accessed December 7, 2026. Weekly wages come from the Quarterly Census of Employment and Wages for workers covered by unemployment insurance. Texas is $1,487 and the U.S. is $1,500 for the same quarter.
+
+At the county level, Travis County's average weekly wage was $1,958 and Bexar County's was $1,291 in the second quarter of 2026. The Austin metro average is about 42.8% higher than San Antonio's (my arithmetic), which is part of why Austin can carry higher home prices. San Antonio grew professional and business services faster over the year.
+
+What this means for a relocator: your own employer and field matter more than metro averages. A higher average wage does not mean your pay will be higher, and I cannot advise on career decisions. If you will work remotely or keep an Austin job, the price gap above is the number that matters most.
+
+## What if you own in Austin and plan to buy in San Antonio?
+
+Many people searching this topic already own in Austin. If that is you, the math has two sides: what you net from the Austin sale and what you need for the San Antonio purchase. The cost of selling in Texas follows the same contract forms and title rules in both cities, and my guide to the [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin) walks through the line items on the Austin side.
+
+Three planning points, in my opinion:
+
+- **Timing.** Decide whether you need to sell first or can carry both homes for a time. TREC publishes an Addendum for Sale of Other Property by Buyer, and your lender will tell you whether you qualify to own both.
+
+- **Taxes.** Your Austin homestead exemption does not move with you. File in Bexar or the correct county after you buy, and expect the first escrow analysis to adjust.
+
+- **Pricing.** Austin sellers face more competition from price cuts, with 72.2% of City of Austin sales closing below the final list price. Price to the market on day one rather than chasing it down.
+
+## How do utilities and flood risk compare?
+
+**Electricity.** Both cities are municipal utility areas. ERCOT's retail market overview lists Austin and San Antonio among the non-opt-in areas where customers do not choose their electricity provider ([ERCOT, Grid Insights: Retail Market](https://www.ercot.com/files/docs/2025/11/17/ERCOT-Grid-Insights-Retail-Market.pdf), November 2025). In both, you inherit the city utility's rate structure rather than shopping for a plan, which is a difference from Dallas, as I explain in my [Austin vs Dallas comparison](/blog/austin-vs-dallas). Ask the seller for 12 months of bills.
+
+**Water, trash, and drainage.** Each city sets its own fees, and they can vary by address. Ask for recent bills in either city.
+
+**Flood risk.** Flood risk exists in both metros and varies by address. Look up the property on [FEMA's Flood Map Service Center](https://msc.fema.gov/portal/home), read the seller's disclosure, and get an insurance quote before your option period ends. My guide to [Austin flood zones](/blog/austin-flood-zones-homebuyers) explains the local rules on the Austin side.
+
+**Commute.** I did not pull commute statistics for this post. Drive the route you would use at the hours you would use it, in either city.
+
+## Austin or San Antonio: which fits which buyer? (My view)
+
+This section is my opinion, based on the data above and my work as an Austin agent. I do not have a stake in which city you choose, and I represent buyers only in the Austin area.
+
+San Antonio may fit better if:
+
+- **Your top priority is the lowest price and the smallest down payment.** The City of San Antonio median is about half of Austin's, and price per square foot is $152 versus $302.
+
+- **You want lower everyday costs as well as housing.** San Antonio is lower on both BEA indexes and the MIT model.
+
+- **You can keep an income that does not depend on the local market.** The price gap is largest relative to the wage gap if your pay stays the same after you move.
+
+Austin may fit better if:
+
+- **Your career is tied to the Austin job market.** Austin's weekly wages are higher and its unemployment rate is lower.
+
+- **You want to buy after a larger correction.** The Austin metro median is 16.4% below its October 2022 window, while San Antonio's has barely moved.
+
+- **You want more negotiating leverage.** About 72% of City of Austin sales closed below the final list price.
+
+- **You want a home in a top-tier luxury enclave.** Austin's top tier is deeper and much higher priced, which matters if you are buying or selling at that level.
+
+The I-35 corridor may fit if you need access to both. Kyle and San Marcos sit in the Austin metro at prices close to San Antonio's suburbs. Test the commute before you commit.
+
+If I had to name one assumption behind this view, it is that both markets stay roughly balanced in 2027, with five to six months of inventory. If either tightens or softens sharply, the trade-off changes.
+
+## What should you check before choosing between Austin and San Antonio?
+
+Use this as a planning list, not as advice.
+
+- **Price the same kind of home in both.** Compare a specific size, age, and location, not the medians.
+
+- **Run the payment at today's rate.** Get a quote from a licensed lender for each price point.
+
+- **Look up the tax units at each address.** Check the appraisal district for the property, the school district, and any special district, and confirm the homestead exemptions.
+
+- **Get insurance quotes for each address.** Premiums vary by home, location, and coverage, and they are not in my payment table.
+
+- **Check flood risk.** Use FEMA's map and the seller's disclosure.
+
+- **Read HOA documents.** Dues and rules vary widely in both metros. My [HOA and POA guide](/blog/hoa-poa-guide-austin) explains what to request.
+
+- **Test the commute.** Drive it at the hours you will drive it.
+
+- **Review the contract forms.** TREC publishes the forms used in both cities at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+If you choose San Antonio, work with a licensed Texas agent who knows that market well. If you choose Austin, my [complete guide to moving to Austin](/blog/moving-to-austin-texas-complete-relocation-guide), my [Austin relocation planning guide](/blog/austin-relocation-guide-plan-research-settle), and my [living in Austin guide](/blog/living-in-austin-tx) are good next steps.
+
+## What does this comparison not tell you?
+
+- **Medians are not appraisals.** They describe a group of sales, not a specific home.
+
+- **The national data runs through October 31, 2026.** The Austin MLS data runs through November 30, 2026. Neither captures every private sale.
+
+- **BEA's latest year is 2024**, and its housing index covers rents.
+
+- **My tax and payment math is illustrative.** It uses one school district per city and the price as taxable value.
+
+- **I did not compare insurance premiums, school ratings, commute times, or crime statistics.** Insurance varies by address, and I leave the other topics to official sources you can check directly.
+
+- **Nothing here predicts prices.** No one can promise that either market will rise or fall.
+
+## Frequently asked questions
+
+:::faq
+Q: Is Austin more expensive than San Antonio?
+A: Yes. The City of Austin median sale price was $533,639 versus $260,144 in San Antonio for the 12 months ending October 31, 2026, per Agent Intel (Redfin Data Center). BEA's 2024 price index is also higher in Austin, 98.1 versus 94.7, and its housing rents index is 120.4 versus 94.6.
+
+Q: Is Austin or San Antonio cheaper?
+A: San Antonio is cheaper. Its city median price per square foot was $152 versus $302 in Austin, and the metro median was $305,325 versus $421,987. On my illustrative math, a median-priced San Antonio home costs about $1,887 less a month before insurance at a 7.21% rate.
+
+Q: What is the cost of living in Austin vs San Antonio?
+A: San Antonio is lower. BEA's 2024 all-items index is 94.7 versus 98.1 in Austin, about 3.5% lower. The MIT Living Wage Calculator puts one adult's pre-tax need at $42,296 in San Antonio and $49,322 in Austin, with housing making up most of that gap. Sales tax is 8.25% in both.
+
+Q: Is it better to live in Austin or San Antonio?
+A: It depends on what you value. San Antonio offers about half the city median price and lower everyday costs. Austin offers higher average wages, $1,808 versus $1,266 a week, lower unemployment, and a larger price correction since 2022. Compare similar homes, the payment, and your commute before you decide.
+
+Q: Should I move to Austin or San Antonio?
+A: Start with your job and budget. If your income is tied to Austin, its higher wages may offset higher prices. If your income travels with you, San Antonio's lower prices go further. In both cities, buyers have negotiating room, with five to six months of inventory in the latest Agent Intel data.
+
+Q: What should I know about moving from Austin to San Antonio?
+A: Expect lower prices but check taxes closely. San Antonio's 2026 rate stack I priced is $2.329964 per $100 versus $2.121064 in Austin, so a same-priced home can carry a higher bill. Electricity works the same way in both, through a city utility. You must file a new homestead exemption.
+
+Q: What is the Austin San Antonio corridor?
+A: It is the stretch of I-35 between the two metros. Kyle and San Marcos, in Hays County, belong to the Austin metro, and New Braunfels, in Comal County, belongs to the San Antonio metro. Their medians were $297,572, $310,087, and $334,337, per Agent Intel (Redfin Data Center).
+
+Q: Are Austin and San Antonio prone to flooding?
+A: Both metros have flood risk that varies by address, so check each property rather than the city. Look up the home on FEMA's Flood Map Service Center, read the seller's disclosure, and get a flood insurance quote during your option period. Flood coverage is usually separate from a standard homeowners policy.
+:::
+
+## Sources
+
+- Agent Intel (Redfin Data Center), national housing data for the City of Austin, City of San Antonio, Austin metro, San Antonio metro, West Lake Hills, Alamo Heights, Kyle, San Marcos, and New Braunfels, plus metro city rankings, 12-month windows from September 30, 2022 through October 31, 2026, pulled December 7, 2026
+
+- Agent Intel (Unlock MLS via MLS Grid), residential market statistics for the City of Austin and the Austin metro (Bastrop, Caldwell, Hays, Travis, and Williamson counties), 12 months ending November 30, 2026, pulled December 7, 2026
+
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), release of December 3, 2026
+
+- [U.S. Bureau of Economic Analysis, Regional Price Parities by State and Metro Area](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2024 data, via FRED: [Austin all items](https://fred.stlouisfed.org/data/RPPALL12420), [San Antonio all items](https://fred.stlouisfed.org/data/RPPALL41700), [Austin housing rents](https://fred.stlouisfed.org/data/RPPSERVERENT12420), [San Antonio housing rents](https://fred.stlouisfed.org/data/RPPSERVERENT41700)
+
+- U.S. Bureau of Labor Statistics, metropolitan area data tables for [Austin-Round Rock-San Marcos](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm) and [San Antonio-New Braunfels](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_sanantonio_table.htm), accessed December 7, 2026
+
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+
+- [Bexar County, 2026 Official Tax Rates and Exemptions](https://www.bexar.org/4299/2026-Official-Tax-Rates-Exemptions)
+
+- Texas Comptroller: [City Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/city.php) and [Transit Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/mta.php)
+
+- [Texas.gov, Taxes](https://www.texas.gov/business-taxes/taxes)
+
+- [ERCOT, Grid Insights: ERCOT Retail Market](https://www.ercot.com/files/docs/2025/11/17/ERCOT-Grid-Insights-Retail-Market.pdf), November 2025
+
+- MIT Living Wage Calculator: [Austin](https://livingwage.mit.edu/metros/12420) and [San Antonio-New Braunfels](https://livingwage.mit.edu/metros/41700), updated February 15, 2026
+
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+:::cta
+heading: Weighing a Move to Austin?
+subheading: Compare specific Austin homes, tax units and exemptions before you decide.
+button: Start a conversation
+href: /contact
+:::
+
+## Weighing a move to Austin?
+
+If you are deciding between Austin and San Antonio and want a second set of eyes on the Austin side, I can compare specific homes, check the tax units and exemptions at an address, and list the questions to take to your lender and insurance agent. [Contact me](/contact) for a private consult, or start with my [cost of living in Austin](/blog/cost-of-living-in-austin) guide.
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, utility charges, and premiums change, and every property and household is different. Confirm costs and taxes with the relevant agency or a licensed tax professional, confirm loan terms with a licensed lender, confirm coverage and price with a licensed insurance agent, and consult a licensed Texas attorney about contract rights. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "closing-costs-in-texas",
     title: "Closing Costs in Texas: 2026 Austin Buyer's Guide",
@@ -1580,6 +2053,8 @@ Q: Should I move to Austin or Dallas?
 A: It depends on your priorities. Dallas offers lower prices per square foot and a larger job market. Austin offers lower overall prices on BEA's index, a larger price correction since 2022, and lower unemployment. Compare the same kind of home, the payment at today's rate, and the commute you would drive.
 :::
 
+If San Antonio is the other city on your list, my [Austin vs San Antonio comparison](/blog/austin-vs-san-antonio) uses the same method and data dates.
+
 ## Sources
 
 - Agent Intel (Redfin Data Center), national housing data for the City of Austin, City of Dallas, Austin metro, Dallas metro, Fort Worth metro, West Lake Hills, Highland Park, and University Park, 12-month windows from September 30, 2022 through October 31, 2026, pulled December 4, 2026
@@ -1662,7 +2137,7 @@ This article is general information, not financial, tax, insurance, or legal adv
 - **Luxury and mid-market behave differently.** ZIP 78746 is up 2.93% over 12 months, Lakeway is down 2.58%, and the metro's $1M+ segment has 6.60 months of supply.
 - **Your timeline matters more than any forecast.** Fannie Mae's economists expect rates near 7.2% through 2027, and no one can promise otherwise. If the payment works at today's rate and you plan to stay, the market gives you room to negotiate. If it only works at a lower rate, waiting is a bet.
 
-Still deciding which city to buy in? My [Austin vs Dallas comparison](/blog/austin-vs-dallas) separates city and metro prices, tax bills and negotiating conditions before you choose a market.
+Still deciding which city to buy in? My [Austin vs Dallas comparison](/blog/austin-vs-dallas) and [Austin vs San Antonio comparison](/blog/austin-vs-san-antonio) separate city and metro prices, tax bills and negotiating conditions before you choose a market.
 
 I wrote this to answer the "should I" question directly with current data. For the full 2027 outlook, read my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027). For how to compete once you decide, see [how to buy a home in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026). If you are on the other side, my guide on [whether to sell now or wait](/blog/should-i-sell-my-house-now-or-wait-austin) covers it.
 
@@ -2044,7 +2519,7 @@ This article is general information for people weighing a move to Austin or a pu
 - On my illustrative math (20% down, Freddie Mac's 7.21% rate, the median price, and the 2026 homestead exemptions), principal, interest, and property tax on a City of Austin median home come to roughly $3,871 a month, before insurance, HOA dues, and utilities.
 - MIT's Living Wage Calculator, updated February 15, 2026, puts the pre-tax income needed for one adult at $49,322 in Austin, the lowest of the six places in my comparison.
 
-If Dallas is also on your shortlist, my [Austin vs Dallas homebuyer comparison](/blog/austin-vs-dallas) compares prices, property taxes, payments and job markets using matched sources and dates.
+If Dallas or San Antonio is also on your shortlist, my [Austin vs Dallas homebuyer comparison](/blog/austin-vs-dallas) and [Austin vs San Antonio comparison](/blog/austin-vs-san-antonio) compare prices, property taxes, payments and job markets using matched sources and dates.
 
 For neighborhood-level detail and lifestyle, see my [living in Austin guide](/blog/living-in-austin-tx). For price levels by ZIP, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code). This post focuses on what it costs to live here, by category, and how that compares with other places.
 
@@ -4027,7 +4502,7 @@ This article is for general information only. It is not legal advice, not a prop
     heroImage: blogLivingInAustinHero.url,
     content: `**Short answer:** Living in Austin, TX in 2026 means a city of just over one million people, no state personal income tax, long hot summers and a housing market that has cooled but is still expensive. City of Austin homes sold at a $570,000 median over the 12 months ending October 31, 2026, versus $423,850 across the metro.
 
-For a category-by-category budget, city comparisons, and a worked monthly ownership example, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin). If you are deciding between two Texas cities, my [Austin vs Dallas comparison](/blog/austin-vs-dallas) puts housing, taxes, jobs and commutes side by side.
+For a category-by-category budget, city comparisons, and a worked monthly ownership example, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin). If you are deciding between two Texas cities, my [Austin vs Dallas comparison](/blog/austin-vs-dallas) puts housing, taxes, jobs and commutes side by side. For the San Antonio side, see my [Austin vs San Antonio comparison](/blog/austin-vs-san-antonio).
 
 ## Key takeaways
 

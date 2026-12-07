@@ -659,9 +659,18 @@ const IntelInsert = ({ children, tight = false }: { children: ReactNode; tight?:
 
 const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentProps) => {
   const blocks = parseBlocks(content.replace(/^#{2,3}\s+Frequently asked questions\s*\n+(?=:::faq)/gim, ""));
-  const cityComparisonTable = articleId === "austin-vs-dallas"
-    ? blocks.find(block => block.type === "compare-table" && block.body.startsWith("Measure (12 months"))
-    : undefined;
+  const findTable = (prefix: string) =>
+    blocks.find(block => block.type === "compare-table" && block.body.startsWith(prefix));
+  const cityComparison = articleId === "austin-vs-dallas"
+    ? { body: findTable("Measure (12 months")?.body }
+    : articleId === "austin-vs-san-antonio"
+      ? {
+          body: [findTable("Measure (12 months")?.body, findTable("Negotiation signal (12 months")?.body].filter((b): b is string => !!b),
+          cities: ["City of Austin", "City of San Antonio"],
+          title: "Austin & San Antonio",
+          retrieved: "December 7, 2026",
+        }
+      : undefined;
   let glanceRendered = false;
 
   // ── Mid-article CTA insertion ──────────────────────────────────────
@@ -746,7 +755,7 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
 
   return (
     <div className="prose prose-lg max-w-none">
-      {cityComparisonTable && <CityMarketComparison body={cityComparisonTable.body} />}
+      {cityComparison?.body && cityComparison.body.length > 0 && <CityMarketComparison {...cityComparison} body={cityComparison.body} />}
       {blocks.map((block, idx) => {
         const rendered = (() => {
         switch (block.type) {

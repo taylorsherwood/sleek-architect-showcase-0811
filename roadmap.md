@@ -148,3 +148,7 @@
 # Texas closing costs buyer guide
 - [x] Add the supplied article and image with 12 complete tables, eight FAQs, source links and consultation invitation.
 - [x] Add four article and West Lake Hills backlinks, update the sitemap, test title premiums and worked examples; desktop and phone image, tables, FAQs and blog navigation verified.
+
+# Austin vs San Antonio guide
+- [x] Add supplied article and image with tables, FAQs, sources, CTA and backlinks; sitemap refreshed.
+- [x] Add paired Austin and San Antonio buyer-seller gauges at the top from the article data.

@@ -12,11 +12,13 @@ const ticks = Array.from({ length: TICK_COUNT }, (_, index) => ({
 function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | "balance" | "signals"> & { delay: number }) {
   const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(false);
+  const [reduced, setReduced] = useState(false);
 
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setReduced(true);
       setShown(true);
       return;
     }
@@ -34,17 +36,11 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
   }, []);
 
   const score = Math.max(0, Math.min(100, balance.score));
-  const transition = `1.6s cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms`;
 
   return (
     <div ref={ref} className="relative flex flex-col md:px-10 md:first:pl-0 md:last:pr-0 lg:px-14 lg:first:pl-0 lg:last:pr-0">
-      <div
-        className="transition-all duration-1000 ease-out"
-        style={{ opacity: shown ? 1 : 0, transform: shown ? "translateY(0)" : "translateY(18px)", transitionDelay: `${delay}ms` }}
-      >
-        <p className="text-[10px] uppercase tracking-[0.24em] text-muted-foreground">{name}</p>
-        <p className="mt-4 font-display text-3xl font-normal leading-tight text-foreground lg:text-4xl">{balance.label}</p>
-      </div>
+      <p className="text-[10px] uppercase tracking-[0.24em] text-muted-foreground">{name}</p>
+      <p className="mt-4 font-display text-3xl font-normal leading-tight text-foreground lg:text-4xl">{balance.label}</p>
 
       <div
         role="meter"
@@ -57,32 +53,21 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
       >
         <div className="relative flex h-8 items-center justify-between" aria-hidden="true">
           <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-foreground/15" />
-          <div
-            className="absolute left-0 top-1/2 h-px -translate-y-1/2 bg-gold"
-            style={{ width: `${shown ? score : 0}%`, transition: `width ${transition}` }}
-          />
-          {ticks.map(({ position, major }, index) => {
-            const active = position <= score;
-            return (
-              <span
-                key={position}
-                className={`relative z-10 rounded-full ${active ? (shown ? "bg-gold cmc-dot-pulse" : "bg-gold") : "bg-foreground/25"}`}
-                style={{
-                  height: major ? "5px" : "3px",
-                  width: major ? "5px" : "3px",
-                  transform: shown ? "scale(1)" : "scale(0.2)",
-                  transition: `transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) ${delay + (active ? index * 24 : 0)}ms`,
-                  animationDelay: active ? `${delay + 900 + index * 70}ms` : undefined,
-                }}
-              />
-            );
-          })}
+          {ticks.map(({ position, major }) => (
+            <span
+              key={position}
+              className={`relative z-10 rounded-full ${position <= score ? "bg-gold" : "bg-foreground/25"}`}
+              style={{ height: major ? "5px" : "3px", width: major ? "5px" : "3px" }}
+            />
+          ))}
           <span
-            className="absolute top-1/2 z-20 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold ring-4 ring-secondary"
-            style={{ left: `${shown ? score : 0}%`, transition: `left ${transition}` }}
-          >
-            {shown && <span className="cmc-marker-halo absolute left-1/2 top-1/2 h-full w-full rounded-full border border-gold" aria-hidden="true" />}
-          </span>
+            className={`absolute left-0 top-1/2 z-20 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold ring-4 ring-secondary ${shown && !reduced ? "cmc-marker-pulse" : ""}`}
+            style={{
+              left: `${shown ? score : 0}%`,
+              transition: reduced ? "none" : `left 1.6s cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms`,
+              animationDelay: `${delay + 1700}ms`,
+            }}
+          />
         </div>
         <div className="mt-3 flex justify-between gap-4 text-[9px] uppercase tracking-[0.1em] text-muted-foreground">
           <span>Buyer advantage</span>
@@ -91,16 +76,8 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
       </div>
 
       <dl className="mt-8">
-        {signals.slice(0, 3).map(({ label, value }, index) => (
-          <div
-            key={label}
-            className="flex items-baseline justify-between gap-4 border-t border-foreground/15 py-4 transition-all duration-700 ease-out"
-            style={{
-              opacity: shown ? 1 : 0,
-              transform: shown ? "translateY(0)" : "translateY(10px)",
-              transitionDelay: `${delay + 650 + index * 120}ms`,
-            }}
-          >
+        {signals.slice(0, 3).map(({ label, value }) => (
+          <div key={label} className="flex items-baseline justify-between gap-4 border-t border-foreground/15 py-4">
             <dt className="text-[11px] leading-relaxed text-muted-foreground">{label}</dt>
             <dd className="shrink-0 font-display text-lg text-foreground">{value}</dd>
           </div>

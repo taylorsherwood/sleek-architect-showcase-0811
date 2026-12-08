@@ -156,3 +156,6 @@
 # Blog market comparison refinement
 - [x] Remove visible balance scores and refine the light editorial sliders.
 - [x] Make gold dots pulse in size only and verify desktop/phone presentation.
+
+# Blog market slider solid gold
+- [x] Make the balance dots solid gold with no wave animation, travel the largest marker dot from zero, then pulse it alone; verified desktop/phone on all three comparison posts.

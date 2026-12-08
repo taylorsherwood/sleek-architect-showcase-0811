@@ -1766,3 +1766,18 @@ body.hcs-immersive nav.fixed {
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 76%, transparent 90%);
   mask-image: linear-gradient(to right, transparent 0%, #000 12%, #000 76%, transparent 90%);
 }
+
+/* ============ Blog market comparison: pulsing gold dots ============ */
+@keyframes cmc-dot-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(2.1); opacity: 0.45; }
+}
+@keyframes cmc-marker-halo {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.55; }
+  70%, 100% { transform: translate(-50%, -50%) scale(2.8); opacity: 0; }
+}
+.cmc-dot-pulse { animation: cmc-dot-pulse 2.6s ease-in-out infinite; }
+.cmc-marker-halo { animation: cmc-marker-halo 2.6s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .cmc-dot-pulse, .cmc-marker-halo { animation: none; }
+}

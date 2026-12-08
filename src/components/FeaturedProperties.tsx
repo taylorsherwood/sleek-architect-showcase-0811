@@ -159,7 +159,7 @@ const FeaturedProperties = () => {
               if (position !== 0) { event.preventDefault(); setActive(index); }
             };
             const content = <>
-              {listing.image && <img src={listing.image} alt={listing.address} loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out motion-safe:group-hover:scale-[1.04]" />}
+              {listing.image && <img src={listing.image} alt={listing.address} loading="lazy" decoding="async" style={listing.image === georgetownAsset.url ? { objectPosition: "35% center" } : undefined} className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out motion-safe:group-hover:scale-[1.04]" />}
               <div className="home-community-shade absolute inset-0 pointer-events-none" />
               {!listing.image && <div className="absolute inset-x-0 top-0 h-[52%] flex items-center justify-center text-gold">
                 <svg aria-hidden="true" viewBox="0 0 120 120" fill="none" className="h-auto w-[30%] max-w-[128px]">

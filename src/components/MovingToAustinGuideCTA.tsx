@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import cover from "@/assets/guide-opening-01.webp.asset.json";
+import cover from "@/assets/guide-opening-01-v4.webp.asset.json";
 
 export default function MovingToAustinGuideCTA() {
   return (

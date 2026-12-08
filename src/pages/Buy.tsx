@@ -191,7 +191,7 @@ const Buy = () => {
             <Link to="/austin-relocation-guide" aria-label="Open the Austin Relocation Guide"><img src={guideCover.url} alt="Cover of the Austin Relocation Guide 2026-2027 Edition" width={1082} height={1400} loading="lazy" style={{ width: "100%", maxWidth: "22rem", height: "auto", display: "block" }} /></Link>
             <div>
               <p className="ev-label">The Austin Relocation Guide, 2026 to 2027 Edition</p>
-              <h2>Moving to Austin, in one considered edition.</h2>
+              <h2>Moving to Austin, in one curated edition.</h2>
               <p className="ev-body">Neighborhoods, schools, property taxes and the details that shape a move, from Echelon Property Group.</p>
               <div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/austin-relocation-guide">Read the Guide</Link></Button></div>
             </div>

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import OptimizedImage from "@/components/OptimizedImage";
 import MortgageCalculator from "@/components/MortgageCalculator";
-import MovingToAustinGuideCTA from "@/components/MovingToAustinGuideCTA";
+import guideCover from "@/assets/guide-opening-01-v4.webp.asset.json";
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { realEstateAgentSchema, createFAQSchema, createBreadcrumbSchema } from "@/components/SchemaMarkup";
 import { useToast } from "@/hooks/use-toast";
@@ -165,7 +165,15 @@ const Buy = () => {
               <ol>{buyerFacts.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p className="ev-body">{description}</p></div></li>)}</ol>
             </div>
           </div>
-          <div className="ev-container"><MovingToAustinGuideCTA /></div>
+          <div className="ev-container ev-split" style={{ marginTop: "clamp(4rem, 8vw, 7rem)", alignItems: "center" }}>
+            <Link to="/austin-relocation-guide" aria-label="Open the Austin Relocation Guide"><img src={guideCover.url} alt="Cover of the Austin Relocation Guide 2026-2027 Edition" width={1082} height={1400} loading="lazy" style={{ width: "100%", maxWidth: "22rem", height: "auto", display: "block" }} /></Link>
+            <div>
+              <p className="ev-label">The Austin Relocation Guide, 2026 to 2027 Edition</p>
+              <h2>Moving to Austin, in one considered edition.</h2>
+              <p className="ev-body">Neighborhoods, schools, property taxes and the details that shape a move, from Echelon Property Group.</p>
+              <div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/austin-relocation-guide">Read the Guide</Link></Button></div>
+            </div>
+          </div>
         </section>
         <section className="ev-section ev-off-market" aria-labelledby="off-market-title">
           <div className="ev-container ev-split">

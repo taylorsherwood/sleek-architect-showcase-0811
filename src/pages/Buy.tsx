@@ -187,7 +187,7 @@ const Buy = () => {
               <ol>{buyerFacts.map(([title, description], index) => <li key={title}><span className="ev-label">{String(index + 1).padStart(2, "0")}</span><div><h3>{title}</h3><p className="ev-body">{description}</p></div></li>)}</ol>
             </div>
           </div>
-          <div className="ev-container ev-split" style={{ marginTop: "clamp(4rem, 8vw, 7rem)", alignItems: "center" }}>
+          <div className="ev-container ev-split ev-guide-band" style={{ marginTop: "clamp(4rem, 8vw, 7rem)", alignItems: "center" }}>
             <Link to="/austin-relocation-guide" aria-label="Open the Austin Relocation Guide"><img src={guideCover.url} alt="Cover of the Austin Relocation Guide 2026-2027 Edition" width={1082} height={1400} loading="lazy" style={{ width: "100%", maxWidth: "22rem", height: "auto", display: "block" }} /></Link>
             <div>
               <p className="ev-label">The Austin Relocation Guide, 2026 to 2027 Edition</p>

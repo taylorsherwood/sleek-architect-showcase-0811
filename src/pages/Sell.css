@@ -72,6 +72,9 @@
 @media (max-width: 767px) {
   .ev-sell .ev-hero-buy::after { background: hsl(var(--ev-ink) / .62); }
 }
+/* Buy: the relocation guide sits on the Engel & Völkers light gray so the white cover reads against the page */
+.ev-sell .ev-container.ev-guide-band { background: hsl(var(--ev-rule)); padding-block: clamp(2.5rem, 5vw, 4rem); padding-inline: clamp(1.75rem, 4vw, 3.5rem); }
+.ev-sell .ev-guide-band .ev-label, .ev-sell .ev-guide-band .ev-body { color: hsl(var(--ev-ink)); }
 .ev-sell .ev-hero .ev-body { max-width: 600px; font-size: 18px; }
 .ev-sell .ev-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
 .ev-sell .ev-proof { border-block: 1px solid hsl(var(--ev-rule)); padding-block: 48px; }

@@ -35,3 +35,16 @@ test("San Antonio gauge combines its matched price and negotiation tables", () =
   expect(sanAntonio?.name).toBe("City of San Antonio");
   expect(sanAntonio?.signals.map(s => s.value)).toEqual(["6.03", "75", "96.6%", "14.0%"]);
 });
+test("Houston gauge reads its own city columns from matched tables", () => {
+  const start = source.indexOf('id: "houston-vs-austin"');
+  const post = source.slice(start, source.indexOf("\n  },\n", start));
+  const tables = ["Measure (12 months to Oct 31, 2026)", "Negotiation signal (12 months to Oct 31, 2026)"].map(
+    prefix => prefix + post.split(prefix)[1].split(":::")[0],
+  );
+  const [houston, austin] = articleMarketComparison(tables, ["City of Houston", "City of Austin"]);
+  expect(houston?.name).toBe("City of Houston");
+  expect(houston?.signals.map(s => s.value)).toEqual(["6.03", "54", "96.7%", "12.8%"]);
+  expect(austin?.signals.map(s => s.value)).toEqual(["5.70", "69", "96.8%", "12.5%"]);
+  expect(houston?.balance?.score).toBe(24);
+  expect(austin?.balance?.score).toBe(21);
+});

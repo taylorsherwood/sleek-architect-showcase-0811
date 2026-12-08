@@ -663,6 +663,13 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
     blocks.find(block => block.type === "compare-table" && block.body.startsWith(prefix));
   const cityComparison = articleId === "austin-vs-dallas"
     ? { body: findTable("Measure (12 months")?.body }
+    : articleId === "houston-vs-austin"
+      ? {
+          body: [findTable("Measure (12 months")?.body, findTable("Negotiation signal (12 months")?.body].filter((b): b is string => !!b),
+          cities: ["City of Houston", "City of Austin"],
+          title: "Houston & Austin",
+          retrieved: "December 8, 2026",
+        }
     : articleId === "austin-vs-san-antonio"
       ? {
           body: [findTable("Measure (12 months")?.body, findTable("Negotiation signal (12 months")?.body].filter((b): b is string => !!b),

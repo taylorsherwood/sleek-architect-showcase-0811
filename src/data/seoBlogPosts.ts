@@ -234,7 +234,473 @@ import blogClosingCostsHero from "@/assets/blog/closing-costs-in-texas.webp.asse
 
 import blogAustinVsSanAntonioHero from "@/assets/blog/austin-vs-san-antonio.webp.asset.json";
 
+import blogHoustonVsAustinHero from "@/assets/blog/houston-vs-austin.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "houston-vs-austin",
+    title: "Houston vs Austin for Homebuyers: 2026 Data Comparison",
+    metaTitle: "Houston vs Austin Homebuyers 2026 | Echelon Property Group",
+    excerpt: "Compare Houston and Austin home prices, 2026 property taxes, monthly payments, living costs, wages, zoning, flood maps and electricity, with matched sources and labeled assumptions.",
+    author: "Taylor Sherwood",
+    date: "2026-12-08",
+    dateModified: "2026-12-08",
+    readTime: "27 min read",
+    category: "RELOCATION",
+    keywords: "Houston vs Austin, Austin vs Houston, Houston vs Austin home prices, Houston vs Austin cost of living, moving from Houston to Austin, Houston Austin property taxes",
+    aboutPlaces: ["Austin, Texas", "Houston, Texas", "West Lake Hills, Texas", "West University Place, Texas", "Bellaire, Texas"],
+    imageAlt: "Austin skyline reflected in Lady Bird Lake beside the downtown Houston skyline above tree-lined neighborhoods",
+    imageCaption: "Austin and Houston comparison. Image supplied by Echelon Property Group.",
+    relatedPostIds: ["austin-vs-dallas", "austin-vs-san-antonio", "cost-of-living-in-austin", "closing-costs-in-texas", "first-time-home-buyer-austin"],
+    image: blogHoustonVsAustinHero.url,
+    heroImage: blogHoustonVsAustinHero.url,
+    content: `Houston vs Austin comes down to price, taxes, and risk. The City of Houston median sale price is $342,818 versus $533,639 in the City of Austin, so Austin costs about 55.7% more (Agent Intel (Redfin Data Center), pulled December 8, 2026; my arithmetic). Yet on [BEA’s](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index, overall prices are nearly equal: 98.6 in Houston and 98.1 in Austin.
+
+This article is general information for people weighing Austin vs Houston as a place to buy. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## Key takeaways
+
+- **Houston costs much less to buy.** At the metro level, Austin’s median is about 27.2% higher, $421,987 versus $331,790, for the 12 months ending October 31, 2026 (Agent Intel (Redfin Data Center), pulled December 8, 2026; my arithmetic).
+- **Austin corrected, and Houston held flat.** The Austin metro median is 16.4% below its October 2022 window; Houston’s is 0.2% below.
+- **The tax rates are close, and Houston’s homestead exemptions are larger.** The 2026 stack I priced is $2.136359 per $100 in Houston and Houston ISD versus $2.121064 in Austin and Austin ISD. On a same-priced $400,000 homestead, my illustrative Houston bill is lower, about $472 a month versus $526.
+- **Housing is the cost gap.** BEA’s 2024 all-items index is slightly higher in Houston, 98.6 versus 98.1, but its housing rents index is much higher in Austin, 120.4 versus 104.5.
+- **Austin pays more, and Houston is bigger.** BLS reports average weekly wages of $1,808 in the Austin metro and $1,595 in Houston for the second quarter of 2026, and the Houston metro is about three times Austin’s size.
+- **Houston adds three checks.** The City of Houston has no zoning, FEMA’s updated Harris County flood maps are still in draft, and most Houston homes choose a retail electric provider.
+
+This is the third post in my Texas comparison series. I used the same method for [Austin vs Dallas](/blog/austin-vs-dallas) and [Austin vs San Antonio](/blog/austin-vs-san-antonio), so you can read the four metros side by side. If you are leaning toward Austin, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide breaks down the local budget line by line.
+
+## How do you compare Houston and Austin fairly?
+
+You compare like with like: one data source, one geography level, and one set of dates. Here is how I set this comparison up.
+
+**Geography.** I compare city to city and metro to metro and do not mix the two. Houston’s core city is far larger: the Census Bureau estimates 2,397,315 residents in the City of Houston and 1,002,632 in the City of Austin as of July 1, 2025 ([Census QuickFacts, Houston](https://www.census.gov/quickfacts/houstoncitytexas); [Census QuickFacts, Austin](https://www.census.gov/quickfacts/austincitytexas)).
+
+**Housing data.** Agent Intel’s MLS data comes from Unlock MLS, which covers the Austin area. When I searched Houston on December 8, 2026, Agent Intel returned no Unlock MLS market for it. So for every head-to-head housing table I use Agent Intel’s national data, which Agent Intel attributes to the Redfin Data Center and which covers both metros the same way. Its latest 12-month window ends October 31, 2026. I use the Unlock MLS data only in the Austin-only section, as I did in the Dallas and San Antonio posts.
+
+**Other data.** Everything else comes from government agencies, the MIT Living Wage Calculator, and Freddie Mac, each cited where used.
+
+**Metro names.** BLS calls the metros Houston-Pasadena-The Woodlands and Austin-Round Rock-San Marcos. One naming trap: the BLS Houston tables include Austin County, west of Houston, which has nothing to do with the City of Austin ([BLS Houston](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_houston_table.htm)).
+
+## How do Houston and Austin home prices compare?
+
+Houston is less expensive at both levels, and the gap is widest between the core cities. Here are the 12 months ending October 31, 2026.
+
+:::compare-table
+Measure (12 months to Oct 31, 2026) | City of Houston | City of Austin | Houston metro | Austin metro
+Median sale price | $342,818 | $533,639 | $331,790 | $421,987
+Change vs prior 12 months | -1.20% | -1.56% | -0.74% | -3.21%
+Median price per square foot | $177 | $302 | $160 | $208
+Homes sold | 18,959 | 9,473 | 86,048 | 31,377
+Active listings | 9,436 | 4,585 | 38,932 | 14,879
+Months of inventory | 6.03 | 5.70 | 5.29 | 5.72
+Median days on market | 54 | 69 | 64 | 84
+Sale price as % of final list price | 96.7% | 96.8% | 96.6% | 97.2%
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 8, 2026. All residential property types.
+
+What the table says:
+
+- **Core city prices.** The City of Austin median is $190,821 higher, about 55.7%, and its price per square foot is about 70.6% higher (my arithmetic).
+- **Metro prices.** The metro gap is $90,197, about 27.2% (my arithmetic). Both metro medians sit below their core city medians, so in both regions the suburbs, taken together, are cheaper than the core city.
+- **Market size.** The Houston metro closed about 86,000 sales, nearly 2.7 times the Austin metro’s 31,377.
+- **Direction and speed.** All four medians fell slightly over the year, Austin’s metro the most. Houston homes sold faster, a median of 54 days in the city versus 69 in Austin.
+
+Medians describe what sold, not what any one house is worth. For a ZIP-level view of Austin, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+### What does the Austin MLS data show?
+
+The Austin-area MLS data runs a month later and adds detail. I pulled it on December 8, 2026 for the 12 months ending November 30, 2026.
+
+:::compare-table
+Austin area (12 months to Nov 30, 2026) | City of Austin | Austin metro (5 counties)
+Median sale price | $565,090 | $420,000
+Change vs prior 12 months | -1.72% | -3.45%
+Closed sales | 10,604 | 31,110
+Active listings | 3,994 | 12,471
+Months of inventory | 4.98 | 5.12
+Median days on market | 42 | 56
+Sale price vs asking | 3.07% below | 2.73% below
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 8, 2026. Residential property. The metro covers Bastrop, Caldwell, Hays, Travis, and Williamson counties.
+
+The sources define markets and months differently, which is why I compare Houston only with the national-data Austin figures. For what these numbers mean for timing, read [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) and my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027).
+
+## How much house does the same budget buy?
+
+Price per square foot turns the medians into something you can picture. Here is what a fixed budget buys at each market’s median price per square foot.
+
+:::compare-table
+Budget | City of Houston ($177/sq ft) | City of Austin ($302/sq ft) | Houston metro ($160/sq ft) | Austin metro ($208/sq ft)
+$400,000 | about 2,260 sq ft | about 1,325 sq ft | about 2,500 sq ft | about 1,923 sq ft
+$600,000 | about 3,390 sq ft | about 1,987 sq ft | about 3,750 sq ft | about 2,885 sq ft
+:::
+
+Source: Median sale price per square foot from Agent Intel (Redfin Data Center), pulled December 8, 2026, 12 months to October 31, 2026. Illustration only: budget divided by the median price per square foot (my arithmetic). Real homes vary with age, lot, condition, and location.
+
+In the core cities, the same budget buys about 70% more space in Houston; at the metro level, about 30% more.
+
+## Which market has fallen more since 2022?
+
+Austin has corrected far more. Houston’s medians have stayed in a narrow band and reached their high point in 2025.
+
+:::compare-table
+12 months ending | City of Houston | City of Austin | Houston metro | Austin metro
+Sep 30, 2022 | $331,210 | $591,250 | $330,304 | $503,156
+Oct 31, 2022 | $332,000 | $592,219 | $332,387 | $504,656
+Feb 28, 2023 | $330,725 | $583,500 | $335,061 | $494,823
+Oct 31, 2023 | $330,688 | $548,250 | $330,782 | $456,875
+Oct 31, 2024 | $343,168 | $540,203 | $335,682 | $442,103
+Mar 31, 2025 | $347,788 | $544,900 | $337,125 | $440,380
+Oct 31, 2025 | $346,975 | $542,078 | $334,279 | $435,997
+Oct 31, 2026 | $342,818 | $533,639 | $331,790 | $421,987
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 8, 2026. Median sale price, rolling 12-month windows. The earliest window in my pull ends September 30, 2022, so earlier highs are not shown.
+
+Reading the history:
+
+- **Austin fell from a higher peak.** The City of Austin median is 9.9% below its October 2022 window, and the Austin metro is 16.4% below (my arithmetic).
+- **Houston rose, then eased.** The City of Houston median is 3.3% above its October 2022 window and 1.4% below its March 2025 high point. The Houston metro is 0.2% below October 2022 and 1.6% below its March 2025 high (my arithmetic).
+- **The Austin premium shrank.** In the October 2022 window, the City of Austin median was about 78.4% above Houston’s, and the Austin metro was about 51.8% above. Today those gaps are about 55.7% and 27.2% (my arithmetic).
+
+None of this predicts what happens next. A market that fell more is not guaranteed to rise more.
+
+## Which city gives buyers more room to negotiate?
+
+Both cities give buyers room. Austin sellers more often settle below their final list price, while Houston homes sell closer to their original asking price.
+
+:::compare-table
+Negotiation signal (12 months to Oct 31, 2026) | City of Houston | City of Austin
+Sale price as % of original list price | 94.6% | 93.0%
+Share sold below final list price | 67.1% | 72.2%
+Share sold above final list price | 12.8% | 12.5%
+Share of active inventory listed over 60 days | 60.3% | 60.2%
+Age of inventory (days) | 82 | 80
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 8, 2026. “Age of inventory” and “inventory over 60 days” are Agent Intel’s national-data measures.
+
+My read: stale inventory is nearly identical, but Austin sellers gave up more ground from their first asking price, about 7 points versus about 5 in Houston. The TREC contract forms are the same statewide, so the option period and seller credit terms work the same in both cities. My [Austin home inspection checklist](/blog/austin-home-inspection-checklist) and my guide to a [seller-paid rate buydown in Austin](/blog/seller-paid-rate-buydown-austin) apply on either side of the drive.
+
+## How do the top-priced enclaves compare?
+
+Houston’s top tier is a cluster of small, separate cities west and southwest of downtown. Agent Intel’s national data ranks Rollingwood first among Austin metro cities by median sale price, at $3,707,998, and Piney Point Village first in the Houston metro, at $3,478,743.
+
+:::compare-table
+12 months to Oct 31, 2026 | West Lake Hills (Austin metro) | Hunters Creek Village | West University Place | Bellaire | Piney Point Village
+Median sale price | $2,434,405 | $3,291,351 | $1,824,433 | $1,238,978 | $3,478,743
+Change vs prior 12 months | -0.72% | +8.8% | -1.61% | +3.26% | -17.0%
+Median price per square foot | $702 | $602 | $546 | $322 | $544
+Homes sold | 48 | 48 | 165 | 194 | 25
+Months of inventory | 5.33 | 2.48 | 2.18 | 3.03 | 8.00
+Median days on market | 82 | 30 | 18 | 32 | 54
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 8, 2026. Small samples: West Lake Hills and Hunters Creek Village each had 48 sales and Piney Point Village had 25, so one or two large sales can swing their medians. Read them as price levels, not trends.
+
+West Lake Hills has the highest price per square foot in the table, $702, even though two Houston villages have higher medians, which suggests Houston’s top enclaves sell larger homes. The Houston enclaves are also much tighter: West University Place had 2.18 months of inventory and an 18-day median, versus 5.33 months and 82 days in West Lake Hills.
+
+These enclaves are separate cities with their own 2026 rates: $0.205164 per $100 in Hunters Creek Village, $0.222219 in West University Place, $0.255140 in Piney Point Village, and $0.417400 in Bellaire, versus $0.519190 for the City of Houston ([Harris County Tax Office](https://www.hctax.net/Property/JurisdictionTaxRates)). School and county units are added on top, and the villages do not all share a school district, so price the full stack for the address. For the Austin side, see my [Rollingwood vs West Lake Hills comparison](/blog/rollingwood-vs-westlake-hills), my [Westlake Hills community page](/communities/westlake-hills), and my [Austin luxury market trends for 2026](/blog/austin-luxury-market-trends-2026).
+
+## How do the suburbs compare?
+
+:::compare-table
+12 months to Oct 31, 2026 | Katy | The Woodlands | Sugar Land | Round Rock | Cedar Park | Georgetown
+Metro | Houston | Houston | Houston | Austin | Austin | Austin
+Median sale price | $338,838 | $607,398 | $450,113 | $381,440 | $486,919 | $405,682
+Median price per square foot | $159 | $223 | $175 | $196 | $215 | $203
+Homes sold | 5,920 | 1,651 | 1,001 | 1,211 | 839 | 2,326
+Median days on market | 53 | 34 | 40 | 75 | 60 | 88
+:::
+
+Source: Agent Intel (Redfin Data Center), pulled December 8, 2026. Place names may not match municipal limits; The Woodlands is a township, and “Katy” likely includes addresses outside city limits.
+
+Suburban medians overlap far more than core city medians do, and every Houston suburb here sold faster than every Austin suburb. Many Houston-area neighborhoods outside city limits sit in a municipal utility district, or MUD, which adds a rate to the bill; my guide to [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin) explains how these districts work under Texas law. For Austin, see the [best Austin suburbs](/blog/best-austin-suburbs-2026) and [where Austin homeowners are moving](/blog/where-austin-homeowners-are-moving).
+
+## How do property taxes compare in Houston and Austin?
+
+The 2026 combined rates I priced are nearly the same. Houston’s typical bill is much lower because homes cost less, and its homestead exemptions are larger. Texas has no state property tax, and each local taxing unit sets its own rate, so the address matters more than the city name.
+
+:::compare-table
+City of Houston and Houston ISD (2026) | Rate per $100 | City of Austin and Austin ISD (2026) | Rate per $100
+City of Houston | $0.519190 | City of Austin | $0.579948
+Houston ISD | $0.842100 | Austin ISD | $0.918400
+Harris County | $0.417500 | Travis County | $0.386210
+Harris County Flood Control District | $0.052660 |  | 
+Harris County Hospital District (Harris Health) | $0.195280 | Travis Central Health | $0.132863
+Houston City College | $0.098802 | Austin Community College | $0.103643
+Port of Houston Authority | $0.006030 |  | 
+Harris County Department of Education | $0.004797 |  | 
+Combined | $2.136359 | Combined | $2.121064
+:::
+
+Sources: [Harris County Tax Office, Truth in Taxation summary of 2026 adopted rates](https://www.hctax.net/Property/JurisdictionTaxRates); [Harris Central Appraisal District, jurisdiction list](https://public.hcad.org/resources/jurlist.asp); [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls). Combined rates are my sums. Special districts such as a MUD, PID, or emergency services district can add to either total.
+
+I used Houston ISD because it covers much of the City of Houston; it is also one of the lower school rates in Harris County. Other districts carry different 2026 rates: Klein ISD is $1.011900, Cypress-Fairbanks ISD is $1.036900, and Katy ISD is $1.117100 per $100 ([Harris County Tax Office](https://www.hctax.net/Property/JurisdictionTaxRates)). Check the district for any address you consider.
+
+Homestead exemptions on a primary residence:
+
+- **Houston:** Houston ISD $140,000 plus 20% of appraised value; City of Houston, Harris County, the Flood Control District, the Port of Houston Authority, Harris Health, and the Department of Education 20% each; Houston City College 17% ([HCAD jurisdiction list](https://public.hcad.org/resources/jurlist.asp)). HCAD notes that a percentage exemption cannot be less than $5,000 ([HCAD, exemptions for homeowners](https://hcad.org/hcad-help/texas-first-time-property-owner/exemptions/property-tax-exemptions-for-homeowners/)).
+- **Austin:** Austin ISD $140,000 off school taxable value; City of Austin, Travis County, and Travis Central Health 20% of value; Austin Community College 1% of value ([TCAD 2026 Exemption Listing](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)).
+
+The $140,000 school exemption is statewide; Houston ISD adds a local 20% on top, and Austin ISD does not. You must apply for a homestead exemption; it does not transfer from the seller. My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) and [Austin property taxes explained](/blog/austin-property-taxes-explained) cover the process, protests, and special districts.
+
+**Illustrative annual property tax**
+
+:::compare-table
+Scenario | City of Houston | City of Austin
+Each city’s median, no exemptions | $7,324 on $342,818 | $11,319 on $533,639
+Each city’s median, with homestead | $4,690 ($391 a month) | $8,855 ($738 a month)
+Same $400,000 home, with homestead | $5,669 ($472 a month) | $6,314 ($526 a month)
+:::
+
+Illustration only. My arithmetic, using the rates and exemptions above and treating the price as taxable value, which is a simplification because each appraisal district sets value. It excludes special districts, the homestead appraisal cap, over-65 and disability exemptions, and protest results.
+
+At the same price, the Houston bill is about 10.2% lower on these assumptions (my arithmetic), mainly because of the extra Houston ISD exemption. That result is specific to Houston ISD inside city limits; a suburban home in a higher-rate district and a MUD could carry a higher bill than a similar Austin home.
+
+## What would the monthly payment be in each city?
+
+On my illustrative math, a median-priced home costs about $1,385 less a month in Houston than in Austin, before insurance.
+
+:::compare-table
+Illustrative monthly cost | City of Houston | City of Austin
+Median sale price (Agent Intel (Redfin Data Center)) | $342,818 | $533,639
+Down payment at 20% | $68,564 | $106,728
+Loan amount | $274,254 | $426,911
+Principal and interest at 7.21%, 30-year fixed | $1,863 | $2,901
+Property tax with homestead | $391 | $738
+Subtotal before insurance and HOA dues | $2,254 | $3,639
+:::
+
+Illustration only. My arithmetic. The rate is Freddie Mac’s 30-year national average of 7.21% from its [Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) of December 3, 2026, the latest release as of December 8, 2026. It is not a quote. It excludes homeowners insurance, flood insurance, mortgage insurance, HOA dues, and utilities. Get insurance quotes for the specific address in either city.
+
+At 20% down, the Austin median needs about $38,164 more cash at closing (my arithmetic), before closing costs. My guide to [closing costs in Texas](/blog/closing-costs-in-texas) explains the title premiums and other line items, which follow the same state rules in both cities. If you are buying your first home, see my [first-time home buyer Austin guide](/blog/first-time-home-buyer-austin).
+
+Against local income: Census QuickFacts lists a median household income of $64,813 in the City of Houston and $93,658 in the City of Austin (2020 to 2024, in 2024 dollars). The illustrative subtotal is about 41.7% of that income in Houston and 46.6% in Austin, before tax (my arithmetic), so the affordability gap is smaller than the price gap. Your own income is what matters.
+
+## Is the cost of living lower in Houston or Austin?
+
+Housing is cheaper in Houston. Everything else is about the same or slightly higher. The Bureau of Economic Analysis Regional Price Parities compare price levels across places in the same year, with the U.S. at 100. The latest data year is 2024.
+
+:::compare-table
+BEA Regional Price Parities, 2024 (U.S. = 100) | Houston metro | Austin metro | Difference
+All items | 98.629 | 98.066 | Houston about 0.6% higher
+Housing rents | 104.510 | 120.361 | Austin about 15.2% higher
+:::
+
+Source: [BEA Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2024 data, via FRED ([Houston all items](https://fred.stlouisfed.org/data/RPPALL26420), [Austin all items](https://fred.stlouisfed.org/data/RPPALL12420), [Houston housing](https://fred.stlouisfed.org/data/RPPSERVERENT26420), [Austin housing](https://fred.stlouisfed.org/data/RPPSERVERENT12420)). Differences are my arithmetic.
+
+This is the most surprising result in the post. On BEA’s all-items measure, Houston is not cheaper than Austin. Since Austin’s rents are much higher, Houston’s prices outside rent must run above Austin’s for its overall index to come out higher.
+
+A second view comes from the MIT Living Wage Calculator, updated February 15, 2026, which estimates what one adult with no children needs before taxes to cover basic needs.
+
+:::compare-table
+MIT Living Wage, one adult, no children | Houston metro | Austin metro
+Hourly living wage | $22.19 | $23.71
+Annual pre-tax income needed | $46,160 | $49,322
+Annual housing cost in the model | $15,276 | $17,779
+Annual transportation cost in the model | $8,856 | $9,016
+:::
+
+Source: MIT Living Wage Calculator for [Houston-Pasadena-The Woodlands](https://livingwage.mit.edu/metros/26420) and [Austin](https://livingwage.mit.edu/metros/12420), updated February 15, 2026. It is a basic-needs model, not a survey of spending, and it assumes renting.
+
+On that model, Austin needs about $3,162 more a year, and $2,503 of that difference is housing (my arithmetic).
+
+Taxes on spending and income are the same in both cities:
+
+- **Sales tax:** 8.25% in both. Houston adds 1% for the city and 1% for the Houston Metropolitan Transit Authority to the 6.25% state rate. Austin adds 1% for the city and 1% for its transit authority ([Comptroller, city rates](https://comptroller.texas.gov/taxes/sales/city.php); [Comptroller, transit rates](https://comptroller.texas.gov/taxes/sales/mta.php)).
+- **Income tax:** Texas has no state personal income tax ([Texas.gov](https://www.texas.gov/business-taxes/taxes)).
+
+## How do jobs and wages compare?
+
+Houston is the much larger job market. Austin has higher wages, faster payroll growth, and lower unemployment. These are BLS figures for the full metropolitan areas.
+
+:::compare-table
+BLS measure | Houston-Pasadena-The Woodlands | Austin-Round Rock-San Marcos
+Nonfarm payroll jobs, Oct 2026 (preliminary, not seasonally adjusted) | 3,518,200 | 1,432,600
+Change from Oct 2025 | up 1.2% | up 1.8%
+Unemployment rate, Oct 2026 (preliminary, not seasonally adjusted) | 4.6% | 3.7%
+Average weekly wage, 2nd quarter 2026 | $1,595 (up 4.0%) | $1,808 (up 7.0%)
+Professional and business services jobs, change from Oct 2025 | up 3.8% | up 3.3%
+Mining, logging, and construction jobs, change from Oct 2025 | up 3.9% | up 6.3%
+Information sector jobs, change from Oct 2025 | down 6.0% | down 3.0%
+:::
+
+Sources: BLS metropolitan area data tables for [Houston](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_houston_table.htm) and [Austin](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm), accessed December 8, 2026. Weekly wages come from the Quarterly Census of Employment and Wages for workers covered by unemployment insurance. Texas is $1,487 and the U.S. is $1,500 for the same quarter.
+
+At the county level, Harris County’s average weekly wage was $1,689 and Travis County’s was $1,958 in the second quarter of 2026. The Austin metro average is about 13.4% higher than Houston’s (my arithmetic), a far smaller wage gap than the 55.7% gap in city median prices. That mismatch is the core of the affordability difference between the two.
+
+Population tells the same story of scale. Census Vintage 2025 estimates put the Houston metro at 7,904,627 on July 1, 2025, up 126,720 in a year, the largest numeric gain of any U.S. metro, and the Austin metro at 2,620,945, up 53,796. As a percentage, Austin grew faster, about 2.1% versus 1.6% (my arithmetic) ([Census Bureau, Vintage 2025 release](https://www.census.gov/newsroom/press-releases/2026/2025-popest-metro-micro-counties.html)).
+
+Your own employer and field matter more than metro averages, and I cannot advise on career decisions.
+
+## What does no zoning in Houston mean for a buyer?
+
+It means the city does not decide what can be built next door; recorded deed restrictions often do. The City of Houston Planning and Development Department states that “the City of Houston does not have zoning, but development is governed by ordinance codes that address how property can be subdivided. The City codes do not address land use” ([City of Houston, Development Regulations](https://www.houstontx.gov/planning/developregs)). Those codes, including Chapter 42, cover platting, lot sizes, building lines, setbacks, and parking.
+
+Land use inside many Houston neighborhoods is controlled by private deed restrictions recorded against the subdivision. The City Legal Department can sue to enforce certain residential restrictions, including limits on use, setbacks, lot size, and the number and type of structures, under Chapter 212 of the Local Government Code and Sections 10-551 through 10-555 of the City Code ([City of Houston Legal Department](https://www.houstontx.gov/legal/deed.html)).
+
+Austin regulates land use through zoning districts in Chapter 25-2 of its Land Development Code ([City of Austin, Zoning](https://www.austintexas.gov/planning/zoning)); my [Austin zoning changes explained](/blog/austin-zoning-changes-explained) post covers recent changes.
+
+For a Houston purchase, in my opinion: read the recorded restrictions for the specific lot, look at the vacant tracts and road frontage around the subdivision, and ask an attorney about expiration and amendment terms. Inside separate cities such as Bellaire or West University Place, read that city’s own code, because the no-zoning statement is about the City of Houston.
+
+## How does flood risk compare?
+
+Flood risk exists in both metros and varies by address, but Houston’s maps are in a bigger state of change.
+
+**Harris County’s maps are being redrawn.** In February 2026, FEMA released draft floodplain data for Harris County through MAAPnext, a FEMA-led effort supported by the Harris County Flood Control District. The District says the drafts reflect a more than 30% increase in rainfall rates, updated topography, and advanced modeling, and that they are not final, not regulatory, and not yet part of FEMA’s formal appeal process. Nothing changes for insurance or development rules until FEMA releases preliminary maps ([Harris County Flood Control District](https://www.hcfcd.org/Community/Communications/News-Room?post=New+Online+Tool+Helps+Harris+County+Residents+Check+Flood+Risk+Using+Draft+Maps+from+FEMA), February 12, 2026).
+
+**Use both maps.** Start with the effective map on [FEMA’s Flood Map Service Center](https://msc.fema.gov/portal/home), then compare the draft in the District’s [MAAPnext viewer](https://www.hcfcd.org/MAAPnext). In my opinion, a home in a draft floodplain deserves the same diligence as one already mapped, because future maps can change insurance requirements.
+
+**Read the seller’s disclosure.** Under [Property Code 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), as amended by [S.B. 339](https://capitol.texas.gov/tlodocs/86R/billtext/html/SB00339F.htm) in 2019, a seller must say whether the seller knows of flood insurance, past water penetration from a natural flood, flooding from a reservoir release, and whether the home is in a 100-year floodplain, 500-year floodplain, floodway, flood pool, or reservoir. The seller answers from knowledge, so the notice is not a substitute for your own checks. Renters get a separate landlord notice under [Property Code 92.0135](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm).
+
+**Austin has its own changes.** The City of Austin bases development rules on the larger FEMA 500-year floodplain while it updates maps, as I explain in my guide to [Austin flood zones](/blog/austin-flood-zones-homebuyers). In both cities, get a flood insurance quote during your option period.
+
+## How does electricity differ in Houston and Austin?
+
+Most Houston homes choose a retail electricity provider, and Austin homes generally do not.
+
+**Houston: you shop for a plan.** ERCOT’s retail market overview lists Houston among the areas where customers choose their provider and says about 85% of Texas electricity consumers have that choice ([ERCOT, Grid Insights: ERCOT Retail Market](https://www.ercot.com/files/docs/2025/11/17/ERCOT-Grid-Insights-Retail-Market.pdf), November 2025). The Public Utility Commission says ERCOT customers not served by a cooperative or municipal utility can choose, and it runs [Power to Choose](https://www.powertochoose.org/) for comparing plans ([PUCT](https://puc.texas.gov/consumer-help/electricity/electric-plan/)).
+
+**Austin: the city utility serves you.** The same ERCOT overview lists Austin among the non-opt-in areas, so Austin Energy customers take the city utility’s rates.
+
+In my opinion: in Houston, pick a plan before closing and read the contract length and early termination fee. In Austin, ask the seller for 12 months of bills. Water, trash, and drainage fees vary by city and, in a MUD, by district.
+
+**Commute.** Census QuickFacts lists a mean travel time to work of 27.2 minutes in the City of Houston and 23.7 minutes in the City of Austin (2020 to 2024). Drive your own route at rush hour.
+
+## What about homeowners insurance?
+
+I will not quote a typical premium for either city, because premiums depend on the home, the address, and the coverage. The Texas Department of Insurance reports a statewide average annual homeowners premium of $3,489 (2025 preliminary) and publishes county averages on an interactive map. TDI also notes that the Texas Windstorm Insurance Association covers wind in 14 coastal counties and parts of Harris County east of Highway 146 ([TDI, homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)). Get written homeowners and flood quotes for the specific address before your option period ends. For Austin, see my [Austin luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide).
+
+## What changes when you move between Houston and Austin?
+
+If you own in one city and plan to buy in the other, the math has two sides: what you net from the sale and what you need for the purchase. My guide to the [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin) walks through the Austin line items. In my opinion:
+
+- **Timing.** Decide whether you must sell first. TREC publishes an Addendum for Sale of Other Property by Buyer, and your lender will tell you whether you qualify to own both.
+- **Taxes.** Your homestead exemption does not move with you. File with the new appraisal district after you buy.
+- **New checks.** Moving to Houston adds deed restrictions, draft flood maps, and an electricity plan. Moving to Austin adds zoning rules and a city utility.
+- **Pricing.** With 72.2% of City of Austin sales closing below the final list price, Austin sellers should price to the market on day one.
+
+Buying from a distance? My guide to [buying a luxury home from out of state](/blog/buying-luxury-home-from-out-of-state) covers remote showings and closing.
+
+## Houston or Austin: which fits which buyer? (My view)
+
+This section is my opinion, based on the data above and my work as an Austin agent. I represent buyers only in the Austin area.
+
+Houston may fit better if:
+
+- **You want more house for the money.** City price per square foot is $177 versus $302.
+- **You want a lower tax bill on a similar home inside the core city.** Houston ISD’s extra exemption matters on my illustrative math.
+- **You are comfortable doing flood and deed restriction homework on every address.**
+
+Austin may fit better if:
+
+- **Your career is tied to Austin.** Wages are higher and unemployment is lower.
+- **You want to buy after a larger correction.** The Austin metro median is 16.4% below October 2022.
+- **You prefer zoning to deed restrictions** as the main rule on what can be built nearby.
+
+The assumption behind this view is that both markets stay roughly balanced in 2027. If either shifts sharply, or FEMA’s new Harris County maps change insurance requirements for many homes, the trade-off changes.
+
+## What should you check before choosing between Houston and Austin?
+
+Use this as a planning list, not as advice.
+
+1.  **Price the same kind of home in both**, not the medians.
+2.  **Get a payment quote** from a licensed lender for each price point.
+3.  **Look up every tax unit** at HCAD or TCAD, including any MUD, and confirm exemptions.
+4.  **Check FEMA’s effective map and, in Harris County, the MAAPnext draft.**
+5.  **Get homeowners and flood quotes** for each address.
+6.  **Read deed restrictions in Houston and zoning in Austin.**
+7.  **Plan electricity:** compare plans in Houston; review bills in Austin.
+8.  **Read HOA documents.** My [HOA and POA guide](/blog/hoa-poa-guide-austin) explains what to request.
+
+If you choose Houston, work with a licensed Texas agent who knows that market. If you choose Austin, my [complete guide to moving to Austin](/blog/moving-to-austin-texas-complete-relocation-guide), my [Austin relocation planning guide](/blog/austin-relocation-guide-plan-research-settle), and my [living in Austin guide](/blog/living-in-austin-tx) are good next steps.
+
+## What does this comparison not tell you?
+
+- **Medians are not appraisals.** They describe a group of sales, not a specific home.
+- **The data has lags.** National data runs through October 31, 2026, the Austin MLS data through November 30, 2026, and BEA’s latest year is 2024.
+- **My tax and payment math is illustrative.** It uses one school district per city and the price as taxable value.
+- **Harris County flood maps are in transition**, and final maps may differ from the drafts.
+- **I did not compare premiums by city, school ratings, or crime statistics.**
+- **Nothing here predicts prices.**
+
+## Frequently asked questions
+
+:::faq
+Q: Is Houston cheaper than Austin?
+A: Yes, for housing. The City of Houston median sale price was $342,818 versus $533,639 in Austin for the 12 months ending October 31, 2026, per Agent Intel (Redfin Data Center). BEA’s 2024 housing rents index is 104.5 versus 120.4, though its all-items index is slightly higher in Houston.
+
+Q: What is the cost of living in Houston vs Austin?
+A: Overall it is close. BEA’s 2024 all-items index is 98.6 in Houston and 98.1 in Austin. The MIT Living Wage Calculator puts one adult’s pre-tax need at $46,160 in Houston and $49,322 in Austin, with housing making up most of that gap. Sales tax is 8.25% in both.
+
+Q: Is it better to live in Houston or Austin?
+A: It depends on what you value. Houston offers lower home prices, about $177 versus $302 per square foot in the core cities, and a much larger market. Austin offers higher average wages, $1,808 versus $1,595 a week, lower unemployment, and zoning. Compare similar homes, payments, and commutes before you decide.
+
+Q: Are property taxes higher in Houston or Austin?
+A: The 2026 rates are close: $2.136359 per $100 for the City of Houston and Houston ISD stack I priced, versus $2.121064 for Austin and Austin ISD. On a same-priced $400,000 homestead, my illustrative Houston bill is lower, mostly because Houston ISD adds a 20% homestead exemption.
+
+Q: Why is Houston cheaper than Austin?
+A: The data points to housing. Austin’s housing rents index is about 15.2% higher than Houston’s in BEA’s 2024 data, and Austin’s city median price per square foot is about 70.6% higher. Houston also has a much larger supply of sales, about 86,000 metro closings versus 31,377, per Agent Intel (Redfin Data Center).
+
+Q: What should I know about moving from Houston to Austin?
+A: Expect higher prices but a similar tax rate. The City of Austin median was $533,639 versus $342,818 in Houston. You will move from a city with no zoning to one with zoning, and from a retail electricity plan to Austin Energy. You must file a new homestead exemption.
+
+Q: What should I know about moving from Austin to Houston?
+A: Expect lower prices and more homework on each address. Check FEMA’s effective flood map and Harris County’s MAAPnext draft maps, read the recorded deed restrictions, and choose a retail electricity plan before closing. Confirm the school district and any MUD rate, because suburban tax bills vary widely.
+
+Q: Is Houston bigger than Austin?
+A: Yes, by a wide margin. The Census Bureau estimates 2,397,315 residents in the City of Houston and 1,002,632 in the City of Austin as of July 1, 2025. The Houston metro had 7,904,627 people versus 2,620,945 in the Austin metro, though Austin grew faster as a percentage.
+:::
+
+## Sources
+
+- Agent Intel (Redfin Data Center), national housing data for the City of Houston, City of Austin, Houston metro, Austin metro, West Lake Hills, Hunters Creek Village, West University Place, Bellaire, Piney Point Village, Katy, The Woodlands, Sugar Land, Round Rock, Cedar Park, and Georgetown, plus metro city rankings, 12-month windows from September 30, 2022 through October 31, 2026, pulled December 8, 2026
+- Agent Intel (Unlock MLS via MLS Grid), residential market statistics for the City of Austin and the Austin metro (Bastrop, Caldwell, Hays, Travis, and Williamson counties), 12 months ending November 30, 2026, pulled December 8, 2026
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), release of December 3, 2026
+- [U.S. Bureau of Economic Analysis, Regional Price Parities by State and Metro Area](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2024 data, via FRED: [Houston all items](https://fred.stlouisfed.org/data/RPPALL26420), [Austin all items](https://fred.stlouisfed.org/data/RPPALL12420), [Houston housing rents](https://fred.stlouisfed.org/data/RPPSERVERENT26420), [Austin housing rents](https://fred.stlouisfed.org/data/RPPSERVERENT12420)
+- U.S. Bureau of Labor Statistics, metropolitan area data tables for [Houston-Pasadena-The Woodlands](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_houston_table.htm) and [Austin-Round Rock-San Marcos](https://www.bls.gov/regions/southwest/data/employmentandunemploymentandwages_austin_table.htm), accessed December 8, 2026
+- [U.S. Census Bureau, Vintage 2025 metro and county population estimates](https://www.census.gov/newsroom/press-releases/2026/2025-popest-metro-micro-counties.html), March 26, 2026
+- U.S. Census Bureau QuickFacts: [Houston city, Texas](https://www.census.gov/quickfacts/houstoncitytexas) and [Austin city, Texas](https://www.census.gov/quickfacts/austincitytexas)
+- [Harris County Tax Office, Truth in Taxation summary (2026 adopted rates)](https://www.hctax.net/Property/JurisdictionTaxRates)
+- [Harris Central Appraisal District, jurisdiction list](https://public.hcad.org/resources/jurlist.asp) and [property tax exemptions for homeowners](https://hcad.org/hcad-help/texas-first-time-property-owner/exemptions/property-tax-exemptions-for-homeowners/)
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+- Texas Comptroller: [City Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/city.php) and [Transit Sales and Use Tax](https://comptroller.texas.gov/taxes/sales/mta.php)
+- [Texas.gov, Taxes](https://www.texas.gov/business-taxes/taxes)
+- [City of Houston Planning and Development, Development Regulations](https://www.houstontx.gov/planning/developregs)
+- [City of Houston Legal Department, Deed Restrictions](https://www.houstontx.gov/legal/deed.html)
+- [City of Austin, Zoning](https://www.austintexas.gov/planning/zoning)
+- [Harris County Flood Control District, MAAPnext viewer announcement](https://www.hcfcd.org/Community/Communications/News-Room?post=New+Online+Tool+Helps+Harris+County+Residents+Check+Flood+Risk+Using+Draft+Maps+from+FEMA), February 12, 2026, and [MAAPnext viewer](https://www.hcfcd.org/MAAPnext)
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+- [Texas Property Code Section 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), [S.B. 339 (2019), enrolled text](https://capitol.texas.gov/tlodocs/86R/billtext/html/SB00339F.htm), and [Section 92.0135](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm)
+- [ERCOT, Grid Insights: ERCOT Retail Market](https://www.ercot.com/files/docs/2025/11/17/ERCOT-Grid-Insights-Retail-Market.pdf), November 2025
+- [Public Utility Commission of Texas, Choosing an Electric Plan](https://puc.texas.gov/consumer-help/electricity/electric-plan/) and [Power to Choose](https://www.powertochoose.org/)
+- [Texas Department of Insurance, Texas homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)
+- MIT Living Wage Calculator: [Houston-Pasadena-The Woodlands](https://livingwage.mit.edu/metros/26420) and [Austin](https://livingwage.mit.edu/metros/12420), updated February 15, 2026
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+:::cta
+heading: Weighing a Move to Austin?
+subheading: Compare specific Austin homes, tax units and exemptions before you decide.
+button: Start a conversation
+href: /contact
+:::
+
+## Weighing a move to Austin?
+
+If you are deciding between Houston and Austin and want a second set of eyes on the Austin side, I can compare specific homes, check the tax units and exemptions at an address, and list the questions to take to your lender and insurance agent. [Contact me](/contact) for a private consult, or start with my [cost of living in Austin](/blog/cost-of-living-in-austin) guide.
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, utility charges, and premiums change, and every property and household is different. Confirm costs and taxes with the relevant agency or a licensed tax professional, confirm loan terms with a licensed lender, confirm coverage and price with a licensed insurance agent, and consult a licensed Texas attorney about contract rights and deed restrictions. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC \#440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "austin-vs-san-antonio",
     title: "Austin vs San Antonio for Homebuyers: 2026 Data Comparison",
@@ -270,7 +736,7 @@ This article is general information for people choosing between the Austin and S
 
 - **Buyers have room in both, and more of it in Austin.** In the City of Austin, 72.2% of homes sold below the final list price, compared with 60.8% in the City of San Antonio.
 
-I wrote a companion piece on [Austin vs Dallas](/blog/austin-vs-dallas) using the same method, so you can read the three Texas metros side by side. If you are leaning toward Austin, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide breaks down the local budget line by line.
+I wrote companion pieces on [Austin vs Dallas](/blog/austin-vs-dallas) and [Houston vs Austin](/blog/houston-vs-austin) using the same method, so you can read the Texas metros side by side. If you are leaning toward Austin, my [cost of living in Austin](/blog/cost-of-living-in-austin) guide breaks down the local budget line by line.
 
 ## How do you compare Austin and San Antonio fairly?
 
@@ -2053,7 +2519,7 @@ Q: Should I move to Austin or Dallas?
 A: It depends on your priorities. Dallas offers lower prices per square foot and a larger job market. Austin offers lower overall prices on BEA's index, a larger price correction since 2022, and lower unemployment. Compare the same kind of home, the payment at today's rate, and the commute you would drive.
 :::
 
-If San Antonio is the other city on your list, my [Austin vs San Antonio comparison](/blog/austin-vs-san-antonio) uses the same method and data dates.
+If San Antonio is the other city on your list, my [Austin vs San Antonio comparison](/blog/austin-vs-san-antonio) uses the same method and data dates. Weighing Houston instead? My [Houston vs Austin comparison](/blog/houston-vs-austin) covers prices, taxes, zoning and flood maps.
 
 ## Sources
 

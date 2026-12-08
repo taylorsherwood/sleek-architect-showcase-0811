@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
+import georgetownAsset from "@/assets/georgetown-104-rocky-river-road.webp.asset.json";
 
 const properties: {
   image: string;
@@ -53,6 +54,19 @@ const properties: {
     link: "/contact",
     badge: "Private Offering · Temple",
     subtitle: "717 S 11th Street, Temple. A six-unit multifamily property.",
+    cta: "Inquire",
+  },
+  {
+    image: georgetownAsset.url,
+    address: "104 Rocky River Road",
+    location: "Georgetown, TX",
+    price: "$849,000",
+    beds: 0,
+    baths: 0,
+    sqft: "",
+    link: "/contact",
+    badge: "Private Offering · Georgetown",
+    subtitle: "104 Rocky River Road, Georgetown, TX.",
     cta: "Inquire",
   },
 ];

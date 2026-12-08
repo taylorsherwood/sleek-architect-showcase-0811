@@ -153,6 +153,15 @@ export default function WhyEngelVolkers() {
           <video src={brandFilm.url} poster={shopFront.url} autoPlay muted loop controls playsInline preload="metadata" onCanPlay={(event) => { void event.currentTarget.play().catch(() => {}); }} aria-label="Engel & Völkers brand film" className="block w-full max-w-4xl mx-auto aspect-video object-cover bg-background" />
         </div>
 
+        <section className="container mx-auto px-6 md:px-10 pb-20 md:pb-32" aria-labelledby="ev-gg-title">
+          <div className="max-w-2xl mx-auto text-center">
+            <p className={label}>GG Magazine</p>
+            <h2 id="ev-gg-title" className={`${h2} mt-5 mb-8`}>A magazine for how people live.</h2>
+            <p className={body}>GG is the Engel &amp; Völkers lifestyle magazine, covering architecture, design, travel and the people behind exceptional homes. It gives a property a place in a wider editorial story, read by an international audience that follows the brand.</p>
+            <div className="mt-10"><a href="https://www.engelvoelkers.com/gg-magazine/en" target="_blank" rel="noopener noreferrer" className={textLink}>Read GG Magazine<ArrowUpRight className="h-6 w-6 shrink-0 text-foreground" strokeWidth={1} /></a></div>
+          </div>
+        </section>
+
         <section className="bg-secondary">
           <div className="container mx-auto px-6 md:px-14 lg:px-20 py-16 md:py-24">
             <div className="grid lg:grid-cols-12 gap-x-8 gap-y-12 lg:gap-y-16 items-start">

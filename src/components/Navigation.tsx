@@ -29,15 +29,23 @@ interface NavLink {
 
 const DESKTOP_BP = "min-[1280px]";
 
-const Navigation = ({ editorialHome = false }: { editorialHome?: boolean }) => {
+const Navigation = ({ editorialHome = false, openingSectionSelector }: { editorialHome?: boolean; openingSectionSelector?: string }) => {
   const [pastHero, setPastHero] = useState(false);
   useEffect(() => {
     if (!editorialHome) return;
-    const update = () => setPastHero(window.scrollY > 80);
+    const openingSection = openingSectionSelector ? document.querySelector(openingSectionSelector) : null;
+    const update = () => setPastHero(openingSection ? openingSection.getBoundingClientRect().bottom <= 0 : window.scrollY > 80);
     update();
     window.addEventListener("scroll", update, { passive: true });
-    return () => window.removeEventListener("scroll", update);
-  }, [editorialHome]);
+    window.addEventListener("resize", update);
+    const observer = openingSection ? new ResizeObserver(update) : null;
+    if (openingSection) observer?.observe(openingSection);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+      observer?.disconnect();
+    };
+  }, [editorialHome, openingSectionSelector]);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const closeTimer = useRef<number | null>(null);

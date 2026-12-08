@@ -155,7 +155,7 @@ const Sell = () => {
       <SchemaMarkup schema={realEstateAgentSchema} />
       <SchemaMarkup schema={createBreadcrumbSchema([{ name: "Home", url: "https://www.echelonpropertygroup.com/" }, { name: "Sell Your Home", url: "https://www.echelonpropertygroup.com/sell" }])} />
       <SchemaMarkup schema={createFAQSchema(faqs)} />
-      <Navigation />
+      <Navigation editorialHome openingSectionSelector="[aria-labelledby='sell-title']" />
       <div className="ev-sell">
         <section className="ev-hero ev-photo" aria-labelledby="sell-title">
           <OptimizedImage src={mobileHero} alt="An exceptional Austin home overlooking the pool and grounds" width={1920} height={1080} priority className="ev-photo-media md:hidden" sizes="100vw" />

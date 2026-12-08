@@ -159,3 +159,6 @@
 
 # Blog market slider solid gold
 - [x] Make the balance dots solid gold with no wave animation, travel the largest marker dot from zero, then pulse it alone; verified desktop/phone on all three comparison posts.
+
+# Buyer and seller opening headers
+- [x] Match homepage transparent opening navigation on /buy and /sell, revealing the solid header after the opening section; verified desktop and phone, including scrolling back up.

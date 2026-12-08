@@ -25,7 +25,7 @@
 - Use literal relative asset paths with `new URL(..., import.meta.url)`, not the `@/` import alias, so browser URL resolution and Vite asset rewriting work in both development and production.
 - Compose homepage below-fold content from eagerly imported focused section modules inside the existing lazy boundary; preserve loading timing and prerendered content.
 - Use BrokerageLogoBand for shared and private-seller footer marks, with background variants defined in global CSS; keep logo presentation synchronized without page seams.
-- Scope reference-inspired homepage presentation through homepage classes and the optional Navigation editorialHome prop so other routes keep their styling.
+- Scope reference-inspired navigation through the optional Navigation editorialHome prop; Buy and Sell also pass their opening section selector so the solid header appears only after that section scrolls out, while the homepage retains its existing threshold.
 - Switch the homepage opening mark and standard header lockup with scroll-state CSS inside Navigation; shared markup keeps prerendering stable and other pages unchanged.
 - Render the homepage neighborhood atlas as a native horizontal rail with landscape photos and unframed captions; auto-advance only while visible, pause for interaction or reduced motion, and retain manual controls and crawlable links so motion never blocks browsing.
 - Keep featured listings on the existing home-deck classes independently of the neighborhood atlas, rotating while partially visible with bounded pointer-interaction pauses, keyboard-card focus protection, reduced-motion support and manual controls; a stationary pointer or focused playback control must not prevent autoplay.

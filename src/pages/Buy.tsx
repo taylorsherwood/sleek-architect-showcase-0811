@@ -148,7 +148,7 @@ const Buy = () => {
         { name: "Buy", url: "https://www.echelonpropertygroup.com/buy" }
       ])} />
       <SchemaMarkup schema={createFAQSchema(faqs)} />
-      <Navigation />
+      <Navigation editorialHome openingSectionSelector=".ev-hero-buy" />
       <div className="ev-sell">
         <section className="ev-hero ev-photo ev-hero-buy" aria-labelledby="buy-title">
           <OptimizedImage src={buyHeroPoster.url} alt="An equestrian estate with fenced paddocks, a riding arena, and a horse on the grounds" width={1920} height={1080} priority className="ev-photo-media" sizes="100vw" />

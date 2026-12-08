@@ -152,3 +152,7 @@
 # Austin vs San Antonio guide
 - [x] Add supplied article and image with tables, FAQs, sources, CTA and backlinks; sitemap refreshed.
 - [x] Add paired Austin and San Antonio buyer-seller gauges at the top from the article data.
+
+# Blog market comparison refinement
+- [x] Remove visible balance scores and refine the light editorial sliders.
+- [x] Make gold dots pulse in size only and verify desktop/phone presentation.

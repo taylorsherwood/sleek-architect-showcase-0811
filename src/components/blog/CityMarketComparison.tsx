@@ -43,12 +43,7 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
         style={{ opacity: shown ? 1 : 0, transform: shown ? "translateY(0)" : "translateY(18px)", transitionDelay: `${delay}ms` }}
       >
         <p className="text-[10px] uppercase tracking-[0.24em] text-muted-foreground">{name}</p>
-        <div className="mt-5 flex items-end justify-between gap-5">
-          <p className="font-display text-7xl font-light leading-none tracking-[-0.03em] text-foreground md:text-8xl">
-            {score}
-          </p>
-          <p className="max-w-24 pb-1 text-right font-display text-lg leading-tight text-foreground md:text-xl">{balance.label}</p>
-        </div>
+        <p className="mt-4 font-display text-3xl font-normal leading-tight text-foreground lg:text-4xl">{balance.label}</p>
       </div>
 
       <div
@@ -57,15 +52,15 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={score}
-        aria-valuetext={`${balance.label}, ${score} out of 100; lower scores favor buyers`}
-        className="mt-10"
+        aria-valuetext={`${balance.label}; position toward the buyer advantage end favors buyers`}
+        className="mt-8"
       >
-        <div className="mb-4 flex justify-between gap-4 text-[9px] uppercase tracking-[0.18em] text-muted-foreground">
-          <span>Buyer advantage</span>
-          <span>Seller advantage</span>
-        </div>
         <div className="relative flex h-8 items-center justify-between" aria-hidden="true">
           <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-foreground/15" />
+          <div
+            className="absolute left-0 top-1/2 h-px -translate-y-1/2 bg-gold"
+            style={{ width: `${shown ? score : 0}%`, transition: `width ${transition}` }}
+          />
           {ticks.map(({ position, major }, index) => {
             const active = position <= score;
             return (
@@ -73,8 +68,8 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
                 key={position}
                 className={`relative z-10 rounded-full ${active ? (shown ? "bg-gold cmc-dot-pulse" : "bg-gold") : "bg-foreground/25"}`}
                 style={{
-                  height: major ? "7px" : "4px",
-                  width: major ? "7px" : "4px",
+                  height: major ? "5px" : "3px",
+                  width: major ? "5px" : "3px",
                   transform: shown ? "scale(1)" : "scale(0.2)",
                   transition: `transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) ${delay + (active ? index * 24 : 0)}ms`,
                   animationDelay: active ? `${delay + 900 + index * 70}ms` : undefined,
@@ -83,11 +78,15 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
             );
           })}
           <span
-            className="absolute top-1/2 z-20 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold ring-4 ring-secondary"
+            className="absolute top-1/2 z-20 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold ring-4 ring-secondary"
             style={{ left: `${shown ? score : 0}%`, transition: `left ${transition}` }}
           >
-            {shown && <span className="cmc-marker-halo absolute left-1/2 top-1/2 h-full w-full rounded-full bg-gold" aria-hidden="true" />}
+            {shown && <span className="cmc-marker-halo absolute left-1/2 top-1/2 h-full w-full rounded-full border border-gold" aria-hidden="true" />}
           </span>
+        </div>
+        <div className="mt-3 flex justify-between gap-4 text-[9px] uppercase tracking-[0.1em] text-muted-foreground">
+          <span>Buyer advantage</span>
+          <span>Seller advantage</span>
         </div>
       </div>
 
@@ -128,7 +127,7 @@ export default function CityMarketComparison({ body, cities, title = "Austin & D
           <p className="mb-4 text-[10px] uppercase tracking-[0.24em] text-gold">Market conditions</p>
           <h2 className="max-w-xl font-display text-3xl font-normal leading-[1.15] text-foreground md:text-4xl">{title}: the buyer-seller balance</h2>
         </div>
-        <p className="max-w-56 text-xs leading-relaxed text-muted-foreground md:text-right">Four signals. One shared scale. A clear view of where leverage sits.</p>
+        <p className="max-w-56 text-xs leading-relaxed text-muted-foreground md:text-right">Where buyers have room to negotiate, and where sellers hold the edge.</p>
       </header>
 
       <div className="grid gap-14 md:grid-cols-2 md:gap-0 md:divide-x md:divide-foreground/15">

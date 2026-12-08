@@ -1,4 +1,4 @@
-import { useState, lazy, Suspense } from "react";
+import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import OptimizedImage from "@/components/OptimizedImage";
@@ -17,7 +17,8 @@ import { testimonials } from "@/components/Testimonials";
 import { sellerProof } from "@/config/sellerProof";
 import listing2 from "@/assets/listing-2.jpg";
 import listing3 from "@/assets/listing-3.webp";
-import heroImg from "@/assets/hero-luxury-austin.jpg";
+import buyHeroVideo from "@/assets/buy-hero-video.mp4.asset.json";
+import buyHeroPoster from "@/assets/buy-hero-poster.webp.asset.json";
 import buyerConsultationBg from "@/assets/buyer-consultation-bg.jpg.asset.json";
 import bartonCreekImg from "@/assets/community-barton-creek.jpg";
 import westlakeImg from "@/assets/community-westlake-hills.webp";
@@ -75,8 +76,28 @@ const scrollToId = (id: string) => document.getElementById(id)?.scrollIntoView({
 
 const Buy = () => {
   const { toast } = useToast();
+  const heroVideoRef = useRef<HTMLVideoElement>(null);
+  const [heroVideoPlaying, setHeroVideoPlaying] = useState(false);
   const [activeReview, setActiveReview] = useState(0);
   const moveReview = (direction: number) => setActiveReview(current => (current + direction + testimonials.length) % testimonials.length);
+  useEffect(() => {
+    const video = heroVideoRef.current;
+    if (!video) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const update = () => {
+      setHeroVideoPlaying(false);
+      if (motion.matches || !desktop.matches) { video.pause(); video.removeAttribute("src"); video.load(); }
+      else {
+        video.muted = true;
+        if (!video.getAttribute("src")) { video.src = buyHeroVideo.url; video.load(); }
+        void video.play().catch(() => setHeroVideoPlaying(false));
+      }
+    };
+    update();
+    motion.addEventListener("change", update); desktop.addEventListener("change", update);
+    return () => { motion.removeEventListener("change", update); desktop.removeEventListener("change", update); };
+  }, []);
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);
@@ -129,8 +150,9 @@ const Buy = () => {
       <SchemaMarkup schema={createFAQSchema(faqs)} />
       <Navigation />
       <div className="ev-sell">
-        <section className="ev-hero ev-photo" aria-labelledby="buy-title">
-          <OptimizedImage src={heroImg} alt="An exceptional Austin home in the Hill Country" width={1920} height={1080} priority className="ev-photo-media" sizes="100vw" />
+        <section className="ev-hero ev-photo ev-hero-buy" aria-labelledby="buy-title">
+          <OptimizedImage src={buyHeroPoster.url} alt="An equestrian estate with fenced paddocks, a riding arena, and a horse on the grounds" width={1920} height={1080} priority className="ev-photo-media" sizes="100vw" />
+          <video ref={heroVideoRef} poster={buyHeroPoster.url} muted playsInline loop preload="metadata" onPlaying={() => setHeroVideoPlaying(true)} onPause={() => setHeroVideoPlaying(false)} onWaiting={() => setHeroVideoPlaying(false)} onError={() => setHeroVideoPlaying(false)} aria-hidden="true" className={`ev-photo-media hidden md:block ${heroVideoPlaying ? "ev-hero-video-playing" : "ev-hero-video-pending"}`} width={1920} height={1080} />
           <div className="ev-container">
             <p className="ev-label">ECHELON PROPERTY GROUP</p>
             <h1 id="buy-title">The Art of Finding<br className="hidden md:block" /> Exceptional Homes.</h1>

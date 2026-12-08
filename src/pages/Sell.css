@@ -68,6 +68,10 @@
 .ev-sell .ev-hero > .ev-container { position: relative; z-index: 2; }
 .ev-sell .ev-hero-video-pending { visibility: hidden; }
 .ev-sell .ev-hero-video-playing { visibility: visible; }
+/* Buy hero: the poster is a bright daylight aerial, so the phone scrim runs deeper to keep the headline and buttons readable */
+@media (max-width: 767px) {
+  .ev-sell .ev-hero-buy::after { background: hsl(var(--ev-ink) / .62); }
+}
 .ev-sell .ev-hero .ev-body { max-width: 600px; font-size: 18px; }
 .ev-sell .ev-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px; }
 .ev-sell .ev-proof { border-block: 1px solid hsl(var(--ev-rule)); padding-block: 48px; }

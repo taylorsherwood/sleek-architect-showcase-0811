@@ -160,13 +160,13 @@ const About = () => (
         </div>
         <div className="ev-wrap"><div className="ev-team-rule" aria-hidden="true" /></div>
         <div className="ev-wrap ev-section ev-founder ev-founder-third">
-          <OptimizedImage src={crissaAboutHeadshot.url} alt="Crissa Youngblood, advisor at Echelon Property Group" width={516} height={516} />
+          <OptimizedImage src={crissaAboutHeadshot.url} alt="Crissa Youngblood, Marketing Director at Engel & Völkers Austin" width={516} height={516} />
           <div>
-            <p className="ev-kicker">Crissa Youngblood, Advisor</p>
-            <h2 id="about-crissa-title">Calm on the phone. Relentless on the details.</h2>
-            <p className="ev-body">Crissa keeps every Echelon Property Group transaction moving, from the first showing to the final walkthrough. Clients know her as the person who answers, explains the next step plainly, and follows up before they have to ask.</p>
-            <p className="ev-body ev-muted">She tracks deadlines, coordinates inspectors and lenders, and makes sure the option period is used well. The result is a process that feels organized, even when the market is not.</p>
-            <Link to="/contact" className="ev-link">Work with Crissa</Link>
+            <p className="ev-kicker">Crissa Youngblood, Marketing Director, Engel &amp; Völkers Austin</p>
+            <h2 id="about-crissa-title">The story behind every listing.</h2>
+            <p className="ev-body">As Marketing Director at Engel &amp; Völkers Austin, Crissa shapes how Echelon Property Group listings reach the market, from photography and film to print and digital campaigns.</p>
+            <p className="ev-body ev-muted">She connects each home to the brand's global reach, so every launch looks considered and lands with the right buyers.</p>
+            <Link to="/contact" className="ev-link">Talk with our team</Link>
           </div>
         </div>
       </section>

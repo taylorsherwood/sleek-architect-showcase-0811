@@ -156,7 +156,7 @@ const Buy = () => {
           <div className="ev-container">
             <p className="ev-label">ECHELON PROPERTY GROUP</p>
             <h1 id="buy-title">The Art of Finding<br className="hidden md:block" /> Exceptional Homes.</h1>
-            <p className="ev-body">Founder-led buyer representation across Austin's most coveted neighborhoods. Every search is guided by <Link to="/taylor-sherwood" className="ev-link">Taylor Sherwood</Link> and the Echelon Property Group team, from first conversation to closing table.</p>
+            <p className="ev-body">Founder-led buyer representation across Austin's most coveted neighborhoods.&nbsp;</p>
             <div className="ev-actions">
               <Button asChild variant="outline" className="ev-button"><a href="#buyer-consultation" onClick={event => { event.preventDefault(); scrollToId("buyer-consultation"); }}>Request a Buyer Consultation</a></Button>
               <Button asChild variant="outline" className="ev-button"><Link to="/private-opportunities">View Private Opportunities</Link></Button>

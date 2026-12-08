@@ -51,7 +51,7 @@
 .ev-sell .ev-label { color: hsl(var(--ev-secondary)); font-family: "Engel Voelkers Text", "Jost", sans-serif !important; font-weight: 400; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; line-height: 1.6; margin-bottom: 24px; }
 .ev-sell .ev-body { color: hsl(var(--ev-secondary)); font-size: 17px; max-width: 640px; }
 .ev-sell a { color: inherit; }
-.ev-sell a:hover { color: inherit !important; }
+.ev-sell a:not(.ev-button):hover { color: inherit !important; }
 .ev-sell .ev-link { text-decoration: underline; text-decoration-color: hsl(var(--ev-rule)); text-underline-offset: 6px; font-size: 13px; }
 .ev-sell .ev-link:hover { text-decoration-color: currentColor; }
 .ev-sell .ev-button { height: auto; min-height: 52px; padding: 17px 25px; background: hsl(var(--ev-ink)); border: 1px solid hsl(var(--ev-ink)); color: hsl(var(--ev-paper)) !important; font-family: "Engel Voelkers Text", "Jost", sans-serif; font-size: 11px; font-weight: 400; letter-spacing: .16em; white-space: normal; text-align: center; text-transform: uppercase; line-height: 1.5; transition: opacity 180ms ease; }

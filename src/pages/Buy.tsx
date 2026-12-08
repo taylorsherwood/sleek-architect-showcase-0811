@@ -198,7 +198,7 @@ const Buy = () => {
           <div className="ev-container">
             <p className="ev-label">NEIGHBORHOODS</p><h2 id="neighborhoods-title">Where Austin's Buyers Are Looking</h2>
             <div className="grid gap-12 md:grid-cols-2">
-              {neighborhoods.map(n => <Link key={n.slug} to={`/communities/${n.slug}`}><OptimizedImage src={n.image} alt={`${n.name}, Austin`} width={1600} height={900} loading="lazy" className="aspect-video w-full object-cover" sizes="(max-width: 767px) 100vw, 50vw" /><h3>{n.name}</h3><p className="ev-body">{n.description}</p></Link>)}
+              {neighborhoods.map(n => <Link key={n.slug} to={`/communities/${n.slug}`}><OptimizedImage src={n.image} alt={`${n.name}, Austin`} width={1600} height={900} loading="lazy" className="aspect-video w-full object-cover" sizes="(max-width: 767px) 100vw, 50vw" /><h3 style={{ marginTop: "1.75rem" }}>{n.name}</h3><p className="ev-body" style={{ marginTop: "0.75rem" }}>{n.description}</p></Link>)}
             </div>
             <p className="mt-10"><Link to="/communities" className="ev-link">Explore all communities →</Link></p>
           </div>

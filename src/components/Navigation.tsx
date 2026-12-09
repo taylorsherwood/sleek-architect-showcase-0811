@@ -197,7 +197,7 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             alt="Brokered by Engel & Völkers Austin"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "46px", maxWidth: "112px", aspectRatio: "664 / 276" }}
+            style={{ height: "46px", maxWidth: "112px", aspectRatio: "664 / 276", transform: "translateX(28px)" }}
             loading="eager"
             decoding="async"
             width={664}

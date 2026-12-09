@@ -162,3 +162,7 @@
 
 # Buyer and seller opening headers
 - [x] Match homepage transparent opening navigation on /buy and /sell, revealing the solid header after the opening section; verified desktop and phone, including scrolling back up.
+
+# Header and footer villa updates
+- [x] Replace the footer brand block's gold Echelon Property Group logo with the existing white villa and verify desktop and phone presentation.
+- [x] Nudge the compact desktop header villa 28px toward the navigation menu without changing mobile.

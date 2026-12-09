@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Instagram } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import BrokerageLogoBand from "@/components/BrokerageLogoBand";
+import evVillaWhite from "@/assets/ev-villa-white.png.asset.json";
 
 const headingStyle: React.CSSProperties = {
   fontFamily: '"Jost", sans-serif',
@@ -55,15 +56,16 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
             <div className="flex flex-col items-center text-center order-1">
               <Link to="/" className="inline-block mb-1">
                 <img
-                  src="/static-assets/echelon-logo-gold-square.webp"
-                  alt="Echelon Property Group"
-                  className="w-[112px] sm:w-[130.667px] md:w-[149.333px] max-w-none h-auto object-contain"
+                  src={evVillaWhite.url}
+                  alt="Engel & Völkers"
+                  title="Brokered by Engel & Völkers Austin"
+                  className="w-[136px] sm:w-[148px] md:w-[160px] max-w-none h-auto object-contain"
                   loading="lazy" decoding="async"
-                  width={224} height={224}
+                  width={1600} height={664}
                 />
               </Link>
               <p style={{ fontFamily: '"Jost", sans-serif', fontSize: "11.5px", color: "rgba(255,255,255,0.4)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
-                className="text-center -mt-4 mb-3">
+                className="text-center mt-4 mb-3">
                 Strategic Austin real estate advisory. Residential, ranch, land, redevelopment, and investment.
               </p>
 

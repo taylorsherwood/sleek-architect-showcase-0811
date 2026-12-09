@@ -1600,7 +1600,7 @@ body.hcs-immersive nav.fixed {
 }
 .home-editorial-shade { background: hsl(var(--primary) / 0.48); }
 @media (min-width: 768px) {
-  .home-editorial-shade { background: rgba(0, 0, 0, 0.22); }
+  .home-editorial-shade { background: rgba(0, 0, 0, 0.35); }
 }
 .home-editorial-hero p,
 .home-editorial-hero h1,

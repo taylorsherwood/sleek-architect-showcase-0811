@@ -11,6 +11,11 @@ const CommunitiesSection = () => {
       <div className="container mx-auto px-6 mb-10 md:mb-14">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div className="max-w-2xl">
+            <div className="flex items-center gap-4 md:gap-5 mb-6" aria-hidden="true">
+              <span className="block h-px w-10 md:w-14 bg-[#303030]" />
+              <span className="block w-1.5 h-1.5 rotate-45 border border-[#E60000]" />
+              <span className="block h-px w-10 md:w-14 bg-[#303030]" />
+            </div>
             <p className="text-xs text-gold uppercase mb-4">Featured Neighborhoods</p>
             <h2 className="font-display font-normal text-3xl md:text-4xl mb-5">Where Austin lives well.</h2>
             <p className="text-sm md:text-base text-muted-foreground leading-relaxed">A curated atlas of the city's most coveted enclaves, each shaped by its own identity and quiet authority.</p>

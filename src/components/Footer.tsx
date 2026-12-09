@@ -251,7 +251,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 <a href="https://www.evrealestate.com/en/shops/austin" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]">
                   Brokered by Engel & Völkers Austin
                 </a>
-                <span className="block font-normal" style={{ fontSize: "11px", color: "rgba(255, 255, 255, 0.7)" }}>3700 Bee Caves Rd, Ste 102, Austin, TX 78746</span>
+                <span className="block font-normal" style={{ fontSize: "11px", color: "rgba(255, 255, 255, 0.7)" }}>{"\n"}</span>
               </p>
             </div>
             <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.05em" }}>

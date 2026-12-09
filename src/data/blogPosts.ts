@@ -87,6 +87,16 @@ export interface BlogPost {
   imageCaption?: string;
   /** Optional explicit related-post ids, shown in this order before auto-picked posts. */
   relatedPostIds?: string[];
+  /** Optional exact browser title, used when a package specifies its full title tag. */
+  seoFullTitle?: string;
+  /** Optional article-specific social sharing image. */
+  ogImage?: string;
+  /** Optional NewsArticle override for time-sensitive market reporting. */
+  schemaType?: "NewsArticle";
+  /** Optional speakable selectors included on the article schema. */
+  speakableSelectors?: string[];
+  /** Optional source URLs included as article citations. */
+  citation?: string[];
   /** Optional additional JSON-LD nodes injected on this post only. */
   extraSchema?: Record<string, unknown>[];
 }
@@ -1843,6 +1853,8 @@ A: Data center land valuations factor in entitlement risk, infrastructure proxim
     imageAlt: "Real estate advisor handing house keys across a desk with a clipboard and calculator, illustrating the financing decisions behind every Austin property transaction",
     imageCaption: "Mortgage rates reshape who buys, what sells, and how the entire Austin real estate market behaves at every price point.",
     content: `
+
+See [how the December 2026 Fed hike and 7% rates are hitting home sales](/blog/home-sales-2010-low-austin-housing-market) for the latest national and Austin figures.
 
 Mortgage rates don't just change monthly payments. They reshape who buys, what sells, and how the entire Austin real estate market behaves at every price point. That's a distinction worth sitting with before you make any property decision.
 

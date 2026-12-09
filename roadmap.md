@@ -1,3 +1,7 @@
+# National home sales article
+- [x] Add the supplied December 2026 national and Austin market article with the uploaded ATX cover, 19 tables, two interactive charts, eight FAQs, sources and consultation CTA.
+- [x] Add four contextual backlinks, refresh the sitemap, and verify article metadata, current-page schema cleanup, Insights navigation and desktop/phone presentation; 15 tests passed.
+
 # Seller boutique redesign
 - [x] Rebalance only /sell around Taylor and Echelon Property Group, consolidate brokerage content, and verify desktop/phone presentation and preserved consultation behavior.
 - [x] Apply lifestyle course correction with existing fonts and larger lake/interior images; verified three screen sizes, image rendering, reviews, and safely intercepted consultation success.

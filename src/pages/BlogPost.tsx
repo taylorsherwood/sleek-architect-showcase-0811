@@ -76,6 +76,8 @@ const BlogPost = () => {
   }
 
   const postUrl = `https://www.echelonpropertygroup.com/blog/${post.id}`;
+  const absolutePostImage = post.schemaType === "NewsArticle" ? new URL(post.image, "https://www.echelonpropertygroup.com").toString() : post.image;
+  const absoluteOgImage = post.ogImage ? new URL(post.ogImage, "https://www.echelonpropertygroup.com").toString() : undefined;
   const hasEditorialUpdate = ["austin-housing-market-update-june-2026", "how-long-to-sell-house-austin", "how-to-buy-home-austin-buyers-market-2026"].includes(post.id);
   if (hasEditorialUpdate) {
     faqs = faqs.map(({ question, answer }) => ({
@@ -89,8 +91,8 @@ const BlogPost = () => {
 
   const schemas: Record<string, unknown>[] = [
     organizationSchema,
-    { ...createArticleSchema(post.title, post.excerpt, post.date, post.author, post.image, postUrl), ...(hasEditorialUpdate ? { dateModified: post.dateModified } : {}) },
-    ...(skipBlogPosting ? [] : [createBlogPostingSchema({ title: post.title, description: post.excerpt, datePublished: post.date, author: post.author, image: post.image, url: postUrl, dateModified: post.dateModified, keywords: post.keywords, section: post.category, aboutPlaces: post.aboutPlaces })]),
+    { ...createArticleSchema(post.title, post.excerpt, post.date, post.author, absolutePostImage, postUrl), ...(hasEditorialUpdate ? { dateModified: post.dateModified } : {}) },
+    ...(skipBlogPosting ? [] : [createBlogPostingSchema({ title: post.title, description: post.excerpt, datePublished: post.date, author: post.author, image: absolutePostImage, url: postUrl, dateModified: post.dateModified, keywords: post.keywords, section: post.category, aboutPlaces: post.aboutPlaces, schemaType: post.schemaType, speakableSelectors: post.speakableSelectors, citation: post.citation })]),
     createBreadcrumbSchema([
       { name: "Home", url: "https://www.echelonpropertygroup.com/" },
       { name: "Blog", url: "https://www.echelonpropertygroup.com/blog" },
@@ -127,6 +129,9 @@ const BlogPost = () => {
         title={post.metaTitle || post.title}
         description={post.excerpt}
         ogType="article"
+        fullTitle={post.seoFullTitle}
+        ogImage={post.schemaType === "NewsArticle" ? absolutePostImage : absoluteOgImage}
+        author={post.author}
         noindex={["sustainable-architecture-future", "minimalism-modern-living", "urban-planning-community-spaces"].includes(post.id)}
       />
       <Helmet>
@@ -187,7 +192,7 @@ const BlogPost = () => {
                   </div>
 
 
-                  <h1 className="text-2xl sm:text-4xl md:text-6xl font-light text-architectural mb-6 whitespace-pre-wrap">
+                  <h1 className={`text-2xl sm:text-4xl md:text-6xl font-light text-architectural mb-6 whitespace-pre-wrap ${post.id === "home-sales-2010-low-austin-housing-market" ? "border-b border-[#E60000] pb-6" : ""}`}>
                     {post.title}
                   </h1>
 
@@ -221,7 +226,7 @@ const BlogPost = () => {
 
             <ContinueExploring category={post.category} articleId={post.id} />
 
-            <AuthorBio />
+            <AuthorBio detailed={post.id === "home-sales-2010-low-austin-housing-market"} />
             
             {/* Related Posts */}
             {filledRelatedPosts.length > 0 && (

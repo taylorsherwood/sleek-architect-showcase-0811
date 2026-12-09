@@ -4,9 +4,37 @@ import taylorHeadshot from "@/assets/taylor-headshot.webp";
 
 interface AuthorBioProps {
   compact?: boolean;
+  detailed?: boolean;
 }
 
-const AuthorBio = ({ compact = false }: AuthorBioProps) => {
+const AuthorBio = ({ compact = false, detailed = false }: AuthorBioProps) => {
+  if (detailed) {
+    return (
+      <section className="mt-16 pt-10 border-t border-border" aria-labelledby="article-author-heading">
+        <div className="flex flex-col sm:flex-row items-start gap-6">
+          <div className="w-24 h-24 rounded-full overflow-hidden flex-shrink-0">
+            <OptimizedImage src={taylorHeadshot} alt="Taylor Sherwood, founder of Echelon Property Group" title="Taylor Sherwood, Echelon Property Group" width={200} height={200} className="w-full h-full object-cover object-[50%_30%]" />
+          </div>
+          <div>
+            <h2 id="article-author-heading" className="text-2xl font-light text-architectural mb-3">About the Author</h2>
+            <p className="text-muted-foreground leading-relaxed">
+              <strong className="text-foreground">Taylor Sherwood</strong> is the founder of Echelon Property Group and a Global Advisor with Engel & Völkers Austin. He has advised Austin buyers, sellers and investors for more than 11 years across Travis, Williamson and Hays counties, with a focus on luxury homes, investment property and private, off-market sales.
+            </p>
+            <p className="mt-4 text-sm text-muted-foreground">
+              <a href="tel:+15126613843" className="underline underline-offset-4">512.661.3843</a>
+              <span aria-hidden="true"> · </span>
+              <a href="mailto:taylor@echelonpropertygroup.com" className="underline underline-offset-4">taylor@echelonpropertygroup.com</a>
+              <span aria-hidden="true"> · </span>TREC #734520
+            </p>
+            <p className="mt-4 text-sm text-muted-foreground leading-relaxed">
+              Engel & Völkers Austin, 3700 Bee Caves Rd, Suite 102, Austin, TX 78746. Each Engel & Völkers brokerage is independently owned and operated. This article is for general information and is not financial, tax or legal advice.
+            </p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   if (compact) {
     return (
       <div className="mt-16 pt-8 border-t border-border">

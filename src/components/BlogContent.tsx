@@ -26,6 +26,7 @@ const GatedCommunityGauge = lazy(
 );
 import ZipPriceTable from "@/components/blog/ZipPriceTable";
 import CarryCalculator from "@/components/blog/CarryCalculator";
+import { AustinNovemberSalesChart, AustinTrailingSalesChart } from "@/components/blog/HomeSalesCharts";
 const BeforeAfterSlider = lazy(
   () => import("@/components/BeforeAfterSlider"),
 );
@@ -97,7 +98,7 @@ const renderInline = (text: string) =>
       }
     );
 
-const renderHeading = (line: string): string => {
+const renderHeading = (line: string, newsArticle = false): string => {
   if (line.startsWith("# ")) {
     return `<h2 class="text-3xl md:text-4xl font-light text-architectural mb-6 mt-12 whitespace-pre-wrap">${line.substring(2)}</h2>`;
   }
@@ -105,7 +106,8 @@ const renderHeading = (line: string): string => {
     const text = line.substring(3);
     // Stable anchor ids so in-article tables of contents and AI citations can deep-link sections.
     const id = text.replace(/<[^>]+>/g, "").toLowerCase().replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
-    return `<h2 id="${id}" class="text-2xl md:text-3xl font-light text-architectural mb-5 mt-12 scroll-mt-32">${text}</h2>`;
+    const newsRule = newsArticle ? " border-b border-[#E60000] pb-4" : "";
+    return `<h2 id="${id}" class="text-2xl md:text-3xl font-light text-architectural mb-5 mt-12 scroll-mt-32${newsRule}">${text}</h2>`;
   }
   if (line.startsWith("### ")) {
     return `<h3 class="text-xl md:text-2xl font-medium text-foreground mb-3 mt-8">${line.substring(4)}</h3>`;
@@ -119,7 +121,7 @@ const renderHeading = (line: string): string => {
  * the "one-sentence-per-paragraph" gigantic spacing when source content
  * is written line-per-sentence.
  */
-const renderMarkdownBody = (body: string): string => {
+const renderMarkdownBody = (body: string, newsArticle = false): string => {
   const lines = body.split("\n");
   const out: string[] = [];
   let paraBuf: string[] = [];
@@ -186,7 +188,7 @@ const renderMarkdownBody = (body: string): string => {
       flushPara();
       flushList();
       flushOl();
-      out.push(renderHeading(raw));
+      out.push(renderHeading(raw, newsArticle));
       continue;
     }
 
@@ -202,7 +204,7 @@ const renderMarkdownBody = (body: string): string => {
 };
 
 interface Block {
-  type: "markdown" | "glance" | "compare-table" | "callout" | "best-for" | "watch-out" | "micro-cta" | "cta" | "cta-anchor" | "faq" | "stat-block" | "before-after" | "figure" | "intel-pulse" | "intel-gauge" | "intel-gauge-austin-metro" | "intel-gauge-lake-austin" | "intel-gauge-lake-travis" | "intel-gauge-austin-15m" | "intel-gauge-tarrytown" | "intel-gauge-westlake" | "intel-gauge-coa-sfr-2m" | "intel-gauge-westlake-rollingwood" | "intel-gauge-lakeway-bee-cave" | "intel-gauge-spanish-oaks" | "intel-gauge-clarksville" | "intel-gauge-cedar-park-leander" | "intel-gauge-round-rock" | "intel-gauge-dripping-springs" | "intel-gauge-kyle-buda" | "intel-gauge-pflugerville-hutto" | "intel-gauge-georgetown" | "intel-gauge-gated-austin" | "intel-rates" | "intel-luxury-snapshot" | "mortgage-calculator" | "zip-table" | "carry-calculator";
+  type: "markdown" | "glance" | "compare-table" | "callout" | "best-for" | "watch-out" | "micro-cta" | "cta" | "cta-anchor" | "faq" | "stat-block" | "before-after" | "figure" | "intel-pulse" | "intel-gauge" | "intel-gauge-austin-metro" | "intel-gauge-lake-austin" | "intel-gauge-lake-travis" | "intel-gauge-austin-15m" | "intel-gauge-tarrytown" | "intel-gauge-westlake" | "intel-gauge-coa-sfr-2m" | "intel-gauge-westlake-rollingwood" | "intel-gauge-lakeway-bee-cave" | "intel-gauge-spanish-oaks" | "intel-gauge-clarksville" | "intel-gauge-cedar-park-leander" | "intel-gauge-round-rock" | "intel-gauge-dripping-springs" | "intel-gauge-kyle-buda" | "intel-gauge-pflugerville-hutto" | "intel-gauge-georgetown" | "intel-gauge-gated-austin" | "intel-rates" | "intel-luxury-snapshot" | "mortgage-calculator" | "zip-table" | "carry-calculator" | "home-sales-line-chart" | "home-sales-bar-chart";
   body: string;
 }
 
@@ -221,7 +223,7 @@ const parseBlocks = (content: string): Block[] => {
 
   while (i < lines.length) {
     const line = lines[i];
-    const fenceMatch = line.match(/^:::(glance|compare-table|callout|best-for|watch-out|micro-cta|cta-anchor|cta|faq|stat-block|before-after|figure|intel-pulse|intel-gauge|intel-gauge-austin-metro|intel-gauge-lake-austin|intel-gauge-lake-travis|intel-gauge-austin-15m|intel-gauge-tarrytown|intel-gauge-westlake|intel-gauge-coa-sfr-2m|intel-gauge-westlake-rollingwood|intel-gauge-lakeway-bee-cave|intel-gauge-spanish-oaks|intel-gauge-clarksville|intel-gauge-cedar-park-leander|intel-gauge-round-rock|intel-gauge-dripping-springs|intel-gauge-kyle-buda|intel-gauge-pflugerville-hutto|intel-gauge-georgetown|intel-gauge-gated-austin|intel-rates|intel-luxury-snapshot|mortgage-calculator|zip-table|carry-calculator)\s*$/);
+    const fenceMatch = line.match(/^:::(glance|compare-table|callout|best-for|watch-out|micro-cta|cta-anchor|cta|faq|stat-block|before-after|figure|intel-pulse|intel-gauge|intel-gauge-austin-metro|intel-gauge-lake-austin|intel-gauge-lake-travis|intel-gauge-austin-15m|intel-gauge-tarrytown|intel-gauge-westlake|intel-gauge-coa-sfr-2m|intel-gauge-westlake-rollingwood|intel-gauge-lakeway-bee-cave|intel-gauge-spanish-oaks|intel-gauge-clarksville|intel-gauge-cedar-park-leander|intel-gauge-round-rock|intel-gauge-dripping-springs|intel-gauge-kyle-buda|intel-gauge-pflugerville-hutto|intel-gauge-georgetown|intel-gauge-gated-austin|intel-rates|intel-luxury-snapshot|mortgage-calculator|zip-table|carry-calculator|home-sales-line-chart|home-sales-bar-chart)\s*$/);
     if (fenceMatch) {
       flushMd();
       const type = fenceMatch[1] as Block["type"];
@@ -403,6 +405,51 @@ const CompareTable = ({ body, refined = false }: { body: string; refined?: boole
   );
 };
 
+const NewsTable = ({ body }: { body: string }) => {
+  const rows = body
+    .split("\n")
+    .map((row) => row.split("|").map((cell) => cell.trim()))
+    .filter((row) => row.length > 1 && row.some(Boolean));
+  if (rows.length < 2) return null;
+  const [header, ...data] = rows;
+  const numericColumns = header.map((_, column) => {
+    if (column === 0) return false;
+    const matches = data.filter((row) => /^[$+−\-\d]|^n\/a$|^Flat$/i.test(row[column] || "")).length;
+    return matches >= Math.ceil(data.length / 2);
+  });
+  const minWidth = header.length >= 5 ? 1050 : header.length === 4 ? 900 : header.length === 3 ? 740 : 620;
+
+  return (
+    <div className="my-10 -mx-6 overflow-x-auto px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable data table">
+      <table className="w-full border-collapse text-left" style={{ minWidth }}>
+        <thead>
+          <tr className="border-b border-[#303030]">
+            {header.map((heading, index) => (
+              <th key={index} scope="col" className="bg-background px-4 py-4 align-bottom text-[10.5px] font-medium uppercase tracking-[0.1em] leading-[1.4] text-[#303030]" style={{ textAlign: numericColumns[index] ? "right" : "left" }}>
+                {heading}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {data.map((row, rowIndex) => (
+            <tr key={rowIndex} className="border-b border-[#D6D6D6] last:border-b-0">
+              <th scope="row" className="min-w-[190px] px-4 py-4 align-top text-[11px] font-normal uppercase tracking-[0.08em] leading-[1.55] text-[#303030]">
+                {row[0]}
+              </th>
+              {row.slice(1).map((cell, cellIndex) => (
+                <td key={cellIndex} className="px-4 py-4 align-top text-[14px] leading-[1.65] text-[#404040]" style={{ textAlign: numericColumns[cellIndex + 1] ? "right" : "left" }}>
+                  <span dangerouslySetInnerHTML={{ __html: renderInline(cell) }} />
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+};
+
 /**
  * Quick-answer style callout. First line "label:" becomes the eyebrow.
  * Remaining lines render as a single paragraph. Built for AI-search extraction.
@@ -428,13 +475,15 @@ const Callout = ({ body }: { body: string }) => {
   const textLines = text.split("\n").map((l) => l.trim()).filter(Boolean);
   const listItems = textLines.filter((l) => l.startsWith("- "));
   const hasOnlyList = listItems.length > 0 && listItems.length === textLines.length;
+  const answerBox = extraClass.split(" ").includes("answer-box");
 
   return (
     <aside
-      className={`my-10 border-l-2 pl-6 md:pl-8 py-2 ${extraClass}`}
-      style={{ borderColor: "#303030" }}
+      className={`my-10 ${answerBox ? "border bg-background p-6 md:p-8" : "border-l-2 pl-6 md:pl-8 py-2"} ${extraClass}`}
+      style={{ borderColor: answerBox ? "#D6D6D6" : "#303030" }}
       aria-label={label || "Callout"}
     >
+      {answerBox && <span className="mb-5 block h-[2px] w-10 bg-[#E60000]" aria-hidden="true" />}
       {label && (
         <p className="text-minimal uppercase tracking-[0.18em] text-xs mb-4" style={{ color: "#303030" }}>
           {label}
@@ -632,8 +681,8 @@ const FAQBlock = ({ body, expandable = false }: { body: string; expandable?: boo
   );
 };
 
-const MarkdownChunk = ({ body }: { body: string }) => {
-  const html = renderMarkdownBody(body);
+const MarkdownChunk = ({ body, newsArticle = false }: { body: string; newsArticle?: boolean }) => {
+  const html = renderMarkdownBody(body, newsArticle);
   return (
     <div
       className="text-muted-foreground"
@@ -658,6 +707,7 @@ const IntelInsert = ({ children, tight = false }: { children: ReactNode; tight?:
 
 
 const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentProps) => {
+  const newsArticle = articleId === "home-sales-2010-low-austin-housing-market";
   const blocks = parseBlocks(content.replace(/^#{2,3}\s+Frequently asked questions\s*\n+(?=:::faq)/gim, ""));
   const findTable = (prefix: string) =>
     blocks.find(block => block.type === "compare-table" && block.body.startsWith(prefix));
@@ -779,9 +829,13 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
           case "compare-table":
             return (
               <div key={idx}>
-                <CompareTable body={block.body} refined={articleId === "new-appraisal-report-2026-austin"} />
+                {newsArticle ? <NewsTable body={block.body} /> : <CompareTable body={block.body} refined={articleId === "new-appraisal-report-2026-austin"} />}
               </div>
             );
+          case "home-sales-line-chart":
+            return <AustinTrailingSalesChart key={idx} />;
+          case "home-sales-bar-chart":
+            return <AustinNovemberSalesChart key={idx} />;
           case "carry-calculator":
             return <CarryCalculator key={idx} />;
           case "zip-table":
@@ -1103,7 +1157,7 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
               </IntelInsert>
             );
           default:
-            return <MarkdownChunk key={idx} body={block.body} />;
+            return <MarkdownChunk key={idx} body={block.body} newsArticle={newsArticle} />;
         }
         })();
         const insertMidOne = idx === midOneAfter;

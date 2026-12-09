@@ -1,3 +1,4 @@
+import { useEffect, useId, useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import shareImage from "@/assets/engel-volkers-share.jpg.asset.json";
 
@@ -15,12 +16,43 @@ interface SchemaMarkupProps {
  * against itself across mount/unmount cycles.
  */
 const SchemaMarkup = ({ schema }: SchemaMarkupProps) => {
-  if (!schema) return null;
-  const schemaType = (schema as Record<string, unknown>)["@type"];
+  const schemaId = useId();
+  const mounted = useRef(false);
+  const schemaType = schema ? (schema as Record<string, unknown>)["@type"] : undefined;
   const typeAttr = typeof schemaType === "string" ? schemaType : undefined;
+
+  useEffect(() => {
+    mounted.current = true;
+    const replaceTimer = window.setTimeout(() => {
+      if (!mounted.current || !typeAttr) return;
+      const scripts = Array.from(document.querySelectorAll("script[data-schema-id]"));
+      const current = scripts.find((node) => node.getAttribute("data-schema-id") === schemaId);
+      if (!current) return;
+      document.querySelectorAll(`script[data-schema-type="${typeAttr}"]`).forEach((node) => {
+        if (node !== current) node.remove();
+      });
+    }, 0);
+
+    return () => {
+      window.clearTimeout(replaceTimer);
+      mounted.current = false;
+      mounted.current = false;
+      // Helmet can leave same-type scripts behind during client navigation.
+      // Defer removal so React's development effect replay does not delete
+      // the script belonging to the remounted component.
+      window.setTimeout(() => {
+        if (mounted.current) return;
+        document.querySelectorAll("script[data-schema-id]").forEach((node) => {
+          if (node.getAttribute("data-schema-id") === schemaId) node.remove();
+        });
+      }, 0);
+    };
+  }, [schemaId, typeAttr]);
+
+  if (!schema) return null;
   return (
     <Helmet>
-      <script type="application/ld+json" data-schema-type={typeAttr}>
+      <script type="application/ld+json" data-schema-type={typeAttr} data-schema-id={schemaId}>
         {JSON.stringify(schema)}
       </script>
     </Helmet>
@@ -347,12 +379,12 @@ export function createBreadcrumbSchema(items: { name: string; url: string }[]) {
   };
 }
 
-export function createBlogPostingSchema(post: { title: string; description: string; datePublished: string; author: string; image?: string; url: string; dateModified?: string; keywords?: string; section?: string; aboutPlaces?: string[] }) {
+export function createBlogPostingSchema(post: { title: string; description: string; datePublished: string; author: string; image?: string; url: string; dateModified?: string; keywords?: string; section?: string; aboutPlaces?: string[]; schemaType?: "NewsArticle"; speakableSelectors?: string[]; citation?: string[] }) {
   // dateModified must never precede datePublished.
   const modified = post.dateModified && post.dateModified >= post.datePublished ? post.dateModified : post.datePublished;
   return {
     "@context": "https://schema.org",
-    "@type": "BlogPosting",
+    "@type": post.schemaType || "BlogPosting",
     "@id": `${post.url}#article`,
     "headline": post.title,
     "description": post.description,
@@ -363,6 +395,8 @@ export function createBlogPostingSchema(post: { title: string; description: stri
     ...(post.keywords ? { "keywords": post.keywords } : {}),
     ...(post.section ? { "articleSection": post.section } : {}),
     ...(post.aboutPlaces?.length ? { "about": post.aboutPlaces.map((name) => ({ "@type": "Place", name })) } : {}),
+    ...(post.citation?.length ? { "citation": post.citation } : {}),
+    ...(post.speakableSelectors?.length ? { "speakable": { "@type": "SpeakableSpecification", "cssSelector": post.speakableSelectors } } : {}),
     "datePublished": post.datePublished,
     "dateModified": modified,
     "author": {

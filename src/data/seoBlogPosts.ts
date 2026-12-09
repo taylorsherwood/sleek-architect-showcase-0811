@@ -238,7 +238,717 @@ import blogHoustonVsAustinHero from "@/assets/blog/houston-vs-austin.webp.asset.
 
 import blogMarbleFallsJohnsonCityHero from "@/assets/blog/living-in-marble-falls-johnson-city-tx.webp.asset.json";
 
+import blogHomeSales2010LowHero from "@/assets/blog/home-sales-2010-low-austin-hero.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "home-sales-2010-low-austin-housing-market",
+    title: "U.S. Home Sales Just Hit a 2010 Low. Here's What It Means for the Austin Housing Market",
+    metaTitle: "Home Sales Hit a 2010 Low: What It Means for Austin",
+    seoFullTitle: "Home Sales Hit a 2010 Low: What It Means for Austin",
+    excerpt: "U.S. home sales fell to 3.49M, the slowest pace since 2010. Austin MLS data shows a market that reset in 2022 and is steadier now. The full numbers.",
+    author: "Taylor Sherwood",
+    date: "2026-12-09",
+    dateModified: "2026-12-09",
+    readTime: "27 min read",
+    category: "MARKET INTELLIGENCE",
+    keywords: "Austin housing market December 2026, existing home sales November 2026, home sales lowest since 2010, is the Austin housing market crashing, Austin home prices 2026, Austin home sales 2026, Austin pending home sales, Fed rate hike December 2026 mortgage rates, Austin housing market 2027",
+    aboutPlaces: ["Austin, Texas"],
+    image: blogHomeSales2010LowHero.url,
+    heroImage: blogHomeSales2010LowHero.url,
+    ogImage: blogHomeSales2010LowHero.url,
+    imageAlt: "Colorful ATX sculpture on a sunny Austin sidewalk with downtown buildings behind it",
+    imageCaption: "The ATX sculpture in Austin. Photo by Tomek Baginski on Unsplash.",
+    relatedPostIds: ["austin-housing-market-forecast-2027", "austin-mortgage-rate-impact", "how-to-buy-home-austin-buyers-market-2026", "should-i-sell-my-house-now-or-wait-austin"],
+    schemaType: "NewsArticle",
+    speakableSelectors: [".answer-box", ".key-takeaways"],
+    citation: [
+      "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026",
+      "https://www.freddiemac.com/pmms",
+      "https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398",
+      "https://themortgagereports.com/138187/zillow-pending-home-sales-november-2026",
+      "https://www.prnewswire.com/news-releases/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade-302959984.html"
+    ],
+    extraSchema: [{
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "@id": "https://www.echelonpropertygroup.com/blog/home-sales-2010-low-austin-housing-market#dataset",
+      "name": "Austin housing market statistics, November 2026",
+      "description": "City of Austin, Austin metro and Austin $1M-plus residential sales statistics for November 2026 and the 12 months to November 2026, compared with a year earlier: closed and pending sales, median price, price per square foot, months of inventory, days on market, success rate and price reductions.",
+      "url": "https://www.echelonpropertygroup.com/blog/home-sales-2010-low-austin-housing-market",
+      "creator": {"@type": "Person", "name": "Taylor Sherwood"},
+      "isBasedOn": "Unlock MLS via MLS Grid",
+      "temporalCoverage": "2025-11-01/2026-11-30",
+      "spatialCoverage": {"@type": "Place", "name": "Austin, Texas (city and Travis, Williamson, Hays, Bastrop and Caldwell counties)"},
+      "variableMeasured": ["Closed sales", "Pending sales", "Median sale price", "Median price per square foot", "Months of inventory", "Median days on market", "Success rate", "Price reductions", "Expired listings"]
+    }],
+    content: `:::callout
+label: The short answer
+class: answer-box
+U.S. existing-home sales fell 6.2% in November
+2026 to a seasonally adjusted annual rate of 3.49 million, the slowest
+pace since July 2010 and 14.7% below a year earlier, according to the
+[National Association of
+Realtors](https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november).
+Austin is not sliding the same way. City of Austin closed sales over the
+last 12 months totaled 10,610, up 4.7% from a year earlier, because
+Austin's sales reset came in 2022 and bottomed in May 2025. November
+itself was soft here too: closings fell 17.8% and the median price fell
+4.5% to $535,000.
+:::
+
+### At a glance: the U.S. vs. Austin, November 2026
+
+:::compare-table
+Measure | United States | City of Austin | Austin metro (5 counties)
+Closed sales vs. a year ago | −14.7% | −17.8% | −9.3%
+Pending sales vs. a year ago | −16.7% (October) | −13.8% | −6.7%
+Closed sales, last 12 months vs. prior 12 | Not published; November's annual pace is the slowest since July 2010 | +4.7% (10,610 sales) | +4.4% (31,136 sales)
+Median sale price | $409,400 (−0.1%) | $535,000 (−4.5%) | $382,783 (−10.5%)
+Months of supply | 5.2 | 5.6 | 5.7
+Median days on market | 39 | 48 | 63
+:::
+
+Sources: U.S. figures from NAR's [existing-home
+sales](https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november)
+and [pending home
+sales](https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026)
+releases (seasonally adjusted). Austin figures from Unlock MLS via Agent
+Intel, residential, not seasonally adjusted.
+
+The table says it in one line: the country is falling into the hole
+Austin already climbed out of.
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+- **The national number:** 3.49 million is 52% below the September 2005 peak of 7.25 million and just above the July 2010 low of 3.45 million.
+- **The cause:** mortgage rates. Freddie Mac's 30-year average was 7.21% on Dec. 3, up from 6.19% a year earlier, and the Fed raised rates again today to 4.00%–4.25%.
+- **Austin's head start:** City of Austin 12-month sales fell 43% from their June 2021 peak to a May 2025 low. They are now 8.7% above that low.
+- **Prices:** Austin's monthly median is 21% below its May 2022 peak. The national median only turned negative this fall.
+- **Leverage:** Austin buyers can negotiate. November brought 1,101 price reductions, up 39%, yet well-priced homes sold faster than a year ago (48 days vs. 59).
+:::
+
+## What NAR Reported on December 9, 2026
+
+Existing-home sales fell to a 3.49 million annual pace in November, down
+6.2% from October's revised 3.72 million and 14.7% from November 2025.
+Sales fell in all four U.S. regions, both month over month and year over
+year.
+
+### National existing-home sales, November 2026
+
+:::compare-table
+Measure | November 2026 | Comparison
+Sales, seasonally adjusted annual rate | 3.49 million | −6.2% vs. October; −14.7% vs. November 2025
+Median existing-home price | $409,400 | −0.1% vs. $410,000 a year earlier, the second straight annual decline
+Homes for sale | 1.50 million | −3.2% vs. October; +4.2% vs. a year earlier
+Months' supply | 5.2 | 5.0 in October; 4.2 a year earlier
+Single-family sales | 3.17 million | −14.8% year over year; median $414,200 (−0.2%)
+Condo and co-op sales | 320,000 | −13.5% year over year; median $361,500 (+0.5%)
+Median days on market | 39 | 36 a year earlier
+First-time buyers | 31% of sales | 30% a year earlier
+All-cash sales | 30% of sales | 27% a year earlier
+Investors and second-home buyers | 17% of sales | 18% a year earlier
+Distressed sales | 3% of sales | 2% a year earlier
+Housing Affordability Index | 104.3 | 109.1 a year earlier; 126.2 long-run average since 1981
+:::
+
+Source: [NAR Existing-Home Sales, November
+2026](https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november).
+
+### By region
+
+:::compare-table
+Region | Annual sales pace | vs. October | vs. a year ago | Median price | Price vs. a year ago
+West | 590,000 | −7.8% | −21.3% | $607,600 | −1.2%
+South (includes Texas) | 1.59 million | −7.6% | −15.0% | $355,400 | −1.2%
+Midwest | 860,000 | −3.4% | −11.3% | $318,200 | +0.3%
+Northeast | 450,000 | −4.3% | −10.0% | $521,000 | +4.2%
+:::
+
+The South, where Austin sits, posted the second-steepest drop. Its
+median price is now falling too.
+
+### What the report does not show
+
+This is a sales freeze, not a foreclosure wave. Distressed sales were 3%
+of November transactions. NAR's chief economist Lawrence Yun contrasted
+that with the Great Recession, when inventory hit 4 million homes and
+more than a third of sales were distressed. Today there are 1.5 million
+homes for sale. Yun also pointed to the rate path, saying rates "may be
+near a peak."
+
+The weakness is in volume, not values. Most owners still hold large
+equity gains from before the pandemic, so few are forced to sell. They
+are choosing not to.
+
+## How Low Is 3.49 Million? The 30-Year View
+
+November's pace is 52% below the 2005 peak and a third below the 30-year
+average. It sits just 40,000 sales above the July 2010 low.
+
+:::compare-table
+Benchmark | Annual sales pace | When | November 2026 vs. benchmark
+All-time high in the series | 7.25 million | September 2005 | −52%
+30-year average | 5.16 million | November 1995 to November 2026 | −32%
+Prior cycle low | 3.45 million | July 2010 | +1%
+Today | 3.49 million | November 2026 | n/a
+:::
+
+Source: Bloomberg, NAR total existing-home sales, seasonally adjusted
+annual rate (ETSLTOTL), monthly, November 1995 to November 2026.
+
+The pandemic boom pushed the pace above 6 million in late 2020 and early
+2021. It fell below 4.5 million in 2022 and spent most of 2023 to 2025
+near 4 million. The last four months broke below 4 million and kept
+falling.
+
+### 2010 vs. 2026: same number, different market
+
+:::compare-table
+ | July 2010 | November 2026
+Annual sales pace | 3.45 million | 3.49 million
+Homes for sale | About 4 million | 1.50 million
+Distressed share of sales | More than one-third | 3%
+What drove it | Foreclosures, job losses and the expiration of the federal homebuyer tax credit | Mortgage rates above 7% and owners unwilling to give up lower-rate loans
+Prices | Falling fast | Roughly flat (−0.1% year over year)
+:::
+
+In 2010, people sold because they had to. In 2026, people are not
+selling because they don't have to. That difference is why prices are
+holding nationally while volume collapses, and it is the right lens for
+Austin, where prices already adjusted.
+
+## Why Sales Fell: Rates, the Fed and the Contract Pipeline
+
+November's closings were mostly contracts signed in September and
+October, when the 30-year mortgage rate averaged its highest levels of
+the year. A full point of extra interest in 12 months priced out buyers
+and kept owners with cheaper loans in place.
+
+### The rate path
+
+:::compare-table
+Date | What happened | 30-year fixed rate
+Early December 2025 | Freddie Mac weekly average | 6.19%
+September 2026 | Fed raises rates for the first time since 2023 | n/a
+October 2026 | Freddie Mac monthly average | 7.33%
+November 2026 | Freddie Mac monthly average | 7.20%
+December 3, 2026 | Freddie Mac weekly average, unchanged from the prior week | 7.21%
+December 9, 2026 | Fed raises its target range to 4.00%–4.25% in a 12–0 vote | n/a
+:::
+
+Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms),
+[NAR](https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november),
+[InvestmentNews](https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398).
+
+Today's hike was the Fed's second of 2026, and its projections point to
+more. Nine of 18 policymakers expect two hikes in 2027 and eight expect
+three. The Fed does not set mortgage rates, but a central bank still
+fighting inflation keeps long-term rates from falling fast. Zillow
+expects the 30-year rate to stay above 7% until at least September 2027.
+
+### What it does to a payment
+
+Zillow puts the typical U.S. mortgage payment at $1,959 in November,
+assuming 20% down. That is $197 a month more than a year earlier, or
+about $2,364 a year, and it now takes 33.9% of median household income,
+up from 32.3% ([The Mortgage Reports, summarizing
+Zillow](https://themortgagereports.com/138187/zillow-pending-home-sales-november-2026)).
+
+### The pipeline points to more weak closings, then a floor
+
+- **NAR pending sales, October:** the Pending Home Sales Index fell 4.7%
+  to 63.0, down 16.7% year over year. It was the second straight record
+  low. Yun called October a possible "low point in contract signings for
+  this housing cycle"
+  ([NAR](https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026)).
+
+- **Zillow, November:** newly pending sales fell 15.6% year over year, a
+  smaller drop than October's 16.8%. Zillow's chief economist said the
+  worst pace of the decline has "likely" passed.
+
+- **Redfin, November:** pending sales hit their lowest level since April
+  2020, while homes for sale reached a six-year high ([Redfin via PR
+  Newswire](https://www.prnewswire.com/news-releases/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade-302959984.html)).
+
+- **Austin in the national data:** in NAR's October pending report, the
+  Austin metro posted the second-smallest annual decline in pending
+  sales among the 50 largest U.S. metros, at −9.7%, per Realtor.com
+  Economics. Only Cincinnati fell less.
+
+NAR releases November pending sales on December 17, 2026. If the
+pipeline stabilized as Zillow and Yun suggest, December and January
+closings should stop falling at this pace.
+
+## Austin by the Numbers: November 2026
+
+November was a weak month in Austin too, but the 12-month numbers tell a
+steadier story than the national headline. Both views follow, for the
+City of Austin and the five-county metro (Travis, Williamson, Hays,
+Bastrop and Caldwell).
+
+### City of Austin, November 2026 vs. November 2025
+
+:::compare-table
+Measure | Nov. 2026 | Nov. 2025 | Change
+Closed sales | 573 | 697 | −17.8%
+Pending sales | 627 | 727 | −13.8%
+New listings | 825 | 863 | −4.4%
+Active listings | 3,994 | 4,163 | −4.1%
+Months of inventory | 5.6 | 5.2 | +0.4
+Median sale price | $535,000 | $560,000 | −4.5%
+Average sale price | $724,607 | $714,420 | +1.4%
+Median price per square foot | $278 | $283 | −1.8%
+Median days on market | 48 | 59 | 11 days faster
+Sale price vs. final list price | −3.7% | −3.3% | 0.4 points wider
+Price reductions | 1,101 | 794 | +38.7%
+Expired listings | 170 | 247 | −31.2%
+Withdrawn listings | 457 | 436 | +4.8%
+Success rate (listings that sold) | 53.4% | 51.7% | +1.7 points
+Dollar volume | $415.2 million | $498.0 million | −16.6%
+:::
+
+### Austin metro, November 2026 vs. November 2025
+
+:::compare-table
+Measure | Nov. 2026 | Nov. 2025 | Change
+Closed sales | 1,852 | 2,042 | −9.3%
+Pending sales | 2,062 | 2,210 | −6.7%
+New listings | 2,458 | 2,647 | −7.1%
+Active listings | 12,482 | 12,399 | +0.7%
+Months of inventory | 5.7 | 5.3 | +0.4
+Median sale price | $382,783 | $427,490 | −10.5%
+Median days on market | 63 | 70 | 7 days faster
+Sale price vs. final list price | −3.0% | −3.1% | 0.1 points narrower
+Price reductions | 3,939 | 2,221 | +77.4%
+Expired listings | 482 | 669 | −28.0%
+Success rate (listings that sold) | 60.3% | 57.7% | +2.6 points
+:::
+
+### The 12-month view (December through November)
+
+:::compare-table
+Measure | City: 12 mo. to Nov. 2026 | City: 12 mo. to Nov. 2025 | City change | Metro: 12 mo. to Nov. 2026 | Metro change
+Closed sales | 10,610 | 10,138 | +4.7% | 31,136 | +4.4%
+Median sale price | $565,090 | $575,000 | −1.7% | $420,000 | −3.4%
+Median price per square foot | $294 | $300 | −2.0% | $207 | −5.0%
+Months of inventory | 5.0 | 5.4 | −0.4 | 5.1 | Flat
+Median days on market | 42 | 47 | 5 days faster | 56 | 2 days slower
+Success rate | 60.9% | 57.8% | +3.1 points | 65.2% | +1.9 points
+New listings | 17,580 | 18,201 | −3.4% | 48,714 | −1.2%
+Expired listings | 2,405 | 2,660 | −9.6% | 6,552 | −7.0%
+:::
+
+Source for all three tables: Unlock MLS via Agent Intel, residential,
+data through November 30, 2026.
+
+**Read single months with care.** One month's median moves with the mix
+of homes that closed. The metro's November median fell 10.5%, but its
+12-month median fell 3.4%. Redfin reported a similar November drop for
+the Austin metro (−9.4%), the largest among the metros in its release.
+For pricing a home, trust the 12-month figure and the specific
+neighborhood, not one month's metro median.
+
+## Austin's Reset Came in 2022
+
+Austin's 12-month closed sales fell 43% from a June 2021 peak of 17,142
+to a May 2025 low of 9,757, and have risen 8.7% since, to 10,610. The
+country is now entering the kind of slump Austin already absorbed.
+
+:::home-sales-line-chart
+:::
+alt="Unlock MLS via Agent Intel · City of Austin, residential · trailing 12 months, Nov. 2021 to Nov. 2026" />
+
+Unlock MLS via Agent Intel · City of Austin, residential · trailing 12
+months, Nov. 2021 to Nov. 2026
+
+Most of the drop came from mid-2022 through 2023, as mortgage rates
+climbed from about 3% to about 7%. Volume then held near 10,000 sales a
+year for three years: a floor of buyers who move for jobs, family and
+space whatever the rate. The 12-month total peaked at 10,909 in July
+2026 and has eased since, as fall contracts slowed. The five-county
+metro followed the same path, falling from 41,132 sales in the 12 months
+to November 2021 to 29,837 a year ago, then rising 4.4% to 31,136.
+
+:::home-sales-bar-chart
+:::
+alt="Unlock MLS via Agent Intel · City of Austin, residential · November closings, 2014 to 2026" />
+
+Unlock MLS via Agent Intel · City of Austin, residential · November
+closings, 2014 to 2026
+
+The recovery is not a straight line. November 2026 was the weakest
+November in the data, because September and October contracts were
+signed at the year's highest rates. If the national pipeline has
+bottomed, as NAR and Zillow suggest, Austin's winter closings should
+firm from here.
+
+## Prices: Austin Already Adjusted. The Nation Is Just Starting.
+
+Austin's median sale price is 21% below its May 2022 peak, while the
+national median only slipped into negative territory this fall (−0.1%
+year over year in November). Austin took its price correction early;
+most of the country is beginning one now.
+
+:::compare-table
+Measure | United States | City of Austin | Austin metro
+Median sale price, November 2026 | $409,400 | $535,000 | $382,783
+Change vs. November 2025 | −0.1% | −4.5% | −10.5%
+12-month median, change vs. prior 12 months | n/a | −1.7% | −3.4%
+12-month median vs. its cycle peak | n/a | −8.1% (peak $614,999, 12 months to Jan. 2023) | −16.7% (peak $504,000, 12 months to Nov. 2022)
+Monthly median vs. its cycle peak | n/a | −21.3% (peak $680,000, May 2022) | n/a
+:::
+
+Sources: NAR for the U.S.; Unlock MLS via Agent Intel for Austin. Other
+national gauges agree that prices have stalled: Redfin's November median
+was $383,647, down 0.9%, and Zillow's typical home value was $361,117,
+up 0.3%.
+
+The May 2022 comparison flatters the decline, because spring months run
+hot and November runs cool. The 12-month median, which smooths that out,
+is the fairer gauge: about 8% off the peak in the city and 17% off in
+the metro.
+
+### Prices have not round-tripped
+
+:::compare-table
+City of Austin median sale price | Value
+November 2019 (before the pandemic run-up) | $405,000
+November 2021 | $565,000
+May 2022 (monthly peak) | $680,000
+November 2026 | $535,000
+:::
+
+Austin's median is still 32% above November 2019. Owners who bought
+before 2021 sit on large gains, which is why sellers are cutting prices
+rather than walking away from the market.
+
+### Supply: Austin is closer to a buyer's market than the country
+
+Months of inventory in the City of Austin rose from under one month in
+November 2021 to 5.6 in November 2026. The metro sits at 5.7, and homes
+priced at $1 million or more sit at 7.0. Nationally, NAR counts 5.2
+months, up from 4.2 a year ago. About six months is the usual line
+between a balanced market and a buyer's market.
+
+### What lower prices did to an Austin payment
+
+:::compare-table
+City of Austin median home, 20% down | November 2025 | November 2026 | November 2026 at last year's price
+Price | $560,000 | $535,000 | $560,000
+Loan amount | $448,000 | $428,000 | $448,000
+30-year rate (Freddie Mac monthly average) | 6.24% | 7.20% | 7.20%
+Monthly principal and interest | $2,756 | $2,905 | $3,041
+Change vs. November 2025 | n/a | +$149 | +$285
+:::
+
+The 4.5% price drop absorbed about half of the payment increase that
+higher rates would have caused. Taxes and insurance are not included,
+and in Travis County they add materially to every one of these payments.
+
+## Austin Luxury: The $1 Million-Plus Market Is Growing
+
+Austin's $1 million-plus segment is the strongest part of the region.
+Metro sales at that level rose 8.0% over the last 12 months to 2,913,
+and 16.6% over two years (from 2,499 in the 12 months to November 2024).
+
+### Austin metro, homes $1 million and up, 12 months to November
+
+:::compare-table
+Measure | 12 mo. to Nov. 2026 | 12 mo. to Nov. 2025 | Change
+Closed sales | 2,913 | 2,697 | +8.0%
+Dollar volume | $5.02 billion | $4.53 billion | +10.9%
+Median sale price | $1,370,000 | $1,350,000 | +1.5%
+Median price per square foot | $440 | $437 | +0.7%
+Months of inventory | 6.6 | 7.3 | −0.7
+Median days on market | 39 | 55 | 16 days faster
+Success rate (listings that sold) | 56.2% | 49.8% | +6.4 points
+Sale price vs. final list price | −4.1% | −4.6% | 0.5 points narrower
+Expired listings | 795 | 1,015 | −21.7%
+:::
+
+Source: Unlock MLS via Agent Intel, residential, Travis, Williamson,
+Hays, Bastrop and Caldwell counties.
+
+The segment is 9.4% of metro closings but 28% of the dollar volume. Its
+buyers lean on cash and equity, so a 7% mortgage rate bites less.
+Nationally, all-cash deals rose to 30% of November sales.
+
+### November in the luxury tier
+
+November was slower: 149 closings and 163 new contracts, each down 12.4%
+from a year earlier. The median price was $1.35 million (−1.8%), but
+the median price per square foot rose 7.4% to $453. Sellers cut prices
+291 times, up 69%, and the median home sold in 39 days, down from 80.5.
+
+The luxury market splits two ways. Well-priced homes sell in weeks.
+Overpriced ones sit: fewer than half of November's $1 million-plus
+listings ended in a sale, and 7.0 months of supply gives buyers room to
+negotiate. For sellers in this tier, see how to price a luxury home in
+Austin and [why luxury homes don't sell](/blog/luxury-home-not-selling-austin); for how the top ZIP codes
+decoupled from the broader market, see Austin real estate is down, the
+top ZIP code is up.
+
+## What's Weak and What's Healthy in Austin Right Now
+
+Austin's market is slow and negotiated, not distressed. The weak signals
+are about volume and pricing power in a single month; the healthy
+signals are about the trend and about forced selling, which is falling.
+
+:::compare-table
+Signal | Reading | Weak or healthy
+November closings, City of Austin | 573, the fewest for any November in MLS data back to 2014 | Weak
+Pending sales | −13.8% year over year, so December closings will be soft | Weak
+Price reductions | 1,101 in November, up 38.7% | Weak for sellers
+Total discount from original asking price | About 7.9% in November: asking prices sat 4.4% below their original level, and homes sold 3.7% below their final list price | Weak for sellers
+Months of inventory | 5.6, the highest November reading in data back to 2014 | Weak for sellers
+12-month closed sales | 10,610, up 4.7% and 8.7% above the May 2025 low | Healthy
+Median days on market | 48, down from 59 a year earlier | Healthy
+Expired listings | 170, down 31.2% | Healthy
+Success rate | 53.4% in November and 60.9% over 12 months, both up | Healthy
+Active and new listings | Both down about 4%, so supply is not piling up | Healthy
+Luxury ($1 million and up) | 12-month sales up 8.0% | Healthy
+Austin metro pending sales in national rankings | Second-smallest decline among the 50 largest metros in October (−9.7%) | Healthy
+:::
+
+Sources: Unlock MLS via Agent Intel; [NAR pending home
+sales](https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026)
+citing Realtor.com Economics.
+
+### Is the Austin housing market crashing?
+
+No. A crash means forced sellers and fast-falling prices. Austin shows
+the opposite on forced selling: fewer listings expire, more listings
+sell, and 12-month sales are rising. Prices are drifting, not
+collapsing: the city's 12-month median is down 1.7% and its median price
+per square foot is down 2.0%. What Austin has is a buyer-leaning market
+in which overpriced homes sit and correctly priced homes sell.
+
+## Worked Examples: What the Numbers Mean in Dollars
+
+November's averages turn into real money on both sides of a deal. A
+buyer who negotiates price and a rate buydown can cut a payment by about
+$264 a month. A seller who starts too high gives up about 7.9% of the
+original asking price on average.
+
+### Buyer: a $575,000 home in the City of Austin, 20% down
+
+:::compare-table
+Scenario | Purchase price | Loan amount | Rate | Monthly principal and interest | vs. paying full price
+A. Pay the asking price | $575,000 | $460,000 | 7.21% | $3,126 | n/a
+B. Negotiate the November average discount (3.7%) | $553,782 | $443,026 | 7.21% | $3,010 | −$116 a month
+C. Scenario B plus a 2% seller credit ($11,076) spent on a permanent rate buydown | $553,782 | $443,026 | 6.71% (assumed) | $2,862 | −$264 a month, −$3,168 a year
+:::
+
+Assumptions: 7.21% is Freddie Mac's Dec. 3, 2026 average. The buydown
+assumes the credit buys about half a point of rate; lender pricing
+varies, so get a written quote. With 20% down, conventional loans allow
+seller contributions of up to 6% of the price. Taxes and insurance are
+excluded. More on structuring this in seller-paid rate buydowns in
+Austin.
+
+### Seller: what "testing the market" cost in November
+
+:::compare-table
+Step | Average November reading, City of Austin | On an $800,000 original asking price
+Original list price | n/a | $800,000
+Price cuts before the final list price | −4.4% | $764,800
+Sale price vs. final list price | −3.7% | $736,579
+Total vs. original asking price | −7.9% | −$63,421
+:::
+
+The first line is the avoidable one. Sellers who price at the market on
+day one still negotiate, but from the right number, and they avoid the
+stale-listing discount buyers apply to homes that keep getting cut.
+
+### Seller: the cost of each extra month
+
+:::compare-table
+Monthly carrying cost, $800,000 Austin home (illustrative) | Amount
+Property tax at about 2.0% of value a year | $1,333
+Homeowners insurance | $300
+Utilities, lawn and upkeep | $400
+Mortgage interest on a $400,000 balance at 4.0% | $1,333
+Total per month | $3,366
+:::
+
+Two extra months on the market cost about $6,700 before any price cut.
+See [how long it takes to sell a house in Austin](/blog/how-long-to-sell-house-austin) and the full cost to
+sell.
+
+## What to Watch Next, and What to Do Now
+
+The next six weeks decide whether November was the bottom for closings.
+Plan for rates above 7% through most of 2027, and treat any drop as a
+bonus.
+
+### Dates to watch
+
+:::compare-table
+Date | Release | Why it matters for Austin
+Every Thursday | Freddie Mac mortgage rate survey | A move toward 7.0% or lower would revive spring demand
+December 17, 2026 | NAR pending home sales, November | Shows whether contract signings stopped falling
+Early January 2027 | Unlock MLS December data | Confirms whether Austin's 12-month sales stay positive
+January 2027 | NAR existing-home sales, December | Closes out the 2026 sales year and sets the 2027 baseline
+Late January 2027 | Fed's first meeting of 2027 | Projections already point to two or three more hikes
+February to April 2027 | Austin spring listing season | New listings rise; buyers lose some of their winter leverage
+:::
+
+### Playbook for buyers
+
+- **Shop the stale pool.** November brought 1,101 price reductions in
+  the City of Austin alone. Homes past 30 days with a cut are where
+  sellers negotiate.
+
+- **Negotiate the package, not just the price.** A seller credit spent
+  on a rate buydown usually beats an equal price cut. In the example
+  above, an $11,076 price cut lowers the payment by about $60 a month;
+  the same money spent on a buydown lowers it by about $148.
+
+- **Don't wait for 6% rates.** The Fed just signaled more hikes. If
+  rates fall, refinance; if they don't, you bought with winter leverage.
+
+- **Buy before spring.** Winter buyers face fewer competing offers. See
+  [8 strategies for Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026) and the first-time buyer
+  guide.
+
+### Playbook for sellers
+
+- **Price to the 12-month comps, not 2022.** The city's 12-month median
+  is $565,090. Your neighborhood's recent sales matter more than any
+  metro headline; start with [home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+- **Launch in late January through March if you can.** If you must sell
+  this winter, price to sell within 30 days. See the best time to sell
+  in Austin.
+
+- **Offer a buydown before a price cut.** It helps buyers more per
+  dollar and protects your recorded sale price for future comps.
+
+- **Decide sell-first or buy-first early.** See [buy before you sell](/blog/buy-before-you-sell-austin) and
+  [should I sell now or wait](/blog/should-i-sell-my-house-now-or-wait-austin).
+
+### Playbook for investors
+
+- **Underwrite at 7%-plus financing through 2027.** Deals that only work
+  at 6% are bets on the Fed.
+
+- **Work the withdrawn and expired lists.** Austin had 457 withdrawn and
+  170 expired listings in November; many of those owners will take a
+  direct offer.
+
+- **Use the slow market to buy quality.** Austin's 12-month sales are
+  rising while the country stalls, which supports exit liquidity in two
+  to five years. See the [2027 Austin forecast](/blog/austin-housing-market-forecast-2027) and [Austin cap rates](/blog/austin-cap-rates).
+
+:::cta
+eyebrow: Private consultation
+heading: Get a clear read on your next move
+subheading: Talk with Taylor Sherwood about what these national and Austin figures mean for your property, timing and negotiation strategy.
+button: Request a private consultation
+href: /contact
+:::
+
+## Frequently Asked Questions
+
+:::faq
+Q: How low are U.S. home sales right now?
+A: U.S. existing-home sales ran at a seasonally adjusted annual rate of 3.49 million in November 2026, according to NAR. That is the slowest pace since July 2010 (3.45 million), 14.7% below a year earlier and 52% below the September 2005 peak of 7.25 million.
+
+Q: Is the Austin housing market crashing?
+A: No. City of Austin closed sales over the last 12 months rose 4.7% to 10,610, expired listings fell 31% in November, and the share of listings that sold rose. Prices are drifting lower, not collapsing: the 12-month median is down 1.7%. Austin is a buyer-leaning market, not a distressed one.
+
+Q: Are home prices falling in Austin?
+A: Yes, modestly. The City of Austin median sale price was $535,000 in November 2026, down 4.5% from a year earlier, and the 12-month median was $565,090, down 1.7%. The monthly median is 21% below its May 2022 peak of $680,000 but still 32% above November 2019.
+
+Q: How does Austin compare with the national housing market?
+A: Austin corrected first. City of Austin 12-month sales fell 43% from June 2021 to May 2025 and have risen since, while U.S. sales just hit a 16-year low. Austin's prices also fell earlier: the U.S. median is down only 0.1% year over year, versus 4.5% in Austin.
+
+Q: What does the December 2026 Fed rate hike mean for Austin mortgage rates?
+A: The Fed raised its target range to 4.00%–4.25% on December 9, 2026, its second hike of the year, and projected two or three more in 2027. Mortgage rates follow longer-term bond yields, so expect 30-year rates near or above 7% (7.21% on Dec. 3) well into 2027.
+
+Q: Is now a good time to buy a house in Austin?
+A: For buyers with stable income and a five-year horizon, winter offers leverage. Austin has 5.6 months of supply, homes sold 3.7% below list in November, and sellers cut prices 1,101 times. Negotiating price plus a seller-paid rate buydown can lower a payment by about $264 a month on a $575,000 home.
+
+Q: Should I sell my Austin house now or wait until spring?
+A: If you can wait, listing between late January and March captures spring demand. If you need to sell now, price to the last 12 months of neighborhood sales and aim to go under contract within 30 days; well-priced Austin homes sold in a median of 48 days in November.
+
+Q: How is Austin's luxury market doing?
+A: It is the region's strongest segment. Metro sales of homes priced at $1 million or more rose 8.0% over the last 12 months to 2,913, the median held at $1.37 million (+1.5%), and median days on market fell from 55 to 39. Supply is 7.0 months, so overpriced listings still sit.
+:::
+
+## Definitions
+
+:::compare-table
+Term | Meaning
+Existing-home sales | Closings of previously owned homes, including single-family homes, townhomes, condos and co-ops, reported monthly by NAR
+Seasonally adjusted annual rate | One month's sales, adjusted for normal seasonal swings and expressed as a 12-month pace
+Pending sale | A signed contract that has not closed yet; pending sales lead closings by one to two months
+Months of inventory | Homes for sale divided by the monthly sales pace; about six months marks the line between a balanced market and a buyer's market
+Success rate | The share of listings that left the market by selling rather than expiring or being withdrawn
+Sale price vs. final list price | How far the closing price landed from the last asking price
+Trailing 12 months | The total for December 2025 through November 2026, compared with the same 12 months a year earlier
+:::
+
+## Methodology
+
+- **Austin data:** Unlock MLS via MLS Grid, pulled through Agent Intel
+  on December 9, 2026. Residential property only. "City of Austin" uses
+  the MLS city field; "Austin metro" covers Travis, Williamson, Hays,
+  Bastrop and Caldwell counties; "luxury" means a sale price of $1
+  million or more.
+
+- **Not seasonally adjusted:** Austin figures are compared with the same
+  month a year earlier, or over 12 months, never month to month.
+
+- **Coverage:** MLS data excludes most off-market and for-sale-by-owner
+  sales, and recent months can revise as late entries post.
+
+- **National data:** NAR figures are seasonally adjusted. The 30-year
+  history uses Bloomberg's series of NAR total existing-home sales.
+
+- **Payment math:** 30-year fixed loans, 20% down, principal and
+  interest only.
+
+- **Total discount from original asking price:** combines November's
+  average asking-price change from the original list price (−4.4%) with
+  the average sale-to-list gap (−3.7%). It is an approximation of the
+  typical path, not a measured result for any one home.
+
+## Sources
+
+- [NAR, Existing-Home Sales, November
+  2026](https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november)
+  (Dec. 9, 2026)
+
+- [NAR, Pending Home Sales, October
+  2026](https://www.nar.realtor/newsroom/pending-home-sales-decreased-4-7-percent-october-2026)
+  (Nov. 18, 2026)
+
+- [Freddie Mac, Primary Mortgage Market
+  Survey](https://www.freddiemac.com/pmms) (Dec. 3, 2026)
+
+- [InvestmentNews, Fed delivers December rate
+  hike](https://www.investmentnews.com/equities/fed-delivers-rate-hike-as-advisors-face-prospect-of-another-in-2027/269398)
+  (Dec. 9, 2026)
+
+- [The Mortgage Reports, Zillow: pending home sales fell
+  15.6%](https://themortgagereports.com/138187/zillow-pending-home-sales-november-2026)
+  (Dec. 8, 2026)
+
+- [Redfin via PR Newswire, Home prices slip as sales
+  fall](https://www.prnewswire.com/news-releases/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade-302959984.html)
+  (Dec. 8, 2026)
+
+- Bloomberg, NAR total existing-home sales SAAR (ETSLTOTL), November
+  1995 to November 2026
+
+- Unlock MLS via MLS Grid, accessed through Agent Intel, data through
+  November 30, 2026`,
+  },
   {
     id: "living-in-marble-falls-johnson-city-tx",
     title: "Living in Marble Falls TX and Johnson City: 2026 Guide",
@@ -10285,7 +10995,9 @@ A: A reservation is required every day of the week and is currently available th
     image: blogAustinHousingForecast2027,
     heroImage: blogAustinHousingForecast2027,
     imageAlt: "New homes at framing stage with ZIP System sheathing and a CAT skid steer on site",
-    content: `For a December 3, 2026 snapshot and the practical buying decision, see [is it a good time to buy a house in Austin?](/blog/is-it-a-good-time-to-buy-a-house-in-austin). It separates current data from forecasts and payment assumptions.
+    content: `[Latest data: U.S. home sales hit a 2010 low; here's how Austin compares](/blog/home-sales-2010-low-austin-housing-market).
+
+For a December 3, 2026 snapshot and the practical buying decision, see [is it a good time to buy a house in Austin?](/blog/is-it-a-good-time-to-buy-a-house-in-austin). It separates current data from forecasts and payment assumptions.
 
 For the November 2026 figures on pricing, days on market and negotiation by price tier, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
 
@@ -15441,7 +16153,9 @@ A: About 56% of Texas mortgages carry rates below 4%, which discourages listing;
     image: blogSellNowOrWait,
     heroImage: blogSellNowOrWait,
     imageAlt: "Austin homeowner looking out a floor-to-ceiling window at a Hill Country sunset on one side and a storm on the other",
-    content: `Austin homeowners have never been wealthier on paper. Nationally, 44.6% of mortgaged homes are now equity-rich, meaning the owner owes 50% or less of what the home is worth, and median home equity jumped roughly 45% between 2019 and 2022, according to the ATTOM 2025 U.S. Home Equity and Underwater Report. If you bought in Austin before 2020, you are almost certainly in that group.
+    content: `For [Austin's November 2026 market numbers](/blog/home-sales-2010-low-austin-housing-market), see how the latest national sales headline compares with local pricing, inventory and negotiation.
+
+Austin homeowners have never been wealthier on paper. Nationally, 44.6% of mortgaged homes are now equity-rich, meaning the owner owes 50% or less of what the home is worth, and median home equity jumped roughly 45% between 2019 and 2022, according to the ATTOM 2025 U.S. Home Equity and Underwater Report. If you bought in Austin before 2020, you are almost certainly in that group.
 
 So why does the monthly budget feel tighter than it did in 2019?
 
@@ -17293,7 +18007,9 @@ Working with advisors who understand both the regulatory landscape and the local
     heroImage: blogBuyerMarketAustin2026,
     imageAlt: "An Austin homebuyer's planning desk with an 8-strategy checklist notebook, tablet showing a buyer's market chart, Texas mug, and house keys, with a stone Hill Country home and For Sale sign in the background",
     imageCaption: "Mid-2026 Austin: more inventory, longer days on market, and motivated sellers, but a 6.5% rate environment that rewards disciplined, well-structured offers.",
-    content: `Before choosing a negotiating strategy, see [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) for December 2026 pricing, mortgage payments, and buying-versus-waiting tradeoffs.
+    content: `Review [the latest Austin buyer leverage data](/blog/home-sales-2010-low-austin-housing-market) before choosing a negotiating strategy.
+
+Before choosing a negotiating strategy, see [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) for December 2026 pricing, mortgage payments, and buying-versus-waiting tradeoffs.
 
 For the November 2026 figures on pricing, days on market and negotiation by price tier, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
 

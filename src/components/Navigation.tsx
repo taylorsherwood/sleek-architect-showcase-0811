@@ -3,11 +3,11 @@ import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowUpRight, Menu, Minus, Plus, X } from "lucide-react";
-import evLogoAsset from "@/assets/engel-volkers-villa-logo.webp.asset.json";
+import evWordmarkAsset from "@/assets/engel-voelkers-wordmark.png.asset.json";
 import openingMark from "@/assets/echelon-opening-mark.webp";
 
 const logoMobile = "/images/echelon-property-group-header.webp";
-const evMark = evLogoAsset.url;
+const evWordmark = evWordmarkAsset.url;
 
 const BRONZE = "#303030";
 const IVORY = "#F4F4F4";
@@ -170,14 +170,14 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
           )}
           <span className="nav-normal-brand flex min-[1280px]:hidden items-center">
             <img
-              src={evMark}
+              src={evWordmark}
               alt="Engel & Völkers"
               title="Brokered by Engel & Völkers Austin"
-              className="w-[80px] max-[350px]:w-[64px] h-auto object-contain shrink-0 mr-7"
+              className="h-[17px] max-[350px]:h-[15px] w-auto object-contain shrink-0 mr-6"
               loading="eager"
               decoding="async"
-              width={664}
-              height={276}
+              width={1066}
+              height={137}
             />
             <span aria-hidden="true" className="w-px h-16 md:h-14 bg-gold shrink-0" />
             <img
@@ -193,15 +193,15 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             />
           </span>
           <img
-            src={evMark}
+            src={evWordmark}
             alt="Brokered by Engel & Völkers Austin"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "46px", maxWidth: "112px", aspectRatio: "664 / 276", transform: "translate(72px, -3px)" }}
+            style={{ height: "22px", maxWidth: "none", aspectRatio: "1066 / 137", transform: "translate(28px, -3px)" }}
             loading="eager"
             decoding="async"
-            width={664}
-            height={276}
+            width={1066}
+            height={137}
           />
         </Link>
 

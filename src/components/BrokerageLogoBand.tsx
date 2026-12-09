@@ -1,16 +1,16 @@
-import evEchelonLogo from "@/assets/engel-volkers-echelon-logo.png.asset.json";
+import evVillaDark from "@/assets/engel-volkers-villa-logo.webp.asset.json";
 
 const BrokerageLogoBand = ({ privateSeller = false }: { privateSeller?: boolean }) => (
   <div className={`brokerage-logo-band${privateSeller ? " brokerage-logo-band--private" : ""} w-full flex flex-col justify-center items-center gap-4 md:gap-5`}>
     <img
-      src={evEchelonLogo.url}
-      alt="Engel & Völkers Echelon Property Group logo"
+      src={evVillaDark.url}
+      alt="Engel & Völkers"
       title="Brokered by Engel & Völkers Austin"
       className="w-full max-w-[173px] h-auto object-contain"
       loading="lazy"
       decoding="async"
-      width={1916}
-      height={398}
+      width={664}
+      height={276}
     />
   </div>
 );

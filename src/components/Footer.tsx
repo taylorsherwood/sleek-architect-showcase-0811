@@ -53,7 +53,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-8 lg:gap-x-6">
 
             {/* Brand block */}
-            <div className="flex flex-col items-center text-center order-1">
+            <div className="flex flex-col items-start text-left order-1">
               <Link to="/" className="inline-block mb-1">
                 <img
                   src={evVillaWhite.url}
@@ -65,7 +65,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 />
               </Link>
               <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
-                className="text-center mt-4 mb-3">
+                className="text-left mt-4 mb-3">
                 Strategic Austin real estate advisory. Residential, ranch, land, redevelopment, and investment.
               </p>
 

@@ -8,7 +8,6 @@ import openingMark from "@/assets/echelon-opening-mark.webp";
 
 const logoMobile = "/images/echelon-property-group-header.webp";
 const evMark = evLogoAsset.url;
-import evHeaderLogo from "@/assets/engel-voelkers-logo-2023.svg.asset.json";
 
 const BRONZE = "#303030";
 const IVORY = "#F4F4F4";
@@ -194,11 +193,11 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             />
           </span>
           <img
-            src={evHeaderLogo.url}
+            src={evMark}
             alt="Brokered by Engel & Völkers Austin"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "31px", maxWidth: "75px", aspectRatio: "580 / 250", transform: "translateX(88px)" }}
+            style={{ height: "46px", maxWidth: "112px", aspectRatio: "664 / 276", transform: "translateX(58px)" }}
             loading="eager"
             decoding="async"
             width={664}

@@ -1,16 +1,15 @@
 import evLogo from "@/assets/engel-volkers-echelon-logo.png.asset.json";
 import taylorBoatImg from "@/assets/taylor-headshot.webp";
 import taylorSignature from "@/assets/taylor-signature.webp";
-import echelonWatermarkLogo from "@/assets/echelon-watermark-logo.png";
 import ScrollReveal from "@/components/ScrollReveal";
 import { Link } from "react-router-dom";
 
 const AdvisorSection = () => (
-  <section className="bg-secondary pt-12 md:pt-20">
+  <section className="bg-background pt-12 md:pt-20">
     <div className="max-w-[1400px] mx-auto">
        <div className="grid lg:grid-cols-[minmax(480px,520px)_1fr] items-start" style={{ gap: 0 }}>
          {/* Left, editorial portrait */}
-          <div className="relative flex flex-col items-center bg-secondary w-full overflow-hidden">
+          <div className="relative flex flex-col items-center bg-background w-full overflow-hidden">
             <div className="relative w-full p-4 md:pt-14">
               <img
                 src={taylorBoatImg}
@@ -35,7 +34,7 @@ const AdvisorSection = () => (
           </div>
 
         {/* Right, content */}
-        <div className="flex flex-col justify-center bg-secondary lg:-mt-14" style={{ padding: "clamp(36px, 5vw, 64px)" }}>
+        <div className="flex flex-col justify-center bg-background lg:-mt-14" style={{ padding: "clamp(36px, 5vw, 64px)" }}>
           <ScrollReveal>
             <Link to="/taylor-sherwood" className="inline-block text-minimal text-gold mb-6 hover:opacity-80 transition-opacity">
               TAYLOR SHERWOOD, FOUNDER
@@ -56,22 +55,6 @@ const AdvisorSection = () => (
 
           <ScrollReveal delay={180}>
             <div className="relative overflow-visible">
-              <img
-                src={echelonWatermarkLogo}
-                alt=""
-                aria-hidden="true"
-                loading="lazy"
-                decoding="async"
-                className="absolute pointer-events-none select-none hidden md:block"
-                style={{
-                  top: '50%',
-                  left: '50%',
-                  transform: 'translate(-32%, -72%)',
-                  height: '100%',
-                  width: 'auto',
-                  opacity: 0.06,
-                }}
-              />
             <div className="relative space-y-4 mb-14" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300 }}>
                   <p className="text-muted-foreground text-[16px] leading-[1.8]">
                     In Austin's upper tier, the best opportunities are rarely public. They are negotiated, sourced, and secured through relationships, timing, and leverage- not search portals.

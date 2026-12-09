@@ -66,7 +66,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
               </Link>
               <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
                 className="text-left mt-4 mb-3">
-                Strategic Austin real estate advisory. Residential, ranch, land, redevelopment, and investment.
+                {"\n"}
               </p>
 
               <Link

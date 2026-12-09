@@ -175,3 +175,8 @@
 - [x] Use the Echelon logo from under the homepage headshot in the pre-footer band at the same 260px width; verified desktop and phone.
 - [x] Use uploaded Engel & Völkers 2023 logo in desktop header instead of villa
 - [x] Header E&V logo reduced by a third and nudged toward the menu
+- [x] Remove double underline on nav link hover
+- [x] Press/credibility logos grayscale
+- [x] Site-wide WCAG AA contrast audit (1440 + 390) with before/after counts
+- [x] Add JamesEdition logo to Featured Syndications strip
+- [x] JamesEdition logo reduced 50%, grayscale

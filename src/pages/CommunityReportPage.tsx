@@ -154,7 +154,7 @@ const CommunityReportPage = () => {
               className="absolute inset-0"
               style={{
                 background:
-                  "linear-gradient(180deg, hsl(var(--foreground) / 0.45) 0%, hsl(var(--foreground) / 0.6) 55%, hsl(var(--foreground) / 0.8) 100%)",
+                  "linear-gradient(180deg, hsl(var(--foreground)) 0%, hsl(var(--foreground)) 55%, hsl(var(--foreground)) 100%)",
               }}
               aria-hidden="true"
             />
@@ -182,7 +182,7 @@ const CommunityReportPage = () => {
               }`}
               style={
                 community.hero_image_url
-                  ? { textShadow: "0 2px 24px hsl(var(--foreground) / 0.65), 0 1px 4px hsl(var(--foreground) / 0.5)" }
+                  ? { textShadow: "0 2px 24px hsl(var(--foreground)), 0 1px 4px hsl(var(--foreground))" }
                   : undefined
               }
             >
@@ -195,7 +195,7 @@ const CommunityReportPage = () => {
                 }`}
                 style={
                   community.hero_image_url
-                    ? { textShadow: "0 1px 12px hsl(var(--foreground) / 0.6)" }
+                    ? { textShadow: "0 1px 12px hsl(var(--foreground))" }
                     : undefined
                 }
               >
@@ -279,7 +279,7 @@ const CommunityReportPage = () => {
                       ))}
                     </div>
                   ) : (
-                    <p className="text-muted-foreground/60 italic leading-relaxed">
+                    <p className="text-muted-foreground italic leading-relaxed">
                       Overview content for {community.name}, populate via admin to replace this placeholder.
                     </p>
                   )}
@@ -316,7 +316,7 @@ const CommunityReportPage = () => {
                           </p>
                           <p
                             className={`leading-relaxed ${
-                              isPlaceholder ? "text-muted-foreground/60 italic" : "text-muted-foreground"
+                              isPlaceholder ? "text-muted-foreground italic" : "text-muted-foreground"
                             }`}
                           >
                             {h.description}

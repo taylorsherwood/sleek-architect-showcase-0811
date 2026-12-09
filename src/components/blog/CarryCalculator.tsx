@@ -38,7 +38,7 @@ const CarryCalculator = () => {
           <label key={f.key} className="block">
             <span className="mb-1.5 block text-xs uppercase tracking-[0.15em] text-muted-foreground">{f.label}</span>
             <div className="flex items-baseline border-b border-border focus-within:border-accent transition-colors">
-              {f.prefix && <span className="mr-1 text-foreground/60">{f.prefix}</span>}
+              {f.prefix && <span className="mr-1 text-muted-foreground">{f.prefix}</span>}
               <input
                 inputMode="decimal"
                 value={v[f.key]}

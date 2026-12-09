@@ -67,7 +67,7 @@ export const IntelligenceRoadmap = () => {
           >
             Forthcoming Editions
           </h2>
-          <p className="mt-4 max-w-xl mx-auto text-sm md:text-[0.95rem] text-foreground/70 leading-relaxed">
+          <p className="mt-4 max-w-xl mx-auto text-sm md:text-[0.95rem] text-muted-foreground leading-relaxed">
             Modules planned for release across the coming quarters. Each is being
             developed to support advisory interpretation, not dashboard consumption.
           </p>
@@ -102,11 +102,11 @@ export const IntelligenceRoadmap = () => {
                 >
                   {m.title}
                 </h3>
-                <p className="text-sm md:text-[0.95rem] text-foreground/75 leading-relaxed max-w-2xl">
+                <p className="text-sm md:text-[0.95rem] text-muted-foreground leading-relaxed max-w-2xl">
                   {m.summary}
                 </p>
                 <p
-                  className="mt-4 text-[0.55rem] tracking-[0.36em] uppercase text-muted-foreground/70"
+                  className="mt-4 text-[0.55rem] tracking-[0.36em] uppercase text-muted-foreground"
                 >
                   In Development
                 </p>

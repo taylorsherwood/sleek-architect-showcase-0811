@@ -58,7 +58,7 @@ const ListingCard = ({
           <h3 className="text-lg font-display font-medium mb-2 leading-relaxed group-hover:text-muted-foreground transition-colors duration-500">
             {listing.address}
           </h3>
-          <p className="text-[13px] text-muted-foreground/70 leading-relaxed font-light">
+          <p className="text-[13px] text-muted-foreground leading-relaxed font-light">
             Exclusive luxury listings and investment opportunities not publicly
             advertised. →
           </p>
@@ -114,7 +114,7 @@ const ListingCard = ({
           <p className="text-white/90 text-[13px] font-light">
             {listing.address}
           </p>
-          <p className="text-white/60 text-[13px] font-light">
+          <p className="text-white/70 text-[13px] font-light">
             {listing.location}
           </p>
         </div>
@@ -129,7 +129,7 @@ const ListingCard = ({
       </div>
 
       <div className="mt-3 px-1">
-        <div className="flex gap-4 text-[13px] text-muted-foreground/70 py-3 items-center font-light">
+        <div className="flex gap-4 text-[13px] text-muted-foreground py-3 items-center font-light">
           <span>{listing.beds} Beds</span>
           <span className="text-border text-[5px]">•</span>
           <span>{listing.baths} Baths</span>
@@ -187,14 +187,14 @@ const FeaturedListings = ({ hideRealScout = false }: FeaturedListingsProps) => {
                   }}>
                   Featured Austin Luxury Properties
                 </h2>
-                <p className="text-muted-foreground/70 mt-5 max-w-xl text-[15px] font-light leading-relaxed">
+                <p className="text-muted-foreground mt-5 max-w-xl text-[15px] font-light leading-relaxed">
                   Explore the caliber of luxury properties available across
                   Austin, including select private and off-market opportunities.
                 </p>
               </div>
               <Link
                 to="/austin-luxury-homes-for-sale"
-                className="mt-6 md:mt-0 text-muted-foreground/60 hover:text-foreground transition-colors duration-500 relative group shrink-0"
+                className="mt-6 md:mt-0 text-muted-foreground hover:text-foreground transition-colors duration-500 relative group shrink-0"
                 style={{
                   fontSize: "0.6rem",
                   letterSpacing: "0.25em",
@@ -215,7 +215,7 @@ const FeaturedListings = ({ hideRealScout = false }: FeaturedListingsProps) => {
             <div className="mt-16 mb-10 text-center">
               <Link
                 to="/off-market-real-estate-austin"
-                className="inline-block text-[13px] text-muted-foreground/60 hover:text-foreground transition-colors duration-500 font-light">
+                className="inline-block text-[13px] text-muted-foreground hover:text-foreground transition-colors duration-500 font-light">
                 Did you know that ~95%+ of our listings aren't on market? If you
                 are searching for luxury listing opportunities in Austin,
                 contact us to become an Echelon Property Group Insider for discreet listings
@@ -253,7 +253,7 @@ const FeaturedListings = ({ hideRealScout = false }: FeaturedListingsProps) => {
                   }}>
                   Commercial and Residential
                 </h2>
-                <p className="text-muted-foreground/70 mt-5 max-w-xl text-[15px] font-light leading-relaxed">
+                <p className="text-muted-foreground mt-5 max-w-xl text-[15px] font-light leading-relaxed">
                   Browse current listings across Austin's most desirable
                   neighborhoods, residential, commercial, and land.
                 </p>
@@ -268,7 +268,7 @@ const FeaturedListings = ({ hideRealScout = false }: FeaturedListingsProps) => {
               <div className="mt-16 text-center">
                 <Link
                   to="/past-transactions"
-                  className="inline-block px-10 py-4 border-2 border-foreground/30 text-muted-foreground/70 hover:text-primary-foreground hover:bg-gold hover:border-gold transition-all duration-500"
+                  className="inline-block px-10 py-4 border-2 border-foreground/30 text-muted-foreground hover:text-primary-foreground hover:bg-gold hover:border-gold transition-all duration-500"
                   style={{
                     fontSize: "0.6rem",
                     letterSpacing: "0.25em",

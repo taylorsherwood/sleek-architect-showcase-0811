@@ -186,7 +186,7 @@ const AustinMultifamilyReport2026 = () => {
               <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-normal text-primary-foreground leading-[1.1] mb-3">
                 Austin Multifamily Market Outlook 2026
               </h1>
-              <p className="text-lg md:text-xl text-primary-foreground/65 leading-relaxed max-w-xl mb-2">
+              <p className="text-lg md:text-xl text-primary-foreground/70 leading-relaxed max-w-xl mb-2">
                 Institutional-style market analysis covering rents, supply, vacancy, and Austin submarkets positioned for recovery
               </p>
               <p className="text-sm text-[hsl(var(--gold))] tracking-widest uppercase mb-5">
@@ -444,7 +444,7 @@ const AustinMultifamilyReport2026 = () => {
             <h2 className="text-3xl md:text-4xl font-display font-normal text-primary-foreground leading-tight mb-3">
               Want a Tailored Multifamily Acquisition Strategy?
             </h2>
-            <p className="text-primary-foreground/60 text-lg leading-relaxed mb-6 max-w-2xl mx-auto">
+            <p className="text-primary-foreground/70 text-lg leading-relaxed mb-6 max-w-2xl mx-auto">
               Schedule a private consultation for submarket guidance, acquisition criteria review, or investor matchmaking.
             </p>
             <Button

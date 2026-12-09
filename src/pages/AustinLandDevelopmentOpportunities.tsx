@@ -81,7 +81,7 @@ const AustinLandDevelopmentOpportunities = () => {
   };
 
   const inputClass =
-    "w-full bg-transparent border-b border-white/20 focus:border-gold outline-none py-3 text-white font-sans transition-colors placeholder:text-white/30";
+    "w-full bg-transparent border-b border-white/20 focus:border-gold outline-none py-3 text-white font-sans transition-colors placeholder:text-white/70";
   const selectClass =
     "w-full bg-transparent border-b border-white/20 focus:border-gold outline-none py-3 text-white font-sans transition-colors appearance-none cursor-pointer [&>option]:bg-primary [&>option]:text-white";
 
@@ -89,27 +89,27 @@ const AustinLandDevelopmentOpportunities = () => {
     submitted ? (
       <div className="text-center py-12">
         <h3 className="font-display text-2xl text-white mb-4">Criteria Received</h3>
-        <p className="text-white/60">We'll review your requirements and reach out within 24 hours with relevant opportunities.</p>
+        <p className="text-white/70">We'll review your requirements and reach out within 24 hours with relevant opportunities.</p>
       </div>
     ) : (
       <form onSubmit={handleSubmit} className="space-y-5">
         <div>
-          <label htmlFor="name" className="block text-white/40 mb-1.5" style={labelStyle}>Name</label>
+          <label htmlFor="name" className="block text-white/70 mb-1.5" style={labelStyle}>Name</label>
           <input id="name" type="text" required maxLength={100} value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className={inputClass} />
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="email" className="block text-white/40 mb-1.5" style={labelStyle}>Email</label>
+            <label htmlFor="email" className="block text-white/70 mb-1.5" style={labelStyle}>Email</label>
             <input id="email" type="email" required maxLength={255} value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className={inputClass} />
           </div>
           <div>
-            <label htmlFor="phone" className="block text-white/40 mb-1.5" style={labelStyle}>Phone</label>
+            <label htmlFor="phone" className="block text-white/70 mb-1.5" style={labelStyle}>Phone</label>
             <input id="phone" type="tel" required maxLength={20} value={form.phone} onChange={(e) => setForm({ ...form, phone: formatPhoneNumber(e.target.value) })} className={inputClass} />
           </div>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="use" className="block text-white/40 mb-1.5" style={labelStyle}>Intended Use</label>
+            <label htmlFor="use" className="block text-white/70 mb-1.5" style={labelStyle}>Intended Use</label>
             <select id="use" value={form.use} onChange={(e) => setForm({ ...form, use: e.target.value })} className={selectClass}>
               <option value="">Select</option>
               <option value="Development">Development</option>
@@ -119,7 +119,7 @@ const AustinLandDevelopmentOpportunities = () => {
             </select>
           </div>
           <div>
-            <label htmlFor="acreage" className="block text-white/40 mb-1.5" style={labelStyle}>Acreage Range</label>
+            <label htmlFor="acreage" className="block text-white/70 mb-1.5" style={labelStyle}>Acreage Range</label>
             <select id="acreage" value={form.acreage} onChange={(e) => setForm({ ...form, acreage: e.target.value })} className={selectClass}>
               <option value="">Select</option>
               <option value="Under 1 acre">Under 1 acre</option>
@@ -132,7 +132,7 @@ const AustinLandDevelopmentOpportunities = () => {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="budget" className="block text-white/40 mb-1.5" style={labelStyle}>Budget</label>
+            <label htmlFor="budget" className="block text-white/70 mb-1.5" style={labelStyle}>Budget</label>
             <select id="budget" value={form.budget} onChange={(e) => setForm({ ...form, budget: e.target.value })} className={selectClass}>
               <option value="">Select</option>
               <option value="Under $500K">Under $500K</option>
@@ -143,7 +143,7 @@ const AustinLandDevelopmentOpportunities = () => {
             </select>
           </div>
           <div>
-            <label htmlFor="timeline" className="block text-white/40 mb-1.5" style={labelStyle}>Timeline</label>
+            <label htmlFor="timeline" className="block text-white/70 mb-1.5" style={labelStyle}>Timeline</label>
             <select id="timeline" value={form.timeline} onChange={(e) => setForm({ ...form, timeline: e.target.value })} className={selectClass}>
               <option value="">Select</option>
               <option value="Immediately">Immediately</option>
@@ -155,7 +155,7 @@ const AustinLandDevelopmentOpportunities = () => {
           </div>
         </div>
         <div>
-          <label htmlFor="notes" className="block text-white/40 mb-1.5" style={labelStyle}>Notes <span className="normal-case tracking-normal text-white/25">(optional)</span></label>
+          <label htmlFor="notes" className="block text-white/70 mb-1.5" style={labelStyle}>Notes <span className="normal-case tracking-normal text-white/70">(optional)</span></label>
           <textarea id="notes" maxLength={1000} rows={2} value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} className={`${inputClass} resize-none`} />
         </div>
         <SmsConsent className="text-white" />
@@ -167,7 +167,7 @@ const AustinLandDevelopmentOpportunities = () => {
         >
           {loading ? "Submitting…" : "Submit Acquisition Criteria"}
         </button>
-        <p className="text-center text-white/30 text-xs tracking-wide">
+        <p className="text-center text-white/70 text-xs tracking-wide">
           Confidential. Your criteria are never shared publicly.
         </p>
       </form>
@@ -196,7 +196,7 @@ const AustinLandDevelopmentOpportunities = () => {
           <Link to="/" className="text-white/70 hover:text-white transition-colors text-sm tracking-[0.2em] uppercase font-sans">
             Echelon Property Group
           </Link>
-          <Link to="/contact" className="text-white/40 hover:text-white/70 transition-colors text-xs tracking-[0.15em] uppercase font-sans">
+          <Link to="/contact" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.15em] uppercase font-sans">
             Contact
           </Link>
         </div>
@@ -225,7 +225,7 @@ const AustinLandDevelopmentOpportunities = () => {
               <h1 className="font-display text-[2rem] md:text-[2.8rem] lg:text-[3.2rem] font-light text-white leading-[1.1] mb-6 tracking-tight">
                 Austin Land & Development Opportunities
               </h1>
-              <p className="text-white/55 text-lg font-light leading-relaxed mb-8 max-w-lg">
+              <p className="text-white/70 text-lg font-light leading-relaxed mb-8 max-w-lg">
                 Access land, redevelopment sites, and development opportunities across Austin and Central Texas, both on-market and off-market.
               </p>
               <ul className="space-y-3 mb-10">
@@ -237,7 +237,7 @@ const AustinLandDevelopmentOpportunities = () => {
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">
                     <span className="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0" />
-                    <span className="text-white/50 text-sm font-light">{item}</span>
+                    <span className="text-white/70 text-sm font-light">{item}</span>
                   </li>
                 ))}
               </ul>
@@ -294,7 +294,7 @@ const AustinLandDevelopmentOpportunities = () => {
             ].map((item) => (
               <div key={item.title} className="border border-white/8 p-6 md:p-8">
                 <h3 className="text-white font-medium text-base mb-2">{item.title}</h3>
-                <p className="text-white/40 text-sm leading-relaxed">{item.desc}</p>
+                <p className="text-white/70 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -327,7 +327,7 @@ const AustinLandDevelopmentOpportunities = () => {
             ].map((item) => (
               <div key={item.heading}>
                 <h3 className="text-white font-medium text-sm mb-2">{item.heading}</h3>
-                <p className="text-white/40 text-sm leading-relaxed">{item.body}</p>
+                <p className="text-white/70 text-sm leading-relaxed">{item.body}</p>
               </div>
             ))}
           </div>
@@ -343,7 +343,7 @@ const AustinLandDevelopmentOpportunities = () => {
           <h2 className="font-display text-2xl md:text-3xl font-light text-white mb-4">
             Current Land Listings
           </h2>
-          <p className="text-white/45 text-sm leading-relaxed mb-8 max-w-lg mx-auto">
+          <p className="text-white/70 text-sm leading-relaxed mb-8 max-w-lg mx-auto">
             Browse publicly available land and development listings across Austin and Central Texas. For off-market opportunities, submit your criteria above.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -363,9 +363,9 @@ const AustinLandDevelopmentOpportunities = () => {
             </Link>
           </div>
           <div className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2">
-            <Link to="/off-market-real-estate-austin" className="text-white/30 hover:text-white/60 transition-colors text-xs tracking-[0.1em] uppercase underline underline-offset-4">Private opportunities</Link>
-            <Link to="/land" className="text-white/30 hover:text-white/60 transition-colors text-xs tracking-[0.1em] uppercase underline underline-offset-4">Land & investment</Link>
-            <Link to="/blog/find-off-market-homes-austin" className="text-white/30 hover:text-white/60 transition-colors text-xs tracking-[0.1em] uppercase underline underline-offset-4">Off-market guide</Link>
+            <Link to="/off-market-real-estate-austin" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.1em] uppercase underline underline-offset-4">Private opportunities</Link>
+            <Link to="/land" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.1em] uppercase underline underline-offset-4">Land & investment</Link>
+            <Link to="/blog/find-off-market-homes-austin" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.1em] uppercase underline underline-offset-4">Off-market guide</Link>
           </div>
         </div>
       </section>
@@ -376,7 +376,7 @@ const AustinLandDevelopmentOpportunities = () => {
           <h2 className="font-display text-2xl md:text-3xl font-light text-white mb-4">
             Submit Your Acquisition Criteria
           </h2>
-          <p className="text-white/45 text-sm leading-relaxed mb-8">
+          <p className="text-white/70 text-sm leading-relaxed mb-8">
             Share your requirements and get matched with private and upcoming land and development opportunities across Austin.
           </p>
           <button
@@ -392,11 +392,11 @@ const AustinLandDevelopmentOpportunities = () => {
       {/* ── Footer (minimal) ────────────────────────── */}
       <footer className="py-8 bg-primary">
         <div className="container mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-white/25 text-xs tracking-wide">© {new Date().getFullYear()} Echelon Property Group · Austin, Texas</p>
+          <p className="text-white/70 text-xs tracking-wide">© {new Date().getFullYear()} Echelon Property Group · Austin, Texas</p>
           <div className="flex gap-5">
-            <Link to="/" className="text-white/25 hover:text-white/50 transition-colors text-xs tracking-[0.1em] uppercase">Home</Link>
-            <Link to="/off-market-real-estate-austin" className="text-white/25 hover:text-white/50 transition-colors text-xs tracking-[0.1em] uppercase">Private</Link>
-            <Link to="/contact" className="text-white/25 hover:text-white/50 transition-colors text-xs tracking-[0.1em] uppercase">Contact</Link>
+            <Link to="/" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.1em] uppercase">Home</Link>
+            <Link to="/off-market-real-estate-austin" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.1em] uppercase">Private</Link>
+            <Link to="/contact" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-[0.1em] uppercase">Contact</Link>
           </div>
         </div>
       </footer>

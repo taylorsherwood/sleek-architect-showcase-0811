@@ -136,7 +136,7 @@ const ListingCardOverlay = ({
           {listing.price}
         </p>
         <p
-          className="text-white/60"
+          className="text-white/70"
           style={labelStyle}
         >
           {listing.neighborhood}
@@ -167,7 +167,7 @@ const FeaturedLuxuryListings = () => {
         <div className="max-w-7xl mx-auto">
           {/* Subtle transition line */}
           <p
-            className="text-muted-foreground/40 mb-10 font-semibold whitespace-pre-line"
+            className="text-muted-foreground mb-10 font-semibold whitespace-pre-line"
             style={{
               fontSize: "0.65rem",
               letterSpacing: "0.35em",
@@ -213,13 +213,13 @@ const FeaturedLuxuryListings = () => {
 
           {/* Off-market CTA, subtle, editorial */}
           <div className="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
-            <p className="text-muted-foreground/60 text-[13px] font-light leading-relaxed">
+            <p className="text-muted-foreground text-[13px] font-light leading-relaxed">
               Looking for something more discreet? We also advise clients on private and off-market
               opportunities across Austin's luxury market.
             </p>
             <Link
               to="/off-market-real-estate-austin"
-              className="inline-block shrink-0 border border-foreground/15 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold px-7 py-3 rounded-full transition-all duration-300"
+              className="inline-block shrink-0 border border-foreground/15 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold px-7 py-3 rounded-full transition-all duration-300"
               style={{
                 fontSize: "0.5rem",
                 letterSpacing: "0.25em",

@@ -75,7 +75,7 @@ const Contact = () => {
     }
   };
 
-  const inputClass = "w-full bg-transparent border-b border-border focus:border-foreground outline-none py-3 text-foreground placeholder:text-muted-foreground/50 transition-colors duration-300";
+  const inputClass = "w-full bg-transparent border-b border-border focus:border-foreground outline-none py-3 text-foreground placeholder:text-muted-foreground transition-colors duration-300";
 
   return (
     <div className="min-h-screen bg-background">

@@ -175,7 +175,7 @@ const Testimonials = () => {
                   </p>
                   <p className="text-minimal text-gold mt-1">{t.type}</p>
                   {t.context && (
-                    <p className="text-xs text-muted-foreground/80 mt-0.5 font-light">
+                    <p className="text-xs text-muted-foreground mt-0.5 font-light">
                       {t.context}
                     </p>
                   )}

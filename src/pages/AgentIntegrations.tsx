@@ -175,7 +175,7 @@ const AgentIntegrations = () => {
             </div>
           </div>
 
-          <p className="mt-10 text-sm text-muted-foreground/80 leading-relaxed max-w-2xl">
+          <p className="mt-10 text-sm text-muted-foreground leading-relaxed max-w-2xl">
             ChatGPT and Claude will open Echelon's authorization page during setup. Sign in with
             your admin credentials there, approve the connection, and the assistant will hold a
             scoped token for that session only.

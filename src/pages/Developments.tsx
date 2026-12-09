@@ -240,7 +240,7 @@ const Developments = () => {
                       "radial-gradient(ellipse at center, rgba(0, 0, 0,0.52) 0%, rgba(0, 0, 0,0.24) 48%, rgba(0, 0, 0,0) 72%)",
                   }}
                 />
-                <p className="relative mb-10 md:mb-12" style={{ ...eyebrowStyle, color: "#303030" }}>
+                <p className="relative mb-10 md:mb-12" style={{ ...eyebrowStyle, color: "#FFFFFF" }}>
                   Echelon Developments
                 </p>
 
@@ -294,11 +294,11 @@ const Developments = () => {
               style={{ ...eyebrowStyle, fontWeight: 600, fontSize: "0.7rem", letterSpacing: "0.12em" }}
             >
               <span>Residential Communities</span>
-              <span style={{ color: "rgba(48, 48, 48,0.45)" }} aria-hidden="true">|</span>
+              <span style={{ color: "#404040" }} aria-hidden="true">|</span>
               <span>Mixed-Use</span>
-              <span style={{ color: "rgba(48, 48, 48,0.45)" }} aria-hidden="true">|</span>
+              <span style={{ color: "#404040" }} aria-hidden="true">|</span>
               <span>Land Acquisition</span>
-              <span style={{ color: "rgba(48, 48, 48,0.45)" }} aria-hidden="true">|</span>
+              <span style={{ color: "#404040" }} aria-hidden="true">|</span>
               <span>Builder Opportunities</span>
             </div>
           </div>
@@ -611,7 +611,7 @@ const Developments = () => {
               ))}
             </div>
 
-            <p className="mt-16 text-center text-xs md:text-[13px] text-muted-foreground/70 font-light leading-relaxed max-w-2xl mx-auto">
+            <p className="mt-16 text-center text-xs md:text-[13px] text-muted-foreground font-light leading-relaxed max-w-2xl mx-auto">
               Media placements vary by property, target audience, project scope, and marketing strategy.
             </p>
           </div>

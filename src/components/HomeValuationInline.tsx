@@ -22,7 +22,7 @@ const HomeValuationInline = () => (
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-normal text-primary leading-[1.1] mb-4 text-balance">
           What's Your Property Worth?
         </h2>
-        <p className="text-foreground/65 leading-relaxed max-w-2xl mx-auto text-base md:text-lg text-balance">
+        <p className="text-muted-foreground leading-relaxed max-w-2xl mx-auto text-base md:text-lg text-balance">
           Get a complimentary estimate of your home's value.
         </p>
       </div>
@@ -35,7 +35,7 @@ const HomeValuationInline = () => (
         View Home Value <span aria-hidden="true">→</span>
       </a>
 
-      <p className="text-center text-[11px] tracking-wide text-foreground/40 mt-4 max-w-md mx-auto">
+      <p className="text-center text-[11px] tracking-wide text-muted-foreground mt-4 max-w-md mx-auto">
         Your information is kept strictly confidential.
       </p>
     </div>

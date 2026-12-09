@@ -158,7 +158,7 @@ const OffMarketRealEstateAustin = () => {
   };
 
   const inputClass =
-    "w-full bg-transparent border-b border-white/20 focus:border-[hsl(var(--gold))] outline-none py-1.5 text-white font-sans transition-colors placeholder:text-white/30";
+    "w-full bg-transparent border-b border-white/20 focus:border-[hsl(var(--gold))] outline-none py-1.5 text-white font-sans transition-colors placeholder:text-white/70";
   const selectBase =
     "w-full bg-transparent border-b border-white/20 focus:border-[hsl(var(--gold))] outline-none py-1.5 font-sans transition-colors appearance-none cursor-pointer [&>option]:bg-primary [&>option]:text-white";
   const selectClassFor = (value: string) =>
@@ -168,27 +168,27 @@ const OffMarketRealEstateAustin = () => {
     <div className="text-center py-12 pt-20 flex flex-col items-center">
       <OptimizedImage src={echelonLogo} alt="Echelon Property Group logo, Austin luxury real estate" width={336} height={168} className="h-[10.5rem] mb-4" />
       <h3 className="font-display text-2xl text-white mb-2">You're In</h3>
-      <p className="text-white/60">We'll reach out within 24 hours with curated off-market opportunities.</p>
+      <p className="text-white/70">We'll reach out within 24 hours with curated off-market opportunities.</p>
     </div>
   ) : (
     <form onSubmit={handleSubmit} className="space-y-2.5">
       <div>
-        <label htmlFor="name" className="block text-white/40 mb-1.5" style={labelStyle}>Full Name</label>
+        <label htmlFor="name" className="block text-white/70 mb-1.5" style={labelStyle}>Full Name</label>
         <input id="name" type="text" required maxLength={100} value={form.name} onChange={(e) => setForm(prev => ({ ...prev, name: e.target.value }))} className={inputClass} placeholder="Your name" />
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2.5">
         <div>
-          <label htmlFor="email" className="block text-white/40 mb-1.5" style={labelStyle}>Email</label>
+          <label htmlFor="email" className="block text-white/70 mb-1.5" style={labelStyle}>Email</label>
           <input id="email" type="email" required maxLength={255} value={form.email} onChange={(e) => setForm(prev => ({ ...prev, email: e.target.value }))} className={inputClass} placeholder="you@email.com" />
         </div>
         <div>
-          <label htmlFor="phone" className="block text-white/40 mb-1.5" style={labelStyle}>Phone</label>
+          <label htmlFor="phone" className="block text-white/70 mb-1.5" style={labelStyle}>Phone</label>
           <input id="phone" type="tel" required maxLength={20} value={form.phone} onChange={(e) => setForm(prev => ({ ...prev, phone: formatPhoneNumber(e.target.value) }))} className={inputClass} placeholder="(512) 000-0000" />
         </div>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2.5">
         <div>
-          <label htmlFor="interest" className="block text-white/40 mb-1.5" style={labelStyle}>Looking For</label>
+          <label htmlFor="interest" className="block text-white/70 mb-1.5" style={labelStyle}>Looking For</label>
           <select id="interest" value={form.interest} onChange={(e) => setForm(prev => ({ ...prev, interest: e.target.value }))} className={selectClassFor(form.interest)}>
             <option value="">Select</option>
             <option value="Luxury Residential">Luxury Residential</option>
@@ -198,7 +198,7 @@ const OffMarketRealEstateAustin = () => {
           </select>
         </div>
         <div>
-          <label htmlFor="budget" className="block text-white/40 mb-1.5" style={labelStyle}>Budget Range</label>
+          <label htmlFor="budget" className="block text-white/70 mb-1.5" style={labelStyle}>Budget Range</label>
           <select id="budget" value={form.budget} onChange={(e) => setForm(prev => ({ ...prev, budget: e.target.value }))} className={selectClassFor(form.budget)}>
             <option value="">Select</option>
             <option value="$500K–$1M">$500K – $1M</option>
@@ -210,7 +210,7 @@ const OffMarketRealEstateAustin = () => {
         </div>
       </div>
       <div>
-        <label htmlFor="timeline" className="block text-white/40 mb-1.5" style={labelStyle}>Timeline</label>
+        <label htmlFor="timeline" className="block text-white/70 mb-1.5" style={labelStyle}>Timeline</label>
         <select id="timeline" value={form.timeline} onChange={(e) => setForm(prev => ({ ...prev, timeline: e.target.value }))} className={selectClassFor(form.timeline)}>
           <option value="">Select</option>
           <option value="Immediately">Immediately</option>
@@ -249,7 +249,7 @@ const OffMarketRealEstateAustin = () => {
       >
         {loading ? "Submitting…" : "Request Private Access →"}
       </button>
-      <p className="text-center text-white/30 text-[10px] leading-relaxed whitespace-pre-line">
+      <p className="text-center text-white/70 text-[10px] leading-relaxed whitespace-pre-line">
         {"\n"}By submitting this form, you agree to receive text messages from Echelon Property Group regarding your inquiry.{"\n"}Message/data rates may apply. Reply STOP to opt out.
       </p>
     </form>
@@ -349,7 +349,7 @@ const OffMarketRealEstateAustin = () => {
             <p className="text-white/75 text-base sm:text-lg md:text-xl font-light leading-relaxed mb-3 md:mb-4 max-w-xl">
               These properties are not available on Zillow, Realtor.com, or the MLS.
             </p>
-            <p className="text-white/55 text-sm sm:text-base font-light leading-relaxed mb-7 md:mb-6 max-w-xl whitespace-pre-line">
+            <p className="text-white/70 text-sm sm:text-base font-light leading-relaxed mb-7 md:mb-6 max-w-xl whitespace-pre-line">
               Many of Austin's most desirable homes never hit the public market. They trade quietly, through trusted relationships and private networks that most buyers never see. Sourced by{" "}
               Austin luxury Realtor Taylor Sherwood.&nbsp;{"\n\n\n"}
               There is no public portal of off-market homes. Access comes through our private network and relationships, not through a searchable website.
@@ -432,7 +432,7 @@ const OffMarketRealEstateAustin = () => {
           <h2 className="font-display text-2xl md:text-3xl lg:text-4xl font-light text-white text-center leading-[1.2] mb-6">
             Beyond Luxury Homes
           </h2>
-          <p className="text-white/55 text-center leading-relaxed max-w-2xl mx-auto mb-10 text-[1.0625rem]">
+          <p className="text-white/70 text-center leading-relaxed max-w-2xl mx-auto mb-10 text-[1.0625rem]">
             Off-market opportunities in Central Texas extend well beyond residential. We also work quietly with landowners, builders, and developers on{" "}
             <span className="text-white/85">
               Texas Hill Country ranches and acreage
@@ -454,7 +454,7 @@ const OffMarketRealEstateAustin = () => {
               <h3 className="font-display text-xl md:text-[1.4rem] text-white leading-snug ">
                 Private Hill Country Ranches & Acreage
               </h3>
-              <p className="mt-4 text-white/55 text-[0.95rem] leading-relaxed">
+              <p className="mt-4 text-white/70 text-[0.95rem] leading-relaxed">
                 Legacy ranches, live-water tracts, and recreational land shared discreetly with qualified buyers.
               </p>
             </div>
@@ -468,7 +468,7 @@ const OffMarketRealEstateAustin = () => {
               <h3 className="font-display text-xl md:text-[1.4rem] text-white leading-snug ">
                 Private Development & Strategic Acreage
               </h3>
-              <p className="mt-4 text-white/55 text-[0.95rem] leading-relaxed">
+              <p className="mt-4 text-white/70 text-[0.95rem] leading-relaxed">
                 Entitled tracts, infill assemblages, and path-of-growth sites moved quietly through relationships.
               </p>
             </div>
@@ -480,13 +480,13 @@ const OffMarketRealEstateAustin = () => {
       {/* ── Footer (legal only, distraction-free landing page) ── */}
       <footer className="py-8 bg-primary">
         <div className="container mx-auto px-6 flex flex-col items-center gap-2 text-center">
-          <a href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0" target="_blank" rel="noopener noreferrer nofollow" className="text-white/40 hover:text-white/70 transition-colors text-xs tracking-wide underline underline-offset-2 decoration-white/20">
+          <a href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0" target="_blank" rel="noopener noreferrer nofollow" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-wide underline underline-offset-2 decoration-white/20">
             Texas Real Estate Commission Information About Brokerage Services
           </a>
-          <a href="https://tinyurl.com/3mcfufa8" target="_blank" rel="noopener noreferrer nofollow" className="text-white/40 hover:text-white/70 transition-colors text-xs tracking-wide underline underline-offset-2 decoration-white/20">
+          <a href="https://tinyurl.com/3mcfufa8" target="_blank" rel="noopener noreferrer nofollow" className="text-white/70 hover:text-white/70 transition-colors text-xs tracking-wide underline underline-offset-2 decoration-white/20">
             Texas Real Estate Commission Consumer Protection Notice
           </a>
-          <p className="text-white/25 text-xs tracking-wide">© {new Date().getFullYear()} Echelon Property Group · Austin, Texas · Brokered by Engel & Völkers Austin, 3700 Bee Caves Rd, Ste 102, Austin, TX 78746 · Equal Housing Opportunity</p>
+          <p className="text-white/70 text-xs tracking-wide">© {new Date().getFullYear()} Echelon Property Group · Austin, Texas · Brokered by Engel & Völkers Austin, 3700 Bee Caves Rd, Ste 102, Austin, TX 78746 · Equal Housing Opportunity</p>
         </div>
       </footer>
 

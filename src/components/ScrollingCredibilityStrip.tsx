@@ -12,6 +12,7 @@ import mediaYahoo from "@/assets/media-yahoo.webp";
 import mediaHgtv from "@/assets/media-hgtv.webp";
 import mediaNyt from "@/assets/media-nyt.webp";
 import mediaGg from "@/assets/media-gg-magazine.webp";
+import mediaJamesEdition from "@/assets/media-jamesedition.webp.asset.json";
 import mediaCulturemap from "@/assets/media-culturemap.webp";
 
 const logos = [
@@ -20,6 +21,7 @@ const logos = [
   { src: mediaMansionGlobal, alt: "Mansion Global", h: "h-20 md:h-26" },
   { src: mediaNyt, alt: "The New York Times", h: "h-7 md:h-9" },
   { src: mediaGg, alt: "GG Magazine", h: "h-8 md:h-11" },
+  { src: mediaJamesEdition.url, alt: "JamesEdition", h: "h-4 md:h-[22px]" },
   { src: mediaRobbReport, alt: "Robb Report" },
   { src: mediaFoxNews, alt: "Fox News", h: "h-8 md:h-10" },
   { src: mediaTribeza, alt: "Tribeza" },
@@ -46,7 +48,7 @@ const ScrollingCredibilityStrip = () => {
           letterSpacing: "0.25em",
           textTransform: "uppercase",
           fontWeight: 400,
-          color: "hsl(var(--muted-foreground) / 0.55)",
+          color: "#666666",
         }}
       >
         FEATURED SYNDICATIONS

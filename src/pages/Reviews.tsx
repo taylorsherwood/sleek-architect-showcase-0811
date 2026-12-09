@@ -392,7 +392,7 @@ const Reviews = () => {
               <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2">
                 <StarRating rating={5} />
                 <span className="text-architectural font-medium">5.0</span>
-                <span className="text-foreground/70 text-sm font-light">
+                <span className="text-muted-foreground text-sm font-light">
                   Verified reviews from Google, Zillow, Realtor.com & RealSatisfied
                 </span>
               </div>
@@ -504,7 +504,7 @@ const Reviews = () => {
             <p className="text-muted-foreground text-[15px] leading-relaxed max-w-2xl mx-auto mb-3">
               A curated view of transactions representing over $50M+ in 2025 sales volume across Austin's luxury, off-market, and investment segments.
             </p>
-            <p className="text-muted-foreground/60 text-[13px] leading-relaxed max-w-xl mx-auto mb-14 italic">
+            <p className="text-muted-foreground text-[13px] leading-relaxed max-w-xl mx-auto mb-14 italic">
               Additional transactions and long-term client relationships extend beyond what is shown here.
             </p>
 
@@ -529,10 +529,10 @@ const Reviews = () => {
               <StarRating rating={5} />
               <span className="text-architectural font-medium">5.0</span>
             </div>
-            <p className="mt-3 text-sm text-foreground/70 font-light">
+            <p className="mt-3 text-sm text-muted-foreground font-light">
               Verified reviews from Google, Zillow, Realtor.com & RealSatisfied
             </p>
-            <p className="mt-6 text-[0.95rem] text-foreground/75 font-light leading-relaxed max-w-2xl mx-auto">
+            <p className="mt-6 text-[0.95rem] text-muted-foreground font-light leading-relaxed max-w-2xl mx-auto">
               Real experiences from clients who trusted Echelon Property Group to represent one of their most important decisions.
             </p>
           </div>
@@ -547,8 +547,8 @@ const Reviews = () => {
                   onClick={() => setActive(f)}
                   className={`px-4 py-2 text-[0.72rem] tracking-[0.18em] font-medium uppercase border transition-colors ${
                     isActive
-                      ? "bg-architectural text-background border-architectural"
-                      : "bg-transparent text-architectural border-architectural/25 hover:border-architectural"
+                      ? "bg-primary text-primary-foreground border-primary"
+                      : "bg-transparent text-primary border-[#B3B3B3] hover:border-primary"
                   }`}
                 >
                   {f}
@@ -568,7 +568,7 @@ const Reviews = () => {
                   <span className="text-[0.65rem] tracking-[0.22em] text-gold font-extrabold uppercase">
                     {r.category}
                   </span>
-                  <span className="text-[0.7rem] text-muted-foreground/80 font-light">
+                  <span className="text-[0.7rem] text-muted-foreground font-light">
                     {r.source} · {r.date}
                   </span>
                 </div>
@@ -580,7 +580,7 @@ const Reviews = () => {
                 <div className="mt-6 pt-4 border-t border-architectural/10">
                   <p className="font-display text-base text-architectural">{r.name}</p>
                   {r.transaction && (
-                    <p className="text-xs text-muted-foreground/80 mt-0.5 font-light">
+                    <p className="text-xs text-muted-foreground mt-0.5 font-light">
                       {r.transaction}
                     </p>
                   )}
@@ -773,7 +773,7 @@ const Reviews = () => {
             Thinking about{" "}
             <span className="italic">making a move?</span>
           </h2>
-          <p className="mt-6 text-foreground/75 font-light text-base md:text-lg leading-relaxed">
+          <p className="mt-6 text-muted-foreground font-light text-base md:text-lg leading-relaxed">
             Confidential consultations for buyers, sellers, and investors across Austin and the Texas Hill Country.
           </p>
 

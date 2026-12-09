@@ -325,7 +325,7 @@ const TaylorSherwood = () => {
             </h2>
             <div className="flex flex-wrap justify-center gap-x-10 gap-y-4">
               {affiliations.map((a) => (
-                <span key={a} className="text-minimal text-foreground/70 tracking-[0.2em]">
+                <span key={a} className="text-minimal text-muted-foreground tracking-[0.2em]">
                   {a}
                 </span>
               ))}

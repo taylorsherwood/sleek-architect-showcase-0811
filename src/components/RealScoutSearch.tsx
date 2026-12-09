@@ -54,7 +54,7 @@ const RealScoutSearch = () => {
           <div className="mx-auto max-w-3xl">
             <header className="mb-12 md:mb-16 text-center">
               <p
-                className="text-[10px] md:text-[11px] tracking-[0.4em] uppercase mb-5 font-medium text-foreground/40"
+                className="text-[10px] md:text-[11px] tracking-[0.4em] uppercase mb-5 font-medium text-muted-foreground"
               >
                 Explore the Market
               </p>

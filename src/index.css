@@ -115,8 +115,10 @@ realscout-simple-search::part(container) {
 }
 
 /* Credibility logos, always full opacity */
-.credibility-logo-dim {
+.credibility-logo-dim,
+.credibility-logo {
   opacity: 1 !important;
+  filter: grayscale(100%) !important;
 }
 
 :root {
@@ -560,10 +562,7 @@ section[class*="bg-navy"]::after {
   }
 
   /* Credibility logos, show original artwork, no filters */
-  .credibility-logo {
-    filter: none;
-    opacity: 1 !important;
-  }
+
   /* Mobile: constrain logo render size to actual displayed dimensions
      to reduce decode cost (source assets are 200px wide). */
   @media (max-width: 767px) {
@@ -1803,3 +1802,19 @@ footer, section.bg-primary { background-color: #262626 !important; }
   color: #303030 !important;
 }
 .home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"] * { color: inherit !important; }
+
+/* ── Dark-surface legibility guard: former gold/ink accents never vanish on #262626/#303030 ── */
+:is(footer, .bg-primary, .bg-foreground, .bg-black-soft, .bg-black-card, [class*="bg-black"], [class*="bg-[#262626]"], [class*="bg-[#303030]"], [class*="bg-[hsl(var(--primary))]"], [style*="background: rgb(38, 38, 38)"], [style*="background-color: rgb(38, 38, 38)"], [style*="background: rgb(48, 48, 48)"], [style*="background-color: rgb(48, 48, 48)"], .ev-photo, .ev-marketing-motion):not(.land-ranch-theme *):not(.commercial-theme *)
+  :is(.text-gold, [class*="text-[hsl(var(--gold))]"], [class*="text-[#303030]"], .text-primary, .text-foreground, .ev-label, [style*="color: rgb(48, 48, 48)"], [style*="color: hsl(var(--gold))"], [style*="color: hsl(0, 0%, 18.8%)"], [style*="color: hsl(0 0% 18.8%)"]) {
+  color: #FFFFFF !important;
+}
+/* Light surfaces nested inside dark ones keep dark ink */
+:is(footer, .bg-primary, [class*="bg-black"], [class*="bg-[#262626]"], [style*="background: rgb(38, 38, 38)"]) :is(.bg-background, .bg-white, .bg-card, .bg-secondary, .bg-muted, .bg-primary-foreground, [class*="bg-[#F4F4F4]"], [class*="bg-[#FFFFFF]"], [style*="background: rgb(244, 244, 244)"], [style*="background-color: rgb(244, 244, 244)"], [style*="background: rgb(255, 255, 255)"], [style*="background-color: rgb(255, 255, 255)"]) :is(.text-gold, [class*="text-[hsl(var(--gold))]"], [class*="text-[#303030]"], .text-primary, .text-foreground, .ev-label, [style*="color: rgb(48, 48, 48)"], [style*="color: hsl(var(--gold))"]),
+:is(footer, .bg-primary, [class*="bg-black"], [class*="bg-[#262626]"], [style*="background: rgb(38, 38, 38)"]) :is(.bg-background, .bg-white, .bg-card, .bg-secondary, .bg-muted, .bg-primary-foreground, [class*="bg-[#F4F4F4]"], [class*="bg-[#FFFFFF]"], [style*="background: rgb(244, 244, 244)"], [style*="background-color: rgb(244, 244, 244)"], [style*="background: rgb(255, 255, 255)"], [style*="background-color: rgb(255, 255, 255)"]):is(.text-gold, [class*="text-[hsl(var(--gold))]"], [class*="text-[#303030]"], .text-primary, .text-foreground, .ev-label, [style*="color: rgb(48, 48, 48)"], [style*="color: hsl(var(--gold))"]) {
+  color: #303030 !important;
+}
+/* Light ink on light surfaces (former cream-on-navy text) */
+:is(.bg-background, .bg-white, .bg-card, .bg-secondary, .bg-muted):not(:is(footer, .bg-primary, [class*="bg-black"], [class*="bg-[#262626]"]) *) > * :is(.text-warm-cream, [class*="text-warm-cream/"]) { color: #303030 !important; }
+
+/* Nav links: single animated underline only */
+nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important; }

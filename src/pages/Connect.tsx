@@ -107,7 +107,7 @@ const Connect = () => {
                     fontWeight: 400,
                     lineHeight: 1.3,
                     marginTop: "1px",
-                    color: "hsl(0 0% 18.8% / 0.45)",
+                    color: "#404040",
                   }}
                 >
                   Land&nbsp;·&nbsp;Investment Specialists
@@ -125,7 +125,7 @@ const Connect = () => {
                       style={{
                         background: "hsl(0 0% 18.8% / 0.05)",
                         border: "1px solid hsl(0 0% 18.8% / 0.08)",
-                        color: "hsl(0 0% 18.8% / 0.45)",
+                        color: "#404040",
                       }}
                     >
                       <social.icon className="w-[18px] h-[18px]" strokeWidth={1.5} />
@@ -159,7 +159,7 @@ const Connect = () => {
                     style={{
                       fontSize: "11px",
                       letterSpacing: "0.12em",
-                      color: "hsl(0 0% 18.8% / 0.65)",
+                      color: "#404040",
                     }}
                   >
                     {card.title}
@@ -194,7 +194,7 @@ const Connect = () => {
                   style={{
                     fontSize: "11px",
                     letterSpacing: "0.12em",
-                    color: "hsl(0 0% 18.8% / 0.65)",
+                    color: "#404040",
                   }}
                 >
                   {link.label}
@@ -258,7 +258,7 @@ const Connect = () => {
                 style={{
                   fontSize: "11px",
                   letterSpacing: "0.12em",
-                  color: "hsl(0 0% 18.8% / 0.65)",
+                  color: "#404040",
                 }}
               >
                 INFORMATION ABOUT BROKERAGE SERVICES (IABS)
@@ -293,7 +293,7 @@ const Connect = () => {
                 fontSize: "8px",
                 letterSpacing: "0.25em",
                 textTransform: "uppercase",
-                color: "hsl(0 0% 18.8% / 0.4)",
+                color: "#404040",
               }}
             >
               Brokered by Engel & Völkers Austin · 3700 Bee Caves Rd, Ste 102, Austin, TX 78746

@@ -384,7 +384,7 @@ const LandDevelopment = () => {
                 Development Begins<br />Long Before Construction
               </h2>
               <div
-                className="text-foreground/72 leading-[1.75] space-y-5 max-w-xl"
+                className="text-muted-foreground leading-[1.75] space-y-5 max-w-xl"
                 style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1.04rem" }}
               >
                 <p>
@@ -447,7 +447,7 @@ const LandDevelopment = () => {
               What Can This Property Become?
             </h2>
             <div
-              className="text-foreground/75 leading-relaxed space-y-5 max-w-2xl"
+              className="text-muted-foreground leading-relaxed space-y-5 max-w-2xl"
               style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1.02rem" }}
             >
               <p>
@@ -654,7 +654,7 @@ const LandDevelopment = () => {
                   style={{ backgroundColor: GOLD }}
                 />
                 <p
-                  className="text-foreground/72 leading-[1.6]"
+                  className="text-muted-foreground leading-[1.6]"
                   style={{
                     fontFamily: "'Engel Voelkers Text', sans-serif",
                     fontSize: "0.95rem",
@@ -688,7 +688,7 @@ const LandDevelopment = () => {
                 What Sophisticated<br />Buyers Ask First
               </h2>
               <p
-                className="text-foreground/70 leading-[1.7] max-w-sm"
+                className="text-muted-foreground leading-[1.7] max-w-sm"
                 style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "0.98rem" }}
               >
                 The questions that separate disciplined land underwriting from
@@ -731,7 +731,7 @@ const LandDevelopment = () => {
                     </AccordionTrigger>
                     <AccordionContent className="pb-8">
                       <p
-                        className="text-foreground/72 leading-[1.75] max-w-2xl ml-[3.25rem]"
+                        className="text-muted-foreground leading-[1.75] max-w-2xl ml-[3.25rem]"
                         style={{
                           fontFamily: "'Engel Voelkers Text', sans-serif",
                           fontSize: "1rem",
@@ -856,7 +856,7 @@ const LandDevelopment = () => {
                   </h3>
                 </div>
                 <p
-                  className="text-white/65 leading-[1.5] pl-8"
+                  className="text-white/70 leading-[1.5] pl-8"
                   style={{
                     fontFamily: "'Engel Voelkers Text', sans-serif",
                     fontSize: "0.8rem",
@@ -889,7 +889,7 @@ const LandDevelopment = () => {
               Growth Corridors to Watch
             </h2>
             <p
-              className="text-foreground/70 leading-[1.7] max-w-2xl"
+              className="text-muted-foreground leading-[1.7] max-w-2xl"
               style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1rem" }}
             >
               A research view of the corridors most likely to attract capital,
@@ -935,7 +935,7 @@ const LandDevelopment = () => {
                       {c.name}
                     </h3>
                     <p
-                      className="text-foreground/72 leading-[1.7] mb-5"
+                      className="text-muted-foreground leading-[1.7] mb-5"
                       style={{
                         fontFamily: "'Engel Voelkers Text', sans-serif",
                         fontSize: "0.82rem",
@@ -944,7 +944,7 @@ const LandDevelopment = () => {
                       {c.explanation}
                     </p>
                     <p
-                      className="text-foreground/55 leading-[1.65] italic"
+                      className="text-muted-foreground leading-[1.65] italic"
                       style={{
                         fontFamily: "'Engel Voelkers Text', sans-serif",
                         fontSize: "0.78rem",
@@ -994,7 +994,7 @@ const LandDevelopment = () => {
                 style={{ backgroundColor: GOLD }}
               />
               <div
-                className="text-foreground/72 leading-[1.75] space-y-5 max-w-xl"
+                className="text-muted-foreground leading-[1.75] space-y-5 max-w-xl"
                 style={{
                   fontFamily: "'Engel Voelkers Text', sans-serif",
                   fontSize: "1.02rem",
@@ -1284,7 +1284,7 @@ const LandDevelopment = () => {
                   style={{ backgroundColor: GOLD }}
                 />
                 <p
-                  className="text-foreground/72 leading-[1.7]"
+                  className="text-muted-foreground leading-[1.7]"
                   style={{
                     fontFamily: "'Engel Voelkers Text', sans-serif",
                     fontSize: "0.95rem",

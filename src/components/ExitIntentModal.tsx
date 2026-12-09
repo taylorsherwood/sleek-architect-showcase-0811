@@ -172,7 +172,7 @@ const ExitIntentModal = () => {
           ref={closeBtnRef}
           onClick={() => setOpen(false)}
           aria-label="Close"
-          className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center text-foreground/50 hover:text-foreground transition-colors duration-300"
+          className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center text-muted-foreground hover:text-foreground transition-colors duration-300"
           style={{ background: "transparent", border: "none" }}
         >
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
@@ -216,7 +216,7 @@ const ExitIntentModal = () => {
             </h2>
 
             <p
-              className="text-center text-foreground/70 mb-8 mx-auto"
+              className="text-center text-muted-foreground mb-8 mx-auto"
               style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontWeight: 300,
@@ -243,7 +243,7 @@ const ExitIntentModal = () => {
                   placeholder={f.placeholder}
                   aria-label={f.aria}
                   autoComplete={f.autoComplete}
-                  className="w-full bg-transparent text-foreground placeholder:text-foreground/40 focus:outline-none transition-colors duration-300"
+                  className="w-full bg-transparent text-foreground placeholder:text-muted-foreground focus:outline-none transition-colors duration-300"
                   style={{
                     fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.95rem",
@@ -286,7 +286,7 @@ const ExitIntentModal = () => {
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="block mx-auto mt-6 text-foreground/40 hover:text-foreground/70 transition-colors duration-300"
+              className="block mx-auto mt-6 text-muted-foreground hover:text-muted-foreground transition-colors duration-300"
               style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.7rem",
@@ -325,7 +325,7 @@ const ExitIntentModal = () => {
               You&rsquo;re on the list.
             </h3>
             <p
-              className="text-foreground/70 mb-7 mx-auto"
+              className="text-muted-foreground mb-7 mx-auto"
               style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontWeight: 300,

@@ -76,7 +76,7 @@ export const HomeExploreLinks = () => (
         <div className="max-w-[760px] mx-auto">
           <div className="text-center mb-8 md:mb-10">
             <p
-              className="text-gold mb-2"
+              className="text-muted-foreground mb-2"
               style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10px", letterSpacing: "0.35em", textTransform: "uppercase", fontWeight: 500 }}
             >
               EXPLORE AUSTIN REAL ESTATE
@@ -94,7 +94,7 @@ export const HomeExploreLinks = () => (
                 )}
                 <div className="px-8 text-center group/col transition-opacity duration-300 hover:opacity-100" style={{ opacity: 0.88 }}>
                   <h3
-                    className="text-foreground/70 mb-4"
+                    className="text-muted-foreground mb-4"
                     style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "9.5px", letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 600 }}
                   >
                     {group.heading}
@@ -104,7 +104,7 @@ export const HomeExploreLinks = () => (
                       <Link
                         key={link.to}
                         to={link.to}
-                        className="block text-muted-foreground/55 hover:text-gold transition-all duration-300 hover:translate-x-0.5"
+                        className="block text-muted-foreground hover:text-gold transition-all duration-300 hover:translate-x-0.5"
                         style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "13px", fontWeight: 300, lineHeight: 2, letterSpacing: "0.015em" }}
                       >
                         {link.label}
@@ -120,7 +120,7 @@ export const HomeExploreLinks = () => (
             {linkGroups.map((group) => (
               <div key={group.heading} className="text-center">
                 <h3
-                  className="text-foreground/70 mb-3"
+                  className="text-muted-foreground mb-3"
                   style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "9.5px", letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 600 }}
                 >
                   {group.heading}
@@ -130,7 +130,7 @@ export const HomeExploreLinks = () => (
                     <Link
                       key={link.to}
                       to={link.to}
-                      className="block text-muted-foreground/55 hover:text-gold transition-colors duration-300"
+                      className="block text-muted-foreground hover:text-gold transition-colors duration-300"
                       style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "13px", fontWeight: 300, lineHeight: 2, letterSpacing: "0.015em" }}
                     >
                       {link.label}

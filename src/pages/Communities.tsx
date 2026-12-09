@@ -111,7 +111,7 @@ const Communities = () => {
                         className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5"
                         style={{
                           background:
-                            "linear-gradient(to top, hsl(var(--foreground) / 0.45) 0%, hsl(var(--foreground) / 0) 100%)",
+                            "linear-gradient(to top, hsl(var(--foreground)) 0%, hsl(var(--foreground) / 0) 100%)",
                         }}
                       />
                     </div>

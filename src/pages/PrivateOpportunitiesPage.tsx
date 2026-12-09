@@ -77,7 +77,7 @@ const PrivateOpportunitiesPage = () => {
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-display font-normal text-primary-foreground leading-tight mb-5">
               Private Austin Opportunities
             </h1>
-            <p className="text-lg text-primary-foreground/60 leading-relaxed max-w-xl mx-auto">
+            <p className="text-lg text-primary-foreground/70 leading-relaxed max-w-xl mx-auto">
               Thank you. You now have access to select off-market opportunities
               sourced through Echelon Property Group's private network.
             </p>
@@ -149,7 +149,7 @@ const PrivateOpportunitiesPage = () => {
             <h2 className="text-3xl md:text-4xl font-display font-normal text-primary-foreground leading-tight mb-4">
               Ready to Explore Further?
             </h2>
-            <p className="text-primary-foreground/60 text-lg leading-relaxed mb-6">
+            <p className="text-primary-foreground/70 text-lg leading-relaxed mb-6">
               Schedule a private consultation with our team to discuss these
               opportunities and your investment criteria.
             </p>

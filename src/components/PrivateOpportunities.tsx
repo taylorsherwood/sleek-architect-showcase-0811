@@ -125,7 +125,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
               </h2>
               <p
                 className={`text-lg leading-relaxed mb-8 ${
-                  isDark ? "text-white/60" : "text-muted-foreground"
+                  isDark ? "text-white/70" : "text-muted-foreground"
                 }`}
               >
                 Access select off-market homes, development sites, and investment
@@ -156,7 +156,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
                 to="/off-market-real-estate-austin"
                 className={`inline-block mt-8 text-xs tracking-[0.15em] uppercase transition-colors duration-300 relative after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-px after:bg-[hsl(var(--gold))] after:transition-all after:duration-500 hover:after:w-full ${
                   isDark
-                    ? "text-white/40 hover:text-[hsl(var(--gold))]"
+                    ? "text-white/70 hover:text-[hsl(var(--gold))]"
                     : "text-muted-foreground hover:text-[hsl(var(--gold))]"
                 }`}
               >
@@ -182,7 +182,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
                     maxLength={100}
                     className={`w-full px-4 py-3 rounded text-sm transition-colors focus:outline-none ${
                       isDark
-                        ? "bg-white/10 border border-white/15 text-white placeholder:text-white/40 focus:border-[hsl(var(--gold))]"
+                        ? "bg-white/10 border border-white/15 text-white placeholder:text-white/70 focus:border-[hsl(var(--gold))]"
                         : "bg-card border border-border text-foreground placeholder:text-muted-foreground focus:border-[hsl(var(--gold))]"
                     }`}
                   />
@@ -199,7 +199,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
                     maxLength={255}
                     className={`w-full px-4 py-3 rounded text-sm transition-colors focus:outline-none ${
                       isDark
-                        ? "bg-white/10 border border-white/15 text-white placeholder:text-white/40 focus:border-[hsl(var(--gold))]"
+                        ? "bg-white/10 border border-white/15 text-white placeholder:text-white/70 focus:border-[hsl(var(--gold))]"
                         : "bg-card border border-border text-foreground placeholder:text-muted-foreground focus:border-[hsl(var(--gold))]"
                     }`}
                   />
@@ -216,7 +216,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
                     maxLength={20}
                     className={`w-full px-4 py-3 rounded text-sm transition-colors focus:outline-none ${
                       isDark
-                        ? "bg-white/10 border border-white/15 text-white placeholder:text-white/40 focus:border-[hsl(var(--gold))]"
+                        ? "bg-white/10 border border-white/15 text-white placeholder:text-white/70 focus:border-[hsl(var(--gold))]"
                         : "bg-card border border-border text-foreground placeholder:text-muted-foreground focus:border-[hsl(var(--gold))]"
                     }`}
                   />
@@ -261,7 +261,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
                 </button>
                 <p
                   className={`text-xs text-center ${
-                    isDark ? "text-white/40" : "text-muted-foreground"
+                    isDark ? "text-white/70" : "text-muted-foreground"
                   }`}
                 >
                   Discreet updates from Echelon Property Group. No spam.

@@ -87,7 +87,7 @@ const BillionaireMigration = () => {
         />
         <div className="relative h-full container mx-auto px-6 flex items-end pb-10 md:pb-20 pt-28">
           <div className="max-w-[700px]">
-            <p className="text-white/50 mb-3 md:mb-5 font-bold" style={labelStyle}>
+            <p className="text-white/70 mb-3 md:mb-5 font-bold" style={labelStyle}>
               AUSTIN LUXURY REAL ESTATE
             </p>
             <h1 className="text-3xl md:text-6xl lg:text-7xl font-display font-normal text-white mb-4 md:mb-6 leading-[1.08]">
@@ -127,25 +127,25 @@ const BillionaireMigration = () => {
                 <p className="text-foreground/85 text-lg md:text-xl font-light">
                   Austin isn't just growing, it's compounding.
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   The latest signal came quietly, but it matters.
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   Uber co-founder Travis Kalanick has officially relocated to Austin, becoming a
                   Texas resident after years of owning property on{" "}
                   <Link
                     to="/communities/lake-austin"
-                    className="text-foreground/80 underline hover:text-foreground/50"
+                    className="text-foreground/80 underline hover:text-muted-foreground"
                   >
                     Lake Austin
                   </Link>
                   .
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   He joins a steadily growing group of billionaires, founders, and capital
                   allocators who are no longer just investing in Austin, they're living here.
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   And when people at that level move, they don't follow trends.
                 </p>
                 <p className="text-foreground/85 font-light text-lg">They create them.</p>
@@ -156,50 +156,50 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   The Billionaire Migration Is Real
                 </h2>
-                <p className="text-foreground/60 mb-5">
+                <p className="text-muted-foreground mb-5">
                   Kalanick isn't an outlier, he's part of a broader shift that's been building
                   for years.
                 </p>
-                <p className="text-foreground/60 mb-6">
+                <p className="text-muted-foreground mb-6">
                   Some of the most notable names tied to Austin and Texas include:
                 </p>
                 <ul className="space-y-2.5 mb-6 pl-1">
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>
                       <strong className="text-foreground/80 font-medium">Elon Musk</strong>, Tesla
                       HQ relocation and personal move to Texas
                     </span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>
                       <strong className="text-foreground/80 font-medium">Michael Dell</strong>,
                       Founder & CEO of Dell Technologies, longtime Austin resident
                     </span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>
                       <strong className="text-foreground/80 font-medium">Travis Kalanick</strong>,
                       Uber co-founder, now Austin-based
                     </span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>
                       <strong className="text-foreground/80 font-medium">Joe Liemandt</strong>,
                       Austin-based billionaire founder of Trilogy Software
                     </span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>
                       <strong className="text-foreground/80 font-medium">Brian Sheth</strong>,
                       billionaire private equity leader formerly of Vista Equity Partners
                     </span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>
                       <strong className="text-foreground/80 font-medium">David Sacks</strong>,
@@ -207,11 +207,11 @@ const BillionaireMigration = () => {
                     </span>
                   </li>
                 </ul>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   And beyond Texas specifically, a broader migration is underway across the
                   country.
                 </p>
-                <p className="text-foreground/60">The pattern is clear:</p>
+                <p className="text-muted-foreground">The pattern is clear:</p>
                 <p className="text-foreground/85 font-light text-lg mt-3">
                   Capital is decentralizing, and Austin is one of the primary landing zones.
                 </p>
@@ -222,25 +222,25 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   Why They're Leaving California
                 </h2>
-                <p className="text-foreground/60 mb-5">
+                <p className="text-muted-foreground mb-5">
                   Taxes, regulation, and long-term capital preservation are major drivers.
                 </p>
-                <p className="text-foreground/60 mb-4">Texas offers:</p>
+                <p className="text-muted-foreground mb-4">Texas offers:</p>
                 <ul className="space-y-2.5 mb-6 pl-1">
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>No state income tax</span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>No state-level capital gains tax</span>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <span>A more predictable business environment</span>
                   </li>
                 </ul>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   For high-net-worth individuals, that isn't a lifestyle choice, it's a strategic
                   one.
                 </p>
@@ -251,10 +251,10 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   Regulation and Speed
                 </h2>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   Texas allows for faster development, fewer bottlenecks, and more flexibility.
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   For founders and operators, speed matters.
                 </p>
               </section>
@@ -264,10 +264,10 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   Lifestyle Without Compromise
                 </h2>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   Austin offers something rare:
                 </p>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   Waterfront living, privacy, and space, all within minutes of a major city.
                 </p>
                 <p className="text-foreground/85 font-light text-lg">
@@ -280,12 +280,12 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   Network Effects
                 </h2>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   Once a few major players relocate, others follow.
                 </p>
-                <p className="text-foreground/60">Talent follows founders.</p>
-                <p className="text-foreground/60">Capital follows talent.</p>
-                <p className="text-foreground/60 mb-5">Deals follow capital.</p>
+                <p className="text-muted-foreground">Talent follows founders.</p>
+                <p className="text-muted-foreground">Capital follows talent.</p>
+                <p className="text-muted-foreground mb-5">Deals follow capital.</p>
                 <p className="text-foreground/85 font-light text-lg">
                   Austin has reached a point where it no longer depends on Silicon Valley, it
                   competes with it.
@@ -297,45 +297,45 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   Impact on Real Estate
                 </h2>
-                <p className="text-foreground/60 mb-5">
+                <p className="text-muted-foreground mb-5">
                   This migration is already affecting the market.
                 </p>
-                <p className="text-foreground/60 mb-4">
+                <p className="text-muted-foreground mb-4">
                   Luxury demand is increasing, particularly in:
                 </p>
                 <ul className="space-y-2.5 mb-6 pl-1">
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <Link
                       to="/communities/lake-austin"
-                      className="text-foreground/80 underline hover:text-foreground/50"
+                      className="text-foreground/80 underline hover:text-muted-foreground"
                     >
                       Lake Austin
                     </Link>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <Link
                       to="/communities/westlake-hills"
-                      className="text-foreground/80 underline hover:text-foreground/50"
+                      className="text-foreground/80 underline hover:text-muted-foreground"
                     >
                       West Lake Hills
                     </Link>
                   </li>
-                  <li className="text-foreground/60 flex items-start gap-3">
+                  <li className="text-muted-foreground flex items-start gap-3">
                     <span className="text-gold mt-[7px] text-[7px]">●</span>
                     <Link
                       to="/communities/tarrytown"
-                      className="text-foreground/80 underline hover:text-foreground/50"
+                      className="text-foreground/80 underline hover:text-muted-foreground"
                     >
                       Tarrytown
                     </Link>
                   </li>
                 </ul>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   Inventory remains limited, especially for true waterfront properties.
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   Many high-end transactions now happen off-market.
                 </p>
               </section>
@@ -345,10 +345,10 @@ const BillionaireMigration = () => {
                 <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mt-10 mb-4">
                   The Bottom Line
                 </h2>
-                <p className="text-foreground/60 mb-[18px]">
+                <p className="text-muted-foreground mb-[18px]">
                   Austin has become a primary destination for global capital.
                 </p>
-                <p className="text-foreground/60">
+                <p className="text-muted-foreground">
                   As more high-net-worth individuals establish long-term presence here, real
                   estate becomes increasingly scarce, especially at the high end.
                 </p>
@@ -360,7 +360,7 @@ const BillionaireMigration = () => {
               <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mb-3">
                 Featured Austin Luxury Homes
               </h2>
-              <p className="text-foreground/50 text-[15px] font-light mb-8">
+              <p className="text-muted-foreground text-[15px] font-light mb-8">
                 Browse active listings across Austin's most sought-after luxury neighborhoods.
               </p>
             </div>
@@ -372,7 +372,7 @@ const BillionaireMigration = () => {
               className="bg-secondary rounded-lg border border-border/30 p-5 md:p-10"
               style={{
                 boxShadow:
-                  "0 4px 24px -4px hsl(var(--foreground) / 0.06), 0 1px 3px hsl(var(--foreground) / 0.03)",
+                  "0 4px 24px -4px hsl(var(--foreground)), 0 1px 3px hsl(var(--foreground))",
               }}
             >
               {createElement("realscout-advanced-search", {
@@ -391,7 +391,7 @@ const BillionaireMigration = () => {
               <h2 className="text-2xl md:text-3xl font-display font-normal text-architectural mb-4">
                 Access Private Austin Opportunities
               </h2>
-              <p className="text-foreground/55 mb-10 max-w-2xl mx-auto">
+              <p className="text-muted-foreground mb-10 max-w-2xl mx-auto">
                 A significant portion of luxury properties in Austin never hit the public
                 market. The most desirable homes are often transacted privately.
               </p>

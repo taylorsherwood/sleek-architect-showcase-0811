@@ -72,7 +72,7 @@ const ZipPriceTable = ({ body, renderInline }: Props) => {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="78746, Tarrytown, Circle C"
-            className="w-full bg-transparent border-0 border-b border-foreground/25 focus:border-foreground/60 focus:outline-none py-2 text-[15px] text-foreground placeholder:text-muted-foreground/60 transition-colors duration-300"
+            className="w-full bg-transparent border-0 border-b border-foreground/25 focus:border-foreground/60 focus:outline-none py-2 text-[15px] text-foreground placeholder:text-muted-foreground transition-colors duration-300"
           />
         </label>
         <button

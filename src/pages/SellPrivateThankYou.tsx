@@ -49,7 +49,7 @@ const SellPrivateThankYou = () => {
           <p className="text-white/70 text-base md:text-lg font-light leading-relaxed mb-4">
             Your request has been received. A member of our team will reach out within 24 hours to begin a quiet, confidential conversation about your home.
           </p>
-          <p className="text-white/50 text-sm md:text-base font-light leading-relaxed mb-10">
+          <p className="text-white/70 text-sm md:text-base font-light leading-relaxed mb-10">
             All information shared remains private and is reviewed only by our advisory team.
           </p>
           <Link

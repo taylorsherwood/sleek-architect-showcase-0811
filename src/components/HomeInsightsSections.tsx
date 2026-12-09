@@ -42,7 +42,7 @@ const InsightsSection = () => (
                   <h3 className="font-display text-[17px] font-medium text-foreground/90 mb-3 leading-[1.35] group-hover:text-gold transition-colors duration-[400ms] tracking-[0.01em] line-clamp-2 min-h-[2.8rem]">
                     {article.title}
                   </h3>
-                  <p className="text-muted-foreground/70 text-[13.5px] leading-[1.85] flex-1 line-clamp-3" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300 }}>{article.excerpt}</p>
+                  <p className="text-muted-foreground text-[13.5px] leading-[1.85] flex-1 line-clamp-3" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300 }}>{article.excerpt}</p>
                   <span className="mt-5 text-gold group-hover:text-gold transition-colors duration-[400ms]" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase", fontWeight: 400 }}>
                     READ MORE →
                   </span>
@@ -182,7 +182,7 @@ const EditorialInsights = () => (
 
                 {/* Eyebrow category */}
                 <p
-                  className="text-muted-foreground/80 mb-3"
+                  className="text-muted-foreground mb-3"
                   style={{
                     fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.6rem",

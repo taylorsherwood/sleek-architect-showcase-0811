@@ -300,7 +300,7 @@ const GlobalLuxuryAdvertising = () => {
 
               {/* Subheadline */}
               <p
-                className="text-primary-foreground/60 text-lg md:text-xl leading-[1.7]"
+                className="text-primary-foreground/70 text-lg md:text-xl leading-[1.7]"
                 style={{ ...revealStyle(hero.visible, 620), maxWidth: "20rem" }}>
                 Strategically positioned across the world's most influential luxury media, digital, and print platforms.
               </p>
@@ -315,7 +315,7 @@ const GlobalLuxuryAdvertising = () => {
                 <h3 className="text-2xl md:text-3xl font-display font-normal text-primary-foreground mb-4 leading-tight">
                   What Is Your Property Worth?
                 </h3>
-                <p className="text-primary-foreground/60 text-sm leading-relaxed mb-8">
+                <p className="text-primary-foreground/70 text-sm leading-relaxed mb-8">
                   Request a complimentary, confidential valuation combining real-time market data and neighborhood-level expertise.
                 </p>
                 <Link
@@ -505,7 +505,7 @@ const GlobalLuxuryAdvertising = () => {
                       <p className="mt-5 text-muted-foreground text-xs leading-relaxed">{card.description}</p>
                     )}
                     {card.source && (
-                      <p className="mt-auto pt-5 text-[9px] leading-relaxed text-muted-foreground/70">{card.source}</p>
+                      <p className="mt-auto pt-5 text-[9px] leading-relaxed text-muted-foreground">{card.source}</p>
                     )}
                   </div>
                 </div>

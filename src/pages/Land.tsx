@@ -121,7 +121,7 @@ const LandPage = () => {
               Austin Land &amp; Investment{" "}
               <span className="italic">Property</span>
             </h1>
-            <p className="text-lg text-warm-cream/60 mb-4 font-medium" style={{ letterSpacing: "0.02em" }}>
+            <p className="text-lg text-warm-cream/70 mb-4 font-medium" style={{ letterSpacing: "0.02em" }}>
               Strategic land, ranch, and investment opportunities across Austin and the Texas Hill Country.
             </p>
             <p className="text-base md:text-lg text-warm-cream/70 max-w-2xl font-light leading-relaxed mb-10">

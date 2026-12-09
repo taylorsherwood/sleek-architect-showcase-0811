@@ -470,7 +470,7 @@ const Invest = () => {
             <p className="text-muted-foreground max-w-3xl leading-relaxed mb-2">
               Selected transformations illustrating positioning, finish strategy, and value creation.
             </p>
-            <p className="text-[0.8rem] text-muted-foreground/60 italic mb-10 max-w-2xl">
+            <p className="text-[0.8rem] text-muted-foreground italic mb-10 max-w-2xl">
               See how the right improvements translate directly into perceived value and profitable exits.
             </p>
           </ScrollReveal>
@@ -485,7 +485,7 @@ const Invest = () => {
               <div className="mt-5">
                 <h3 className="text-base font-display font-normal text-foreground tracking-wide">KITCHEN Transformation, BARTON CREEK</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
-                <p className="text-[0.82rem] text-muted-foreground/75 leading-relaxed">
+                <p className="text-[0.82rem] text-muted-foreground leading-relaxed">
                   Repositioned through lighting, layout clarity, and material updates to create a more open and marketable environment.
                   <br />
                    Designed and implemented by <a href="https://www.newedgeren.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">New Edge Renovations</a>
@@ -502,7 +502,7 @@ const Invest = () => {
               <div className="mt-5">
                 <h3 className="text-base font-display font-normal text-foreground tracking-wide">Office Transformation, Barton Creek</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
-                <p className="text-[0.82rem] text-muted-foreground/75 leading-relaxed">
+                <p className="text-[0.82rem] text-muted-foreground leading-relaxed">
                   Repositioned through bold color, upgraded materials, and curated furnishings to create a sophisticated executive workspace.
                   <br />
                   Designed and implemented by <a href="https://www.newedgeren.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">New Edge Renovations</a>
@@ -519,7 +519,7 @@ const Invest = () => {
               <div className="mt-5">
                 <h3 className="text-base font-display font-normal text-foreground tracking-wide">Bathroom Upgrade, West Lake Hills</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
-                <p className="text-[0.82rem] text-muted-foreground/75 leading-relaxed">Elevated through material selection, improved lighting, and clean-lined finishes to match the home's luxury positioning.</p>
+                <p className="text-[0.82rem] text-muted-foreground leading-relaxed">Elevated through material selection, improved lighting, and clean-lined finishes to match the home's luxury positioning.</p>
               </div>
             </ScrollReveal>
 
@@ -532,7 +532,7 @@ const Invest = () => {
               <div className="mt-5">
                 <h3 className="text-base font-display font-normal text-foreground tracking-wide">Kitchen Refresh, westlake hills</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
-                <p className="text-[0.82rem] text-muted-foreground/75 leading-relaxed">Updated surfaces, hardware, and lighting to modernize the space without over-improving for the neighborhood. This property generated over 150 showings and multiple offers.</p>
+                <p className="text-[0.82rem] text-muted-foreground leading-relaxed">Updated surfaces, hardware, and lighting to modernize the space without over-improving for the neighborhood. This property generated over 150 showings and multiple offers.</p>
               </div>
             </ScrollReveal>
 
@@ -545,7 +545,7 @@ const Invest = () => {
               <div className="mt-5">
                 <h3 className="text-base font-display font-normal text-foreground tracking-wide">Kitchen Transformation, south austin</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
-                <p className="text-[0.82rem] text-muted-foreground/75 leading-relaxed">
+                <p className="text-[0.82rem] text-muted-foreground leading-relaxed">
                   Repositioned through layout updates, finish upgrades, and improved flow to maximize buyer appeal.
                   <br />
                   Designed and implemented by <a href="https://www.newedgeren.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">New Edge Renovations</a>
@@ -562,7 +562,7 @@ const Invest = () => {
               <div className="mt-5">
                 <h3 className="text-base font-display font-normal text-foreground tracking-wide">Bathroom Transformation, South Austin</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
-                <p className="text-[0.82rem] text-muted-foreground/75 leading-relaxed">Clean-lined materials, upgraded fixtures, and improved lighting to align with today's buyer standards.</p>
+                <p className="text-[0.82rem] text-muted-foreground leading-relaxed">Clean-lined materials, upgraded fixtures, and improved lighting to align with today's buyer standards.</p>
               </div>
             </ScrollReveal>
           </div>
@@ -581,7 +581,7 @@ const Invest = () => {
               We selectively connect properties with a vetted network of investors seeking
               renovation and value-add opportunities across Austin.
             </p>
-            <p className="text-sm text-muted-foreground/50 italic mb-10">
+            <p className="text-sm text-muted-foreground italic mb-10">
               Discreet, straightforward, and no obligation.
             </p>
           </ScrollReveal>
@@ -590,19 +590,19 @@ const Invest = () => {
             <form onSubmit={handlePropSubmit} className="max-w-md mx-auto text-left">
               <div className="space-y-2.5">
                 <div>
-                  <input type="text" name="propName" placeholder="Full Name" value={propForm.propName} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
+                  <input type="text" name="propName" placeholder="Full Name" value={propForm.propName} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
                   {propErrors.propName && <p className="text-xs text-destructive mt-1">{propErrors.propName}</p>}
                 </div>
                 <div>
-                  <input type="tel" name="propPhone" placeholder="Phone" value={propForm.propPhone} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
+                  <input type="tel" name="propPhone" placeholder="Phone" value={propForm.propPhone} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
                   {propErrors.propPhone && <p className="text-xs text-destructive mt-1">{propErrors.propPhone}</p>}
                 </div>
                 <div>
-                  <input type="email" name="propEmail" placeholder="Email" value={propForm.propEmail} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
+                  <input type="email" name="propEmail" placeholder="Email" value={propForm.propEmail} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
                   {propErrors.propEmail && <p className="text-xs text-destructive mt-1">{propErrors.propEmail}</p>}
                 </div>
                 <div>
-                  <input type="text" name="propAddress" placeholder="Property Address" value={propForm.propAddress} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
+                  <input type="text" name="propAddress" placeholder="Property Address" value={propForm.propAddress} onChange={handlePropChange} className="w-full bg-transparent border-b border-border/60 px-1 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-gold transition-colors duration-300 text-sm" required />
                   {propErrors.propAddress && <p className="text-xs text-destructive mt-1">{propErrors.propAddress}</p>}
                 </div>
               </div>
@@ -759,7 +759,7 @@ const Invest = () => {
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-normal text-primary-foreground mb-4">
               Tell Us What You're Looking For
             </h2>
-            <p className="text-primary-foreground/60 mb-12 max-w-2xl">
+            <p className="text-primary-foreground/70 mb-12 max-w-2xl">
               Share your investment criteria and we'll follow up with relevant opportunities,
               market insight, and a strategy conversation.
             </p>
@@ -776,7 +776,7 @@ const Invest = () => {
                     value={form.name}
                     onChange={handleChange}
                     placeholder="Your name"
-                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/30 focus:ring-primary-foreground/30`}
+                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/70 focus:ring-primary-foreground/30`}
                     required
                   />
                   {errors.name && <p className="text-destructive text-xs mt-1">{errors.name}</p>}
@@ -790,7 +790,7 @@ const Invest = () => {
                     value={form.email}
                     onChange={handleChange}
                     placeholder="you@email.com"
-                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/30 focus:ring-primary-foreground/30`}
+                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/70 focus:ring-primary-foreground/30`}
                     required
                   />
                   {errors.email && <p className="text-destructive text-xs mt-1">{errors.email}</p>}
@@ -804,7 +804,7 @@ const Invest = () => {
                     value={form.phone}
                     onChange={handleChange}
                     placeholder="(512) 555-1234"
-                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/30 focus:ring-primary-foreground/30`}
+                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/70 focus:ring-primary-foreground/30`}
                     required
                   />
                   {errors.phone && <p className="text-destructive text-xs mt-1">{errors.phone}</p>}
@@ -835,7 +835,7 @@ const Invest = () => {
                     value={form.targetAreas}
                     onChange={handleChange}
                     placeholder="e.g. East Austin, Westlake, South Lamar"
-                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/30 focus:ring-primary-foreground/30`}
+                    className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/70 focus:ring-primary-foreground/30`}
                   />
                 </div>
                 {/* Budget Range */}
@@ -882,7 +882,7 @@ const Invest = () => {
                   onChange={handleChange}
                   rows={4}
                   placeholder="Tell us about your investment goals, experience level, or specific criteria..."
-                  className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/30 focus:ring-primary-foreground/30 resize-none`}
+                  className={`${inputClass} bg-primary-foreground/5 border-primary-foreground/15 text-primary-foreground placeholder:text-primary-foreground/70 focus:ring-primary-foreground/30 resize-none`}
                 />
               </div>
               <SmsConsent align="left" className="text-primary-foreground" />

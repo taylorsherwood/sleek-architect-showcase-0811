@@ -78,10 +78,10 @@ const SchoolsPanel = ({ schools }: Props) => {
               className="bg-background p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
             >
               <div>
-                <p className="text-lg font-display text-muted-foreground/40 italic">{school.name}</p>
-                <p className="text-sm text-muted-foreground/60 mt-1">{school.district}</p>
+                <p className="text-lg font-display text-muted-foreground italic">{school.name}</p>
+                <p className="text-sm text-muted-foreground mt-1">{school.district}</p>
               </div>
-              <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted-foreground/60">
+              <div className="flex flex-wrap gap-x-6 gap-y-1 text-sm text-muted-foreground">
                 <span>Grades {school.grades}</span>
               </div>
             </div>

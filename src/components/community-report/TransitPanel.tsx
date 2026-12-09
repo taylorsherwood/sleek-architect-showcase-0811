@@ -59,12 +59,12 @@ const TransitPanel = ({ transit }: Props) => {
               <div className="flex items-baseline gap-3 mb-2">
                 <p
                   className={`text-4xl font-display ${
-                    has ? "text-architectural" : "text-muted-foreground/40"
+                    has ? "text-architectural" : "text-muted-foreground"
                   }`}
                 >
                   {has ? s.value : "—"}
                 </p>
-                <p className={`text-sm ${has ? "text-foreground" : "text-muted-foreground/60"}`}>
+                <p className={`text-sm ${has ? "text-foreground" : "text-muted-foreground"}`}>
                   {d.tier}
                 </p>
               </div>

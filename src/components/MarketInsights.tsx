@@ -73,7 +73,7 @@ const MarketInsights = () => {
                     <p className="text-sm text-muted-foreground leading-relaxed flex-1">
                       {article.excerpt}
                     </p>
-                    <span className="mt-4 text-xs tracking-[0.15em] uppercase text-foreground/50 group-hover:text-gold transition-colors duration-300">
+                    <span className="mt-4 text-xs tracking-[0.15em] uppercase text-muted-foreground group-hover:text-gold transition-colors duration-300">
                       Read More →
                     </span>
                   </div>

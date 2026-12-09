@@ -233,7 +233,7 @@ const Blog = () => {
                       </p>
                       <div className="w-16 h-px bg-[#303030]" />
                     </div>
-                    <h2 className="text-[1.65rem] md:text-3xl lg:text-[2.125rem] font-display font-normal leading-[1.18] tracking-[-0.005em] text-architectural mb-6 group-hover:text-foreground/75 transition-colors duration-500 whitespace-pre-line">
+                    <h2 className="text-[1.65rem] md:text-3xl lg:text-[2.125rem] font-display font-normal leading-[1.18] tracking-[-0.005em] text-architectural mb-6 group-hover:text-muted-foreground transition-colors duration-500 whitespace-pre-line">
                       {featured.title}
                     </h2>
                     <p className="text-[15px] text-muted-foreground leading-[1.8] line-clamp-3 mb-9 max-w-md">
@@ -341,7 +341,7 @@ const Blog = () => {
                             {post.category}
                           </p>
                           <h2
-                            className={`font-display font-normal leading-[1.2] text-architectural mb-3 group-hover:text-foreground/75 transition-colors duration-500 line-clamp-4 whitespace-pre-line ${
+                            className={`font-display font-normal leading-[1.2] text-architectural mb-3 group-hover:text-muted-foreground transition-colors duration-500 line-clamp-4 whitespace-pre-line ${
                               wide
                                 ? "text-2xl md:text-3xl lg:text-[2rem]"
                                 : "text-xl lg:text-[1.4rem] md:min-h-[6.72rem]"

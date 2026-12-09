@@ -167,7 +167,7 @@ function PrivateSaleCard({ sale, index }: { sale: PrivateSaleItem; index: number
             {sale.area}
           </p>
           {sale.descriptor && (
-            <p className="text-xs text-muted-foreground/70 leading-relaxed pt-1">
+            <p className="text-xs text-muted-foreground leading-relaxed pt-1">
               {sale.descriptor}
             </p>
           )}

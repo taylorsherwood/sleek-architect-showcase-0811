@@ -291,7 +291,7 @@ const SearchPage = () => {
                     </div>
                   </div>
                   <p className="text-muted-foreground text-sm leading-relaxed  mb-4 flex-grow">Recently renovated 6-unit multifamily property in Temple, TX. Contact for pricing and additional details.</p>
-                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
+                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
                 </div>
               </div>
 
@@ -316,7 +316,7 @@ const SearchPage = () => {
                     </div>
                   </div>
                   <p className="text-muted-foreground text-sm leading-relaxed  mb-4 flex-grow">9-unit rental portfolio in Killeen, TX. Fully occupied with a 14% cap rate.</p>
-                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
+                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
                 </div>
               </div>
 
@@ -399,7 +399,7 @@ const SearchPage = () => {
                     </Link>
                   </div>
                   <p
-                    className="mt-8 text-warm-cream/50"
+                    className="mt-8 text-warm-cream/70"
                     style={{
                       fontFamily: "'Engel Voelkers Text', sans-serif',",
                       fontSize: "12px",

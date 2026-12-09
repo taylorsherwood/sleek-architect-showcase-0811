@@ -229,7 +229,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
               className="absolute left-5 top-1/2 -translate-y-1/2 p-1.5 rounded-full hover:bg-gray-100 transition-colors"
               aria-label="Go back"
             >
-              <ArrowLeft className="w-4 h-4" style={{ color: "hsl(0 0% 18.8% / 0.5)" }} />
+              <ArrowLeft className="w-4 h-4" style={{ color: "#404040" }} />
             </button>
           )}
           <p
@@ -254,10 +254,10 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
             Advisory Call
           </h2>
           <div className="flex items-center justify-center gap-5 mt-3">
-            <span className="flex items-center gap-1.5" style={{ color: "hsl(0 0% 18.8% / 0.5)", fontSize: "13px" }}>
+            <span className="flex items-center gap-1.5" style={{ color: "#404040", fontSize: "13px" }}>
               <Clock className="w-3.5 h-3.5" /> 15 min
             </span>
-            <span className="flex items-center gap-1.5" style={{ color: "hsl(0 0% 18.8% / 0.5)", fontSize: "13px" }}>
+            <span className="flex items-center gap-1.5" style={{ color: "#404040", fontSize: "13px" }}>
               <Phone className="w-3.5 h-3.5" /> Phone call
             </span>
           </div>
@@ -299,7 +299,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
               >
                 {format(selectedDate, "EEEE, MMMM d")}
               </h3>
-              <p className="text-center mb-4" style={{ fontSize: "13px", color: "hsl(0 0% 18.8% / 0.5)" }}>
+              <p className="text-center mb-4" style={{ fontSize: "13px", color: "#404040" }}>
                 Select an available time
               </p>
               <div
@@ -307,7 +307,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                 style={{ scrollbarWidth: "thin" }}
               >
                 {timeSlots.length === 0 ? (
-                  <p className="col-span-2 text-center py-8" style={{ color: "hsl(0 0% 18.8% / 0.4)", fontSize: "14px" }}>
+                  <p className="col-span-2 text-center py-8" style={{ color: "#404040", fontSize: "14px" }}>
                     No available times for this date
                   </p>
                 ) : (
@@ -319,7 +319,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                       style={{
                         fontSize: "13px",
                         border: "1.5px solid hsl(var(--gold) / 0.4)",
-                        color: "hsl(0 0% 18.8% / 0.7)",
+                        color: "#404040",
                         background: "transparent",
                       }}
                       onMouseEnter={(e) => {
@@ -353,7 +353,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                   <p className="font-sans font-medium" style={{ fontSize: "13px", color: "hsl(0 0% 18.8%)" }}>
                     {format(selectedSlot.date, "EEEE, MMMM d, yyyy")}
                   </p>
-                  <p style={{ fontSize: "12px", color: "hsl(0 0% 18.8% / 0.5)" }}>
+                  <p style={{ fontSize: "12px", color: "#404040" }}>
                     {selectedSlot.time} · 15 min · Phone call
                   </p>
                 </div>
@@ -361,7 +361,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
 
               <div className="flex flex-col gap-3">
                 <div>
-                  <label className="block font-sans font-medium mb-1.5" style={{ fontSize: "12px", color: "hsl(0 0% 18.8% / 0.6)", letterSpacing: "0.04em" }}>
+                  <label className="block font-sans font-medium mb-1.5" style={{ fontSize: "12px", color: "#404040", letterSpacing: "0.04em" }}>
                     Full Name *
                   </label>
                   <input
@@ -383,7 +383,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                   />
                 </div>
                 <div>
-                  <label className="block font-sans font-medium mb-1.5" style={{ fontSize: "12px", color: "hsl(0 0% 18.8% / 0.6)", letterSpacing: "0.04em" }}>
+                  <label className="block font-sans font-medium mb-1.5" style={{ fontSize: "12px", color: "#404040", letterSpacing: "0.04em" }}>
                     Email *
                   </label>
                   <input
@@ -405,7 +405,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                   />
                 </div>
                 <div>
-                  <label className="block font-sans font-medium mb-1.5" style={{ fontSize: "12px", color: "hsl(0 0% 18.8% / 0.6)", letterSpacing: "0.04em" }}>
+                  <label className="block font-sans font-medium mb-1.5" style={{ fontSize: "12px", color: "#404040", letterSpacing: "0.04em" }}>
                     Phone *
                   </label>
                   <input
@@ -466,14 +466,14 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
               >
                 Request Received
               </h3>
-              <p className="font-sans mb-1" style={{ fontSize: "14px", color: "hsl(0 0% 18.8% / 0.6)" }}>
+              <p className="font-sans mb-1" style={{ fontSize: "14px", color: "#404040" }}>
                 {format(selectedSlot.date, "EEEE, MMMM d, yyyy")}
               </p>
-              <p className="font-sans mb-4" style={{ fontSize: "14px", color: "hsl(0 0% 18.8% / 0.6)" }}>
+              <p className="font-sans mb-4" style={{ fontSize: "14px", color: "#404040" }}>
                 {selectedSlot.time} · 15 min Phone Call
               </p>
-              <p className="font-sans" style={{ fontSize: "13px", color: "hsl(0 0% 18.8% / 0.4)", maxWidth: "280px" }}>
-                Taylor will confirm your time shortly. The calendar invitation will be sent to <strong style={{ color: "hsl(0 0% 18.8% / 0.6)" }}>{formData.email}</strong>.
+              <p className="font-sans" style={{ fontSize: "13px", color: "#404040", maxWidth: "280px" }}>
+                Taylor will confirm your time shortly. The calendar invitation will be sent to <strong style={{ color: "#404040" }}>{formData.email}</strong>.
               </p>
               <button
                 onClick={handleClose}
@@ -482,7 +482,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                   fontSize: "11px",
                   letterSpacing: "0.12em",
                   border: "1.5px solid hsl(var(--gold) / 0.4)",
-                  color: "hsl(0 0% 18.8% / 0.6)",
+                  color: "#404040",
                   background: "transparent",
                 }}
               >

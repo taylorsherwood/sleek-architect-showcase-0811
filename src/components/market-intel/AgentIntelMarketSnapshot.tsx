@@ -334,12 +334,12 @@ export const AgentIntelMarketSnapshot = ({
             {displayTitle}
           </h2>
           {!loading && !error && (
-            <p className="mt-4 md:mt-6 text-[0.55rem] md:text-[0.6rem] tracking-[0.28em] md:tracking-[0.4em] uppercase text-muted-foreground/75">
+            <p className="mt-4 md:mt-6 text-[0.55rem] md:text-[0.6rem] tracking-[0.28em] md:tracking-[0.4em] uppercase text-muted-foreground">
               ADVISORY BRIEF · UPDATED TODAY
             </p>
           )}
           {dataNote && !loading && !error && (
-            <p className="mt-3 text-[0.65rem] md:text-[0.7rem] italic text-muted-foreground/70 leading-relaxed normal-case" style={{ textTransform: "none" }}>
+            <p className="mt-3 text-[0.65rem] md:text-[0.7rem] italic text-muted-foreground leading-relaxed normal-case" style={{ textTransform: "none" }}>
               {dataNote}
             </p>
           )}
@@ -362,7 +362,7 @@ export const AgentIntelMarketSnapshot = ({
           <>
             {/* Hero figure — architectural, centered, oversized */}
             <div className="text-center">
-              <p className="text-[0.55rem] md:text-[0.6rem] tracking-[0.28em] md:tracking-[0.36em] uppercase text-muted-foreground/80 mb-3 md:mb-6">
+              <p className="text-[0.55rem] md:text-[0.6rem] tracking-[0.28em] md:tracking-[0.36em] uppercase text-muted-foreground mb-3 md:mb-6">
                 {prettyLabel(heroMetric)}
               </p>
               <p
@@ -388,7 +388,7 @@ export const AgentIntelMarketSnapshot = ({
               {/* Sparkline — full-width hairline */}
               <div className="mt-6 md:mt-14 max-w-3xl mx-auto">
                 <Sparkline points={hero.points} />
-                <div className="mt-3 flex justify-between text-[0.5rem] md:text-[0.55rem] tracking-[0.22em] md:tracking-[0.3em] uppercase text-muted-foreground/60">
+                <div className="mt-3 flex justify-between text-[0.5rem] md:text-[0.55rem] tracking-[0.22em] md:tracking-[0.3em] uppercase text-muted-foreground">
                   <span>Trailing 12 Months</span>
                   <span>UPDATED TODAY</span>
                 </div>
@@ -421,7 +421,7 @@ export const AgentIntelMarketSnapshot = ({
                       } ${hideOnMobile ? "hidden md:block" : ""}`}
                       style={{ borderColor: `${NAVY}14` }}
                     >
-                      <dt className="text-[0.5rem] md:text-[0.55rem] tracking-[0.24em] md:tracking-[0.36em] uppercase text-muted-foreground/80 mb-2 md:mb-3">
+                      <dt className="text-[0.5rem] md:text-[0.55rem] tracking-[0.24em] md:tracking-[0.36em] uppercase text-muted-foreground mb-2 md:mb-3">
                         {prettyLabel(k)}
                       </dt>
                       <dd
@@ -445,7 +445,7 @@ export const AgentIntelMarketSnapshot = ({
         {/* Colophon */}
         <div className="mt-8 md:mt-16 flex items-center gap-3 md:gap-6">
           <span aria-hidden className="h-px flex-1" style={{ background: `${NAVY}14` }} />
-          <p className="text-[0.5rem] md:text-[0.55rem] tracking-[0.24em] md:tracking-[0.36em] uppercase text-muted-foreground/70 whitespace-nowrap">
+          <p className="text-[0.5rem] md:text-[0.55rem] tracking-[0.24em] md:tracking-[0.36em] uppercase text-muted-foreground whitespace-nowrap">
             Source · AgentIntel{data?.attribution ? ` · ${data.attribution}` : ""}
           </p>
           <span aria-hidden className="h-px flex-1" style={{ background: `${NAVY}14` }} />

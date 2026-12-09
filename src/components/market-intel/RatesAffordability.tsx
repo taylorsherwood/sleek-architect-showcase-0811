@@ -140,7 +140,7 @@ export const RatesAffordability = ({
             Financing Backdrop for the Austin Buyer
           </h2>
           {periodLabel && !loading && !error && (
-            <p className="mt-4 text-[0.6rem] tracking-[0.4em] uppercase text-muted-foreground/75">
+            <p className="mt-4 text-[0.6rem] tracking-[0.4em] uppercase text-muted-foreground">
               Reference Brief · {periodLabel}
             </p>
           )}
@@ -163,7 +163,7 @@ export const RatesAffordability = ({
             {/* Paired headline figures: rate · monthly carry. No card chrome. */}
             <div className="grid grid-cols-1 md:grid-cols-2 max-w-4xl mx-auto">
               <div className="text-center py-8 md:py-2 md:pr-10 md:border-r border-t-0" style={{ borderColor: `${NAVY}14` }}>
-                <p className="text-[0.6rem] tracking-[0.36em] uppercase text-muted-foreground/80 mb-5">
+                <p className="text-[0.6rem] tracking-[0.36em] uppercase text-muted-foreground mb-5">
                   30-Year Fixed
                 </p>
                 <p
@@ -187,7 +187,7 @@ export const RatesAffordability = ({
               </div>
 
               <div className="text-center py-8 md:py-2 md:pl-10 border-t md:border-t-0" style={{ borderColor: `${NAVY}14` }}>
-                <p className="text-[0.6rem] tracking-[0.36em] uppercase text-muted-foreground/80 mb-5">
+                <p className="text-[0.6rem] tracking-[0.36em] uppercase text-muted-foreground mb-5">
                   Monthly Carry · Metro Median
                 </p>
                 <p
@@ -201,7 +201,7 @@ export const RatesAffordability = ({
                   {formatMoney(payment)}
                 </p>
                 {medianPrice != null && (
-                  <p className="mt-4 text-[0.62rem] tracking-[0.28em] uppercase text-muted-foreground/70">
+                  <p className="mt-4 text-[0.62rem] tracking-[0.28em] uppercase text-muted-foreground">
                     Assumes {Math.round((1 - downPaymentPct) * 100)}% financing on {formatMoney(medianPrice)} median
                   </p>
                 )}
@@ -226,7 +226,7 @@ export const RatesAffordability = ({
         <div className="mt-10 md:mt-14 flex items-center gap-6">
 
           <span aria-hidden className="h-px flex-1" style={{ background: `${NAVY}14` }} />
-          <p className="text-[0.55rem] tracking-[0.36em] uppercase text-muted-foreground/70 whitespace-nowrap">
+          <p className="text-[0.55rem] tracking-[0.36em] uppercase text-muted-foreground whitespace-nowrap">
             Source · Freddie Mac via FRED · AgentIntel
           </p>
           <span aria-hidden className="h-px flex-1" style={{ background: `${NAVY}14` }} />

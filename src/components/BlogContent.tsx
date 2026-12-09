@@ -284,7 +284,7 @@ const GlanceTable = ({ body }: { body: string }) => {
           </div>
           {row.slice(1).map((cell, cIdx) => (
             <div key={cIdx} className="text-[15px] leading-[1.65] text-muted-foreground">
-              <div className="lg:hidden text-minimal text-foreground/55 uppercase tracking-[0.14em] text-[10px] mb-1">
+              <div className="lg:hidden text-minimal text-muted-foreground uppercase tracking-[0.14em] text-[10px] mb-1">
                 {corridorHeaders[cIdx]}
               </div>
               {cell}
@@ -385,7 +385,7 @@ const CompareTable = ({ body, refined = false }: { body: string; refined?: boole
             <dl className="space-y-2">
               {row.slice(1).map((cell, cIdx) => (
                 <div key={cIdx} className="grid grid-cols-[auto_1fr] gap-x-3">
-                  <dt className="text-[11px] uppercase tracking-[0.14em] text-foreground/55 pt-[3px]" style={{ color: "#303030" }}>
+                  <dt className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground pt-[3px]" style={{ color: "#303030" }}>
                     {header[cIdx + 1]}
                   </dt>
                   <dd className="text-[15px] leading-[1.65] text-muted-foreground">
@@ -476,7 +476,7 @@ const HighlightLine = ({
   return (
     <div className={`my-5 border-l-2 ${accent} pl-4`}>
       <p className="text-sm md:text-base leading-[1.8] text-foreground/85">
-        <span className="text-minimal uppercase tracking-wider text-xs text-foreground/60 mr-2">
+        <span className="text-minimal uppercase tracking-wider text-xs text-muted-foreground mr-2">
           {label}
         </span>
         <span dangerouslySetInnerHTML={{ __html: renderInline(body) }} />

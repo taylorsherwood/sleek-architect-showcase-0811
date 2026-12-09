@@ -67,7 +67,7 @@ const DemographicsPanel = ({ demographics }: Props) => {
             </p>
             <p
               className={`text-3xl font-display mb-1 ${
-                item.value ? "text-architectural" : "text-muted-foreground/40"
+                item.value ? "text-architectural" : "text-muted-foreground"
               }`}
             >
               {item.value || "—"}

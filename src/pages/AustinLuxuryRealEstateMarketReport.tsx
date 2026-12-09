@@ -52,7 +52,7 @@ const AustinLuxuryRealEstateMarketReport = () => {
               inventory dynamics, buyer demand, top-performing neighborhoods, and the investment 
               outlook for high-net-worth buyers, sellers, and investors.
             </p>
-            <p className="text-sm text-muted-foreground/70 mt-4">
+            <p className="text-sm text-muted-foreground mt-4">
               Updated for the 2026 Austin market. Insights are reviewed and refreshed periodically to reflect current conditions.
             </p>
           </div>

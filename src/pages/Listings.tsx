@@ -285,7 +285,7 @@ const Listings = () => {
                       </p>
                       {listing.externalUrl ? (
                         <span
-                          className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center"
+                          className="border border-border/50 rounded-sm px-6 py-2 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center"
                           style={commercialCtaStyle}
                         >
                           VIEW PROPERTY WEBSITE
@@ -293,7 +293,7 @@ const Listings = () => {
                       ) : (
                         <Link
                           to="/contact"
-                          className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center"
+                          className="border border-border/50 rounded-sm px-6 py-2 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center"
                           style={commercialCtaStyle}
                         >
                           REQUEST INFORMATION

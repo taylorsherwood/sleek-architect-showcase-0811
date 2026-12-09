@@ -63,7 +63,7 @@ const LocalHighlightsPanel = ({ highlights, communityName }: Props) => {
                 <ul className="space-y-3">
                   {cat.placeholders.map((p, i) => (
                     <li key={i} className="border-b border-border/60 pb-3 last:border-b-0 last:pb-0">
-                      <p className="text-muted-foreground/60 italic leading-snug">{p}</p>
+                      <p className="text-muted-foreground italic leading-snug">{p}</p>
                     </li>
                   ))}
                 </ul>

@@ -261,7 +261,7 @@ const TestimonialsSection = () => {
                   fontSize: "clamp(1.2rem, 1.55vw, 1.55rem)",
                   lineHeight: 1.55,
                   letterSpacing: "-0.005em",
-                  color: "hsl(var(--foreground) / 0.92)",
+                  color: "hsl(var(--foreground))",
                   zIndex: 1,
                   whiteSpace: "pre-wrap",
                   minHeight: "clamp(220px, 26vh, 300px)",
@@ -460,7 +460,7 @@ const TestimonialsSection = () => {
               <p key={active} className="mb-6" style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300,
                 fontSize: "clamp(15px, 1.8vw, 20px)", lineHeight: 1.85, letterSpacing: "0.01em",
-                color: "hsl(var(--foreground) / 0.8)",
+                color: "hsl(var(--foreground))",
                 animation: "fadeUp 0.6s ease both",
                 whiteSpace: "pre-wrap",
               }}>

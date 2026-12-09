@@ -132,7 +132,7 @@ const FloatingContact = () => {
           {/* Close */}
           <button
             onClick={() => setOpen(false)}
-            className="absolute top-4 right-4 z-10 text-muted-foreground/40 hover:text-foreground transition-colors duration-300 cursor-pointer"
+            className="absolute top-4 right-4 z-10 text-muted-foreground hover:text-foreground transition-colors duration-300 cursor-pointer"
             aria-label="Close">
             <X className="w-4 h-4" strokeWidth={1.25} />
           </button>

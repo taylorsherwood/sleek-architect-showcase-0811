@@ -81,7 +81,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
               {title}
             </h2>
             <p
-              className="text-foreground/60 text-left"
+              className="text-muted-foreground text-left"
               style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "clamp(0.9375rem, 1.2vw, 1.0625rem)",
@@ -200,6 +200,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
       className={`relative ${className}`}
       style={{
         background: "#F4F4F4",
+        color: "#303030",
         paddingTop: "clamp(6rem, 12vw, 10rem)",
         paddingBottom: "clamp(8rem, 14vw, 12rem)",
       }}

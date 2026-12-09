@@ -54,28 +54,30 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
 
             {/* Brand block */}
             <div className="flex flex-col items-start text-left order-1">
-              <Link to="/" className="inline-block mb-1">
-                <img
-                  src={evVillaWhite.url}
-                  alt="Engel & Völkers"
-                  title="Brokered by Engel & Völkers Austin"
-                  className="w-[91px] sm:w-[99px] md:w-[107px] max-w-none h-auto object-contain"
-                  loading="lazy" decoding="async"
-                  width={1600} height={664}
-                />
-              </Link>
-              <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
-                className="text-left mt-4 mb-3">
-                {"\n"}
-              </p>
+              <div className="flex flex-col items-center self-start">
+                <Link to="/" className="inline-block mb-1">
+                  <img
+                    src={evVillaWhite.url}
+                    alt="Engel & Völkers"
+                    title="Brokered by Engel & Völkers Austin"
+                    className="w-[91px] sm:w-[99px] md:w-[107px] max-w-none h-auto object-contain"
+                    loading="lazy" decoding="async"
+                    width={1600} height={664}
+                  />
+                </Link>
+                <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
+                  className="text-left mt-4 mb-3">
+                  {"\n"}
+                </p>
 
-              <Link
-                to="/off-market-real-estate-austin"
-                className="transition-colors duration-300 hover:text-white"
-                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#FFFFFF", fontWeight: 400 }}
-              >
-                Explore Private Access →
-              </Link>
+                <Link
+                  to="/off-market-real-estate-austin"
+                  className="transition-colors duration-300 hover:text-white text-center"
+                  style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#FFFFFF", fontWeight: 400 }}
+                >
+                  Explore Private Access →
+                </Link>
+              </div>
             </div>
 
             {/* Navigation */}

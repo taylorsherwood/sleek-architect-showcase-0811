@@ -228,23 +228,23 @@ const OffMarketRealEstateAustin = () => {
           fontFamily: '"Engel Voelkers Text", sans-serif',
           fontWeight: 400,
           textTransform: "uppercase",
-          background: "rgba(186, 162, 106, 0.08)",
+          background: "rgba(255, 255, 255, 0.08)",
           backdropFilter: "blur(14px) saturate(140%)",
           WebkitBackdropFilter: "blur(14px) saturate(140%)",
-          border: "1px solid #BAA26A",
-          color: "#BAA26A",
+          border: "1px solid rgba(255, 255, 255, 0.6)",
+          color: "#FFFFFF",
           borderRadius: 0,
           boxShadow: "inset 0 1px 0 rgba(255,255,255,0.06)",
         }}
         onMouseEnter={(e) => {
           if (loading) return;
-          e.currentTarget.style.backgroundColor = "#BAA26A";
+          e.currentTarget.style.backgroundColor = "#FFFFFF";
           e.currentTarget.style.color = "#303030";
         }}
         onMouseLeave={(e) => {
           e.currentTarget.style.backgroundColor = "transparent";
-          e.currentTarget.style.color = "#BAA26A";
-          e.currentTarget.style.background = "rgba(186, 162, 106, 0.08)";
+          e.currentTarget.style.color = "#FFFFFF";
+          e.currentTarget.style.background = "rgba(255, 255, 255, 0.08)";
         }}
       >
         {loading ? "Submitting…" : "Request Private Access →"}
@@ -337,7 +337,7 @@ const OffMarketRealEstateAustin = () => {
               {"\n\n\nPRIVATE INVENTORY"}
             </p>
             <h1
-              className="font-display font-light text-[#F5F1EA] mb-6 md:mb-8 tracking-tight"
+              className="font-display font-light text-[#F4F4F4] mb-6 md:mb-8 tracking-tight"
               style={{
                 fontSize: "clamp(2.5rem, 11vw, 7rem)",
                 lineHeight: 1.04,
@@ -362,24 +362,24 @@ const OffMarketRealEstateAustin = () => {
                 fontWeight: 400,
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
-                background: "rgba(186, 162, 106, 0.10)",
+                background: "rgba(255, 255, 255, 0.08)",
                 backdropFilter: "blur(14px) saturate(140%)",
                 WebkitBackdropFilter: "blur(14px) saturate(140%)",
-                border: "1px solid #BAA26A",
-                color: "#BAA26A",
+                border: "1px solid rgba(255, 255, 255, 0.6)",
+                color: "#FFFFFF",
                 borderRadius: 0,
                 boxShadow: "inset 0 1px 0 rgba(255,255,255,0.08)",
                 fontSize: "clamp(0.7rem, 2.6vw, 0.78rem)",
                 padding: "clamp(0.95rem, 3.2vw, 1.05rem) clamp(1.5rem, 5vw, 2rem)",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = "#BAA26A";
+                e.currentTarget.style.backgroundColor = "#FFFFFF";
                 e.currentTarget.style.color = "#303030";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.backgroundColor = "transparent";
-                e.currentTarget.style.color = "#BAA26A";
-                e.currentTarget.style.background = "rgba(186, 162, 106, 0.10)";
+                e.currentTarget.style.color = "#FFFFFF";
+                e.currentTarget.style.background = "rgba(255, 255, 255, 0.08)";
               }}
             >
               REQUEST PRIVATE ACCESS →

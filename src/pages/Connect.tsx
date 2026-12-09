@@ -59,7 +59,7 @@ const Connect = () => {
                 className="absolute inset-0"
                 style={{
                   background:
-                    "linear-gradient(180deg, hsl(40 30% 96% / 0.05) 0%, transparent 15%, transparent 25%, hsl(40 30% 96% / 0.08) 40%, hsl(40 30% 96% / 0.35) 55%, hsl(40 30% 96% / 0.8) 72%, hsl(40 30% 96% / 0.97) 85%, hsl(40 30% 96%) 100%)",
+                    "linear-gradient(180deg, hsl(0 0% 95.7% / 0.05) 0%, transparent 15%, transparent 25%, hsl(0 0% 95.7% / 0.08) 40%, hsl(0 0% 95.7% / 0.35) 55%, hsl(0 0% 95.7% / 0.8) 72%, hsl(0 0% 95.7% / 0.97) 85%, hsl(0 0% 95.7%) 100%)",
                 }}
               />
 
@@ -93,7 +93,7 @@ const Connect = () => {
                     fontVariant: "all-small-caps",
                     fontWeight: 600,
                     lineHeight: 1.4,
-                    color: "#baa26a",
+                    color: "#303030",
                   }}
                 >
                   Austin Luxury Real Estate
@@ -282,7 +282,7 @@ const Connect = () => {
                 fontSize: "9px",
                 letterSpacing: "0.3em",
                 textTransform: "uppercase",
-                color: "#baa26a",
+                color: "#303030",
               }}
             >
               Echelon Property Group

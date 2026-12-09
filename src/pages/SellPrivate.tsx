@@ -186,7 +186,7 @@ const SellPrivate = () => {
             </h1>
             <p
               className="text-base sm:text-lg font-light leading-[1.65] mb-3 max-w-xl"
-              style={{ color: "rgba(245,243,239,0.88)" }}
+              style={{ color: "rgba(244, 244, 244,0.88)" }}
             >
               A more controlled way to explore a sale in Austin, without open houses, excessive showings, or public days on market.
             </p>
@@ -198,7 +198,7 @@ const SellPrivate = () => {
             </p>
             <p
               className="text-[0.95rem] sm:text-base font-light leading-[1.65] mb-8 max-w-xl italic"
-              style={{ color: "rgba(245,243,239,0.72)" }}
+              style={{ color: "rgba(244, 244, 244,0.72)" }}
             >
               In some cases, we already have buyers actively searching for homes like yours.
             </p>
@@ -221,7 +221,7 @@ const SellPrivate = () => {
               </div>
               <p
                 className="font-sans tracking-wide"
-                style={{ fontSize: "0.7rem", color: "rgba(245,243,239,0.6)" }}
+                style={{ fontSize: "0.7rem", color: "rgba(244, 244, 244,0.6)" }}
               >
                 No pressure. No obligation.
               </p>
@@ -430,7 +430,7 @@ const SellPrivate = () => {
                 </h3>
                 <p
                   className="text-[0.95rem] md:text-base font-light leading-[1.75]"
-                  style={{ color: "rgba(245,243,239,0.78)" }}
+                  style={{ color: "rgba(244, 244, 244,0.78)" }}
                 >
                   {step.body}
                 </p>
@@ -440,7 +440,7 @@ const SellPrivate = () => {
 
           <p
             className="text-center font-light leading-relaxed text-[0.95rem] md:text-base max-w-2xl mx-auto italic mb-9 md:mb-11"
-            style={{ color: "rgba(245,243,239,0.7)" }}
+            style={{ color: "rgba(244, 244, 244,0.7)" }}
           >
             This is not about avoiding the market, it's about approaching it more strategically.
           </p>
@@ -473,7 +473,7 @@ const SellPrivate = () => {
             </h2>
             <p
               className="text-base md:text-[1.05rem] font-light leading-[1.7] max-w-xl mx-auto mb-3"
-              style={{ color: "rgba(245,243,239,0.78)" }}
+              style={{ color: "rgba(244, 244, 244,0.78)" }}
             >
               You'll hear directly from us, not an automated estimate.
             </p>
@@ -639,13 +639,13 @@ const SellPrivate = () => {
           <Link
             to="/"
             className="hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans"
-            style={{ fontSize: "0.7rem", color: "rgba(245,243,239,0.7)" }}
+            style={{ fontSize: "0.7rem", color: "rgba(244, 244, 244,0.7)" }}
           >
             Echelon Property Group · Austin, Texas
           </Link>
           <p
             className="text-[0.65rem] tracking-[0.2em] uppercase mt-3.5"
-            style={{ color: "rgba(245,243,239,0.4)" }}
+            style={{ color: "rgba(244, 244, 244,0.4)" }}
           >
             Discreet · Confidential · By Inquiry
           </p>

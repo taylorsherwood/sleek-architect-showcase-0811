@@ -656,7 +656,7 @@ This article is not financial, tax, insurance, or legal advice. Prices, rates, t
 
 ## About the author
 
-Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC \#440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
   },
@@ -1120,7 +1120,7 @@ This article is not financial, tax, insurance, or legal advice. Prices, rates, t
 
 ## About the author
 
-Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC \#440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
   },
@@ -1591,7 +1591,7 @@ This article is not financial, tax, insurance, or legal advice. Prices, rates, t
 
 ## About the author
 
-Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
   },
@@ -2117,7 +2117,7 @@ href: /contact
 
 ## About the author
 
-Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
   },
@@ -2544,7 +2544,7 @@ href: /luxury-homes
 
 ## About the author
 
-Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
   },
@@ -2991,7 +2991,7 @@ href: /luxury-homes
 
 ## About the author
 
-Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
   },
@@ -3372,7 +3372,7 @@ This article is not financial, tax, insurance, or legal advice. Prices, rates, t
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
   },
@@ -3805,7 +3805,7 @@ This article is not financial, tax, insurance, or legal advice. Prices, rates, t
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
   },
@@ -4119,7 +4119,7 @@ This article is not insurance, legal, or engineering advice. Flood zones, floodp
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
   },
@@ -4451,7 +4451,7 @@ This article is not legal, financial, or lending advice. It is not a mortgage of
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with sellers and buyers across Austin and the surrounding market. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with sellers and buyers across Austin and the surrounding market. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843`,
   },
@@ -4715,7 +4715,7 @@ href: /contact
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
 
 Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB | <taylor@echelonpropertygroup.com> | (512) 661-3843
 
@@ -4966,7 +4966,7 @@ href: /contact
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
 
 Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB | <taylor@echelonpropertygroup.com> | (512) 661-3843
 
@@ -5367,7 +5367,7 @@ href: /contact
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \\#734520-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \\#303030-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 \\| Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC \\#440298-BB \\| <taylor@echelonpropertygroup.com> \\| (512) 661-3843
 
@@ -5675,7 +5675,7 @@ href: /contact
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#734520-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#303030-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Tarrytown, Lakeway, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
 
 Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC \#440298-BB | <taylor@echelonpropertygroup.com> | (512) 661-3843`,
   },
@@ -5919,7 +5919,7 @@ href: /contact
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Lake Austin, Lakeway and the Texas Hill Country. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and advises luxury buyers and sellers across Austin, West Lake Hills, Rollingwood, Barton Creek, Lake Austin, Lakeway and the Texas Hill Country. [More about Taylor](/about).
 
 Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB | [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) | (512) 661-3843`,
   },
@@ -7285,7 +7285,7 @@ If you are planning a private purchase in Austin, I can coordinate with your att
 
 ## About the author
 
-**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and advises luxury buyers and sellers across Westlake Hills, Barton Creek, Tarrytown, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
+**Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and advises luxury buyers and sellers across Westlake Hills, Barton Creek, Tarrytown, Lake Austin and the Texas Hill Country. [More about Taylor](/about).
 
 Echelon Property Group, brokered by Engel & Völkers Austin (Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB) | 3700 Bee Caves Rd STE 102, Austin, TX 78746 | [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) | (512) 661-3843`,
   },
@@ -8935,7 +8935,7 @@ A: A recast applies a lump sum to principal and re-amortizes the remaining balan
 - [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin)
 - [Texas as a non-disclosure state](/blog/texas-non-disclosure-state)
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #734520), with $160 million-plus in career sales across 200-plus transactions. He holds the CLHMS Guild, GRI and ABR designations. Read more on the [Taylor Sherwood](/taylor-sherwood) page or reach him at [512.661.3843](tel:+15126613843).`
+**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #303030), with $160 million-plus in career sales across 200-plus transactions. He holds the CLHMS Guild, GRI and ABR designations. Read more on the [Taylor Sherwood](/taylor-sherwood) page or reach him at [512.661.3843](tel:+15126613843).`
   },
   {
     id: "austin-home-prices-by-zip-code",
@@ -10244,7 +10244,7 @@ A: A reservation is required every day of the week and is currently available th
 
 ### About the author
 
-[Taylor Sherwood](/taylor-sherwood) is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #734520). Over 11 years and more than 200 transactions totaling more than $160 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or 512.661.3843.
+[Taylor Sherwood](/taylor-sherwood) is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #303030). Over 11 years and more than 200 transactions totaling more than $160 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or 512.661.3843.
 
 ## Sources
 
@@ -10674,7 +10674,7 @@ Q: Is Austin a buyer's market or a seller's market right now?
 A: Balanced leaning buyer's, and tightening. The city of Austin had 4.6 months of inventory in August 2026 and the metro 5.1, both below the 6-month line that marks a balanced market. Redfin counted 128 percent more sellers than buyers in December 2025 and named Austin the slowest of the 50 largest metros. Since then active listings have fallen 8 to 12 percent year over year each month and the success rate has climbed to 61 percent, so buyers still have leverage but less of it than they had in the spring.
 :::
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #734520). Over 11 years and more than 200 transactions totaling more than $160 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or [512.661.3843](tel:+15126613843).
+**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, brokered by Engel & Völkers (TREC #303030). Over 11 years and more than 200 transactions totaling more than $160 million, every deal above $2 million he has closed was completed off-MLS. He holds the CLHMS (Guild), GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, multifamily and off-market transactions. He is also the owner of Open2Close, a real estate transaction management platform. Contact: [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com) or [512.661.3843](tel:+15126613843).
 
 This article is general information, not investment, lending or tax advice. Forecasts are scenario analyses based on data available as of September 22, 2026; mortgage rates and MLS data change. Confirm every rate and figure for the specific property before you transact.`,
   },
@@ -11014,7 +11014,7 @@ Spec builders also dislike public price cuts as much as production builders do, 
 
 If you are weighing a new build against a resale anywhere in Travis, Williamson or Hays County, send the address and the incentive sheet to Echelon Property Group and we will build the side-by-side.
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #734520), with more than eleven years in Austin real estate and over $160 million in career sales across more than 200 transactions. He holds the CLHMS, GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, investment and off-market transactions. Reach him at [512.661.3843](tel:+15126613843) or [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com).
+**About the author.** Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group, brokered by Engel & Völkers (TREC #303030), with more than eleven years in Austin real estate and over $160 million in career sales across more than 200 transactions. He holds the CLHMS, GRI and ABR designations and works across Travis, Williamson and Hays counties in luxury residential, investment and off-market transactions. Reach him at [512.661.3843](tel:+15126613843) or [taylor@echelonpropertygroup.com](mailto:taylor@echelonpropertygroup.com).
 
 This article is general information, not legal, tax or lending advice. Builder promotions change monthly and vary by community and home. Confirm every rate, tax figure and contract term for the specific property before you sign.
 
@@ -11349,7 +11349,7 @@ Echelon Property Group works both sides of this line every week, and the practic
 
 About the author. Taylor Sherwood is the founder and principal REALTOR of Echelon Property Group in Austin, Texas, brokered by Engel & Völkers (TREC
 
-#734520). He holds the CLHMS (Guild), GRI and ABR designations and has closed more than $150 million across 200-plus transactions in eleven-plus years, with a practice concentrated in West Austin luxury and Central Texas investment property. Every deal above $2 million he has closed was transacted off the MLS.
+#303030). He holds the CLHMS (Guild), GRI and ABR designations and has closed more than $150 million across 200-plus transactions in eleven-plus years, with a practice concentrated in West Austin luxury and Central Texas investment property. Every deal above $2 million he has closed was transacted off the MLS.
 
 ## Frequently Asked Questions
 
@@ -11684,7 +11684,7 @@ Every investment acquisition Echelon Property Group underwrites carries a deprec
 
 Send the address, the TCAD land split, and the bracket you expect to be in this year, and Echelon Property Group will underwrite the deal with the depreciation line in it, then hand the file to your CPA and study provider with the assumptions already documented. [Start a conversation](/contact) or review [Austin investment strategy](/austin-real-estate-investment).
 
-**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers (TREC #734520), an Austin luxury and investment practice working across Travis, Williamson, and Hays counties. Over 11 years and more than 200 transactions totaling $160 million in career sales, the overwhelming majority of the volume has come from private, relationship-driven, and off-market opportunities, and every deal above $2 million has closed entirely off the MLS. Taylor holds the CLHMS (Guild), GRI, and ABR designations, focuses on multifamily investment and expired-listing repositioning, and is the owner of Open2Close, a real estate transaction management platform. This article is general education, not tax or legal advice.
+**About the author.** Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers (TREC #303030), an Austin luxury and investment practice working across Travis, Williamson, and Hays counties. Over 11 years and more than 200 transactions totaling $160 million in career sales, the overwhelming majority of the volume has come from private, relationship-driven, and off-market opportunities, and every deal above $2 million has closed entirely off the MLS. Taylor holds the CLHMS (Guild), GRI, and ABR designations, focuses on multifamily investment and expired-listing repositioning, and is the owner of Open2Close, a real estate transaction management platform. This article is general education, not tax or legal advice.
 
 ## Related Reading
 
@@ -12501,7 +12501,7 @@ A: Four usual suspects: your assessed value rose (the 10 percent cap limits the 
 
 *Tax figures use tax year 2025 adopted rates published by each taxing entity and are for planning purposes, not tax advice. Confirm your specific parcel's entities and exemption status with the appropriate appraisal district or a licensed tax professional.*
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers, TREC #734520. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, an Austin based luxury and investment real estate practice brokered by Engel & Völkers, TREC #303030. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.
 
 
 An exemption lowers the taxable value. A protest can lower the value itself. Our [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide) covers that process.
@@ -12695,7 +12695,7 @@ If you are hunting a low rate assumable note in Austin, or you own one and want 
 
 ## About the author
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #734520), with 11+ years of experience and more than $160 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #303030), with 11+ years of experience and more than $160 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
 
 *This article is general information, not legal, tax, or lending advice. Assumption eligibility and processing are servicer specific. Sources: Freddie Mac Primary Mortgage Market Survey, August 13, 2026; Unlock MLS via Agent Intel, City of Austin, trailing twelve months ending July 31, 2026; Roam live counts, August 2026; Realtor.com and Redfin analyses of the FHFA National Mortgage Database; Veterans United analysis of Ginnie Mae data; HUD Handbook 4000.1; VA Circulars 26-24-5 and 26-24-17; H.R. 10028 (MOVE Act).*`,
   },
@@ -12940,7 +12940,7 @@ If the house is the asset the two of you cannot agree on, the fastest way forwar
 
 ## About the author
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #734520), with 11+ years of experience and more than $160 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group in Austin, Texas (brokered by Engel & Völkers, TREC #303030), with 11+ years of experience and more than $160 million in career sales across 200+ transactions in Travis, Williamson, and Hays counties. Taylor holds the CLHMS (Guild member), GRI, and ABR designations and specializes in luxury residential, investment property, and private off-market transactions. Every transaction above $2 million in Taylor's career has closed entirely off-MLS. Reach Taylor at 512.661.3843 or taylor@echelonpropertygroup.com.
 
 *This article is general information, not legal, tax, or financial advice. Divorce outcomes in Texas are fact-specific. Consult a board-certified family law attorney and a CPA about your situation. Market data: Unlock MLS, City of Austin, trailing twelve months ending July 31, 2026. Rate data: Freddie Mac Primary Mortgage Market Survey, August 13, 2026. Tax thresholds: IRS Rev. Proc. 2025-32. Loan limits: FHFA, 2026.*`,
   },
@@ -13362,7 +13362,7 @@ A: The resale certificate required under Texas Property Code Chapter 82, which d
 - [Texas Property Code Chapter 82, Uniform Condominium Act](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm)
 - City of Austin, short term rental ordinance and platform enforcement effective July 1, 2026.
 
-Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers, TREC #734520. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions, including every deal over $2 million he has ever closed. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.`,
+Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, brokered by Engel & Völkers, TREC #303030. Over 11 plus years and more than $160 million in career sales across 200 plus transactions in Travis, Williamson, and Hays counties, the overwhelming majority of his volume has come through private opportunities and off market transactions, including every deal over $2 million he has ever closed. He holds the CLHMS (Guild), GRI, and ABR designations. Reach him at 512.661.3843 or taylor@echelonpropertygroup.com.`,
   },
 
   {

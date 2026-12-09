@@ -74,7 +74,7 @@ const PrimaryButton = ({
     style,
     onMouseEnter: (e: React.MouseEvent<HTMLElement>) => {
       if (variant === "solid") {
-        e.currentTarget.style.background = "#a68d5c";
+        e.currentTarget.style.background = "#303030";
       } else if (variant === "outline") {
         e.currentTarget.style.background = GOLD;
         e.currentTarget.style.color = "#ffffff";
@@ -240,7 +240,7 @@ const Developments = () => {
                       "radial-gradient(ellipse at center, rgba(0, 0, 0,0.52) 0%, rgba(0, 0, 0,0.24) 48%, rgba(0, 0, 0,0) 72%)",
                   }}
                 />
-                <p className="relative mb-10 md:mb-12" style={{ ...eyebrowStyle, color: "#c9b078" }}>
+                <p className="relative mb-10 md:mb-12" style={{ ...eyebrowStyle, color: "#303030" }}>
                   Echelon Developments
                 </p>
 
@@ -294,11 +294,11 @@ const Developments = () => {
               style={{ ...eyebrowStyle, fontWeight: 600, fontSize: "0.7rem", letterSpacing: "0.12em" }}
             >
               <span>Residential Communities</span>
-              <span style={{ color: "rgba(139,111,71,0.45)" }} aria-hidden="true">|</span>
+              <span style={{ color: "rgba(48, 48, 48,0.45)" }} aria-hidden="true">|</span>
               <span>Mixed-Use</span>
-              <span style={{ color: "rgba(139,111,71,0.45)" }} aria-hidden="true">|</span>
+              <span style={{ color: "rgba(48, 48, 48,0.45)" }} aria-hidden="true">|</span>
               <span>Land Acquisition</span>
-              <span style={{ color: "rgba(139,111,71,0.45)" }} aria-hidden="true">|</span>
+              <span style={{ color: "rgba(48, 48, 48,0.45)" }} aria-hidden="true">|</span>
               <span>Builder Opportunities</span>
             </div>
           </div>
@@ -437,10 +437,10 @@ const Developments = () => {
       <section className="pt-24 md:pt-32 pb-8 md:pb-10 bg-background">
         <div className="container mx-auto px-6 md:px-10 lg:px-14">
           <div className="max-w-6xl">
-            <p className="mb-4" style={{ ...eyebrowStyle, color: "#8B6F47" }}>
+            <p className="mb-4" style={{ ...eyebrowStyle, color: "#303030" }}>
               Concept Portfolio
             </p>
-            <p className="text-[#8B857A] text-xs md:text-[0.8125rem] leading-[1.9]">
+            <p className="text-[#303030] text-xs md:text-[0.8125rem] leading-[1.9]">
               The communities, renderings, branding systems, and marketing materials featured throughout this page are conceptual portfolio examples created to demonstrate Echelon Developments' vision, design direction, and development marketing capabilities. Unless otherwise noted, they do not represent active communities or projects currently offered for sale.
             </p>
           </div>

@@ -66,7 +66,7 @@ const StatItem = ({ stat }: { stat: typeof stats[number] }) => {
         <span aria-hidden="true" className="tabular-nums">{stat.prefix}{count}</span>
         <span style={{
           fontFamily: '"Engel Voelkers Head", serif', fontWeight: 400,
-          fontSize: "0.6em", color: "hsl(38 39% 61%)", verticalAlign: "super",
+          fontSize: "0.6em", color: "hsl(0 0% 18.8%)", verticalAlign: "super",
         }} aria-hidden="true">
           {stat.suffix}
         </span>
@@ -75,14 +75,14 @@ const StatItem = ({ stat }: { stat: typeof stats[number] }) => {
         <p style={{
           fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300,
           fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase",
-          color: "#9A9690",
+          color: "#303030",
         }}>
           {stat.label}
         </p>
         <div
           className="absolute bottom-0 left-0 h-px"
           style={{
-            background: "hsl(38 39% 61%)",
+            background: "hsl(0 0% 18.8%)",
             width: inView ? "100%" : "0%",
             transition: "width 3.5s cubic-bezier(0.22, 1, 0.36, 1)",
           }}

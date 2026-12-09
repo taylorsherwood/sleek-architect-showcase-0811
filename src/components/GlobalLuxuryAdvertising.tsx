@@ -364,7 +364,7 @@ const GlobalLuxuryAdvertising = () => {
               right: "5%",
               top: "54%",
               transform: "translateY(-50%)",
-              background: "linear-gradient(90deg, hsl(35 18% 55% / 0.015) 0%, hsl(35 18% 55% / 0.03) 60%, hsl(35 18% 55% / 0.03) 100%)",
+              background: "linear-gradient(90deg, hsl(0 0% 18.8% / 0.015) 0%, hsl(0 0% 18.8% / 0.03) 60%, hsl(0 0% 18.8% / 0.03) 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",

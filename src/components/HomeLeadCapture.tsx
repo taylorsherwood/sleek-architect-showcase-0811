@@ -72,7 +72,7 @@ const LeadCapture = () => {
                     fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", letterSpacing: "0.15em", fontWeight: 400, textTransform: "uppercase",
                     background: "#303030", borderRadius: "0",
                   }}
-                  onMouseEnter={(e) => { if (!loading) { e.currentTarget.style.background = "hsl(38 39% 61%)"; }}}
+                  onMouseEnter={(e) => { if (!loading) { e.currentTarget.style.background = "hsl(0 0% 18.8%)"; }}}
                   onMouseLeave={(e) => { e.currentTarget.style.background = "#303030"; }}>
                   {loading ? "Sending..." : "Unlock Private Access"}
                 </button>

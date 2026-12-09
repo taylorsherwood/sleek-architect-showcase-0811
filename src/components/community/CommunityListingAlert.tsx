@@ -140,7 +140,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
               fontSize: "0.9375rem",
               fontWeight: 300,
               lineHeight: 1.7,
-              color: "rgba(245,243,239,0.72)",
+              color: "rgba(244, 244, 244,0.72)",
               maxWidth: "520px",
               margin: "0 auto 2rem",
             }}
@@ -187,7 +187,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                   fontSize: "0.6875rem",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
-                  color: "rgba(245,243,239,0.7)",
+                  color: "rgba(244, 244, 244,0.7)",
                   fontWeight: 400,
                   textAlign: "left",
                 }}
@@ -209,7 +209,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                   color: IVORY,
                   background: "transparent",
                   border: "none",
-                  borderBottom: "1px solid rgba(245,243,239,0.25)",
+                  borderBottom: "1px solid rgba(244, 244, 244,0.25)",
                   padding: "0.75rem 0",
                   outline: "none",
                   width: "100%",
@@ -217,7 +217,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                 }}
                 onFocus={(ev) => (ev.currentTarget.style.borderBottomColor = GOLD)}
                 onBlur={(ev) =>
-                  (ev.currentTarget.style.borderBottomColor = "rgba(245,243,239,0.25)")
+                  (ev.currentTarget.style.borderBottomColor = "rgba(244, 244, 244,0.25)")
                 }
               />
 
@@ -264,7 +264,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                     fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.8125rem",
                     fontWeight: 300,
-                    color: "rgba(245,243,239,0.85)",
+                    color: "rgba(244, 244, 244,0.85)",
                     textAlign: "left",
                     margin: "0.5rem 0 0",
                   }}

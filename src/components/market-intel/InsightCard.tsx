@@ -29,7 +29,7 @@ export const InsightCard = ({
   return (
     <article
       id={id}
-      className="group border border-border/60 bg-[#f5f4f1] dark:bg-[hsl(38_15%_15%/0.2)] p-8 md:p-12 shadow-[var(--shadow-elegant)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[var(--shadow-architectural)] hover:border-border/90 animate-fade-in"
+      className="group border border-border/60 bg-[#F4F4F4] dark:bg-[hsl(38_15%_15%/0.2)] p-8 md:p-12 shadow-[var(--shadow-elegant)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[var(--shadow-architectural)] hover:border-border/90 animate-fade-in"
     >
       <header className="flex flex-col md:flex-row md:items-start md:justify-between gap-3 md:gap-6 mb-6">
         <div className="flex-1">

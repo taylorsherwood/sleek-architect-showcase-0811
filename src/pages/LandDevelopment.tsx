@@ -609,7 +609,7 @@ const LandDevelopment = () => {
 
 
       {/* ── SECTION 4: FRAMEWORK / WHAT WE EVALUATE ────────────────── */}
-      <section className="bg-[hsl(var(--surface,40_15%_96%))]" style={{ backgroundColor: "#F2EFEA" }}>
+      <section className="bg-[hsl(var(--surface,40_15%_96%))]" style={{ backgroundColor: "#F4F4F4" }}>
         <div className="container mx-auto px-6 md:px-12 py-16 md:py-24">
           <div className="max-w-3xl mb-10 md:mb-14">
             <p className="mb-5" style={{ ...labelStyle, color: GOLD }}>
@@ -873,7 +873,7 @@ const LandDevelopment = () => {
       <div className="h-16 md:h-24" aria-hidden="true" />
 
       {/* ── SECTION 5.5: GROWTH CORRIDORS TO WATCH ───────────────── */}
-      <section className="bg-[#F2EFEA]">
+      <section className="bg-[#F4F4F4]">
         <div className="container mx-auto px-6 md:px-12 py-16 md:py-24">
           <div className="max-w-3xl mb-12 md:mb-16">
             <p className="mb-5" style={{ ...labelStyle, color: GOLD }}>

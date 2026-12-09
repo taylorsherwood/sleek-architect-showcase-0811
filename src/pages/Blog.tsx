@@ -113,7 +113,7 @@ const Blog = () => {
           decoding="async"
         />
         {/* Soft warm cinematic grade, no muddy blue overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-[#1a1410]/55" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-[#303030]/55" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#303030]/40 via-transparent to-transparent" />
         <div className="absolute inset-0 bg-[#262626]/20" />
 

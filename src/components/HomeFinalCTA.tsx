@@ -89,7 +89,7 @@ export const HomeExploreLinks = () => (
               <React.Fragment key={group.heading}>
                 {i > 0 && (
                   <div className="self-stretch flex items-center justify-center">
-                    <div className="w-px h-full" style={{ background: "rgba(184,160,109,0.12)" }} />
+                    <div className="w-px h-full" style={{ background: "rgba(48, 48, 48,0.12)" }} />
                   </div>
                 )}
                 <div className="px-8 text-center group/col transition-opacity duration-300 hover:opacity-100" style={{ opacity: 0.88 }}>

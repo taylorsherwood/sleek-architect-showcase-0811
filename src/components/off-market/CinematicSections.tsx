@@ -401,7 +401,7 @@ const CinematicSections = ({ formNode }: Props) => {
                 THE INVITATION
               </p>
               <h2
-                className="font-display text-[#F5F1EA] leading-[1.1] tracking-tight mb-5 whitespace-pre-line"
+                className="font-display text-[#F4F4F4] leading-[1.1] tracking-tight mb-5 whitespace-pre-line"
                 style={{ fontSize: "clamp(1.85rem, 8vw, 2.6rem)" }}
               >
                 What happens<span className="italic">{"\n"}before</span> it's listed.
@@ -439,11 +439,11 @@ const CinematicSections = ({ formNode }: Props) => {
               }}
             />
             <div className="absolute inset-x-0 bottom-0 px-7 pb-12">
-              <p className="mb-4 font-bold" style={{ ...labelStyle, color: "#BAA26A" }}>
+              <p className="mb-4 font-bold" style={{ ...labelStyle, color: "#303030" }}>
                 OFF-MARKET
               </p>
               <h2
-                className="font-display text-[#F5F1EA] leading-[1.1] tracking-tight mb-5 whitespace-pre-line"
+                className="font-display text-[#F4F4F4] leading-[1.1] tracking-tight mb-5 whitespace-pre-line"
                 style={{ fontSize: "clamp(1.85rem, 8vw, 2.6rem)" }}
               >
                 Austin, from the   {"\n"}inside.
@@ -501,7 +501,7 @@ const CinematicSections = ({ formNode }: Props) => {
               WELCOME TO THE UPPER ECHELON
             </p>
             <h2
-              className="font-display font-light text-[#F5F1EA] mb-4 text-center leading-[1.1] tracking-tight"
+              className="font-display font-light text-[#F4F4F4] mb-4 text-center leading-[1.1] tracking-tight"
               style={{ fontSize: "clamp(1.75rem, 7vw, 2.25rem)" }}
             >
               See you on the <span className="italic">inside,</span>
@@ -635,21 +635,21 @@ const CinematicSections = ({ formNode }: Props) => {
           <div className="relative flex flex-col items-center justify-center w-full">
           <p
             className="split-stat font-display font-light leading-[1.15] mb-5 max-w-[90vw] will-change-[opacity,transform,filter]"
-            style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F5F1EA" }}
+            style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F4F4F4" }}
           >
-            <span style={{ color: "#BAA26A" }}>$1.2B</span> in active private luxury inventory
+            <span style={{ color: "#303030" }}>$1.2B</span> in active private luxury inventory
           </p>
           <p
             className="split-stat font-display font-light leading-[1.15] mb-5 max-w-[90vw] will-change-[opacity,transform,filter]"
-            style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F5F1EA" }}
+            style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F4F4F4" }}
           >
-            <span style={{ color: "#BAA26A" }}>15–20%</span> of $2M+ homes close off-market
+            <span style={{ color: "#303030" }}>15–20%</span> of $2M+ homes close off-market
           </p>
           <p
             className="split-stat font-display font-light leading-[1.15] max-w-[90vw] will-change-[opacity,transform,filter]"
-            style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F5F1EA" }}
+            style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F4F4F4" }}
           >
-            <span style={{ color: "#BAA26A" }}>$4.6B</span> in Austin luxury sales 2025
+            <span style={{ color: "#303030" }}>$4.6B</span> in Austin luxury sales 2025
           </p>
           </div>
         </div>
@@ -681,18 +681,18 @@ const CinematicSections = ({ formNode }: Props) => {
         />
         {/* Overlay text */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-8">
-          <p className="drone-reveal mb-6 font-bold" style={{ ...labelStyle, color: "#BAA26A", fontSize: "0.9rem", letterSpacing: "0.2em" }}>
+          <p className="drone-reveal mb-6 font-bold" style={{ ...labelStyle, color: "#303030", fontSize: "0.9rem", letterSpacing: "0.2em" }}>
             OFF-MARKET
           </p>
           <h2
             className="drone-reveal font-display font-light leading-[1.05] mb-6 max-w-[90vw] whitespace-pre-line"
-            style={{ fontSize: "7vw", color: "#F5F1EA" }}
+            style={{ fontSize: "7vw", color: "#F4F4F4" }}
           >
             Austin, from the   {"\n"}inside.
           </h2>
           <p
             className="drone-reveal font-sans"
-            style={{ fontSize: "1.2rem", maxWidth: "500px", color: "rgba(245,241,234,0.8)" }}
+            style={{ fontSize: "1.2rem", maxWidth: "500px", color: "rgba(244, 244, 244,0.8)" }}
           >
             The city you're moving to. The homes no one else will show you.
           </p>

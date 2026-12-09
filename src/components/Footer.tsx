@@ -222,7 +222,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
           </div>
 
           {/* ── Gold divider ── */}
-          <div className="w-full h-px mt-10 mb-5" style={{ background: "rgba(184,160,109,0.2)" }} />
+          <div className="w-full h-px mt-10 mb-5" style={{ background: "rgba(48, 48, 48,0.2)" }} />
 
           {/* ── Bottom bar ── */}
           <div className="flex flex-col md:flex-row justify-between items-center gap-3 pb-6">
@@ -232,7 +232,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="inline-block hover:text-[#303030] transition-colors duration-300 underline decoration-[#303030]/30 underline-offset-2 hover:decoration-[#303030]"
-                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(184,160,109,0.7)", letterSpacing: "0.03em" }}
+                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(48, 48, 48,0.7)", letterSpacing: "0.03em" }}
               >
                 Information About Brokerage Services (IABS)
               </a>
@@ -241,15 +241,15 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="block hover:text-[#303030] transition-colors duration-300 underline decoration-[#303030]/30 underline-offset-2 hover:decoration-[#303030]"
-                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(184,160,109,0.7)", letterSpacing: "0.03em" }}
+                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(48, 48, 48,0.7)", letterSpacing: "0.03em" }}
               >
                 Texas Real Estate Commission Consumer Protection Notice
               </a>
-              <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "12px", color: "rgba(184,160,109,0.8)", fontWeight: 700 }}>
+              <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "12px", color: "rgba(48, 48, 48,0.8)", fontWeight: 700 }}>
                 <a href="https://www.evrealestate.com/en/shops/austin" target="_blank" rel="noopener noreferrer" className="hover:text-[#303030] transition-colors duration-300 underline decoration-[#303030]/30 underline-offset-2 hover:decoration-[#303030]">
                   Brokered by Engel & Völkers Austin
                 </a>
-                <span className="block font-normal" style={{ fontSize: "11px", color: "rgba(184,160,109,0.65)" }}>3700 Bee Caves Rd, Ste 102, Austin, TX 78746</span>
+                <span className="block font-normal" style={{ fontSize: "11px", color: "rgba(48, 48, 48,0.65)" }}>3700 Bee Caves Rd, Ste 102, Austin, TX 78746</span>
               </p>
             </div>
             <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10.5px", color: "rgba(255,255,255,0.25)", letterSpacing: "0.05em" }}>

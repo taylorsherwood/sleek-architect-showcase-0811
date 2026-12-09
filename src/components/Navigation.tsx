@@ -11,7 +11,7 @@ const evMark = evLogoAsset.url;
 import evHeaderLogo from "@/assets/engel-voelkers-logo-2023.svg.asset.json";
 
 const BRONZE = "#303030";
-const IVORY = "#FAF7F1";
+const IVORY = "#F4F4F4";
 const CHARCOAL = "#303030";
 
 interface NavChild {
@@ -138,12 +138,12 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
       className={`fixed top-0 left-0 right-0 z-50 h-32 md:h-28 lg:h-[6.5rem] ${editorialHome ? `home-editorial-nav ${pastHero ? "is-scrolled" : ""}` : ""}`}
       style={{
         overflow: "visible",
-        borderBottom: "1px solid rgba(0, 0, 0, 0.06)",
+        borderBottom: "1px solid #D6D6D6",
         WebkitBackdropFilter: "blur(6px)",
         backdropFilter: "blur(6px)",
       }}
     >
-      <div className="nav-surface absolute inset-0 pointer-events-none" style={{ background: "#FCFBF9" }} />
+      <div className="nav-surface absolute inset-0 pointer-events-none" style={{ background: "rgba(255, 255, 255, 0.96)" }} />
 
       <div
         className={`relative w-full h-full flex items-center px-4 md:px-6 min-[1280px]:px-5 justify-center min-[1280px]:justify-between pb-3 min-[1280px]:pb-0 min-[1280px]:max-w-[1288px] min-[1280px]:mx-auto`}
@@ -198,7 +198,7 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             alt="Brokered by Engel & Völkers Austin"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "46px", maxWidth: "112px", aspectRatio: "580 / 250", transform: "translateX(58px)" }}
+            style={{ height: "31px", maxWidth: "75px", aspectRatio: "580 / 250", transform: "translateX(88px)" }}
             loading="eager"
             decoding="async"
             width={664}
@@ -513,7 +513,7 @@ const DesktopDropdown = ({
           borderRadius: "8px",
           padding: "6px 0",
           boxShadow: "0 1px 2px rgba(0, 0, 0,0.02), 0 2px 8px -4px rgba(0, 0, 0,0.04)",
-          border: "1px solid #ECE8DF",
+          border: "1px solid #F4F4F4",
           minWidth: "220px",
           maxWidth: "300px",
           animation: "echelon-dropdown-card-in 180ms ease-out both",

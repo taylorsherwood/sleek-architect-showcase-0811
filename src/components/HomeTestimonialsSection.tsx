@@ -464,15 +464,15 @@ const TestimonialsSection = () => {
                 animation: "fadeUp 0.6s ease both",
                 whiteSpace: "pre-wrap",
               }}>
-                <span style={{ color: "hsl(38 39% 61%)", marginRight: "0.15em" }}>&ldquo;</span>
+                <span style={{ color: "#E60000", marginRight: "0.15em" }}>&ldquo;</span>
                 {t.quote}
-                <span style={{ color: "hsl(38 39% 61%)", marginLeft: "0.15em" }}>&rdquo;</span>
+                <span style={{ color: "#E60000", marginLeft: "0.15em" }}>&rdquo;</span>
               </p>
             </div>
 
             <p key={`m-name-${active}`} style={{
               fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "13px", letterSpacing: "0.18em",
-              textTransform: "uppercase", color: "hsl(38 39% 61%)", marginTop: "24px",
+              textTransform: "uppercase", color: "hsl(0 0% 18.8%)", marginTop: "24px",
               animation: "fadeUp 0.6s ease 0.15s both",
             }}>
               {t.name}
@@ -492,7 +492,7 @@ const TestimonialsSection = () => {
                   onClick={() => handleDotClick(i)}
                   className="w-2.5 h-2.5 rounded-full transition-all duration-300 cursor-pointer"
                   style={{
-                    background: i === active ? "hsl(38 39% 61%)" : "hsl(var(--border))",
+                    background: i === active ? "hsl(0 0% 18.8%)" : "hsl(var(--border))",
                     transform: i === active ? "scale(1.2)" : "scale(1)",
                   }}
                   aria-label={`View testimonial ${i + 1}`}

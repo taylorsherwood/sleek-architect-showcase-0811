@@ -372,7 +372,7 @@ const SearchPage = () => {
                       fontFamily: "'Engel Voelkers Text', sans-serif",
                       fontWeight: 300,
                       fontSize: "16px",
-                      color: "rgba(245, 243, 239, 0.78)",
+                      color: "rgba(244, 244, 244, 0.78)",
                       letterSpacing: "0.02em",
                       lineHeight: 1.8,
                       maxWidth: "640px",

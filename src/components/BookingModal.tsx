@@ -221,7 +221,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
         {/* Header */}
         <div
           className="px-6 pt-6 pb-4 text-center relative"
-          style={{ borderBottom: "1px solid hsl(40 25% 90%)" }}
+          style={{ borderBottom: "1px solid hsl(0 0% 95.7%)" }}
         >
           {(step === "time" || step === "details") && (
             <button

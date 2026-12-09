@@ -18,7 +18,7 @@ import mediaCulturemap from "@/assets/media-culturemap.webp";
 const logos = [
   { src: mediaWsj, alt: "The Wall Street Journal", h: "h-8 md:h-11" },
   { src: mediaCnn, alt: "CNN", h: "h-10 md:h-13" },
-  { src: mediaMansionGlobal, alt: "Mansion Global", h: "h-20 md:h-26" },
+  { src: mediaMansionGlobal, alt: "Mansion Global", h: "h-[88px] md:h-[114px]" },
   { src: mediaNyt, alt: "The New York Times", h: "h-7 md:h-9" },
   { src: mediaGg, alt: "GG Magazine", h: "h-8 md:h-11" },
   { src: mediaJamesEdition.url, alt: "JamesEdition", h: "h-4 md:h-[22px]" },

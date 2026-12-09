@@ -115,10 +115,11 @@ realscout-simple-search::part(container) {
 }
 
 /* Credibility logos, always full opacity */
+/* Press logos: one flat solid gray, no gradients or shimmer in the artwork */
 .credibility-logo-dim,
 .credibility-logo {
   opacity: 1 !important;
-  filter: grayscale(100%) !important;
+  filter: brightness(0) invert(0.45) !important;
 }
 
 :root {

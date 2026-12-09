@@ -139,7 +139,7 @@ const LuxuryHomesAustin = () => {
                 </Link>
                 <Link
                   to="/off-market-real-estate-austin"
-                  className="inline-block border border-primary text-primary hover:bg-primary hover:text-primary-foreground px-10 py-4 transition-colors duration-300"
+                  className="inline-block border border-primary text-primary hover:bg-primary hover:text-primary-foreground-foreground px-10 py-4 transition-colors duration-300"
                   style={{ fontSize: "0.6rem", letterSpacing: "0.25em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>
                   
                   VIEW OFF-MARKET HOMES

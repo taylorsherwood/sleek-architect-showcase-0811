@@ -71,7 +71,7 @@ const FinalCTA = () => (
 
 /** Priority internal links, rendered in the homepage footer below the brokerage mark. */
 export const HomeExploreLinks = () => (
-    <section className="bg-secondary" style={{ padding: "clamp(48px, 7vw, 76px) 0" }}>
+    <section className="bg-background" style={{ padding: "clamp(48px, 7vw, 76px) 0" }}>
       <div className="container mx-auto px-6">
         <div className="max-w-[760px] mx-auto">
           <div className="text-center mb-8 md:mb-10">

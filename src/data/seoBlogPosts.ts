@@ -236,7 +236,430 @@ import blogAustinVsSanAntonioHero from "@/assets/blog/austin-vs-san-antonio.webp
 
 import blogHoustonVsAustinHero from "@/assets/blog/houston-vs-austin.webp.asset.json";
 
+import blogMarbleFallsJohnsonCityHero from "@/assets/blog/living-in-marble-falls-johnson-city-tx.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "living-in-marble-falls-johnson-city-tx",
+    title: "Living in Marble Falls TX and Johnson City: 2026 Guide",
+    metaTitle: "Living in Marble Falls & Johnson City TX | Echelon Property Group",
+    excerpt: "Compare Marble Falls and Johnson City home prices, 2026 property taxes, monthly payments, utilities, lake rules, public parks and buyer due diligence, with dated sources and labeled assumptions.",
+    author: "Taylor Sherwood",
+    date: "2026-12-09",
+    dateModified: "2026-12-09",
+    readTime: "24 min read",
+    category: "RELOCATION",
+    keywords: "living in Marble Falls TX, Johnson City TX homes, Marble Falls homes for sale, Johnson City property tax rate, Marble Falls cost of living, Horseshoe Bay vs Marble Falls, Texas Hill Country homes",
+    aboutPlaces: ["Marble Falls, Texas", "Johnson City, Texas", "Horseshoe Bay, Texas", "Burnet County, Texas", "Blanco County, Texas"],
+    imageAlt: "Aerial view of a Highland Lakes dam and surrounding shoreline near Marble Falls, Texas",
+    imageCaption: "The Highland Lakes near Marble Falls. Image supplied by Echelon Property Group.",
+    relatedPostIds: ["buying-land-texas-hill-country", "texas-hill-country-ranch-market-guide", "cost-of-living-in-austin", "closing-costs-in-texas", "texas-homestead-exemption-2026"],
+    image: blogMarbleFallsJohnsonCityHero.url,
+    heroImage: blogMarbleFallsJohnsonCityHero.url,
+    content: `Living in Marble Falls TX puts you in a Highland Lakes river town about 58 miles northwest of downtown Austin, according to the City of Marble Falls. The median sale price there was $340,000 for the 12 months ending November 30, 2026, from 203 sales (Agent Intel, Unlock MLS via MLS Grid, pulled December 8, 2026). Johnson City, about 50 miles west of Austin per the National Park Service, posted a $463,939 median from only 37 sales.
+
+This guide covers both towns because buyers often weigh them together: two small Hill Country cities on US 281, one on a lake and one on a ranch corridor along US 290. It is general information, not financial, tax, insurance, or legal advice. I am a REALTOR®, not a lender, tax professional, insurance agent, surveyor, or attorney. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion.
+
+## Key takeaways
+
+- **Marble Falls costs less to buy.** The Marble Falls city median was $340,000 versus $463,939 in Johnson City, so Johnson City ran about 36.5% higher (Agent Intel, Unlock MLS, 12 months ending November 30, 2026; my arithmetic).
+- **Johnson City is a very small sample.** Its median rests on 37 sales in 12 months. One or two large ranch sales can move it, so treat it as a rough guide, not a precise price.
+- **Marble Falls has corrected since 2022.** Its median is about 31.9% below the 12 months ending November 30, 2022 ($499,315). Johnson City's is about 4.8% lower than its 2022 window ($487,500).
+- **Buyers have room to negotiate in both.** Months of inventory was 7.33 in Marble Falls and 15.3 in Johnson City, and homes sold for 3.44% and 5.64% below list price on median.
+- **The 2026 tax stacks are close.** Inside city limits, the 2026 rates I priced are $1.8203 per $100 in Marble Falls (Marble Falls ISD) and $1.681499 per $100 in Johnson City (Johnson City ISD), before exemptions.
+- **The lakes are not constant level.** The Lower Colorado River Authority (LCRA) says none of the Highland Lakes are constant-level lakes. Lake Marble Falls and Lake LBJ are pass-through lakes that usually stay within a narrow range but can rise in a flood.
+
+If you are also looking at land rather than a home in town, my pages on [Marble Falls land and ranches](/land-ranch/marble-falls) and [Johnson City land and ranches](/land-ranch/johnson-city) cover acreage. This post focuses on living in each town: homes, taxes, the lake, utilities, roads, and the checks I would run before buying.
+
+## How I gathered the data
+
+**Housing data.** Agent Intel's MLS data comes from Unlock MLS via MLS Grid. When I searched on December 8, 2026, Unlock MLS returned markets for the City of Marble Falls, the City of Johnson City, Burnet County, Blanco County, Horseshoe Bay, and the 78654 and 78636 ZIP codes. Every housing figure below is residential, for the 12 months from December 1, 2025 through November 30, 2026, unless I say otherwise. Agent Intel's national data source returned no match for these small markets, so I did not mix in a second dataset.
+
+**A coverage caveat.** Some Highland Lakes listings may appear only in a local MLS that Unlock MLS does not include. I have not verified how many sales that could leave out, so treat these counts as what Unlock MLS captured, not every sale in the area.
+
+**Everything else** comes from government sources: the Census Bureau, the Burnet Central Appraisal District, the Blanco County Appraisal District, the two cities, the LCRA, TxDOT, the National Park Service, Texas Parks and Wildlife, FEMA, and Freddie Mac. Each is cited where used.
+
+## Where are Marble Falls and Johnson City?
+
+**Marble Falls is in Burnet County.** The City of Marble Falls lists Burnet as its county, and Census Bureau population estimates place the whole city in Burnet County (Census Bureau, city and town population totals, Vintage 2025). The city sits on the Colorado River between Lake LBJ upstream and Lake Travis downstream, in what the city calls the Highland Lakes area.
+
+**Johnson City is in Blanco County.** It is the home of the Blanco County Appraisal District at 615 N Nugent Ave. (Blanco CAD 2025 Annual Report), and it sits where US 281 meets US 290, according to the National Park Service's directions to the LBJ National Historical Park visitor center.
+
+**They share a highway.** US 281 runs north from Johnson City toward Marble Falls. I have not found an official source that states the distance between the two towns, so I do not give one here. Map your own route.
+
+**Neighbors to know.** Horseshoe Bay sits on Lake LBJ west of Marble Falls and spans Burnet and Llano counties, per the Census Bureau's estimates file. Burnet, the county seat, is north of Marble Falls, and Fredericksburg is west of Johnson City on US 290. I cover those areas on my pages for [Burnet](/land-ranch/burnet), [Llano](/land-ranch/llano), and [Fredericksburg](/land-ranch/fredericksburg).
+
+## How far is Marble Falls from Austin?
+
+**Marble Falls: about 58 miles.** The City of Marble Falls says it is 58 miles northwest of downtown Austin and 85 miles north of San Antonio. That is a straight statement from the city, not a drive time.
+
+**Johnson City: about 50 miles.** The National Park Service says its Johnson City visitor center is 50 miles west of Austin and 60 miles north of San Antonio, reached from Austin by taking US 290 west ([NPS FAQ](https://www.nps.gov/lyjo/faqs.htm)).
+
+**Drive times.** I do not publish drive times because they change with the hour, the route, construction, and the weather. Drive your own commute at the time you would actually travel before you commit. For context on local commutes, Census QuickFacts lists a mean travel time to work of 14.9 minutes for Marble Falls residents (2020 to 2024 American Community Survey) ([Census QuickFacts, Marble Falls](https://www.census.gov/quickfacts/marblefallscitytexas)). QuickFacts did not return a comparable figure for Johnson City when I checked.
+
+**Road projects to watch.** TxDOT has three studies on the main corridors:
+
+- **US 281 at SH 71.** TxDOT proposes replacing the cloverleaf interchange with a turbine interchange, adding elevated structures, frontage roads, and shared-use paths. It lists an estimated construction cost of about $243 million, environmental clearance estimated for fall 2026, and construction timing to be determined (TxDOT, US 281 at SH 71 Interchange).
+- **US 290 in Hays and Blanco counties.** TxDOT is running a feasibility study on a 17.5-mile segment of US 290, which it describes as a two to four lane undivided highway, from US 281 to Roger Hanks Parkway. The study is in the feasibility phase, and later phases depend on results and funding (TxDOT, US 290 Feasibility Study).
+- **US 281 in Blanco County.** TxDOT is developing preliminary plans for 19 miles of US 281 from US 290 to FM 306, including the US 281 and US 290 interchange in Johnson City (TxDOT, US 281 Blanco County Project).
+
+None of these projects has a construction date, so I would not price a home on the assumption that a commute will get shorter.
+
+## What is the population of Marble Falls and Johnson City?
+
+:::compare-table
+Measure | Marble Falls | Johnson City
+Population, July 1, 2025 (V2025) | 9,633 | 2,127
+Estimates base, April 1, 2020 | 7,067 | 1,749
+Change, 2020 to 2025 | +36.3% | +21.6%
+County population, July 1, 2025 | Burnet County, 57,015 | Blanco County, 13,581
+:::
+
+Source: Census Bureau, Vintage 2025 city and town population totals for Texas; percent changes are my arithmetic.
+
+**One caution on Marble Falls.** The Census series jumps from 7,596 in 2023 to 9,431 in 2024. I have not confirmed the reason, and estimate series can reflect boundary changes as well as new residents, so I would not read the 36.3% as pure growth. The city's own page lists 9,930 as a 2025 estimate, a different method from the Census figure I use here.
+
+**Johnson City is a small town.** At about 2,100 residents, it is roughly a fifth the size of Marble Falls. That matters for housing data: fewer homes trade, and medians swing more.
+
+## What do homes cost in Marble Falls TX?
+
+:::compare-table
+Measure (12 months ending Nov. 30, 2026) | City of Marble Falls | ZIP 78654 | Burnet County
+Median sale price | $340,000 | $380,000 | $355,995
+Average sale price | $520,809 | $597,237 | $554,243
+Median price per sq ft | $174 | $199 | $205
+Homes sold | 203 | 274 | 804
+Active listings | 112 | 168 | 512
+Months of inventory | 7.33 | 8.34 | 8.59
+Median days on market | 77 | 88 | 90
+Change in median vs prior 12 months | -9.01% | -0.78% | -6.19%
+:::
+
+Source: Agent Intel, Unlock MLS via MLS Grid, residential, pulled December 8, 2026.
+
+**Read the city and the ZIP together.** The 78654 ZIP code reaches beyond city limits, and its median is $40,000 higher than the city's. When you search Marble Falls TX homes for sale, many listings will carry a Marble Falls address but sit outside the city, in unincorporated Burnet County or a nearby small city. That changes the tax stack, utilities, and rules, as I explain below.
+
+**The average is far above the median.** In the city, the average sale price is about 53% above the median ($520,809 versus $340,000, my arithmetic). That gap usually means a smaller group of high-priced sales, which in this area often includes waterfront, pulls the average up. I would use the median for a typical home.
+
+**Lake homes are a separate market.** Agent Intel does not split waterfront from other homes in these figures. If you want a lake home, compare only waterfront sales on the same lake, since a constant-level lake does not exist here and frontage, dock rights, and water depth vary.
+
+## What do Johnson City TX homes cost?
+
+:::compare-table
+Measure (12 months ending Nov. 30, 2026) | City of Johnson City | Blanco County
+Median sale price | $463,939 | $556,250
+Average sale price | $737,050 | $855,109
+Median price per sq ft | $258 | $265
+Homes sold | 37 | 92
+Active listings | 43 | 95
+Months of inventory | 15.3 | 14.6
+Median days on market | 87.5 | 103
+Change in median vs prior 12 months | +5.44% | +18.6%
+:::
+
+Source: Agent Intel, Unlock MLS via MLS Grid, residential, pulled December 8, 2026.
+
+**Small sample warning.** Thirty-seven sales in a year is roughly three a month. The 78636 ZIP code returned the same 37 sales, so it does not add data. Even Blanco County as a whole had only 92 sales. A year-over-year change of 5.44% or 18.6% on samples this small can come from the mix of homes that sold rather than a change in value, so I would not treat either as a trend.
+
+**Price per square foot runs higher.** Johnson City's median of $258 per square foot is about 48% above Marble Falls at $174 (my arithmetic). Part of that may reflect larger lots and acreage tied to homes, which price per square foot does not capture. Compare like with like: lot size, water source, and septic versus city sewer.
+
+**Many buyers look outside the city.** Ranch and acreage listings around Johnson City often fall outside city limits. For that market, see my [Texas Hill Country ranch market guide](/blog/texas-hill-country-ranch-market-guide) and my guide to [buying land in the Texas Hill Country](/blog/buying-land-texas-hill-country).
+
+## How have prices changed since 2022?
+
+:::compare-table
+12 months ending | Marble Falls median | Sales | Johnson City median | Sales
+Nov. 30, 2022 | $499,315 | 110 | $487,500 | 44
+Nov. 30, 2023 | $405,500 | 134 | $447,500 | 40
+Nov. 30, 2024 | $359,990 | 239 | $455,000 | 38
+Nov. 30, 2025 | $373,650 | 176 | $440,000 | 43
+Nov. 30, 2026 | $340,000 | 203 | $463,939 | 37
+:::
+
+Source: Agent Intel, Unlock MLS via MLS Grid, residential, pulled December 8, 2026. The earliest window Agent Intel returned ends October 31, 2022, so I use November 2022 as the first comparable point.
+
+**Marble Falls:** the median is down about 31.9% from the 2022 window while sales rose from 110 to 203. Part of the drop may reflect a change in what sold, such as more lower-priced homes, rather than the same homes losing a third of their value. I have not separated those effects.
+
+**Johnson City:** the median has stayed between $440,000 and $487,500 across five windows, with 37 to 44 sales each year. That looks steadier, but with so few sales I would not call it a stronger market without looking at the individual homes.
+
+**For comparison,** the City of Austin median in the same Unlock MLS window was $565,090 on 10,604 sales, about 66.2% above Marble Falls and 21.8% above Johnson City (my arithmetic). My [cost of living in Austin guide](/blog/cost-of-living-in-austin) covers that side.
+
+## How much room do buyers have to negotiate?
+
+:::compare-table
+Measure (12 months ending Nov. 30, 2026) | Marble Falls | Johnson City | Horseshoe Bay
+Sale price vs final list price (median) | -3.44% | -5.64% | -5.66%
+Final list vs original list (median) | -6.83% | -2.71% | -5.47%
+Listings that sold (success rate) | 59.1% | 33.6% | 43.4%
+Listings with a price reduction | 247 | 74 | 273
+Months of inventory | 7.33 | 15.3 | 12.6
+:::
+
+Source: Agent Intel, Unlock MLS via MLS Grid, residential, pulled December 8, 2026.
+
+**What these mean.** A sale price 3.44% below list means the median Marble Falls home closed that far under its final asking price. In Marble Falls, sellers also cut the asking price by 6.83% on median before that. Johnson City's success rate of 33.6% means about one in three listings sold in the period; the rest expired, were withdrawn, or were still active.
+
+**My view (opinion):** at 7 to 15 months of inventory, both towns lean toward buyers. That does not mean every seller will discount. Well-priced homes still sell, and the median hides wide variation by street, view, and condition. Use recent sales for the specific home, not the town median, to set an offer.
+
+## How does Horseshoe Bay compare with Marble Falls?
+
+Buyers searching Horseshoe Bay vs Marble Falls are usually choosing between a lake resort city and a full-service town. Here is the data side.
+
+:::compare-table
+Measure (12 months ending Nov. 30, 2026) | Marble Falls | Horseshoe Bay
+Median sale price | $340,000 | $690,000
+Median price per sq ft | $174 | $294
+Homes sold | 203 | 191
+Median days on market | 77 | 120
+Months of inventory | 7.33 | 12.6
+:::
+
+Source: Agent Intel, Unlock MLS via MLS Grid, residential, pulled December 8, 2026.
+
+**Horseshoe Bay costs about twice as much on median** ($690,000 versus $340,000, my arithmetic) and takes longer to sell. Its city tax rate is lower: the Burnet Central Appraisal District lists the City of Horseshoe Bay at $0.26775 per $100 for 2026, versus $0.58 for the City of Marble Falls (Burnet CAD 2026 tax rates). Horseshoe Bay spans two counties, so its school district and county rates depend on which side a home sits; check the address. Ask whether a property owners association applies to any home you consider; my [HOA and POA guide](/blog/hoa-poa-guide-austin) explains what to request.
+
+## What is the property tax rate in Marble Falls TX?
+
+:::compare-table
+Taxing unit (2026) | Rate per $100 | Homestead exemption
+Burnet County, General | 0.3009 | None listed
+Burnet County, Special (road) | 0.0532 | $3,000
+Marble Falls ISD | 0.8805 | $140,000
+City of Marble Falls | 0.5800 | 0.25% or $5,000
+Central Texas Water Conservation District | 0.0057 | None listed
+Total inside the city | 1.8203 |
+:::
+
+Source: Burnet Central Appraisal District, 2026 tax rates and exemptions; total is my arithmetic. The Marble Falls ISD board set the $0.8805 rate on September 21, 2026 (Marble Falls ISD tax rate order), and the city's FY 2026 to 2027 budget raised its rate from $0.5350 to $0.5800 (City of Marble Falls proposed budget).
+
+**I treat the city exemption as the larger of 0.25% of value or $5,000,** which is how I read the appraisal district's ".25% / 5,000" entry. Confirm it with the appraisal district. Outside city limits, you drop the city rate but may pick up an emergency services district (Burnet ESD rates run up to $0.10 per $100 in the 2026 schedule) or a municipal utility district. My guide to [MUD and PID taxes](/blog/mud-pid-taxes-austin) explains how those work.
+
+## What is the property tax rate in Johnson City TX?
+
+:::compare-table
+Taxing unit (2026) | Rate per $100 | Homestead exemption
+Blanco County | 0.372500 | 20% or $5,000, whichever is greater
+Johnson City ISD | 0.860800 | $140,000
+City of Johnson City | 0.332300 | None
+North Blanco County ESD #1 | 0.100000 | None
+Blanco/Pedernales Groundwater District | 0.015899 | None
+Total inside the city | 1.681499 |
+:::
+
+Sources: Blanco County Appraisal District, 2026 adopted tax rates and exemption schedule. The City of Johnson City posts the same $1.681499 total. Outside city limits, the appraisal district lists a combined $1.349199.
+
+### Illustrative annual property tax, homestead vs not
+
+:::compare-table
+Example | Home value | With homestead | Without homestead
+Marble Falls city, Marble Falls ISD | $340,000 (city median) | about $4,926 ($410/mo) | about $6,189 ($516/mo)
+Johnson City, Johnson City ISD | $463,939 (city median) | about $6,250 ($521/mo) | about $7,801 ($650/mo)
+Marble Falls, same price | $400,000 | about $6,018 ($501/mo) | about $7,281 ($607/mo)
+Johnson City, same price | $400,000 | about $5,223 ($435/mo) | about $6,726 ($560/mo)
+:::
+
+Illustrative: my arithmetic, assuming the appraised value equals the sale price, the 2026 rates above, and only the general homestead exemptions listed. It ignores other exemptions, appraisal caps, and any ESD or MUD. Your bill will differ.
+
+**At the same price, Johnson City's bill is lower,** mostly because Blanco County exempts 20% of a homestead's value and the city rate is lower. Texas homestead rules, deadlines, and the 10% appraisal cap are in my [Texas homestead exemption guide for 2026](/blog/texas-homestead-exemption-2026).
+
+## What would the monthly payment be?
+
+Freddie Mac's Primary Mortgage Market Survey put the 30-year fixed average at 7.21% and the 15-year at 6.50% for the week of December 3, 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). The next release is Thursday, December 10.
+
+:::compare-table
+Illustrative payment | Marble Falls ($340,000) | Johnson City ($463,939)
+Loan at 20% down | $272,000 | $371,151
+Principal and interest, 30 years at 7.21% | about $1,848 | about $2,522
+Property tax with homestead (from above) | about $410 | about $521
+Subtotal before insurance and dues | about $2,259 | about $3,043
+:::
+
+Illustrative: my arithmetic. It assumes 20% down, a 30-year fixed loan at the PMMS average, and the homestead tax estimates above. It excludes homeowners and flood insurance, mortgage insurance, HOA or POA dues, and closing costs. Your rate depends on your credit, loan type, and points, so get a quote from a licensed lender. For upfront costs, see my guide to [closing costs in Texas](/blog/closing-costs-in-texas).
+
+## What is the cost of living in Marble Falls TX?
+
+There is no official cost of living index for a town this size, so I use Census and city figures rather than a private index.
+
+:::compare-table
+Census measure, Marble Falls (2020 to 2024 ACS) | Value
+Median household income (2024 dollars) | $57,925
+Median value of owner-occupied homes | $338,800
+Median monthly owner costs, with a mortgage | $1,709
+Median monthly owner costs, no mortgage | $757
+Median gross rent | $1,360
+Owner-occupied housing unit rate | 41.4%
+Households with broadband | 94.1%
+:::
+
+Source: Census QuickFacts, Marble Falls city. These are five-year survey estimates with margins of error, and the owner costs reflect existing loans, many at lower rates than today. QuickFacts did not load comparable figures for Johnson City when I checked, so I do not publish them.
+
+**Sales tax.** Both cities total 8.25%. In Marble Falls, that is 6.25% state plus 2.00% city (City of Marble Falls, Taxation). In Johnson City, the city lists 6.25% state, 1.50% city, 1.00% for the North Emergency Services District, 0.5% for a library district, and 0.5% for Blanco County (City of Johnson City).
+
+**Water and wastewater in Marble Falls.** The city provides water and wastewater service and bills utilities together monthly (City of Marble Falls, Utilities). Its posted 2026 residential schedule lists a $32.50 monthly water minimum for a 3/4 inch meter plus $6.16 per 1,000 gallons up to 10,000, and a $31.59 wastewater minimum plus $7.08 per 1,000 gallons (2026 residential rates). Illustrative: at 5,000 gallons, that is about $63 for water and $67 for wastewater, before trash and taxes (my arithmetic; how the city measures wastewater volume may differ). Outside city limits, the water minimum is $43.87.
+
+**Water restrictions.** When I checked on December 8, 2026, the City of Marble Falls utilities page showed Stage 1 water restrictions. Ask about current stages and any irrigation limits before you plan a lawn or pool.
+
+**Outside city service areas,** many homes rely on private wells and septic systems. Budget for well testing, septic inspection, and pumping, and ask who provides electricity at the address. My [home inspection checklist](/blog/austin-home-inspection-checklist) lists what to add for rural systems.
+
+## What school district serves each city?
+
+**Marble Falls: Marble Falls ISD.** The Burnet Central Appraisal District lists Marble Falls ISD as the school taxing unit for the City of Marble Falls in its 2026 schedule. Part of Burnet County is in Burnet Consolidated ISD and part in Lampasas ISD, so homes with a Marble Falls address outside the city may fall in a different district.
+
+**Johnson City: Johnson City ISD.** The Blanco County Appraisal District lists Johnson City ISD as the school taxing unit for Johnson City. The county's other school district is Blanco ISD.
+
+**Verify by address.** District lines do not follow city limits or ZIP codes. Confirm the district on the appraisal district record and with the district itself before you write an offer. I do not rank schools, and I suggest you review the Texas Education Agency's public reports directly.
+
+## What lake is Marble Falls TX on?
+
+**Lake Marble Falls.** LCRA's Starcke Dam, completed in 1951, forms Lake Marble Falls in Burnet County. LCRA lists the lake at 613 acres, full at 737 feet above mean sea level, with a target operating range of 736.2 to 737 feet (LCRA, dams and lakes).
+
+**Lake LBJ** sits just upstream, formed by Wirtz Dam in Burnet and Llano counties. LCRA lists it at 6,432 acres and 21.15 miles long, full at 825 feet, with a target operating range of 824.4 to 825 feet. Its primary purposes are hydroelectric power and cooling water for LCRA's Thomas C. Ferguson Power Plant. LCRA is also replacing Wirtz Dam's 10 floodgates as part of a $76 million project.
+
+**They are not constant-level lakes.** It is a common assumption, and it is wrong. LCRA states that none of the Highland Lakes are constant-level lakes. Lakes Inks, LBJ, Marble Falls, and Austin are "pass-through lakes" that are generally operated within a small range but can fluctuate, especially during a flood, and they have no extra capacity to hold floodwaters (LCRA FAQ). Lake Travis and Lake Buchanan are the storage reservoirs and are designed to rise and fall. My guide to [buying Lake Travis waterfront property](/communities/lake-travis) covers that very different case.
+
+**Recorded extremes show the range.** LCRA lists Lake Marble Falls' historic high at 756.3 feet on September 11, 1952, and its historic low at 715 feet on October 4, 1983. For Lake LBJ, the historic high was 836.2 feet on September 11, 1952, and the low 793.8 feet on November 16, 1970. Those are far outside the usual operating range, which is why flood and drawdown history belong in a waterfront purchase review.
+
+**Docks and shoreline work.** LCRA administers rules on docks, dredge and fill, and a Highland Lakes Watershed Ordinance effective January 1, 2022. Ask the seller for dock permits and check with LCRA before you plan new shoreline work.
+
+## Are there falls in Marble Falls?
+
+Yes, but they are underwater. The City of Marble Falls says the falls were three formations at the head of a canyon with a drop of about 50 feet. They were covered when Starcke Dam was completed in 1951, and they reappear every few years when LCRA lowers the lake for repairs (City of Marble Falls, About).
+
+## What are the septic rules near Lake LBJ and Lake Marble Falls?
+
+**LCRA regulates septic systems near the lakes.** The Texas Commission on Environmental Quality designated LCRA as its authorized agent for on-site sewage facility rules within LCRA's jurisdiction (LCRA, On-Site Sewage Facilities Program).
+
+**The zones.** Under LCRA's rules, the Lake LBJ Restricted Zone is the area within 200 feet of the 825-foot contour, and the Lake Marble Falls Restricted Zone is within 200 feet of the 738-foot contour. Water Quality Zones extend 2,000 feet beyond the Restricted Zone within each lake's drainage area (LCRA On-Site Sewage Facilities Rules, effective April 5, 2010).
+
+**What it means for a buyer.** A permit is required to install, modify, repair, or operate a septic system in LCRA's jurisdiction, and a licensed site evaluator must assess a property to size a new system. Use LCRA's jurisdiction map to check an address, request the septic permit history, and have the system inspected during your option period. Outside LCRA's jurisdiction, a different authorized agent handles septic permits, so ask the county which office applies.
+
+## What about land for sale near Marble Falls and Johnson City?
+
+Land searches are common for both towns. Acreage brings questions that a home in town does not: access easements, surveys, wells, septic sizing, agricultural valuation, and deed restrictions. I cover those in detail on my [Hill Country ranches page](/land-ranch/hill-country-ranches) and my guide to [buying land in the Texas Hill Country](/blog/buying-land-texas-hill-country).
+
+**Marble Falls area.** My [Marble Falls land and ranch page](/land-ranch/marble-falls) covers Burnet County waterfront and acreage. For larger ranches with wildlife, see my [exotic ranch buyer guide](/blog/exotic-ranch-hill-country-buyer-guide).
+
+**Johnson City area.** My [Johnson City land and ranch page](/land-ranch/johnson-city) covers Blanco County ranches along US 290. Closer to Austin on the same highway, I cover [Dripping Springs land](/land-ranch/dripping-springs) and [Dripping Springs neighborhoods](/communities/dripping-springs).
+
+**Gated acreage communities.** If you want acreage with shared roads and rules, my page on [Texas Hill Country estates](/communities/texas-hill-country-estates) is a starting point.
+
+## What is there to do in public parks and historic sites?
+
+I list only public sites here, not private businesses.
+
+- **LBJ National Historical Park.** In Johnson City, the National Park Service runs the park visitor center, President Johnson's Boyhood Home, and the Johnson Settlement. The LBJ Ranch is 14 miles west near Stonewall; a free driving permit comes from the LBJ State Park and Historic Site visitor center ([NPS, Plan Your Visit](https://www.nps.gov/lyjo/planyourvisit/index.htm)).
+- **Pedernales Falls State Park.** Texas Parks and Wildlife says the park is about 30 miles west of Austin, with Johnson City 10 miles west of the park ([TPWD](https://tpwd.texas.gov/state-parks/pedernales-falls)).
+- **Inks Lake State Park.** TPWD describes it as about an hour northwest of Austin, with 9 miles of hiking trails, at 3480 Park Road 4 West in Burnet ([TPWD](https://tpwd.texas.gov/state-parks/inks-lake)).
+- **The Capitol granite.** The City of Marble Falls says granite from Granite Mountain, west of town on FM 1431, was used to build the Texas State Capitol in Austin, completed in 1888.
+
+## What should I check for flood, wildfire, and water?
+
+**Flood.** Start with the effective map on [FEMA's Flood Map Service Center](https://msc.fema.gov/portal/home). Lakefront and creekside homes need extra care because the pass-through lakes have no flood storage, per LCRA. Texas sellers must disclose known flood insurance, past flooding, and floodplain status under [Property Code 5.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.5.htm), but the seller answers from knowledge, so do your own checks. My guide to [Austin flood zones](/blog/austin-flood-zones-homebuyers) explains how to read the maps, and the same steps apply here. Get a flood insurance quote during your option period, even outside a mapped floodplain.
+
+**Wildfire.** Much of the Hill Country is wooded or brushy land near homes. I walk through risk and insurance questions in my guide to [Austin wildfire risk](/blog/austin-wildfire-risk-luxury-homes).
+
+**Water supply.** In town, ask the city about current restrictions. On a well, ask for the well log, recent water test, and any groundwater district rules; Burnet County and Blanco County each have a groundwater or water conservation district on the tax roll above.
+
+## Is Marble Falls TX a good place to live? My view
+
+This is opinion, not data, and the right answer depends on what you need from a place.
+
+**Marble Falls may fit you if** you want a lake town with city water and sewer in many neighborhoods, a broad price range, and more homes to choose from. It had 203 sales in Unlock MLS over the year, several times Johnson City's count, so it is easier to find comparable sales.
+
+**Johnson City may fit you if** you want a very small town, ready access to public parkland and historic sites, and a location on US 290 closer to Austin by the NPS mileage. Expect fewer listings and longer searches.
+
+**Either may not fit you if** you need a short daily commute into central Austin. Both are about 50 to 58 miles from Austin by official mileage, and TxDOT's corridor projects have no construction dates. If you want lake living closer to the city, my guide to [living in The Hills of Lakeway](/blog/living-in-the-hills-lakeway) and my [Lake Travis community page](/communities/lake-travis) are worth a look, as is [Spanish Oaks](/communities/spanish-oaks) near Bee Cave.
+
+## What should you check before buying in Marble Falls or Johnson City?
+
+1. **City limits or not.** Confirm whether the address is inside the city, which sets the tax stack, utilities, and rules.
+2. **School district by address.** Read it on the appraisal district record.
+3. **Tax units.** Look for an ESD or MUD on the appraisal record.
+4. **Homestead exemption.** File with the appraisal district after you close.
+5. **Septic and well.** Get permit history and inspections, especially inside LCRA's zones.
+6. **Lake and flood history.** Review FEMA maps, LCRA lake levels, and the seller's disclosure.
+7. **Dock permits.** Request them for any waterfront home.
+8. **Water restrictions.** Ask the utility about current stages.
+9. **Commute.** Drive it at your real travel time.
+10. **Comparable sales.** Use the specific street and property type, not the town median, especially in Johnson City.
+
+If you are buying from another state, my guide to [buying a home from out of state](/blog/buying-luxury-home-from-out-of-state) covers remote showings and closings.
+
+## What does this guide not tell you?
+
+- **Every sale.** Unlock MLS may not capture every Highland Lakes sale, and I have not measured the gap.
+- **Waterfront value.** Agent Intel's figures mix waterfront and other homes.
+- **Johnson City precision.** With 37 sales, small changes in mix move the median.
+- **Your exact tax bill.** My estimates use general homestead exemptions only.
+- **Insurance.** Homeowners and flood premiums vary by property, so get quotes.
+- **Drive times.** I give official mileage only.
+
+## Frequently asked questions
+
+:::faq
+Q: Is Marble Falls TX a good place to live?
+A: It depends on your needs. Marble Falls offers a lake setting, city water and sewer in town, and a $340,000 median sale price for the 12 months ending November 30, 2026 (Agent Intel, Unlock MLS). It is about 58 miles from downtown Austin, so commuting is a key tradeoff.
+
+Q: What is the cost of living in Marble Falls TX?
+A: No official index covers a town this size. Census data for 2020 to 2024 shows median household income of $57,925, median owner costs of $1,709 a month with a mortgage, and median gross rent of $1,360. Sales tax is 8.25%, and the 2026 property tax rate inside the city totals $1.8203 per $100.
+
+Q: What is the property tax rate in Marble Falls TX?
+A: Inside city limits, the 2026 rates total $1.8203 per $100 of value: Marble Falls ISD $0.8805, City of Marble Falls $0.58, Burnet County $0.3541 including its road fund, and a water conservation district $0.0057, per the Burnet Central Appraisal District. Homestead exemptions reduce the taxable value for some units.
+
+Q: How far is Marble Falls from Austin?
+A: The City of Marble Falls says it is 58 miles northwest of downtown Austin and 85 miles north of San Antonio. Drive times change with traffic, the route, and construction, so I do not publish one. Drive your own commute at the hour you would actually travel before you buy.
+
+Q: What lake is Marble Falls TX on?
+A: Marble Falls sits on Lake Marble Falls, formed by LCRA's Starcke Dam in 1951, with Lake LBJ just upstream. LCRA says neither is a constant-level lake. Both are pass-through lakes usually kept within a narrow operating range, but they can fluctuate, especially during floods, and they have no flood storage.
+
+Q: Are there falls in Marble Falls Texas?
+A: Yes, but they are underwater. The City of Marble Falls says the falls were three formations with a drop of about 50 feet at the head of a canyon. They were covered when Starcke Dam was completed in 1951 and reappear every few years when LCRA lowers the lake for repairs.
+
+Q: What county is Johnson City TX in?
+A: Johnson City is in Blanco County, and the Blanco County Appraisal District is based there. The 2026 tax rates inside Johnson City total $1.681499 per $100, including Blanco County, Johnson City ISD, the city, an emergency services district, and a groundwater district. Blanco County exempts 20% of a homestead's value.
+
+Q: What school district is Johnson City TX in?
+A: The Blanco County Appraisal District lists Johnson City ISD as the school taxing unit for Johnson City, at a 2026 rate of $0.8608 per $100 with a $140,000 homestead exemption. District lines do not follow city limits or ZIP codes, so confirm the district for any address before you make an offer.
+:::
+
+## Sources
+
+- Agent Intel, Unlock MLS via MLS Grid: City of Marble Falls, City of Johnson City, ZIP 78654, ZIP 78636, Burnet County, Blanco County, Horseshoe Bay, and City of Austin, residential, 12 months ending November 30, 2026, pulled December 8, 2026
+- Census Bureau, Vintage 2025 city and town population totals
+- [Census QuickFacts, Marble Falls city, Texas](https://www.census.gov/quickfacts/marblefallscitytexas)
+- Burnet Central Appraisal District, 2026 tax rates and exemptions
+- Marble Falls ISD, 2026 tax rate order, September 21, 2026
+- City of Marble Falls, Proposed Budget FY 2026 to 2027
+- Blanco County Appraisal District, 2026 adopted tax rates and exemption schedule
+- Blanco County Appraisal District, 2025 Annual Report
+- City of Johnson City, Financial Transparency
+- City of Marble Falls: About Marble Falls, Taxation, Utilities, and 2026 residential rates
+- LCRA: Dams and lakes, FAQ, On-Site Sewage Facilities Program, On-Site Sewage Facilities Rules, and OSSF jurisdiction map
+- TxDOT: US 281 at SH 71 Interchange, US 290 Feasibility Study, and US 281 Blanco County Project
+- National Park Service, LBJ National Historical Park: [Directions](https://www.nps.gov/lyjo/planyourvisit/directions.htm), [FAQ](https://www.nps.gov/lyjo/faqs.htm), and [Plan Your Visit](https://www.nps.gov/lyjo/planyourvisit/index.htm)
+- Texas Parks and Wildlife: [Pedernales Falls State Park](https://tpwd.texas.gov/state-parks/pedernales-falls) and [Inks Lake State Park](https://tpwd.texas.gov/state-parks/inks-lake)
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+- [Freddie Mac Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), December 3, 2026
+
+:::cta
+heading: Thinking about the Hill Country?
+subheading: Compare specific homes, tax units, utilities and property checks before you decide.
+button: Start a conversation
+href: /contact
+:::
+
+## Thinking about the Hill Country?
+
+If you are weighing Marble Falls, Johnson City, or a lake or ranch property nearby, I can pull recent sales for specific homes, check the tax units and exemptions at an address, and list the questions to take to your lender, inspector, and insurance agent. [Contact me](/contact) for a private consult.
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, utility charges, lake levels, and premiums change, and every property is different. Confirm taxes with the appraisal district or a licensed tax professional, loan terms with a licensed lender, coverage with a licensed insurance agent, septic and well conditions with licensed inspectors, and contract rights and deed restrictions with a licensed Texas attorney. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC \#734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC \#440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "houston-vs-austin",
     title: "Houston vs Austin for Homebuyers: 2026 Data Comparison",
@@ -14704,6 +15127,8 @@ Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, 
 
 I closed a nine-acre development assemblage in Southeast Austin that took nine months of due diligence: attorneys, water board meetings, city zoning and planning sessions, soil testing, multiple parcels stitched together from multiple sellers. None of the questions that made or broke that deal appeared on a listing sheet. The same is true for a 12-acre homesite outside Wimberley. The dirt is the easy part. This guide covers the hard parts, with 2026 numbers.
 
+For an in-town comparison before you commit to acreage, my guide to [living in Marble Falls and Johnson City](/blog/living-in-marble-falls-johnson-city-tx) covers home prices, taxes, utilities, lake rules and the property checks that change outside city limits.
+
 ## What Hill Country Land Actually Costs in 2026
 
 Start with the benchmark. The Texas Real Estate Research Center at Texas A&M tracks rural land sales across seven regions, and the Austin, Waco, and Hill Country region set another record in the first quarter of 2026.
@@ -16074,6 +16499,8 @@ Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and i
 The geographic scope here is broad: a corridor that stretches from Dripping Springs and Marble Falls in the east to Fredericksburg, Kerrville, and Llano in the heart of the region, and north through Burnet, Lampasas, and Johnson City. Each submarket has its own pricing logic, buyer profile, and land characteristics. What drives value in Gillespie County is not the same as what drives value in Kerr or Llano County.
 
 This article is a practical guide to understanding how the Texas Hill Country ranch market works: what determines land values, who is buying and why, how transactions actually get done, and what risks are commonly underestimated before closing. Whether you're considering a recreational purchase, an investment acquisition, or a working ranch, the fundamentals here apply.
+
+For buyers also considering a home in town, my guide to [living in Marble Falls and Johnson City](/blog/living-in-marble-falls-johnson-city-tx) compares residential prices, tax bills, monthly payments, utilities and lake due diligence using December 2026 data.
 
 ## Understanding the Structure of the Hill Country Land Market
 

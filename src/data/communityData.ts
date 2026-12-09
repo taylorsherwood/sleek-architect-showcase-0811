@@ -807,7 +807,9 @@ Hill Country estates encompass:
 
 ### Key Areas
 
-The market extends through Hays, Blanco, Gillespie, Llano, Kendall, and Comal counties. Popular corridors include Highway 290 toward Fredericksburg, Highway 281 toward Johnson City, and the Pedernales and Blanco River valleys.`,
+The market extends through Hays, Blanco, Gillespie, Llano, Kendall, and Comal counties. Popular corridors include Highway 290 toward Fredericksburg, Highway 281 toward Johnson City, and the Pedernales and Blanco River valleys.
+
+For an in-town comparison of home prices, property taxes, utilities, lake rules and daily life, read our guide to [living in Marble Falls and Johnson City](/blog/living-in-marble-falls-johnson-city-tx).`,
     lifestyle: `### Connection to the Land
 
 Residents wake to panoramic views, spend mornings riding horses or hiking private trails, and watch spectacular sunsets from their porches. The quality of light, especially during wildflower season, is a constant source of inspiration.

@@ -111,7 +111,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
           <p
             className="mb-4"
             style={{
-              fontFamily: '"Jost", sans-serif',
+              fontFamily: '"Engel Voelkers Text", sans-serif',
               fontSize: "0.6875rem",
               letterSpacing: "0.22em",
               textTransform: "uppercase",
@@ -123,7 +123,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
           </p>
           <h2
             style={{
-              fontFamily: '"Cinzel", serif',
+              fontFamily: '"Engel Voelkers Head", serif',
               fontSize: "clamp(1.5rem, 3.2vw, 2rem)",
               fontWeight: 400,
               letterSpacing: "0.02em",
@@ -136,7 +136,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
           </h2>
           <p
             style={{
-              fontFamily: '"Jost", sans-serif',
+              fontFamily: '"Engel Voelkers Text", sans-serif',
               fontSize: "0.9375rem",
               fontWeight: 300,
               lineHeight: 1.7,
@@ -154,7 +154,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
               role="status"
               aria-live="polite"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.9375rem",
                 fontWeight: 300,
                 lineHeight: 1.7,
@@ -183,7 +183,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
               <label
                 htmlFor={`alert-email-${communitySlug}`}
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.6875rem",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
@@ -203,7 +203,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                 placeholder="name@email.com"
                 autoComplete="email"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "1rem",
                   fontWeight: 300,
                   color: IVORY,
@@ -225,7 +225,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                 type="submit"
                 disabled={status === "submitting"}
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.75rem",
                   letterSpacing: "0.22em",
                   textTransform: "uppercase",
@@ -261,7 +261,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                 <p
                   role="alert"
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.8125rem",
                     fontWeight: 300,
                     color: "rgba(245,243,239,0.85)",

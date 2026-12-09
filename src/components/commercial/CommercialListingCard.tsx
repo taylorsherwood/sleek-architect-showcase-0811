@@ -19,7 +19,7 @@ type CommercialListingCardProps = {
 };
 
 const labelKicker = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.55rem" as const,
   letterSpacing: "0.28em",
   textTransform: "uppercase" as const,
@@ -27,7 +27,7 @@ const labelKicker = {
 };
 
 const locationKicker = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.65rem" as const,
   letterSpacing: "0.3em",
   textTransform: "uppercase" as const,
@@ -35,7 +35,7 @@ const locationKicker = {
 };
 
 const ctaKicker = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.65rem" as const,
   letterSpacing: "0.32em",
   textTransform: "uppercase" as const,
@@ -43,7 +43,7 @@ const ctaKicker = {
 };
 
 const badgeKicker = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.6rem" as const,
   letterSpacing: "0.3em",
   textTransform: "uppercase" as const,
@@ -51,7 +51,7 @@ const badgeKicker = {
 };
 
 const priceKicker = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.65rem" as const,
   letterSpacing: "0.18em",
   textTransform: "uppercase" as const,
@@ -142,7 +142,7 @@ const CommercialListingCard = ({
             <span style={{ ...labelKicker, color: "#b9a06c" }} className="mb-2">
               {meta[0].label}
             </span>
-            <span className="text-sm font-light leading-snug" style={{ color: "#F5F3EF", fontFamily: '"Jost", sans-serif' }}>
+            <span className="text-sm font-light leading-snug" style={{ color: "#F5F3EF", fontFamily: '"Engel Voelkers Text", sans-serif' }}>
               {meta[0].value}
             </span>
           </div>
@@ -150,7 +150,7 @@ const CommercialListingCard = ({
             <span style={{ ...labelKicker, color: "#b9a06c" }} className="mb-2">
               {meta[1].label}
             </span>
-            <span className="text-sm font-light leading-snug" style={{ color: "#F5F3EF", fontFamily: '"Jost", sans-serif' }}>
+            <span className="text-sm font-light leading-snug" style={{ color: "#F5F3EF", fontFamily: '"Engel Voelkers Text", sans-serif' }}>
               {meta[1].value}
             </span>
           </div>
@@ -162,7 +162,7 @@ const CommercialListingCard = ({
         {/* Description */}
         <p
           className="text-sm leading-relaxed font-light mb-7 line-clamp-2 min-h-[2.85rem]"
-          style={{ color: "rgba(245,243,239,0.65)", fontFamily: '"Jost", sans-serif' }}
+          style={{ color: "rgba(245,243,239,0.65)", fontFamily: '"Engel Voelkers Text", sans-serif' }}
         >
           {description}
         </p>

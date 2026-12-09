@@ -80,7 +80,7 @@ const LandRanchMap = () => {
           .setLngLat(coords)
           .setPopup(
             new mapboxgl.Popup({ offset: 14, closeButton: false }).setHTML(
-              `<div style="font-family:'Jost',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#0C0F24;padding:4px 2px;">${name}</div>`
+              `<div style="font-family:'Engel Voelkers Text',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#0C0F24;padding:4px 2px;">${name}</div>`
             )
           )
           .addTo(m);

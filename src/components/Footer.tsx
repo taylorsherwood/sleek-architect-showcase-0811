@@ -5,7 +5,7 @@ import BrokerageLogoBand from "@/components/BrokerageLogoBand";
 import evVillaWhite from "@/assets/ev-villa-white.png.asset.json";
 
 const headingStyle: React.CSSProperties = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "10px",
   letterSpacing: "0.25em",
   textTransform: "uppercase",
@@ -15,7 +15,7 @@ const headingStyle: React.CSSProperties = {
 };
 
 const linkStyle: React.CSSProperties = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontWeight: 300,
   fontSize: "12.5px",
   lineHeight: 1.9,
@@ -32,7 +32,7 @@ type FooterProps = {
 
 const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
   return (
-    <footer data-nav-dark-zone style={{ background: "#0C0F24", fontFamily: '"Jost", sans-serif', fontWeight: 300 }}>
+    <footer data-nav-dark-zone style={{ background: "#0C0F24", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300 }}>
       {/* Newsletter signup — immediately above footer navigation */}
       {showNewsletter && <NewsletterSignup className="py-16 md:py-24" />}
 
@@ -64,7 +64,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                   width={1600} height={664}
                 />
               </Link>
-              <p style={{ fontFamily: '"Jost", sans-serif', fontSize: "11.5px", color: "rgba(255,255,255,0.4)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
+              <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255,255,255,0.4)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}
                 className="text-center mt-4 mb-3">
                 Strategic Austin real estate advisory. Residential, ranch, land, redevelopment, and investment.
               </p>
@@ -72,7 +72,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
               <Link
                 to="/off-market-real-estate-austin"
                 className="transition-colors duration-300 hover:text-white"
-                style={{ fontFamily: '"Jost", sans-serif', fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9a06c", fontWeight: 400 }}
+                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#b9a06c", fontWeight: 400 }}
               >
                 Explore Private Access →
               </Link>
@@ -139,13 +139,13 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
               <div className="mt-5 flex flex-col gap-1.5 items-start">
                 <a href="https://www.linkedin.com/in/taylorsherwood/" target="_blank" rel="noopener noreferrer nofollow"
                   className="inline-flex items-center gap-2 transition-colors duration-300 text-white/55 hover:text-[#b9a06c]"
-                  style={{ fontFamily: '"Jost", sans-serif', fontWeight: 300, fontSize: "11.5px" }}>
+                  style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300, fontSize: "11.5px" }}>
                   <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
                   Taylor Sherwood
                 </a>
                 <a href="https://www.instagram.com/theinvestorbroker" target="_blank" rel="noopener noreferrer nofollow"
                   className="inline-flex items-center gap-2 transition-colors duration-300 text-white/55 hover:text-[#b9a06c]"
-                  style={{ fontFamily: '"Jost", sans-serif', fontWeight: 300, fontSize: "11.5px" }}>
+                  style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300, fontSize: "11.5px" }}>
                   <Instagram className="w-3.5 h-3.5" />
                   @theinvestorbroker
                 </a>
@@ -232,7 +232,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="inline-block hover:text-[#b9a06c] transition-colors duration-300 underline decoration-[#b9a06c]/30 underline-offset-2 hover:decoration-[#b9a06c]"
-                style={{ fontFamily: '"Jost", sans-serif', fontSize: "11.5px", color: "rgba(184,160,109,0.7)", letterSpacing: "0.03em" }}
+                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(184,160,109,0.7)", letterSpacing: "0.03em" }}
               >
                 Information About Brokerage Services (IABS)
               </a>
@@ -241,18 +241,18 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="block hover:text-[#b9a06c] transition-colors duration-300 underline decoration-[#b9a06c]/30 underline-offset-2 hover:decoration-[#b9a06c]"
-                style={{ fontFamily: '"Jost", sans-serif', fontSize: "11.5px", color: "rgba(184,160,109,0.7)", letterSpacing: "0.03em" }}
+                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(184,160,109,0.7)", letterSpacing: "0.03em" }}
               >
                 Texas Real Estate Commission Consumer Protection Notice
               </a>
-              <p style={{ fontFamily: '"Jost", sans-serif', fontSize: "12px", color: "rgba(184,160,109,0.8)", fontWeight: 700 }}>
+              <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "12px", color: "rgba(184,160,109,0.8)", fontWeight: 700 }}>
                 <a href="https://www.evrealestate.com/en/shops/austin" target="_blank" rel="noopener noreferrer" className="hover:text-[#b9a06c] transition-colors duration-300 underline decoration-[#b9a06c]/30 underline-offset-2 hover:decoration-[#b9a06c]">
                   Brokered by Engel & Völkers Austin
                 </a>
                 <span className="block font-normal" style={{ fontSize: "11px", color: "rgba(184,160,109,0.65)" }}>3700 Bee Caves Rd, Ste 102, Austin, TX 78746</span>
               </p>
             </div>
-            <p style={{ fontFamily: '"Jost", sans-serif', fontSize: "10.5px", color: "rgba(255,255,255,0.25)", letterSpacing: "0.05em" }}>
+            <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10.5px", color: "rgba(255,255,255,0.25)", letterSpacing: "0.05em" }}>
               © {new Date().getFullYear()} Echelon Property Group
             </p>
           </div>

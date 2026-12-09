@@ -82,7 +82,7 @@ const LandRanchHomeIntro = () => {
             <p
               className="text-gold mb-6"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.68rem",
                 fontWeight: 500,
                 letterSpacing: "0.34em",
@@ -98,7 +98,7 @@ const LandRanchHomeIntro = () => {
             <h2
               className="font-display font-normal"
               style={{
-                fontFamily: '"Cinzel", serif',
+                fontFamily: '"Engel Voelkers Head", serif',
                 fontSize: "clamp(1.85rem, 3.6vw, 2.85rem)",
                 fontWeight: 400,
                 lineHeight: 1.08,
@@ -107,7 +107,7 @@ const LandRanchHomeIntro = () => {
                 marginBottom: "clamp(20px, 2.2vw, 28px)",
               }}
             >
-            <span style={{ fontStyle: "italic", fontFamily: '"Cinzel", serif' }}>
+            <span style={{ fontStyle: "italic", fontFamily: '"Engel Voelkers Head", serif' }}>
               Beyond
             </span>{" "}
             Luxury Homes
@@ -118,7 +118,7 @@ const LandRanchHomeIntro = () => {
             <p
               className="max-w-[520px]"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontWeight: 300,
                 fontSize: "clamp(0.95rem, 1.05vw, 1.05rem)",
                 lineHeight: 1.75,
@@ -142,7 +142,7 @@ const LandRanchHomeIntro = () => {
                 to="/land-ranch"
                 className="inline-block text-center px-8 py-3.5 transition-all duration-300"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "11px",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
@@ -169,7 +169,7 @@ const LandRanchHomeIntro = () => {
                 to="/land-ranch/hill-country-ranches"
                 className="relative inline-flex items-center text-muted-foreground/50 hover:text-gold transition-colors duration-[450ms] group/link"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "11px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
@@ -215,7 +215,7 @@ const LandRanchHomeIntro = () => {
                   <h4
                     className="font-display text-sm font-medium mb-2 transition-colors duration-300 group-hover:text-gold"
                     style={{
-                      fontFamily: '"Cinzel", serif',
+                      fontFamily: '"Engel Voelkers Head", serif',
                       fontSize: "0.82rem",
                       letterSpacing: "0.14em",
                       textTransform: "uppercase",
@@ -228,7 +228,7 @@ const LandRanchHomeIntro = () => {
                   </h4>
                   <p
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontWeight: 300,
                       fontSize: "0.82rem",
                       lineHeight: 1.65,

@@ -70,7 +70,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
             <h2
               className="text-foreground"
               style={{
-                fontFamily: '"Cinzel", serif',
+                fontFamily: '"Engel Voelkers Head", serif',
                 fontSize: "clamp(1.5rem, 3.5vw, 2.25rem)",
                 fontWeight: 400,
                 letterSpacing: "0.02em",
@@ -83,7 +83,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
             <p
               className="text-foreground/60 text-left"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "clamp(0.9375rem, 1.2vw, 1.0625rem)",
                 fontWeight: 300,
                 lineHeight: 1.7,
@@ -99,7 +99,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                 role="status"
                 aria-live="polite"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.9375rem",
                   fontWeight: 300,
                   lineHeight: 1.7,
@@ -122,7 +122,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                 <label
                   htmlFor="newsletter-email"
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.6875rem",
                     letterSpacing: "0.18em",
                     textTransform: "uppercase",
@@ -142,7 +142,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                   placeholder="name@email.com"
                   autoComplete="email"
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "1rem",
                     fontWeight: 300,
                     color: NAVY,
@@ -161,7 +161,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                   type="submit"
                   disabled={status === "submitting"}
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.6875rem",
                     letterSpacing: "0.18em",
                     textTransform: "uppercase",
@@ -181,7 +181,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                   {status === "submitting" ? "Joining…" : "Join The Echelon Insider →"}
                 </button>
                 {status === "error" && (
-                  <p role="alert" style={{ fontFamily: '"Jost", sans-serif', fontSize: "0.8125rem", fontWeight: 300, color: NAVY, textAlign: "left", margin: "0.5rem 0 0" }}>
+                  <p role="alert" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "0.8125rem", fontWeight: 300, color: NAVY, textAlign: "left", margin: "0.5rem 0 0" }}>
                     We couldn't process your request at this time. Please try again or contact Echelon Property Group directly.
                   </p>
                 )}
@@ -224,7 +224,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
               <div className="relative" style={{ zIndex: 1 }}>
                 <div
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.6875rem",
                     letterSpacing: "0.34em",
                     textTransform: "uppercase",
@@ -242,7 +242,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
 
                 <h2
                   style={{
-                    fontFamily: '"Cinzel", serif',
+                    fontFamily: '"Engel Voelkers Head", serif',
                     fontSize: "clamp(2rem, 4vw, 3.25rem)",
                     fontWeight: 400,
                     letterSpacing: "0.015em",
@@ -256,7 +256,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
 
                 <p
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "clamp(0.9375rem, 1.15vw, 1.0625rem)",
                     fontWeight: 300,
                     lineHeight: 1.75,
@@ -282,7 +282,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                     <li
                       key={b}
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.8125rem",
                         letterSpacing: "0.22em",
                         textTransform: "uppercase",
@@ -307,7 +307,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                     role="status"
                     aria-live="polite"
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontSize: "0.9375rem",
                       fontWeight: 300,
                       lineHeight: 1.75,
@@ -343,7 +343,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                       placeholder="name@email.com"
                       autoComplete="email"
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "1rem",
                         fontWeight: 300,
                         color: NAVY,
@@ -370,7 +370,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                       type="submit"
                       disabled={status === "submitting"}
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.75rem",
                         letterSpacing: "0.26em",
                         textTransform: "uppercase",
@@ -403,7 +403,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                       <p
                         role="alert"
                         style={{
-                          fontFamily: '"Jost", sans-serif',
+                          fontFamily: '"Engel Voelkers Text", sans-serif',
                           fontSize: "0.8125rem",
                           fontWeight: 300,
                           color: NAVY,

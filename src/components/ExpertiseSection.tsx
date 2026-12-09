@@ -82,7 +82,7 @@ const ExpertiseSection = () => {
               <p
                 className="text-gold mb-5"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.75rem",
                   fontWeight: 500,
                   letterSpacing: "0.3em",
@@ -94,7 +94,7 @@ const ExpertiseSection = () => {
               <h2
                 className="font-display font-normal text-architectural"
                 style={{
-                  fontFamily: '"Cinzel", serif',
+                  fontFamily: '"Engel Voelkers Head", serif',
                   fontSize: "clamp(1.75rem, 4vw, 2.5rem)",
                   fontWeight: 400,
                   lineHeight: 1.15,
@@ -179,7 +179,7 @@ const ExpertiseSection = () => {
                   >
                     <p
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.7rem",
                         fontWeight: 500,
                         letterSpacing: "0.25em",
@@ -192,7 +192,7 @@ const ExpertiseSection = () => {
                     </p>
                     <h3
                       style={{
-                        fontFamily: '"Cinzel", serif',
+                        fontFamily: '"Engel Voelkers Head", serif',
                         fontSize: "clamp(1.4rem, 2.4vw, 2rem)",
                         fontWeight: 400,
                         lineHeight: 1.15,
@@ -205,7 +205,7 @@ const ExpertiseSection = () => {
                     </h3>
                     <p
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.95rem",
                         fontWeight: 300,
                         lineHeight: 1.6,
@@ -222,7 +222,7 @@ const ExpertiseSection = () => {
                     <span
                       className="expertise-card__cta inline-flex items-center"
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.75rem",
                         fontWeight: 500,
                         letterSpacing: "0.2em",

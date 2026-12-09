@@ -30,14 +30,14 @@ const commercialLabelStyle = {
   fontSize: "0.6rem" as const,
   letterSpacing: "0.3em",
   textTransform: "uppercase" as const,
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
 };
 
 const commercialCtaStyle = {
   fontSize: "0.6rem" as const,
   letterSpacing: "0.08em",
   textTransform: "uppercase" as const,
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontWeight: 500 as const,
 };
 

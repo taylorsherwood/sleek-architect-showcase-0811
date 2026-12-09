@@ -218,7 +218,7 @@ const TestimonialsSection = () => {
               <p
                 className="text-gold m-0"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.68rem",
                   fontWeight: 500,
                   letterSpacing: "0.34em",
@@ -238,7 +238,7 @@ const TestimonialsSection = () => {
                   position: "absolute",
                   top: "-0.42em",
                   right: "-0.08em",
-                  fontFamily: '"Cinzel", serif',
+                  fontFamily: '"Engel Voelkers Head", serif',
                   fontWeight: 400,
                   fontSize: "clamp(7rem, 11vw, 11rem)",
                   lineHeight: 1,
@@ -255,7 +255,7 @@ const TestimonialsSection = () => {
                 key={`quote-${active}`}
                 className="relative mb-12"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontWeight: 300,
                   fontStyle: "italic",
                   fontSize: "clamp(1.2rem, 1.55vw, 1.55rem)",
@@ -300,7 +300,7 @@ const TestimonialsSection = () => {
                 key={`name-${active}`}
                 className="tsplit-attribution will-change-transform relative"
                 style={{
-                  fontFamily: '"Cinzel", serif',
+                  fontFamily: '"Engel Voelkers Head", serif',
                   fontSize: "0.82rem",
                   fontWeight: 500,
                   letterSpacing: "0.26em",
@@ -318,7 +318,7 @@ const TestimonialsSection = () => {
                 key={`ctx-${active}`}
                 className="tsplit-attribution will-change-transform relative"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.7rem",
                   fontWeight: 400,
                   letterSpacing: "0.22em",
@@ -376,7 +376,7 @@ const TestimonialsSection = () => {
           to="/reviews"
           className="absolute bottom-10 left-1/2 ml-12 lg:ml-16 z-[18] inline-flex items-center text-gold transition-colors duration-[450ms] group/link"
           style={{
-            fontFamily: '"Jost", sans-serif',
+            fontFamily: '"Engel Voelkers Text", sans-serif',
             fontSize: "11px",
             lineHeight: "1.4",
             letterSpacing: "0.18em",
@@ -428,7 +428,7 @@ const TestimonialsSection = () => {
             <h2
               className="font-display font-normal leading-[1.05] tracking-[0.02em]"
               style={{
-                fontFamily: '"Cinzel", serif',
+                fontFamily: '"Engel Voelkers Head", serif',
                 color: "#F5F3EF",
                 fontSize: "clamp(2rem, 5vw, 4.5rem)",
                 textTransform: "uppercase",
@@ -458,7 +458,7 @@ const TestimonialsSection = () => {
           <div className="max-w-[800px] mx-auto text-center relative">
             <div style={{ minHeight: "clamp(220px, 34vw, 300px)", display: "flex", alignItems: "flex-start", justifyContent: "center" }}>
               <p key={active} className="mb-6" style={{
-                fontFamily: '"Jost", sans-serif', fontWeight: 300,
+                fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300,
                 fontSize: "clamp(15px, 1.8vw, 20px)", lineHeight: 1.85, letterSpacing: "0.01em",
                 color: "hsl(var(--foreground) / 0.8)",
                 animation: "fadeUp 0.6s ease both",
@@ -471,14 +471,14 @@ const TestimonialsSection = () => {
             </div>
 
             <p key={`m-name-${active}`} style={{
-              fontFamily: '"Jost", sans-serif', fontSize: "13px", letterSpacing: "0.18em",
+              fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "13px", letterSpacing: "0.18em",
               textTransform: "uppercase", color: "hsl(38 39% 61%)", marginTop: "24px",
               animation: "fadeUp 0.6s ease 0.15s both",
             }}>
               {t.name}
             </p>
             <p key={`m-ctx-${active}`} style={{
-              fontFamily: '"Jost", sans-serif', fontSize: "12px", letterSpacing: "0.12em",
+              fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "12px", letterSpacing: "0.12em",
               textTransform: "uppercase", color: "hsl(var(--muted-foreground))", marginTop: "6px",
               animation: "fadeUp 0.6s ease 0.25s both",
             }}>
@@ -504,7 +504,7 @@ const TestimonialsSection = () => {
               <Link
                 to="/reviews"
                 className="relative inline-flex items-center text-gold transition-colors duration-[450ms] group/link text-right"
-                style={{ fontFamily: '"Jost", sans-serif', fontSize: "11px", lineHeight: "1.4", letterSpacing: "0.12em", textTransform: "uppercase", fontWeight: 400 }}
+                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", lineHeight: "1.4", letterSpacing: "0.12em", textTransform: "uppercase", fontWeight: 400 }}
               >
                 MORE CLIENT EXPERIENCES
                 <span aria-hidden="true" className="ml-1.5 inline-block transition-transform duration-500 ease-out group-hover/link:translate-x-1">→</span>

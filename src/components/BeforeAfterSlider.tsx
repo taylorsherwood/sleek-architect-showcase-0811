@@ -174,7 +174,7 @@ const BeforeAfterSlider = ({
           letterSpacing: "0.22em",
           textTransform: "uppercase" as const,
           lineHeight: 1,
-          fontFamily: '"Jost", sans-serif',
+          fontFamily: '"Engel Voelkers Text", sans-serif',
         }}
       >
         {beforeLabel}
@@ -193,7 +193,7 @@ const BeforeAfterSlider = ({
           letterSpacing: "0.22em",
           textTransform: "uppercase" as const,
           lineHeight: 1,
-          fontFamily: '"Jost", sans-serif',
+          fontFamily: '"Engel Voelkers Text", sans-serif',
         }}
       >
         {afterLabel}

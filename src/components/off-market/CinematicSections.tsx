@@ -23,7 +23,7 @@ const labelStyle = {
   fontSize: "0.6rem" as const,
   letterSpacing: "0.3em",
   textTransform: "uppercase" as const,
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
 };
 
 const THESIS = "The best Austin homes don't get listed. They get introduced.";

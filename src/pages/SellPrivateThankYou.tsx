@@ -38,7 +38,7 @@ const SellPrivateThankYou = () => {
               fontSize: "0.6rem",
               letterSpacing: "0.3em",
               textTransform: "uppercase",
-              fontFamily: '"Jost", sans-serif',
+              fontFamily: '"Engel Voelkers Text", sans-serif',
             }}
           >
             Inquiry Received

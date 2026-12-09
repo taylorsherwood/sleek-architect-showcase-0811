@@ -82,7 +82,7 @@ const labelStyle = {
   fontSize: "0.5rem" as const,
   letterSpacing: "0.2em",
   textTransform: "uppercase" as const,
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
 };
 
 const ListingCardOverlay = ({
@@ -172,7 +172,7 @@ const FeaturedLuxuryListings = () => {
               fontSize: "0.65rem",
               letterSpacing: "0.35em",
               textTransform: "uppercase",
-              fontFamily: '"Jost", sans-serif',
+              fontFamily: '"Engel Voelkers Text", sans-serif',
             }}
           >
             LAST UPDATED: JULY 2026{"\n\n\n\n"}
@@ -224,7 +224,7 @@ const FeaturedLuxuryListings = () => {
                 fontSize: "0.5rem",
                 letterSpacing: "0.25em",
                 textTransform: "uppercase",
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
               }}
             >
               Inquire About Off-Market Listings

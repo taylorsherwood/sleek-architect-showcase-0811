@@ -21,7 +21,7 @@ const ARBORS_URL = `${DEV_URL}/communities/the-arbors`;
 const GOLD = "#b9a06c";
 
 const eyebrowStyle: React.CSSProperties = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontWeight: 500,
   fontSize: "0.7rem",
   letterSpacing: "0.28em",
@@ -29,7 +29,7 @@ const eyebrowStyle: React.CSSProperties = {
 };
 
 const buttonBaseStyle: React.CSSProperties = {
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontWeight: 500,
   fontSize: "0.7rem",
   letterSpacing: "0.24em",
@@ -597,7 +597,7 @@ const Developments = () => {
                   <p
                     className="text-muted-foreground max-w-[180px]"
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontSize: "10.5px",
                       letterSpacing: "0.22em",
                       textTransform: "uppercase",

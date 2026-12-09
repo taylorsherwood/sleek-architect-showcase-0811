@@ -29,7 +29,7 @@ const labelStyle: React.CSSProperties = {
   fontSize: "0.6rem",
   letterSpacing: "0.3em",
   textTransform: "uppercase",
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontWeight: 700,
 };
 
@@ -275,7 +275,7 @@ const LandRanchMarketPage = () => {
                     </p>
                     <p
                       className="text-primary leading-[1.6] text-[1rem]"
-                      style={{ fontFamily: '"Jost", sans-serif' }}
+                      style={{ fontFamily: '"Engel Voelkers Text", sans-serif' }}
                     >
                       {row.value}
                     </p>

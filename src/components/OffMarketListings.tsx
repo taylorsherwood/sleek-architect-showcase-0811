@@ -116,7 +116,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               <p
                 className="text-gold mb-5"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.75rem",
                   fontWeight: 500,
                   letterSpacing: "0.3em",
@@ -128,7 +128,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               <h2
                 className="font-display font-normal text-architectural"
                 style={{
-                  fontFamily: '"Cinzel", serif',
+                  fontFamily: '"Engel Voelkers Head", serif',
                   fontSize: "clamp(1.75rem, 4vw, 2.5rem)",
                   fontWeight: 400,
                   lineHeight: 1.15,
@@ -241,7 +241,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   >
                     <p
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.7rem",
                         fontWeight: 500,
                         letterSpacing: "0.25em",
@@ -254,7 +254,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                     </p>
                     <h3
                       style={{
-                        fontFamily: '"Cinzel", serif',
+                        fontFamily: '"Engel Voelkers Head", serif',
                         fontSize: "clamp(1.4rem, 2.4vw, 2rem)",
                         fontWeight: 400,
                         lineHeight: 1.15,
@@ -267,7 +267,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                     </h3>
                     <p
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.95rem",
                         fontWeight: 300,
                         lineHeight: 1.6,
@@ -282,7 +282,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                     <span
                       className="expertise-card__cta inline-flex items-center"
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.75rem",
                         fontWeight: 500,
                         letterSpacing: "0.2em",
@@ -380,7 +380,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 >
                   <p
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontSize: "0.7rem",
                       fontWeight: 500,
                       letterSpacing: "0.25em",
@@ -393,7 +393,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   </p>
                   <h3
                     style={{
-                      fontFamily: '"Cinzel", serif',
+                      fontFamily: '"Engel Voelkers Head", serif',
                       fontSize: "clamp(1.4rem, 2.4vw, 2rem)",
                       fontWeight: 400,
                       lineHeight: 1.15,
@@ -406,7 +406,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   </h3>
                   <p
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontSize: "0.95rem",
                       fontWeight: 300,
                       lineHeight: 1.6,
@@ -421,7 +421,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   <span
                     className="expertise-card__cta inline-flex items-center"
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontSize: "0.75rem",
                       fontWeight: 500,
                       letterSpacing: "0.2em",
@@ -520,7 +520,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               </span>
               <p
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.7rem",
                   fontWeight: 500,
                   letterSpacing: "0.3em",
@@ -533,7 +533,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               </p>
               <h3
                 style={{
-                  fontFamily: '"Cinzel", serif',
+                  fontFamily: '"Engel Voelkers Head", serif',
                   fontSize: "clamp(1.25rem, 2.6vw, 1.5rem)",
                   color: "#0C0F24",
                   letterSpacing: "0.02em",
@@ -545,7 +545,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               </h3>
               <p
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.875rem",
                   color: "rgba(12,15,36,0.7)",
                   lineHeight: 1.6,
@@ -585,7 +585,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 </p>
               )}
               {error && (
-                <p style={{ color: "#a23a3a", fontSize: "0.8rem", fontFamily: '"Jost", sans-serif' }}>
+                <p style={{ color: "#a23a3a", fontSize: "0.8rem", fontFamily: '"Engel Voelkers Text", sans-serif' }}>
                   {error}
                 </p>
               )}
@@ -607,7 +607,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 />
                 <span
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.8rem",
                     lineHeight: 1.5,
                     color: "rgba(12,15,36,0.7)",
@@ -618,7 +618,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               </label>
               <p
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.7rem",
                   lineHeight: 1.5,
                   color: "rgba(12,15,36,0.5)",
@@ -634,7 +634,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   background: "#0C0F24",
                   color: "#FAFAF8",
                   padding: "14px 24px",
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.75rem",
                   fontWeight: 500,
                   letterSpacing: "0.25em",
@@ -661,7 +661,7 @@ const inputStyle: React.CSSProperties = {
   padding: "12px 14px",
   border: "1px solid rgba(12,15,36,0.2)",
   background: "#fff",
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.9rem",
   color: "#0C0F24",
   outline: "none",

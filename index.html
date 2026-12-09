@@ -57,31 +57,28 @@
     <link rel="dns-prefetch" href="https://em.realscout.com" />
 
     <!-- Self-hosted fonts (all fonts now local — no external Google Fonts requests) -->
-    <!-- Only preload critical above-the-fold fonts (Cinzel for H1, Jost for body) -->
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/cinzel-latin.woff2" crossorigin media="all" />
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/jost-latin.woff2" crossorigin media="all" />
+    <link rel="preload" as="font" type="font/woff" href="/__l5e/assets-v1/d60cfd55-54a2-4082-9714-6d6265793575/EngelVoelkersHead_Rg.woff" crossorigin />
+    <link rel="preload" as="font" type="font/woff" href="/__l5e/assets-v1/f052c71f-dd88-45c6-a344-3c4d0135dc3f/EngelVoelkersText_Lt.woff" crossorigin />
     <!-- fonts.css duplicates the critical @font-face rules already inlined below — load it non-blocking to avoid delaying FCP -->
-    <link rel="stylesheet" href="/fonts/fonts.css" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="/fonts/fonts.css" /></noscript>
 
     <!-- Critical inline CSS for above-the-fold rendering (includes critical @font-face) -->
     <style>
       /* Critical @font-face — covers both 400 and 500 weights used by body/headings */
-      @font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:block;src:url(/fonts/cinzel-latin.woff2) format('woff2')}
-      @font-face{font-family:'Cinzel';font-style:normal;font-weight:500;font-display:block;src:url(/fonts/cinzel-latin.woff2) format('woff2')}
-      @font-face{font-family:'Jost';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/jost-latin.woff2) format('woff2')}
-      @font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/jost-latin.woff2) format('woff2')}
-      @font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/jost-latin.woff2) format('woff2')}
+      @font-face{font-family:'Engel Voelkers Head';font-style:normal;font-weight:400 500;font-display:swap;src:url(/__l5e/assets-v1/d60cfd55-54a2-4082-9714-6d6265793575/EngelVoelkersHead_Rg.woff) format('woff')}
+      @font-face{font-family:'Engel Voelkers Head';font-style:normal;font-weight:600 700;font-display:swap;src:url(/__l5e/assets-v1/774e6946-5faa-41b9-8525-f7a096f36fef/EngelVoelkersHead_Bd.woff) format('woff')}
+      @font-face{font-family:'Engel Voelkers Text';font-style:normal;font-weight:300;font-display:swap;src:url(/__l5e/assets-v1/f052c71f-dd88-45c6-a344-3c4d0135dc3f/EngelVoelkersText_Lt.woff) format('woff')}
+      @font-face{font-family:'Engel Voelkers Text';font-style:normal;font-weight:400 500;font-display:swap;src:url(/__l5e/assets-v1/0144bb8d-8373-4f7e-b5e9-281660db5aee/EngelVoelkersText_Rg.woff) format('woff')}
+      @font-face{font-family:'Engel Voelkers Text';font-style:normal;font-weight:600 700;font-display:swap;src:url(/__l5e/assets-v1/0721bb57-bc88-4bde-b111-fc12c6d7180e/EngelVoelkersText_Bd.woff) format('woff')}
       /* CSS custom properties needed for prerendered hero paint */
       :root{--primary:233 47% 9%;--primary-foreground:40 25% 95%;--background:40 25% 95%;--foreground:233 47% 9%;--secondary:40 25% 95%;--secondary-foreground:233 47% 9%;--warm-cream:40 25% 95%;--gold:41 34% 57%;--muted-foreground:25 4% 42%;--border:30 18% 86%;--ring:233 47% 9%;--radius:0.25rem;--black-soft:233 52% 7%;color-scheme:light only}
       /* Critical base + hero layout (prevents FOUC when main CSS loads async) */
       *,*::before,*::after{box-sizing:border-box}
       html,body{overflow-x:hidden;width:100%;margin:0}
       html[data-route-pending='true'] #root{visibility:hidden}
-      body{font-family:'Jost',sans-serif;font-weight:400;font-size:16px;background:#f6f4f0;color:#0C0F24;-webkit-font-smoothing:antialiased}
+      body{font-family:'Engel Voelkers Text',sans-serif;font-weight:400;font-size:16px;background:#f6f4f0;color:#0C0F24;-webkit-font-smoothing:antialiased}
       img{max-width:100%;height:auto}
-      .font-display{font-family:'Cinzel',serif}
-      h1,h2,h3{font-family:'Cinzel',serif;font-weight:500}
+      .font-display{font-family:'Engel Voelkers Head',serif}
+      h1,h2,h3{font-family:'Engel Voelkers Head',serif;font-weight:500}
       #root{min-height:100vh}
       /* Hero section critical layout */
       .relative{position:relative}.absolute{position:absolute}.overflow-hidden{overflow:hidden}
@@ -116,7 +113,7 @@
       /* Critical nav styles — prevents unstyled link flash (underlined URLs) before main CSS loads */
       a{color:inherit;text-decoration:none}
       button{font-family:inherit;background:none;border:none;padding:0;cursor:pointer;color:inherit}
-      nav{font-family:'Jost',sans-serif}
+      nav{font-family:'Engel Voelkers Text',sans-serif}
       .fixed{position:fixed}.top-0{top:0}.left-0{left:0}.right-0{right:0}
       .z-40{z-index:40}.z-50{z-index:50}
       .h-20{height:5rem}
@@ -251,8 +248,8 @@
     <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=3408564002648259&ev=PageView&noscript=1" /></noscript>
     <div id="root">
       <noscript>
-        <div style="max-width:800px;margin:60px auto;padding:0 24px;font-family:'Jost',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0C0F24">
-          <h1 style="font-family:'Cinzel',Georgia,serif;font-size:2rem;margin-bottom:16px">Echelon Property Group — Austin Luxury Real Estate</h1>
+        <div style="max-width:800px;margin:60px auto;padding:0 24px;font-family:'Engel Voelkers Text',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0C0F24">
+          <h1 style="font-family:'Engel Voelkers Head',Georgia,serif;font-size:2rem;margin-bottom:16px">Echelon Property Group — Austin Luxury Real Estate</h1>
           <p>Austin's premier luxury real estate advisory. Buy, sell, and invest in Austin's finest properties with expert guidance from Taylor Sherwood.</p>
           <nav style="margin:24px 0">
             <a href="/buy" style="margin-right:16px;color:#0C0F24">Buy</a>

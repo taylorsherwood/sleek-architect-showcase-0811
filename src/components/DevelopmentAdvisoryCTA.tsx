@@ -1,7 +1,7 @@
 const DEV_URL = "https://developments.echelonpropertygroup.com";
 
 const LABEL_STYLE: React.CSSProperties = {
-  fontFamily: "var(--font-jost), 'Jost', sans-serif",
+  fontFamily: "var(--font-jost), 'Engel Voelkers Text', sans-serif",
   fontWeight: 500,
   fontSize: "0.7rem",
   letterSpacing: "0.22em",

@@ -113,7 +113,7 @@ const MobileStickyActionBar = () => {
               onClick={onClick(a.key, a.href)}
               className="flex items-center justify-center text-center px-2 py-4 min-h-[56px] text-[#F5F3EF] hover:text-[#b9a06c] active:text-[#b9a06c] transition-colors"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "10.5px",
                 letterSpacing: "0.18em",
                 textTransform: "uppercase",

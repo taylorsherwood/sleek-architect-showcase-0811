@@ -14,9 +14,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['"Cinzel"', 'serif'],
-        sans: ['"Jost"', 'sans-serif'],
-        body: ['"Jost"', 'sans-serif'],
+        display: ['"Engel Voelkers Head"', 'serif'],
+        sans: ['"Engel Voelkers Text"', 'sans-serif'],
+        body: ['"Engel Voelkers Text"', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

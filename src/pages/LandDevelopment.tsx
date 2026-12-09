@@ -34,7 +34,7 @@ const labelStyle: React.CSSProperties = {
   fontSize: "0.6rem",
   letterSpacing: "0.32em",
   textTransform: "uppercase",
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
   fontWeight: 700,
 };
 
@@ -323,7 +323,7 @@ const LandDevelopment = () => {
               <h1
                 className="font-normal leading-[1.06] mb-5 md:mb-7"
                 style={{
-                  fontFamily: "'Cinzel', serif",
+                  fontFamily: "'Engel Voelkers Head', serif",
                   fontSize: "clamp(1.85rem, 4.6vw, 3.6rem)",
                   letterSpacing: "0.005em",
                   textShadow:
@@ -335,7 +335,7 @@ const LandDevelopment = () => {
               <p
                 className="text-white/85 leading-relaxed max-w-2xl mb-7 md:mb-10"
                 style={{
-                  fontFamily: "'Jost', sans-serif",
+                  fontFamily: "'Engel Voelkers Text', sans-serif",
                   fontSize: "clamp(0.98rem, 1.15vw, 1.12rem)",
                   textShadow: "0 1px 2px rgba(0,0,0,0.4)",
                 }}
@@ -377,7 +377,7 @@ const LandDevelopment = () => {
               <h2
                 className="text-foreground font-normal leading-[1.05] mb-8"
                 style={{
-                  fontFamily: "'Cinzel', serif",
+                  fontFamily: "'Engel Voelkers Head', serif",
                   fontSize: "clamp(1.85rem, 4vw, 3.1rem)",
                 }}
               >
@@ -385,7 +385,7 @@ const LandDevelopment = () => {
               </h2>
               <div
                 className="text-foreground/72 leading-[1.75] space-y-5 max-w-xl"
-                style={{ fontFamily: "'Jost', sans-serif", fontSize: "1.04rem" }}
+                style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1.04rem" }}
               >
                 <p>
                   The most valuable opportunities are often identified years
@@ -412,7 +412,7 @@ const LandDevelopment = () => {
                       <p
                         className="text-foreground font-normal leading-[1.05]"
                         style={{
-                          fontFamily: "'Cinzel', serif",
+                          fontFamily: "'Engel Voelkers Head', serif",
                           fontSize: "clamp(1.5rem, 2.6vw, 2.1rem)",
                         }}
                       >
@@ -440,7 +440,7 @@ const LandDevelopment = () => {
             <h2
               className="text-foreground font-normal leading-[1.1] mb-7 md:mb-9"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.4vw, 2.6rem)",
               }}
             >
@@ -448,7 +448,7 @@ const LandDevelopment = () => {
             </h2>
             <div
               className="text-foreground/75 leading-relaxed space-y-5 max-w-2xl"
-              style={{ fontFamily: "'Jost', sans-serif", fontSize: "1.02rem" }}
+              style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1.02rem" }}
             >
               <p>
                 The most valuable development opportunities are often identified
@@ -544,7 +544,7 @@ const LandDevelopment = () => {
             <h2
               className="text-foreground font-normal leading-[1.1]"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.4vw, 2.6rem)",
               }}
             >
@@ -578,7 +578,7 @@ const LandDevelopment = () => {
                   <h3
                     className="font-normal leading-[1.15] mb-3"
                     style={{
-                      fontFamily: "'Cinzel', serif",
+                      fontFamily: "'Engel Voelkers Head', serif",
                       fontSize: "1.15rem",
                     }}
                   >
@@ -592,7 +592,7 @@ const LandDevelopment = () => {
                   <p
                     className="text-white/85 leading-[1.55] max-w-[42ch]"
                     style={{
-                      fontFamily: "'Jost', sans-serif",
+                      fontFamily: "'Engel Voelkers Text', sans-serif",
                       fontSize: "0.88rem",
                     }}
                   >
@@ -618,7 +618,7 @@ const LandDevelopment = () => {
             <h2
               className="text-foreground font-normal leading-[1.1]"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.4vw, 2.6rem)",
               }}
             >
@@ -642,7 +642,7 @@ const LandDevelopment = () => {
                 <h3
                   className="text-foreground font-normal leading-[1.2] mb-3"
                   style={{
-                    fontFamily: "'Cinzel', serif",
+                    fontFamily: "'Engel Voelkers Head', serif",
                     fontSize: "1.2rem",
                   }}
                 >
@@ -656,7 +656,7 @@ const LandDevelopment = () => {
                 <p
                   className="text-foreground/72 leading-[1.6]"
                   style={{
-                    fontFamily: "'Jost', sans-serif",
+                    fontFamily: "'Engel Voelkers Text', sans-serif",
                     fontSize: "0.95rem",
                   }}
                 >
@@ -681,7 +681,7 @@ const LandDevelopment = () => {
               <h2
                 className="text-foreground font-normal leading-[1.1] mb-6"
                 style={{
-                  fontFamily: "'Cinzel', serif",
+                  fontFamily: "'Engel Voelkers Head', serif",
                   fontSize: "clamp(1.55rem, 2.8vw, 2.2rem)",
                 }}
               >
@@ -689,7 +689,7 @@ const LandDevelopment = () => {
               </h2>
               <p
                 className="text-foreground/70 leading-[1.7] max-w-sm"
-                style={{ fontFamily: "'Jost', sans-serif", fontSize: "0.98rem" }}
+                style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "0.98rem" }}
               >
                 The questions that separate disciplined land underwriting from
                 speculation, framed the way institutional capital evaluates a
@@ -721,7 +721,7 @@ const LandDevelopment = () => {
                         <span
                           className="text-foreground font-normal leading-[1.3] flex-1"
                           style={{
-                            fontFamily: "'Cinzel', serif",
+                            fontFamily: "'Engel Voelkers Head', serif",
                             fontSize: "clamp(1rem, 1.3vw, 1.18rem)",
                           }}
                         >
@@ -733,7 +733,7 @@ const LandDevelopment = () => {
                       <p
                         className="text-foreground/72 leading-[1.75] max-w-2xl ml-[3.25rem]"
                         style={{
-                          fontFamily: "'Jost', sans-serif",
+                          fontFamily: "'Engel Voelkers Text', sans-serif",
                           fontSize: "1rem",
                         }}
                       >
@@ -785,7 +785,7 @@ const LandDevelopment = () => {
             <h2
               className="font-normal leading-[1.1] text-white mb-5"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.6vw, 2.8rem)",
               }}
             >
@@ -793,7 +793,7 @@ const LandDevelopment = () => {
             </h2>
             <p
               className="text-white/80 leading-relaxed max-w-xl"
-              style={{ fontFamily: "'Jost', sans-serif", fontSize: "1rem" }}
+              style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1rem" }}
             >
               New highways, power infrastructure, and employment centers are
               redrawing the map of where land becomes investable. The
@@ -817,7 +817,7 @@ const LandDevelopment = () => {
             <h2
               className="font-normal leading-[1.1] mb-6"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.4vw, 2.6rem)",
               }}
             >
@@ -825,7 +825,7 @@ const LandDevelopment = () => {
             </h2>
             <p
               className="text-white/75 leading-relaxed max-w-2xl"
-              style={{ fontFamily: "'Jost', sans-serif", fontSize: "1rem" }}
+              style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1rem" }}
             >
               A view of Central Texas through the lens of infrastructure
               expansion, employment migration, and long-term development
@@ -848,7 +848,7 @@ const LandDevelopment = () => {
                   <h3
                     className="text-white font-normal leading-[1.2]"
                     style={{
-                      fontFamily: "'Cinzel', serif",
+                      fontFamily: "'Engel Voelkers Head', serif",
                       fontSize: "0.98rem",
                     }}
                   >
@@ -858,7 +858,7 @@ const LandDevelopment = () => {
                 <p
                   className="text-white/65 leading-[1.5] pl-8"
                   style={{
-                    fontFamily: "'Jost', sans-serif",
+                    fontFamily: "'Engel Voelkers Text', sans-serif",
                     fontSize: "0.8rem",
                   }}
                 >
@@ -882,7 +882,7 @@ const LandDevelopment = () => {
             <h2
               className="text-foreground font-normal leading-[1.1] mb-6"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.4vw, 2.6rem)",
               }}
             >
@@ -890,7 +890,7 @@ const LandDevelopment = () => {
             </h2>
             <p
               className="text-foreground/70 leading-[1.7] max-w-2xl"
-              style={{ fontFamily: "'Jost', sans-serif", fontSize: "1rem" }}
+              style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1rem" }}
             >
               A research view of the corridors most likely to attract capital,
               entitlements, and infrastructure investment over the next
@@ -928,7 +928,7 @@ const LandDevelopment = () => {
                     <h3
                       className="text-foreground font-normal leading-[1.15] mb-5"
                       style={{
-                        fontFamily: "'Cinzel', serif",
+                        fontFamily: "'Engel Voelkers Head', serif",
                         fontSize: "clamp(1.15rem, 1.35vw, 1.3rem)",
                       }}
                     >
@@ -937,7 +937,7 @@ const LandDevelopment = () => {
                     <p
                       className="text-foreground/72 leading-[1.7] mb-5"
                       style={{
-                        fontFamily: "'Jost', sans-serif",
+                        fontFamily: "'Engel Voelkers Text', sans-serif",
                         fontSize: "0.82rem",
                       }}
                     >
@@ -946,7 +946,7 @@ const LandDevelopment = () => {
                     <p
                       className="text-foreground/55 leading-[1.65] italic"
                       style={{
-                        fontFamily: "'Jost', sans-serif",
+                        fontFamily: "'Engel Voelkers Text', sans-serif",
                         fontSize: "0.78rem",
                       }}
                     >
@@ -971,7 +971,7 @@ const LandDevelopment = () => {
               <h2
                 className="text-foreground font-normal leading-[1.08] mb-5"
                 style={{
-                  fontFamily: "'Cinzel', serif",
+                  fontFamily: "'Engel Voelkers Head', serif",
                   fontSize: "clamp(1.7rem, 3.4vw, 2.7rem)",
                 }}
               >
@@ -996,7 +996,7 @@ const LandDevelopment = () => {
               <div
                 className="text-foreground/72 leading-[1.75] space-y-5 max-w-xl"
                 style={{
-                  fontFamily: "'Jost', sans-serif",
+                  fontFamily: "'Engel Voelkers Text', sans-serif",
                   fontSize: "1.02rem",
                 }}
               >
@@ -1153,7 +1153,7 @@ const LandDevelopment = () => {
                     </p>
                     <p
                       className="text-foreground font-normal whitespace-nowrap"
-                      style={{ fontFamily: "'Cinzel', serif", fontSize: "1.05rem" }}
+                      style={{ fontFamily: "'Engel Voelkers Head', serif", fontSize: "1.05rem" }}
                     >
                       Landowner
                     </p>
@@ -1177,7 +1177,7 @@ const LandDevelopment = () => {
                     </p>
                     <p
                       className="text-foreground font-normal whitespace-nowrap"
-                      style={{ fontFamily: "'Cinzel', serif", fontSize: "1.05rem" }}
+                      style={{ fontFamily: "'Engel Voelkers Head', serif", fontSize: "1.05rem" }}
                     >
                       Investor
                     </p>
@@ -1201,7 +1201,7 @@ const LandDevelopment = () => {
                     <p
                       className="text-foreground whitespace-nowrap"
                       style={{
-                        fontFamily: "'Cinzel', serif",
+                        fontFamily: "'Engel Voelkers Head', serif",
                         fontSize: "1.35rem",
                         fontWeight: 500,
                         letterSpacing: "0.01em",
@@ -1228,7 +1228,7 @@ const LandDevelopment = () => {
                     </p>
                     <p
                       className="text-foreground font-normal whitespace-nowrap"
-                      style={{ fontFamily: "'Cinzel', serif", fontSize: "1.05rem" }}
+                      style={{ fontFamily: "'Engel Voelkers Head', serif", fontSize: "1.05rem" }}
                     >
                       Acquisition &amp; Development
                     </p>
@@ -1253,7 +1253,7 @@ const LandDevelopment = () => {
             <h2
               className="text-foreground font-normal leading-[1.1]"
               style={{
-                fontFamily: "'Cinzel', serif",
+                fontFamily: "'Engel Voelkers Head', serif",
                 fontSize: "clamp(1.6rem, 3.2vw, 2.5rem)",
               }}
             >
@@ -1272,7 +1272,7 @@ const LandDevelopment = () => {
                 <h3
                   className="text-foreground font-normal leading-[1.2] mb-4"
                   style={{
-                    fontFamily: "'Cinzel', serif",
+                    fontFamily: "'Engel Voelkers Head', serif",
                     fontSize: "1.3rem",
                   }}
                 >
@@ -1286,7 +1286,7 @@ const LandDevelopment = () => {
                 <p
                   className="text-foreground/72 leading-[1.7]"
                   style={{
-                    fontFamily: "'Jost', sans-serif",
+                    fontFamily: "'Engel Voelkers Text', sans-serif",
                     fontSize: "0.95rem",
                   }}
                 >
@@ -1311,7 +1311,7 @@ const LandDevelopment = () => {
           <h2
             className="font-normal leading-[1.1] mb-7 max-w-3xl mx-auto"
             style={{
-              fontFamily: "'Cinzel', serif",
+              fontFamily: "'Engel Voelkers Head', serif",
               fontSize: "clamp(1.85rem, 4vw, 3rem)",
             }}
           >
@@ -1319,7 +1319,7 @@ const LandDevelopment = () => {
           </h2>
           <p
             className="text-white/80 leading-relaxed max-w-2xl mx-auto mb-10"
-            style={{ fontFamily: "'Jost', sans-serif", fontSize: "1.05rem" }}
+            style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "1.05rem" }}
           >
             Whether you&rsquo;re exploring development potential, future land
             use, or strategic land acquisition, start with a confidential

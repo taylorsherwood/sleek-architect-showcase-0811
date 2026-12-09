@@ -41,7 +41,7 @@ const ScrollingCredibilityStrip = () => {
       <p
         className="text-center mb-2"
         style={{
-          fontFamily: '"Jost", sans-serif',
+          fontFamily: '"Engel Voelkers Text", sans-serif',
           fontSize: "10px",
           letterSpacing: "0.25em",
           textTransform: "uppercase",

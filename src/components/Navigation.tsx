@@ -120,7 +120,7 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
 
   // Desktop nav item typography
   const desktopLinkStyle: React.CSSProperties = {
-    fontFamily: '"Jost", sans-serif',
+    fontFamily: '"Engel Voelkers Text", sans-serif',
     fontSize: "14.5px",
     letterSpacing: "0.04em",
     fontWeight: 500,
@@ -419,7 +419,7 @@ const DropdownItem = ({
     to={href}
     className="block relative echelon-dropdown-item"
     style={{
-      fontFamily: '"Jost", sans-serif',
+      fontFamily: '"Engel Voelkers Text", sans-serif',
       fontSize: "13.5px",
       fontWeight: 500,
       letterSpacing: "0.01em",
@@ -543,7 +543,7 @@ const ClientPortalButton = () => (
       border: `1px solid ${BRONZE}`,
       background: IVORY,
       color: CHARCOAL,
-      fontFamily: '"Jost", sans-serif',
+      fontFamily: '"Engel Voelkers Text", sans-serif',
       fontSize: "13px",
       fontWeight: 500,
       letterSpacing: "0.04em",

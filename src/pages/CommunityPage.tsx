@@ -717,7 +717,7 @@ const CommunityPage = () => {
                         <h3 className="text-lg font-display font-normal text-foreground group-hover:text-gold transition-colors duration-300 mb-1">
                           {article.title}
                         </h3>
-                        <p className="text-muted-foreground text-sm leading-relaxed" style={{ fontFamily: '"Jost", sans-serif', fontWeight: 300 }}>
+                        <p className="text-muted-foreground text-sm leading-relaxed" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300 }}>
                           {article.description}
                         </p>
                       </div>

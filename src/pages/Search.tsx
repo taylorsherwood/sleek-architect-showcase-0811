@@ -132,7 +132,7 @@ const SearchPage = () => {
                 onClick={() => slowScrollTo("echelon-listings")}
                 className="inline-block text-center px-6 py-[14px] cursor-pointer"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "11px",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
@@ -166,7 +166,7 @@ const SearchPage = () => {
                 onClick={() => slowScrollTo("off-market-access")}
                 className="inline-block text-center px-6 py-[14px] cursor-pointer"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "11px",
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
@@ -260,7 +260,7 @@ const SearchPage = () => {
         <div className="container mx-auto px-6">
           <div className="max-w-6xl mx-auto">
             <div className="mb-16">
-              <p className="text-gold text-center mb-4 font-bold" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif' }}>ECHELON COMMERCIAL PROPERTIES</p>
+              <p className="text-gold text-center mb-4 font-bold" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>ECHELON COMMERCIAL PROPERTIES</p>
               <h2 className="font-display text-2xl md:text-3xl font-light text-foreground text-center mb-4">
                 Current Commercial Listings
               </h2>
@@ -282,16 +282,16 @@ const SearchPage = () => {
                   <p className="text-muted-foreground mb-2 ">Temple, TX</p>
                   <div className="grid grid-cols-2 gap-3 mb-4">
                     <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif' }}>ASSET TYPE</p>
+                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>ASSET TYPE</p>
                       <p className="text-foreground font-medium text-sm ">6-Unit Multifamily</p>
                     </div>
                     <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif' }}>CONDITION</p>
+                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>CONDITION</p>
                       <p className="text-foreground font-medium text-sm ">Recently Renovated</p>
                     </div>
                   </div>
                   <p className="text-muted-foreground text-sm leading-relaxed  mb-4 flex-grow">Recently renovated 6-unit multifamily property in Temple, TX. Contact for pricing and additional details.</p>
-                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
+                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
                 </div>
               </div>
 
@@ -307,16 +307,16 @@ const SearchPage = () => {
                   <p className="text-muted-foreground mb-2 ">Killeen, TX</p>
                   <div className="grid grid-cols-2 gap-3 mb-4">
                     <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif' }}>UNITS</p>
+                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>UNITS</p>
                       <p className="text-foreground font-medium text-sm ">9 Rentable Units</p>
                     </div>
                     <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif' }}>OCCUPANCY</p>
+                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>OCCUPANCY</p>
                       <p className="text-foreground font-medium text-sm ">100% Occupied</p>
                     </div>
                   </div>
                   <p className="text-muted-foreground text-sm leading-relaxed  mb-4 flex-grow">9-unit rental portfolio in Killeen, TX. Fully occupied with a 14% cap rate.</p>
-                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Jost", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
+                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-foreground/70 hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
                 </div>
               </div>
 
@@ -346,7 +346,7 @@ const SearchPage = () => {
                   <p
                     className="mb-5"
                     style={{
-                      fontFamily: '"Jost", sans-serif',
+                      fontFamily: '"Engel Voelkers Text", sans-serif',
                       fontSize: "0.6rem",
                       letterSpacing: "0.35em",
                       textTransform: "uppercase",
@@ -369,7 +369,7 @@ const SearchPage = () => {
                   <p
                     className="mx-auto mb-9"
                     style={{
-                      fontFamily: "'Jost', sans-serif",
+                      fontFamily: "'Engel Voelkers Text', sans-serif",
                       fontWeight: 300,
                       fontSize: "16px",
                       color: "rgba(245, 243, 239, 0.78)",
@@ -388,7 +388,7 @@ const SearchPage = () => {
                       to="/off-market-real-estate-austin"
                       className="inline-block border border-gold bg-gold text-primary-foreground px-10 py-4 hover:bg-white hover:text-gold hover:border-white transition-all duration-500"
                       style={{
-                        fontFamily: '"Jost", sans-serif',
+                        fontFamily: '"Engel Voelkers Text", sans-serif',
                         fontSize: "0.6rem",
                         letterSpacing: "0.25em",
                         textTransform: "uppercase",
@@ -401,7 +401,7 @@ const SearchPage = () => {
                   <p
                     className="mt-8 text-warm-cream/50"
                     style={{
-                      fontFamily: "'Jost', sans-serif',",
+                      fontFamily: "'Engel Voelkers Text', sans-serif',",
                       fontSize: "12px",
                       letterSpacing: "0.05em",
                       fontWeight: 300,
@@ -452,7 +452,7 @@ const SearchPage = () => {
                 to="/reviews"
                 className="inline-block text-gold hover:text-foreground transition-colors duration-300"
                 style={{
-                  fontFamily: '"Jost", sans-serif',
+                  fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.7rem",
                   letterSpacing: "0.25em",
                   textTransform: "uppercase",

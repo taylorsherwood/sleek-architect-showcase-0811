@@ -55,7 +55,7 @@ const labelStyle = {
   fontSize: "0.6rem" as const,
   letterSpacing: "0.3em",
   textTransform: "uppercase" as const,
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
 };
 
 const OffMarketRealEstateAustin = () => {
@@ -225,7 +225,7 @@ const OffMarketRealEstateAustin = () => {
         disabled={loading}
         className="w-full inline-flex items-center justify-center transition-all duration-300 ease-out disabled:opacity-50 active:scale-[0.98] mt-1 text-[0.7rem] md:text-[0.85rem] py-2.5 md:py-3 px-6 md:px-10 tracking-[0.18em] md:tracking-[0.2em]"
         style={{
-          fontFamily: '"Jost", sans-serif',
+          fontFamily: '"Engel Voelkers Text", sans-serif',
           fontWeight: 400,
           textTransform: "uppercase",
           background: "rgba(186, 162, 106, 0.08)",
@@ -358,7 +358,7 @@ const OffMarketRealEstateAustin = () => {
               onClick={scrollToForm}
               className="group inline-flex items-center justify-center transition-colors duration-300 ease-out w-full sm:w-auto"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontWeight: 400,
                 letterSpacing: "0.2em",
                 textTransform: "uppercase",
@@ -425,7 +425,7 @@ const OffMarketRealEstateAustin = () => {
         <div className="container mx-auto px-6 max-w-5xl">
           <p
             className="text-[hsl(var(--gold))] mb-5 text-center"
-            style={{ fontFamily: "var(--font-jost), 'Jost', sans-serif", fontSize: "0.7rem", letterSpacing: "0.32em", textTransform: "uppercase", fontWeight: 500 }}
+            style={{ fontFamily: "var(--font-jost), 'Engel Voelkers Text', sans-serif", fontSize: "0.7rem", letterSpacing: "0.32em", textTransform: "uppercase", fontWeight: 500 }}
           >
             What Private Access Includes
           </p>
@@ -447,7 +447,7 @@ const OffMarketRealEstateAustin = () => {
             <div className="bg-primary p-8 md:p-10">
               <p
                 className="text-[hsl(var(--gold))] mb-3"
-                style={{ fontFamily: "var(--font-jost), 'Jost', sans-serif", fontSize: "0.6rem", letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 500 }}
+                style={{ fontFamily: "var(--font-jost), 'Engel Voelkers Text', sans-serif", fontSize: "0.6rem", letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 500 }}
               >
                 Land & Ranch Advisory
               </p>
@@ -461,7 +461,7 @@ const OffMarketRealEstateAustin = () => {
             <div className="bg-primary p-8 md:p-10">
               <p
                 className="text-[hsl(var(--gold))] mb-3"
-                style={{ fontFamily: "var(--font-jost), 'Jost', sans-serif", fontSize: "0.6rem", letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 500 }}
+                style={{ fontFamily: "var(--font-jost), 'Engel Voelkers Text', sans-serif", fontSize: "0.6rem", letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 500 }}
               >
                 Land Development Advisory
               </p>

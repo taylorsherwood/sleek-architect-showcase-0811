@@ -192,7 +192,7 @@ const ExitIntentModal = () => {
             <p
               className="text-center text-gold mb-4"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.7rem",
                 fontWeight: 500,
                 letterSpacing: "0.32em",
@@ -206,7 +206,7 @@ const ExitIntentModal = () => {
               id="exit-intent-title"
               className="text-center font-display font-normal text-foreground mb-5"
               style={{
-                fontFamily: '"Cinzel", serif',
+                fontFamily: '"Engel Voelkers Head", serif',
                 fontSize: "clamp(1.55rem, 2.6vw, 1.95rem)",
                 lineHeight: 1.2,
                 letterSpacing: "0.02em",
@@ -218,7 +218,7 @@ const ExitIntentModal = () => {
             <p
               className="text-center text-foreground/70 mb-8 mx-auto"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontWeight: 300,
                 fontSize: "0.95rem",
                 lineHeight: 1.7,
@@ -245,7 +245,7 @@ const ExitIntentModal = () => {
                   autoComplete={f.autoComplete}
                   className="w-full bg-transparent text-foreground placeholder:text-foreground/40 focus:outline-none transition-colors duration-300"
                   style={{
-                    fontFamily: '"Jost", sans-serif',
+                    fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.95rem",
                     letterSpacing: "0.02em",
                     padding: "14px 4px",
@@ -267,7 +267,7 @@ const ExitIntentModal = () => {
               {error && (
                 <p
                   className="text-gold text-center"
-                  style={{ fontFamily: '"Jost", sans-serif', fontSize: "0.78rem", letterSpacing: "0.04em" }}
+                  style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "0.78rem", letterSpacing: "0.04em" }}
                 >
                   {error}
                 </p>
@@ -288,7 +288,7 @@ const ExitIntentModal = () => {
               onClick={() => setOpen(false)}
               className="block mx-auto mt-6 text-foreground/40 hover:text-foreground/70 transition-colors duration-300"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.7rem",
                 letterSpacing: "0.18em",
                 textTransform: "uppercase",
@@ -304,7 +304,7 @@ const ExitIntentModal = () => {
             <p
               className="text-gold mb-4"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.7rem",
                 fontWeight: 500,
                 letterSpacing: "0.32em",
@@ -316,7 +316,7 @@ const ExitIntentModal = () => {
             <h3
               className="font-display text-foreground mb-4"
               style={{
-                fontFamily: '"Cinzel", serif',
+                fontFamily: '"Engel Voelkers Head", serif',
                 fontSize: "clamp(1.4rem, 2.4vw, 1.75rem)",
                 lineHeight: 1.25,
                 letterSpacing: "0.02em",
@@ -327,7 +327,7 @@ const ExitIntentModal = () => {
             <p
               className="text-foreground/70 mb-7 mx-auto"
               style={{
-                fontFamily: '"Jost", sans-serif',
+                fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontWeight: 300,
                 fontSize: "0.92rem",
                 lineHeight: 1.7,

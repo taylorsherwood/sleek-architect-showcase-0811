@@ -59,13 +59,13 @@ const StatItem = ({ stat }: { stat: typeof stats[number] }) => {
   return (
     <div ref={ref} className="text-center group/stat">
       <p aria-label={`${stat.prefix}${stat.value}${stat.suffix} ${stat.label}`} style={{
-        fontFamily: '"Cinzel", serif', fontWeight: 400,
+        fontFamily: '"Engel Voelkers Head", serif', fontWeight: 400,
         fontSize: "clamp(48px, 6vw, 80px)", lineHeight: 1, color: "#F5F3EF",
       }}>
         <span className="sr-only">{stat.prefix}{stat.value}{stat.suffix}</span>
         <span aria-hidden="true" className="tabular-nums">{stat.prefix}{count}</span>
         <span style={{
-          fontFamily: '"Cinzel", serif', fontWeight: 400,
+          fontFamily: '"Engel Voelkers Head", serif', fontWeight: 400,
           fontSize: "0.6em", color: "hsl(38 39% 61%)", verticalAlign: "super",
         }} aria-hidden="true">
           {stat.suffix}
@@ -73,7 +73,7 @@ const StatItem = ({ stat }: { stat: typeof stats[number] }) => {
       </p>
       <div className="relative inline-block mt-2 pb-3">
         <p style={{
-          fontFamily: '"Jost", sans-serif', fontWeight: 300,
+          fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300,
           fontSize: "10px", letterSpacing: "0.2em", textTransform: "uppercase",
           color: "#9A9690",
         }}>

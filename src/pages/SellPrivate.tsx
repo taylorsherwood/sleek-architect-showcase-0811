@@ -21,7 +21,7 @@ const eyebrowStyle = {
   fontSize: "0.62rem" as const,
   letterSpacing: "0.32em",
   textTransform: "uppercase" as const,
-  fontFamily: '"Jost", sans-serif',
+  fontFamily: '"Engel Voelkers Text", sans-serif',
 };
 
 const SellPrivate = () => {
@@ -192,7 +192,7 @@ const SellPrivate = () => {
             </p>
             <p
               className="font-semibold tracking-[0.18em] uppercase mb-5 text-[hsl(var(--gold))]"
-              style={{ fontSize: "0.62rem", fontFamily: '"Jost", sans-serif' }}
+              style={{ fontSize: "0.62rem", fontFamily: '"Engel Voelkers Text", sans-serif' }}
             >
               For homeowners who value discretion over exposure.
             </p>
@@ -479,7 +479,7 @@ const SellPrivate = () => {
             </p>
             <p
               className="font-light tracking-[0.18em] uppercase"
-              style={{ fontSize: "0.6rem", color: "hsl(var(--gold))", fontFamily: '"Jost", sans-serif' }}
+              style={{ fontSize: "0.6rem", color: "hsl(var(--gold))", fontFamily: '"Engel Voelkers Text", sans-serif' }}
             >
               All inquiries are handled confidentially.
             </p>

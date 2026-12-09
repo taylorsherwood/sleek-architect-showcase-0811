@@ -184,7 +184,7 @@ const ExpertiseSection = () => {
                         fontWeight: 500,
                         letterSpacing: "0.25em",
                         textTransform: "uppercase",
-                        color: "#303030",
+                        color: "rgba(255,255,255,0.8)",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -197,7 +197,7 @@ const ExpertiseSection = () => {
                         fontWeight: 400,
                         lineHeight: 1.15,
                         letterSpacing: "0.02em",
-                        color: "#F4F4F4",
+                        color: "#FFFFFF",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -209,7 +209,7 @@ const ExpertiseSection = () => {
                         fontSize: "0.95rem",
                         fontWeight: 300,
                         lineHeight: 1.6,
-                        color: "rgba(250, 250, 248, 0.9)",
+                        color: "rgba(255, 255, 255, 0.9)",
                         maxWidth: "400px",
                         marginBottom: "1.5rem",
                         textAlign: "left",
@@ -227,7 +227,7 @@ const ExpertiseSection = () => {
                         fontWeight: 500,
                         letterSpacing: "0.2em",
                         textTransform: "uppercase",
-                        color: "#303030",
+                        color: "#FFFFFF",
                         position: "relative",
                         paddingBottom: "8px",
                         alignSelf: "flex-start",
@@ -244,7 +244,7 @@ const ExpertiseSection = () => {
                             bottom: "-6px",
                             height: "1px",
                             width: "0px",
-                            background: "#303030",
+                            background: "#FFFFFF",
                             transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
                           }}
                         />

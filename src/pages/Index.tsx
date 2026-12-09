@@ -244,7 +244,7 @@ const Index = () => (
 
     <Navigation editorialHome />
     <Hero />
-    <div className="h-12 md:h-20 bg-background" aria-hidden="true" />
+    <div className="h-12 md:h-20 bg-secondary" aria-hidden="true" />
     <SearchSection />
     <div className="h-12 md:h-20 bg-secondary" aria-hidden="true" />
 

@@ -6,7 +6,7 @@ const BrokerageLogoBand = ({ privateSeller = false }: { privateSeller?: boolean 
       src={evEchelonLogo.url}
       alt="Engel & Völkers Echelon Property Group logo"
       title="Brokered by Engel & Völkers Austin"
-      className="w-full max-w-[260px] h-auto object-contain"
+      className="w-full max-w-[173px] h-auto object-contain"
       loading="lazy"
       decoding="async"
       width={1916}

@@ -35,8 +35,8 @@ interface Props {
   dataNote?: string;
 }
 
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
+const NAVY = "#303030";
+const GOLD = "#303030";
 
 const DEFAULT_HERO = "median_sales_price";
 const DEFAULT_SUPPORTING = ["median_days_on_market", "months_of_inventory", "sales_to_list_ratio"];
@@ -307,7 +307,7 @@ export const AgentIntelMarketSnapshot = ({
         className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[420px] md:h-[560px] hidden md:block"
         style={{
           background:
-            "radial-gradient(60% 70% at 50% 18%, rgba(12,15,36,0.045) 0%, rgba(12,15,36,0.018) 38%, rgba(12,15,36,0) 72%)",
+            "radial-gradient(60% 70% at 50% 18%, rgba(0, 0, 0,0.045) 0%, rgba(0, 0, 0,0.018) 38%, rgba(0, 0, 0,0) 72%)",
         }}
       />
 

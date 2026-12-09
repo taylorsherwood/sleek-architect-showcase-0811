@@ -69,7 +69,7 @@ const Connect = () => {
                   style={{
                     fontSize: "2.1rem",
                     letterSpacing: "-0.02em",
-                    color: "hsl(233 50% 9%)",
+                    color: "hsl(0 0% 18.8%)",
                   }}
                 >
                   Taylor Sherwood
@@ -80,7 +80,7 @@ const Connect = () => {
                   style={{
                     width: "40px",
                     height: "1px",
-                    background: "#b9a06c",
+                    background: "#303030",
                   }}
                 />
 
@@ -107,7 +107,7 @@ const Connect = () => {
                     fontWeight: 400,
                     lineHeight: 1.3,
                     marginTop: "1px",
-                    color: "hsl(233 50% 9% / 0.45)",
+                    color: "hsl(0 0% 18.8% / 0.45)",
                   }}
                 >
                   Land&nbsp;·&nbsp;Investment Specialists
@@ -123,9 +123,9 @@ const Connect = () => {
                       aria-label={social.label}
                       className="flex items-center justify-center w-11 h-11 rounded-full"
                       style={{
-                        background: "hsl(233 50% 9% / 0.05)",
-                        border: "1px solid hsl(233 50% 9% / 0.08)",
-                        color: "hsl(233 50% 9% / 0.45)",
+                        background: "hsl(0 0% 18.8% / 0.05)",
+                        border: "1px solid hsl(0 0% 18.8% / 0.08)",
+                        color: "hsl(0 0% 18.8% / 0.45)",
                       }}
                     >
                       <social.icon className="w-[18px] h-[18px]" strokeWidth={1.5} />
@@ -159,7 +159,7 @@ const Connect = () => {
                     style={{
                       fontSize: "11px",
                       letterSpacing: "0.12em",
-                      color: "hsl(233 50% 9% / 0.65)",
+                      color: "hsl(0 0% 18.8% / 0.65)",
                     }}
                   >
                     {card.title}
@@ -170,9 +170,9 @@ const Connect = () => {
           </div>
 
           <div className="flex items-center justify-center gap-3 my-6 px-12">
-            <div className="flex-1 h-px" style={{ background: "linear-gradient(90deg, transparent, #b9a06c)" }} />
-            <div className="w-1.5 h-1.5 rotate-45" style={{ background: "#b9a06c" }} />
-            <div className="flex-1 h-px" style={{ background: "linear-gradient(90deg, #b9a06c, transparent)" }} />
+            <div className="flex-1 h-px" style={{ background: "linear-gradient(90deg, transparent, #303030)" }} />
+            <div className="w-1.5 h-1.5 rotate-45" style={{ background: "#303030" }} />
+            <div className="flex-1 h-px" style={{ background: "linear-gradient(90deg, #303030, transparent)" }} />
           </div>
 
           <nav className="flex flex-col gap-2.5 px-8 mt-2" aria-label="Quick links">
@@ -194,7 +194,7 @@ const Connect = () => {
                   style={{
                     fontSize: "11px",
                     letterSpacing: "0.12em",
-                    color: "hsl(233 50% 9% / 0.65)",
+                    color: "hsl(0 0% 18.8% / 0.65)",
                   }}
                 >
                   {link.label}
@@ -217,8 +217,8 @@ const Connect = () => {
               onClick={() => setBookingOpen(true)}
               className="flex items-center justify-center w-full h-14 rounded-full cursor-pointer"
               style={{
-                background: "hsl(233 50% 9%)",
-                border: "1px solid hsl(233 50% 12%)",
+                background: "hsl(0 0% 18.8%)",
+                border: "1px solid hsl(0 0% 18.8%)",
                 boxShadow: "0 4px 20px hsl(0 0% 0% / 0.1)",
               }}
             >
@@ -250,7 +250,7 @@ const Connect = () => {
               className="flex items-center justify-center w-full h-[52px] rounded-full"
               style={{
                 background: "transparent",
-                border: "1px solid hsl(233 50% 9% / 0.06)",
+                border: "1px solid hsl(0 0% 18.8% / 0.06)",
               }}
             >
               <span
@@ -258,7 +258,7 @@ const Connect = () => {
                 style={{
                   fontSize: "11px",
                   letterSpacing: "0.12em",
-                  color: "hsl(233 50% 9% / 0.65)",
+                  color: "hsl(0 0% 18.8% / 0.65)",
                 }}
               >
                 INFORMATION ABOUT BROKERAGE SERVICES (IABS)
@@ -270,7 +270,7 @@ const Connect = () => {
             <div
               className="w-10 h-px"
               style={{
-                background: "#b9a06c",
+                background: "#303030",
               }}
             />
             <a
@@ -293,7 +293,7 @@ const Connect = () => {
                 fontSize: "8px",
                 letterSpacing: "0.25em",
                 textTransform: "uppercase",
-                color: "hsl(233 50% 9% / 0.4)",
+                color: "hsl(0 0% 18.8% / 0.4)",
               }}
             >
               Brokered by Engel & Völkers Austin · 3700 Bee Caves Rd, Ste 102, Austin, TX 78746

@@ -111,14 +111,14 @@ const LandRanchMarketPage = () => {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(to right, rgba(12,15,36,0.55) 0%, rgba(12,15,36,0.32) 40%, rgba(12,15,36,0.10) 75%, transparent 100%)",
+              "linear-gradient(to right, rgba(0, 0, 0,0.55) 0%, rgba(0, 0, 0,0.32) 40%, rgba(0, 0, 0,0.10) 75%, transparent 100%)",
           }}
         />
         <div
           className="absolute inset-0 sm:hidden"
           style={{
             background:
-              "linear-gradient(to bottom, rgba(12,15,36,0.72) 0%, rgba(12,15,36,0.50) 50%, rgba(12,15,36,0.24) 100%)",
+              "linear-gradient(to bottom, rgba(0, 0, 0,0.72) 0%, rgba(0, 0, 0,0.50) 50%, rgba(0, 0, 0,0.24) 100%)",
           }}
         />
 
@@ -257,7 +257,7 @@ const LandRanchMarketPage = () => {
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[rgba(12,15,36,0.08)] border border-[rgba(12,15,36,0.08)]">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[rgba(0, 0, 0,0.08)] border border-[rgba(0, 0, 0,0.08)]">
                 {[
                   { label: "Median Price Per Acre", value: market.agentIntel.medianPricePerAcre },
                   { label: "Typical Ranch Size", value: market.agentIntel.typicalRanchSize },
@@ -305,7 +305,7 @@ const LandRanchMarketPage = () => {
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10">
                 {market.propertyTypes.map((t) => (
-                  <div key={t} className="border-t border-[rgba(12,15,36,0.18)] pt-6">
+                  <div key={t} className="border-t border-[rgba(0, 0, 0,0.18)] pt-6">
                     <h3 className="font-display text-xl text-architectural mb-3 leading-tight">
                       {t}
                     </h3>
@@ -385,7 +385,7 @@ const LandRanchMarketPage = () => {
       <div className="h-10 md:h-16" aria-hidden="true" />
 
       {/* ── FEATURED OPPORTUNITIES CTA ─────────────────────────────────── */}
-      <section className="py-14 md:py-20 text-white" style={{ background: "#0C0F24" }}>
+      <section className="py-14 md:py-20 text-white" style={{ background: "#303030" }}>
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center">
             <p className="text-gold mb-5" style={labelStyle}>

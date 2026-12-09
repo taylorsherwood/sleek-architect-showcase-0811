@@ -58,10 +58,10 @@ const LeadCapture = () => {
                 <div className="flex flex-col gap-2.5 mb-3">
                   <input type="text" placeholder="Your Name" required value={name} onChange={(e) => setName(e.target.value)}
                     className="w-full px-4 py-3 text-[13px] focus:outline-none transition-all duration-300"
-                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300, background: "#FFFFFF", border: "1px solid rgba(0,0,0,0.1)", borderRadius: "0", color: "#0C0F24" }} />
+                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300, background: "#FFFFFF", border: "1px solid rgba(0,0,0,0.1)", borderRadius: "0", color: "#303030" }} />
                   <input type="email" placeholder="Email Address" required value={email} onChange={(e) => setEmail(e.target.value)}
                     className="w-full px-4 py-3 text-[13px] focus:outline-none transition-all duration-300"
-                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300, background: "#FFFFFF", border: "1px solid rgba(0,0,0,0.1)", borderRadius: "0", color: "#0C0F24" }} />
+                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 300, background: "#FFFFFF", border: "1px solid rgba(0,0,0,0.1)", borderRadius: "0", color: "#303030" }} />
                 </div>
                 {errorMsg && (
                   <p className="text-[12px] text-gold mb-3" style={{ fontFamily: '"Engel Voelkers Text", sans-serif' }}>{errorMsg}</p>
@@ -70,10 +70,10 @@ const LeadCapture = () => {
                   className="w-full py-3 text-white disabled:opacity-50 transition-all duration-[250ms] ease-out hover:-translate-y-[1px] active:translate-y-0"
                   style={{
                     fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", letterSpacing: "0.15em", fontWeight: 400, textTransform: "uppercase",
-                    background: "#0C0F24", borderRadius: "0",
+                    background: "#303030", borderRadius: "0",
                   }}
                   onMouseEnter={(e) => { if (!loading) { e.currentTarget.style.background = "hsl(38 39% 61%)"; }}}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = "#0C0F24"; }}>
+                  onMouseLeave={(e) => { e.currentTarget.style.background = "#303030"; }}>
                   {loading ? "Sending..." : "Unlock Private Access"}
                 </button>
               </form>

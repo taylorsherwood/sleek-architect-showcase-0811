@@ -21,8 +21,8 @@ const MarketBalanceGauge = lazy(() => import("./MarketBalanceGauge"));
  * are available — we never display generic Austin Metro numbers here.
  */
 
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
+const NAVY = "#303030";
+const GOLD = "#303030";
 
 // ---------------------------------------------------------------------------
 // Editable luxury-segment overrides (CMS-style)

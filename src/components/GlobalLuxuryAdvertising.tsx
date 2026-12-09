@@ -240,20 +240,20 @@ const GlobalLuxuryAdvertising = () => {
           />
 
           {/* Dark overlay */}
-          <div className="absolute inset-0 bg-[#0C0F24]/55" />
+          <div className="absolute inset-0 bg-[#262626]/55" />
           {/* Bottom gradient for text contrast */}
-          <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#0C0F24]/70 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#303030]/70 to-transparent" />
           {/* Bottom-right vignette to balance removed logo */}
           <div
             className="absolute bottom-0 right-0 w-2/3 h-2/3 pointer-events-none"
-            style={{ background: "radial-gradient(ellipse at 100% 100%, rgba(12,15,36,0.35) 0%, transparent 70%)" }}
+            style={{ background: "radial-gradient(ellipse at 100% 100%, rgba(0, 0, 0,0.35) 0%, transparent 70%)" }}
           />
         </div>
 
         {/* Subtle left-side text integration gradient */}
         <div
           className="absolute inset-y-0 left-0 w-1/2 z-[1] pointer-events-none"
-          style={{ background: "linear-gradient(90deg, rgba(12,15,36,0.25) 0%, transparent 80%)" }}
+          style={{ background: "linear-gradient(90deg, rgba(0, 0, 0,0.25) 0%, transparent 80%)" }}
         />
 
         {/* Content */}
@@ -285,7 +285,7 @@ const GlobalLuxuryAdvertising = () => {
                   ...revealStyle(hero.visible, 300),
                   width: 48,
                   height: 1,
-                  background: "#b9a06c",
+                  background: "#303030",
                 }}
               />
 

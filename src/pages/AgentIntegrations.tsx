@@ -67,7 +67,7 @@ const AgentIntegrations = () => {
             <button
               type="button"
               onClick={copyUrl}
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0C0F24] text-white text-[12px] tracking-[0.2em] uppercase font-medium hover:bg-[#b9a06c] transition-colors duration-300 rounded"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#262626] text-white text-[12px] tracking-[0.2em] uppercase font-medium hover:bg-[#303030] transition-colors duration-300 rounded"
               aria-label="Copy server URL"
             >
               {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
@@ -91,7 +91,7 @@ const AgentIntegrations = () => {
                 href="https://chatgpt.com/#settings/Connectors/Advanced"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-foreground underline decoration-[#b9a06c]/40 underline-offset-2 hover:decoration-[#b9a06c] transition-colors"
+                className="text-foreground underline decoration-[#303030]/40 underline-offset-2 hover:decoration-[#303030] transition-colors"
               >
                 ChatGPT connector settings
               </a>{" "}
@@ -128,7 +128,7 @@ const AgentIntegrations = () => {
                 href="https://claude.ai/customize/connectors?modal=add-custom-connector"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-foreground underline decoration-[#b9a06c]/40 underline-offset-2 hover:decoration-[#b9a06c] transition-colors"
+                className="text-foreground underline decoration-[#303030]/40 underline-offset-2 hover:decoration-[#303030] transition-colors"
               >
                 Claude's custom connector settings
               </a>

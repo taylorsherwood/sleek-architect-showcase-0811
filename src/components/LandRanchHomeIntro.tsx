@@ -197,17 +197,17 @@ const LandRanchHomeIntro = () => {
                   to={card.to}
                   className="group block p-5 md:p-6 border transition-all duration-500 ease-out hover:-translate-y-[3px]"
                   style={{
-                    borderColor: "rgba(12, 15, 36, 0.08)",
+                    borderColor: "rgba(0, 0, 0, 0.08)",
                     background: "rgba(255,255,255,0.45)",
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.borderColor = "rgba(185, 160, 108, 0.55)";
+                    e.currentTarget.style.borderColor = "rgba(48, 48, 48, 0.55)";
                     e.currentTarget.style.background = "rgba(255,255,255,0.75)";
                     e.currentTarget.style.boxShadow =
-                      "0 12px 32px -12px rgba(12, 15, 36, 0.08)";
+                      "0 12px 32px -12px rgba(0, 0, 0, 0.08)";
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = "rgba(12, 15, 36, 0.08)";
+                    e.currentTarget.style.borderColor = "rgba(0, 0, 0, 0.08)";
                     e.currentTarget.style.background = "rgba(255,255,255,0.45)";
                     e.currentTarget.style.boxShadow = "none";
                   }}

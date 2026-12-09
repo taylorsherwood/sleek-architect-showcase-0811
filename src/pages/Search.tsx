@@ -102,19 +102,19 @@ const SearchPage = () => {
             loading="eager"
             decoding="async"
           />
-          <div className="absolute inset-0 bg-[#0C0F24]/45" />
+          <div className="absolute inset-0 bg-[#262626]/45" />
         </div>
         <div className="relative container mx-auto px-6 pt-4 md:pt-8 lg:pt-10">
           <div className="max-w-xl">
             <p
               className="text-minimal text-gold mb-4 reveal"
-              style={{ textShadow: "0 0 24px rgba(12, 15, 36, 0.85), 0 2px 16px rgba(12, 15, 36, 0.7)" }}
+              style={{ textShadow: "0 0 24px rgba(0, 0, 0, 0.85), 0 2px 16px rgba(0, 0, 0, 0.7)" }}
             >
               AUSTIN REAL ESTATE
             </p>
             <h1
               className="text-3xl sm:text-2xl sm:text-4xl md:text-6xl font-display font-normal text-primary-foreground leading-[1.1] mb-6 reveal"
-              style={{ textShadow: "0 0 40px rgba(12, 15, 36, 0.85), 0 2px 28px rgba(12, 15, 36, 0.75), 0 1px 4px rgba(12, 15, 36, 0.6)" }}
+              style={{ textShadow: "0 0 40px rgba(0, 0, 0, 0.85), 0 2px 28px rgba(0, 0, 0, 0.75), 0 1px 4px rgba(0, 0, 0, 0.6)" }}
             >
               Search All
               <br />
@@ -122,7 +122,7 @@ const SearchPage = () => {
             </h1>
             <p
               className="text-primary-foreground/85 text-lg max-w-lg mb-8 reveal-delayed"
-              style={{ textShadow: "0 0 28px rgba(12, 15, 36, 0.85), 0 2px 18px rgba(12, 15, 36, 0.7)" }}
+              style={{ textShadow: "0 0 28px rgba(0, 0, 0, 0.85), 0 2px 18px rgba(0, 0, 0, 0.7)" }}
             >
               Explore every available home across Austin, from luxury estates to condos, new construction, and investment opportunities.
             </p>
@@ -137,9 +137,9 @@ const SearchPage = () => {
                   letterSpacing: "0.18em",
                   textTransform: "uppercase",
                   fontWeight: 500,
-                  border: "2px solid #b9a06c",
+                  border: "2px solid #303030",
                   color: "#fff",
-                  background: "#b9a06c",
+                  background: "#303030",
                   boxShadow: "0 2px 8px rgba(0,0,0,0.4)",
                   transform: "translateX(0) translateZ(0)",
                   willChange: "transform, box-shadow",
@@ -150,12 +150,12 @@ const SearchPage = () => {
                   e.currentTarget.style.transform = "translateX(3px) translateZ(0)";
                   e.currentTarget.style.background = "#fff";
                   e.currentTarget.style.borderColor = "#fff";
-                  e.currentTarget.style.color = "#b9a06c";
+                  e.currentTarget.style.color = "#303030";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = "translateX(0) translateZ(0)";
-                  e.currentTarget.style.background = "#b9a06c";
-                  e.currentTarget.style.borderColor = "#b9a06c";
+                  e.currentTarget.style.background = "#303030";
+                  e.currentTarget.style.borderColor = "#303030";
                   e.currentTarget.style.color = "#fff";
                 }}
               >
@@ -183,8 +183,8 @@ const SearchPage = () => {
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.transform = "translateX(3px) translateZ(0)";
-                  e.currentTarget.style.background = "#b9a06c";
-                  e.currentTarget.style.borderColor = "#b9a06c";
+                  e.currentTarget.style.background = "#303030";
+                  e.currentTarget.style.borderColor = "#303030";
                   e.currentTarget.style.color = "#fff";
                 }}
                 onMouseLeave={(e) => {
@@ -333,7 +333,7 @@ const SearchPage = () => {
         className="relative overflow-hidden px-6 py-16 md:py-24 scroll-mt-24"
         style={{
           background:
-            "linear-gradient(180deg, hsl(233 50% 9%) 0%, hsl(233 50% 14%) 100%)",
+            "linear-gradient(180deg, hsl(0 0% 18.8%) 0%, hsl(0 0% 18.8%) 100%)",
         }}
       >
         <ScrollReveal>

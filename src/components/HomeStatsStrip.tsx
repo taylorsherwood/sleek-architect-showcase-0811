@@ -60,7 +60,7 @@ const StatItem = ({ stat }: { stat: typeof stats[number] }) => {
     <div ref={ref} className="text-center group/stat">
       <p aria-label={`${stat.prefix}${stat.value}${stat.suffix} ${stat.label}`} style={{
         fontFamily: '"Engel Voelkers Head", serif', fontWeight: 400,
-        fontSize: "clamp(48px, 6vw, 80px)", lineHeight: 1, color: "#F5F3EF",
+        fontSize: "clamp(48px, 6vw, 80px)", lineHeight: 1, color: "#F4F4F4",
       }}>
         <span className="sr-only">{stat.prefix}{stat.value}{stat.suffix}</span>
         <span aria-hidden="true" className="tabular-nums">{stat.prefix}{count}</span>

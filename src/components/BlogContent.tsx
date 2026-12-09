@@ -141,7 +141,7 @@ const renderMarkdownBody = (body: string): string => {
   const flushList = () => {
     if (!listBuf.length) return;
     const items = listBuf.map((l) => `<li class="mb-2 leading-[1.85]">${renderInline(l)}</li>`).join("");
-    out.push(`<ul class="list-disc pl-6 mb-6 space-y-1 text-muted-foreground marker:text-[#b9a06c]">${items}</ul>`);
+    out.push(`<ul class="list-disc pl-6 mb-6 space-y-1 text-muted-foreground marker:text-[#303030]">${items}</ul>`);
     listBuf = [];
   };
 
@@ -150,7 +150,7 @@ const renderMarkdownBody = (body: string): string => {
     const items = olBuf
       .map((l, i) => {
         const num = String(i + 1).padStart(2, "0");
-        return `<li class="grid grid-cols-[auto_1fr] gap-x-6 md:gap-x-8 items-baseline py-5 border-b border-foreground/10 last:border-b-0"><span class="font-cinzel text-base md:text-lg tracking-[0.18em] leading-none" style="color:#b9a06c">${num}</span><div class="leading-[1.85] text-muted-foreground">${renderInline(l)}</div></li>`;
+        return `<li class="grid grid-cols-[auto_1fr] gap-x-6 md:gap-x-8 items-baseline py-5 border-b border-foreground/10 last:border-b-0"><span class="font-cinzel text-base md:text-lg tracking-[0.18em] leading-none" style="color:#303030">${num}</span><div class="leading-[1.85] text-muted-foreground">${renderInline(l)}</div></li>`;
       })
       .join("");
     out.push(`<ol class="list-none p-0 my-8 border-t border-foreground/10">${items}</ol>`);
@@ -264,11 +264,11 @@ const GlanceTable = ({ body }: { body: string }) => {
     <div className="my-12">
       {/* Corridor headers - desktop only */}
       <div className={`hidden lg:grid ${gridColsClass} gap-x-10 pb-5 border-b border-foreground/20`}>
-        <div className="text-minimal uppercase tracking-[0.15em] text-xs whitespace-nowrap" style={{ color: "#b9a06c" }}>
+        <div className="text-minimal uppercase tracking-[0.15em] text-xs whitespace-nowrap" style={{ color: "#303030" }}>
           {header[0]}
         </div>
         {corridorHeaders.map((h, idx) => (
-          <div key={idx} className="text-minimal uppercase tracking-[0.15em] text-xs leading-tight" style={{ color: "#b9a06c" }}>
+          <div key={idx} className="text-minimal uppercase tracking-[0.15em] text-xs leading-tight" style={{ color: "#303030" }}>
             {h}
           </div>
         ))}
@@ -337,7 +337,7 @@ const CompareTable = ({ body, refined = false }: { body: string; refined?: boole
                 key={i}
                 scope="col"
                 className={`text-left align-bottom py-4 px-4 text-minimal uppercase tracking-[0.1em] text-[10.5px] leading-[1.4] ${wide ? (i === 0 ? "min-w-[210px]" : "whitespace-nowrap") : ""}`}
-                style={{ color: i === 0 ? undefined : "#b9a06c" }}
+                style={{ color: i === 0 ? undefined : "#303030" }}
               >
                 {h}
               </th>
@@ -385,7 +385,7 @@ const CompareTable = ({ body, refined = false }: { body: string; refined?: boole
             <dl className="space-y-2">
               {row.slice(1).map((cell, cIdx) => (
                 <div key={cIdx} className="grid grid-cols-[auto_1fr] gap-x-3">
-                  <dt className="text-[11px] uppercase tracking-[0.14em] text-foreground/55 pt-[3px]" style={{ color: "#b9a06c" }}>
+                  <dt className="text-[11px] uppercase tracking-[0.14em] text-foreground/55 pt-[3px]" style={{ color: "#303030" }}>
                     {header[cIdx + 1]}
                   </dt>
                   <dd className="text-[15px] leading-[1.65] text-muted-foreground">
@@ -432,11 +432,11 @@ const Callout = ({ body }: { body: string }) => {
   return (
     <aside
       className={`my-10 border-l-2 pl-6 md:pl-8 py-2 ${extraClass}`}
-      style={{ borderColor: "#b9a06c" }}
+      style={{ borderColor: "#303030" }}
       aria-label={label || "Callout"}
     >
       {label && (
-        <p className="text-minimal uppercase tracking-[0.18em] text-xs mb-4" style={{ color: "#b9a06c" }}>
+        <p className="text-minimal uppercase tracking-[0.18em] text-xs mb-4" style={{ color: "#303030" }}>
           {label}
         </p>
       )}
@@ -447,7 +447,7 @@ const Callout = ({ body }: { body: string }) => {
               key={i}
               className="text-base md:text-lg leading-[1.85] text-foreground/90 flex gap-3"
             >
-              <span className="shrink-0 mt-[0.55em] w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#b9a06c" }} aria-hidden />
+              <span className="shrink-0 mt-[0.55em] w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "#303030" }} aria-hidden />
               <span dangerouslySetInnerHTML={{ __html: renderInline(item.substring(2)) }} />
             </li>
           ))}
@@ -508,14 +508,14 @@ const StatBlock = ({ body }: { body: string }) => {
   return (
     <aside className="my-12 border border-foreground/15 bg-foreground/[0.025] px-6 py-8 md:px-10 md:py-10">
       {title && (
-        <p className="text-minimal uppercase tracking-[0.18em] text-xs mb-5" style={{ color: "#b9a06c" }}>
+        <p className="text-minimal uppercase tracking-[0.18em] text-xs mb-5" style={{ color: "#303030" }}>
           {title}
         </p>
       )}
       <ul className="space-y-3 mb-5">
         {bullets.map((b, i) => (
           <li key={i} className="flex gap-4 text-foreground/85 leading-[1.75] text-base">
-            <span className="h-px w-4 shrink-0 bg-[#b9a06c] mt-[0.7em]" aria-hidden />
+            <span className="h-px w-4 shrink-0 bg-[#303030] mt-[0.7em]" aria-hidden />
             <span dangerouslySetInnerHTML={{ __html: renderInline(b) }} />
           </li>
         ))}
@@ -559,7 +559,7 @@ const SoftCTA = ({ body }: { body: string }) => {
           <Link
             to={href}
             {...extProps}
-            className="inline-block border border-[#b9a06c] text-[#b9a06c] bg-transparent hover:bg-[#b9a06c] hover:text-white uppercase tracking-[0.18em] text-xs px-8 py-4 transition-colors"
+            className="inline-block border border-[#303030] text-[#303030] bg-transparent hover:bg-[#303030] hover:text-white uppercase tracking-[0.18em] text-xs px-8 py-4 transition-colors"
           >
             {buttonLabel}
           </Link>
@@ -577,7 +577,7 @@ const SoftCTA = ({ body }: { body: string }) => {
           {subheading}
         </p>
       )}
-      <Button asChild variant="outline" className="rounded-none border-[#b9a06c] text-[#b9a06c] bg-transparent hover:bg-[#b9a06c] hover:text-white hover:border-[#b9a06c] uppercase tracking-wider text-xs px-8 py-5 transition-colors">
+      <Button asChild variant="outline" className="rounded-none border-[#303030] text-[#303030] bg-transparent hover:bg-[#303030] hover:text-white hover:border-[#303030] uppercase tracking-wider text-xs px-8 py-5 transition-colors">
         <Link to={href} {...extProps}>{buttonLabel}</Link>
       </Button>
     </div>

@@ -81,7 +81,7 @@ export const HomeExploreLinks = () => (
             >
               EXPLORE AUSTIN REAL ESTATE
             </p>
-            <div className="w-6 h-px mx-auto" style={{ background: "#b9a06c" }} />
+            <div className="w-6 h-px mx-auto" style={{ background: "#303030" }} />
           </div>
 
           <div className="hidden sm:grid sm:grid-cols-[1fr_1px_1fr_1px_1fr] gap-x-0 items-start">

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 
-const GOLD = "#b9a06c";
+const GOLD = "#303030";
 
 /** Parses "$1,234", "+10.0%", "95.1%", "5.3" into a sortable number. Falls back to the raw string. */
 const toSortable = (v: string): number | string => {

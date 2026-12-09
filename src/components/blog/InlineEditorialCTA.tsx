@@ -89,7 +89,7 @@ const InlineEditorialCTA = ({ cta, position, category, articleId }: Props) => {
         <Link
           to={cta.href}
           onClick={onClick}
-          className="inline-block border border-[#b9a06c] text-[#b9a06c] bg-transparent hover:bg-[#b9a06c] hover:text-white uppercase tracking-[0.18em] text-xs px-8 py-4 transition-colors"
+          className="inline-block border border-[#303030] text-[#303030] bg-transparent hover:bg-[#303030] hover:text-white uppercase tracking-[0.18em] text-xs px-8 py-4 transition-colors"
         >
           {cta.label}
         </Link>

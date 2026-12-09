@@ -405,7 +405,7 @@ const BillionaireMigration = () => {
                 </Link>
                 <Link
                   to="/connect"
-                  className="inline-block border border-primary text-primary hover:bg-[#0C0F24] hover:text-white hover:border-[#0C0F24] px-10 py-4 transition-colors duration-300"
+                  className="inline-block border border-primary text-primary hover:bg-[#262626] hover:text-white hover:border-[#303030] px-10 py-4 transition-colors duration-300"
                   style={labelStyle}
                 >
                   SCHEDULE A CONSULTATION

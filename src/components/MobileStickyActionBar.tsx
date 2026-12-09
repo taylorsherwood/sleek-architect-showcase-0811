@@ -97,8 +97,8 @@ const MobileStickyActionBar = () => {
         visible ? "translate-y-0 opacity-100" : "translate-y-full opacity-0 pointer-events-none"
       }`}
       style={{
-        background: "#0C0F24",
-        borderTop: "1px solid #b9a06c",
+        background: "#303030",
+        borderTop: "1px solid #303030",
         paddingBottom: "env(safe-area-inset-bottom, 0px)",
       }}
       role="navigation"
@@ -111,7 +111,7 @@ const MobileStickyActionBar = () => {
             <Link
               to={a.href}
               onClick={onClick(a.key, a.href)}
-              className="flex items-center justify-center text-center px-2 py-4 min-h-[56px] text-[#F5F3EF] hover:text-[#b9a06c] active:text-[#b9a06c] transition-colors"
+              className="flex items-center justify-center text-center px-2 py-4 min-h-[56px] text-[#F4F4F4] hover:text-[#303030] active:text-[#303030] transition-colors"
               style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "10.5px",

@@ -109,7 +109,7 @@ const LandPage = () => {
       <section
         className="relative pt-32 pb-20 md:pt-40 md:pb-28"
         style={{
-          background: "linear-gradient(180deg, hsl(233 50% 9%) 0%, hsl(233 50% 14%) 100%)",
+          background: "linear-gradient(180deg, hsl(0 0% 18.8%) 0%, hsl(0 0% 18.8%) 100%)",
         }}
       >
         <div className="container mx-auto px-6">
@@ -330,7 +330,7 @@ const LandPage = () => {
       <section
         className="relative py-24 md:py-32"
         style={{
-          background: "linear-gradient(180deg, hsl(233 50% 9%) 0%, hsl(233 50% 12%) 100%)",
+          background: "linear-gradient(180deg, hsl(0 0% 18.8%) 0%, hsl(0 0% 18.8%) 100%)",
         }}
       >
         <div className="container mx-auto px-6 text-center">

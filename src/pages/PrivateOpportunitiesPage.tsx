@@ -155,7 +155,7 @@ const PrivateOpportunitiesPage = () => {
             </p>
             <Link
               to="/contact"
-              className="inline-block px-10 py-4 text-sm tracking-widest uppercase font-medium bg-[hsl(var(--gold))] text-primary-foreground hover:bg-white hover:text-[#0C0F24] transition-all duration-200 rounded"
+              className="inline-block px-10 py-4 text-sm tracking-widest uppercase font-medium bg-[hsl(var(--gold))] text-primary-foreground hover:bg-white hover:text-[#303030] transition-all duration-200 rounded"
             >
               Schedule a Consultation
             </Link>

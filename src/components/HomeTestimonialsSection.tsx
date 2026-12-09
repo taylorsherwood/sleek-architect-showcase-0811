@@ -213,7 +213,7 @@ const TestimonialsSection = () => {
             >
               <span
                 aria-hidden="true"
-                style={{ display: "block", width: "28px", height: "1px", background: "#b9a06c" }}
+                style={{ display: "block", width: "28px", height: "1px", background: "#303030" }}
               />
               <p
                 className="text-gold m-0"
@@ -242,7 +242,7 @@ const TestimonialsSection = () => {
                   fontWeight: 400,
                   fontSize: "clamp(7rem, 11vw, 11rem)",
                   lineHeight: 1,
-                  color: "#b9a06c",
+                  color: "#303030",
                   opacity: revealed ? 0.12 : 0,
                   transition: "opacity 0.9s ease 0.1s",
                   zIndex: 0,
@@ -287,7 +287,7 @@ const TestimonialsSection = () => {
                 style={{
                   width: "40px",
                   height: "1px",
-                  background: "#b9a06c",
+                  background: "#303030",
                   opacity: revealed ? 1 : 0,
                   marginBottom: "1.5rem",
                   transition: "opacity 0.6s ease 0.25s",
@@ -359,7 +359,7 @@ const TestimonialsSection = () => {
                           style={{
                             width: i === active ? "24px" : "6px",
                             height: "1px",
-                            background: i === active ? "#b9a06c" : "hsl(var(--border))",
+                            background: i === active ? "#303030" : "hsl(var(--border))",
                           }}
                         />
                       </button>
@@ -429,14 +429,14 @@ const TestimonialsSection = () => {
               className="font-display font-normal leading-[1.05] tracking-[0.02em]"
               style={{
                 fontFamily: '"Engel Voelkers Head", serif',
-                color: "#F5F3EF",
+                color: "#F4F4F4",
                 fontSize: "clamp(2rem, 5vw, 4.5rem)",
                 textTransform: "uppercase",
                 textShadow: "0 0 32px rgba(0,0,0,0.55), 0 0 12px rgba(0,0,0,0.45), 0 2px 4px rgba(0,0,0,0.5)",
               }}
             >
               clients first.{" "}
-              <span style={{ color: "#b9a06c" }}>Proven Results.</span>
+              <span style={{ color: "#303030" }}>Proven Results.</span>
             </h2>
           </div>
         </div>

@@ -111,7 +111,7 @@ const MarketIntelligence = () => {
       <Navigation />
       {/* Hero — atmospheric cinematic media behind editorial copy */}
       <MarketIntelHero>
-        <p className="mb-3 md:mb-4 tracking-[0.2em] md:tracking-[0.28em] font-semibold uppercase text-[0.62rem] md:text-[0.7rem]" style={{ color: "#b9a06c", textShadow: "0 1px 8px rgba(0,0,0,0.55)" }}>
+        <p className="mb-3 md:mb-4 tracking-[0.2em] md:tracking-[0.28em] font-semibold uppercase text-[0.62rem] md:text-[0.7rem]" style={{ color: "#303030", textShadow: "0 1px 8px rgba(0,0,0,0.55)" }}>
           Market Intelligence Briefing
         </p>
         <h1 className="text-[2rem] sm:text-4xl md:text-[3.25rem] font-display font-normal mb-4 md:mb-6 leading-[1.08]" style={{ color: "#fbfaf6", textShadow: "0 2px 24px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)" }}>
@@ -219,7 +219,7 @@ const MarketIntelligence = () => {
       </section>
 
       {/* Section 2 — Private Intelligence Report */}
-      <section className="py-16 md:py-20 bg-[#faf9f6] dark:bg-[hsl(38_15%_12%/0.3)] border-y border-border/50" aria-labelledby="private-heading">
+      <section className="py-16 md:py-20 bg-[#F4F4F4] dark:bg-[hsl(38_15%_12%/0.3)] border-y border-border/50" aria-labelledby="private-heading">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
             <header className="mb-10 md:mb-12 max-w-3xl">
@@ -315,7 +315,7 @@ const MarketIntelligence = () => {
       {/* Newsletter is rendered globally in the Footer to avoid duplicate CTAs */}
 
 
-      <section className="py-16 md:py-20 bg-[#faf9f6] dark:bg-[hsl(38_15%_12%/0.3)] border-y border-border/50" aria-labelledby="further-reading">
+      <section className="py-16 md:py-20 bg-[#F4F4F4] dark:bg-[hsl(38_15%_12%/0.3)] border-y border-border/50" aria-labelledby="further-reading">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
             <header className="text-center mb-12 max-w-3xl mx-auto">

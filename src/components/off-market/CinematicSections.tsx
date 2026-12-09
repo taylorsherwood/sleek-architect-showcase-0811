@@ -429,7 +429,7 @@ const CinematicSections = ({ formNode }: Props) => {
             </video>
             <div
               className="absolute inset-0 pointer-events-none"
-              style={{ backgroundColor: "rgba(12, 15, 36, 0.35)" }}
+              style={{ backgroundColor: "rgba(0, 0, 0, 0.35)" }}
             />
             <div
               className="absolute inset-0 pointer-events-none"
@@ -580,7 +580,7 @@ const CinematicSections = ({ formNode }: Props) => {
             className="absolute inset-0 pointer-events-none"
             style={{
               background:
-                "radial-gradient(ellipse at center bottom, rgba(12,15,36,0.35) 0%, rgba(12,15,36,0.12) 35%, rgba(12,15,36,0) 65%)",
+                "radial-gradient(ellipse at center bottom, rgba(0, 0, 0,0.35) 0%, rgba(0, 0, 0,0.12) 35%, rgba(0, 0, 0,0) 65%)",
             }}
           />
           {/* Centered logo (top half visible via parent clip) */}
@@ -609,7 +609,7 @@ const CinematicSections = ({ formNode }: Props) => {
             className="absolute inset-0 pointer-events-none"
             style={{
               background:
-                "radial-gradient(ellipse at center top, rgba(12,15,36,0.35) 0%, rgba(12,15,36,0.12) 35%, rgba(12,15,36,0) 65%)",
+                "radial-gradient(ellipse at center top, rgba(0, 0, 0,0.35) 0%, rgba(0, 0, 0,0.12) 35%, rgba(0, 0, 0,0) 65%)",
             }}
           />
           <img
@@ -629,7 +629,7 @@ const CinematicSections = ({ formNode }: Props) => {
             className="absolute inset-0 pointer-events-none"
             style={{
               background:
-                "radial-gradient(ellipse at center, rgba(12,15,36,0.55) 0%, rgba(12,15,36,0.25) 55%, rgba(12,15,36,0) 100%)",
+                "radial-gradient(ellipse at center, rgba(0, 0, 0,0.55) 0%, rgba(0, 0, 0,0.25) 55%, rgba(0, 0, 0,0) 100%)",
             }}
           />
           <div className="relative flex flex-col items-center justify-center w-full">
@@ -669,14 +669,14 @@ const CinematicSections = ({ formNode }: Props) => {
         {/* Faint dark tint (matches hero) */}
         <div
           className="absolute inset-0 z-10 pointer-events-none"
-          style={{ backgroundColor: "rgba(12, 15, 36, 0.3)" }}
+          style={{ backgroundColor: "rgba(0, 0, 0, 0.3)" }}
         />
         {/* Legibility radial gradient */}
         <div
           className="absolute inset-0 z-10 pointer-events-none"
           style={{
             background:
-              "radial-gradient(ellipse at center, transparent 0%, rgba(12,15,36,0.4) 70%, rgba(12,15,36,0.7) 100%)",
+              "radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0,0.4) 70%, rgba(0, 0, 0,0.7) 100%)",
           }}
         />
         {/* Overlay text */}
@@ -712,14 +712,14 @@ const CinematicSections = ({ formNode }: Props) => {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, hsl(var(--primary)) 0%, rgba(12,15,36,0.5) 30%, rgba(12,15,36,0.45) 70%, hsl(var(--primary)) 100%)",
+                "linear-gradient(180deg, hsl(var(--primary)) 0%, rgba(0, 0, 0,0.5) 30%, rgba(0, 0, 0,0.45) 70%, hsl(var(--primary)) 100%)",
             }}
           />
         </div>
         <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-8">
           <p
             className="bridge-eyebrow mb-6 font-bold opacity-0"
-            style={{ ...labelStyle, color: "#b9a06c" }}
+            style={{ ...labelStyle, color: "#303030" }}
           >
             THE ECHELON INSIDER ADVANTAGE
           </p>
@@ -727,9 +727,9 @@ const CinematicSections = ({ formNode }: Props) => {
             className="bridge-headline font-display font-light text-white leading-[1.05] max-w-[18ch] opacity-0"
             style={{ fontSize: "clamp(2.5rem, 5vw, 5rem)" }}
           >
-            Where Austin's <span style={{ color: "#b9a06c" }}>quietest</span> homes change hands.
+            Where Austin's <span style={{ color: "#303030" }}>quietest</span> homes change hands.
           </h2>
-          <div className="bridge-rule mt-10 h-px bg-[#b9a06c] opacity-0" style={{ width: 0 }} />
+          <div className="bridge-rule mt-10 h-px bg-[#303030] opacity-0" style={{ width: 0 }} />
         </div>
       </section>
 

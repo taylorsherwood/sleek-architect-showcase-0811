@@ -69,17 +69,17 @@ const DevelopmentAdvisoryCTA = ({
             style={{
               ...LABEL_STYLE,
               fontSize: "0.68rem",
-              border: "1px solid #b9a06c",
-              color: "#b9a06c",
+              border: "1px solid #303030",
+              color: "#303030",
               background: "rgba(255,255,255,0.06)",
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.background = "#b9a06c";
+              e.currentTarget.style.background = "#303030";
               e.currentTarget.style.color = "#ffffff";
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.background = "rgba(255,255,255,0.06)";
-              e.currentTarget.style.color = "#b9a06c";
+              e.currentTarget.style.color = "#303030";
             }}
           >
             {cta}

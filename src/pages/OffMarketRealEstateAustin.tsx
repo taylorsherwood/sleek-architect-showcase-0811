@@ -239,7 +239,7 @@ const OffMarketRealEstateAustin = () => {
         onMouseEnter={(e) => {
           if (loading) return;
           e.currentTarget.style.backgroundColor = "#BAA26A";
-          e.currentTarget.style.color = "#0C0F24";
+          e.currentTarget.style.color = "#303030";
         }}
         onMouseLeave={(e) => {
           e.currentTarget.style.backgroundColor = "transparent";
@@ -304,7 +304,7 @@ const OffMarketRealEstateAustin = () => {
             decoding="sync"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0" style={{ backgroundColor: "rgba(12, 15, 36, 0.3)" }} />
+          <div className="absolute inset-0" style={{ backgroundColor: "rgba(0, 0, 0, 0.3)" }} />
           {/* Gradient overlay for text readability */}
           <div
             className="absolute inset-0 pointer-events-none"
@@ -374,7 +374,7 @@ const OffMarketRealEstateAustin = () => {
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.backgroundColor = "#BAA26A";
-                e.currentTarget.style.color = "#0C0F24";
+                e.currentTarget.style.color = "#303030";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.backgroundColor = "transparent";

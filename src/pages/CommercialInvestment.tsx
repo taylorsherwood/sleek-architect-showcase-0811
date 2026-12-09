@@ -416,9 +416,9 @@ const CommercialInvestment = () => {
                 <Link
                   to="/contact"
                   className="cm-kicker inline-block px-8 py-4 transition-colors duration-300"
-                  style={{ background: "#1B1E24", color: "#F7F5F2", border: "1px solid #A68A5B" }}
+                  style={{ background: "#1B1E24", color: "#F4F4F4", border: "1px solid #A68A5B" }}
                   onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(166,138,91,0.12)"; (e.currentTarget as HTMLElement).style.color = "#1B1E24"; }}
-                  onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#1B1E24"; (e.currentTarget as HTMLElement).style.color = "#F7F5F2"; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#1B1E24"; (e.currentTarget as HTMLElement).style.color = "#F4F4F4"; }}
                 >
                   Share Your Investment Criteria
                 </Link>
@@ -548,7 +548,7 @@ const CommercialInvestment = () => {
             <Link
               to="/contact"
               className="cm-kicker inline-block px-10 py-4 transition-colors duration-300"
-              style={{ background: "#252932", color: "#F7F5F2", border: "1px solid #A68A5B" }}
+              style={{ background: "#252932", color: "#F4F4F4", border: "1px solid #A68A5B" }}
               onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(166,138,91,0.14)"; }}
               onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#252932"; }}
             >

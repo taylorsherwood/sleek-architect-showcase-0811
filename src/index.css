@@ -1,4 +1,4 @@
-/* Warm Luxury Ivory Design System */
+/* Engel & Völkers Palette */
 /* Google Fonts loaded async via index.html, no render-blocking @import */
 
 @tailwind base;
@@ -7,13 +7,13 @@
 
 /* Seller-only Engel & Völkers palette; shared chrome remains outside this scope. */
 .ev-sell {
-  --ev-ink: 0 0% 5.098%;
-  --ev-secondary: 0 0% 40%;
+  --ev-ink: 0 0% 18.8%;
+  --ev-secondary: 0 0% 25.1%;
   --ev-paper: 0 0% 100%;
-  --ev-panel: 40 13.043% 95.49%;
-  --ev-marker: 356.4706 94.8498% 45.6863%;
+  --ev-panel: 0 0% 95.7%;
+  --ev-marker: 0 100% 45.1%;
   --ev-rule: 0 0% 83.922%;
-  --ev-photo-overlay: hsl(var(--ev-ink) / .43);
+  --ev-photo-overlay: rgba(0, 0, 0, .43);
   --background: var(--ev-paper);
   --foreground: var(--ev-ink);
   --primary: var(--ev-ink);
@@ -26,7 +26,6 @@
   --accent-foreground: var(--ev-ink);
   --border: var(--ev-rule);
   --ring: var(--ev-ink);
-  --gold: 41 34% 57%;
 }
 
 /* ── Global mobile overflow guard ── */
@@ -37,7 +36,8 @@ html, body {
 
 /* ── Global link hover, gold on hover (excludes buttons/CTAs) ── */
 a:not(button a):not(.cta-luxury):not([class*="bg-"]):not([class*="border-"]):hover {
-  color: hsl(41 34% 57%);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ── Global image safeguards, prevent stretching, ensure sharpness ── */
@@ -77,29 +77,29 @@ realscout-advanced-search {
 realscout-simple-search {
   max-width: 100% !important;
   overflow: visible !important;
-  --rs-bg: hsl(38 21% 95%) !important;
-  --rs-input-bg: hsl(38 21% 95%) !important;
-  --rs-background-color: hsl(38 21% 95%) !important;
-  background: hsl(38 21% 95%) !important;
+  --rs-bg: hsl(0 0% 95.7%) !important;
+  --rs-input-bg: hsl(0 0% 95.7%) !important;
+  --rs-background-color: hsl(0 0% 95.7%) !important;
+  background: hsl(0 0% 95.7%) !important;
 }
 realscout-simple-search::part(input),
 realscout-simple-search::part(search-input),
 realscout-simple-search::part(container) {
-  background: hsl(38 21% 95%) !important;
-  background-color: hsl(38 21% 95%) !important;
+  background: hsl(0 0% 95.7%) !important;
+  background-color: hsl(0 0% 95.7%) !important;
 }
 
 /* Premium framing for the homepage search widget, soft diffused float */
 .search-widget-frame {
-  border: 1px solid rgba(232, 227, 217, 0.6);
+  border: 1px solid rgba(214, 214, 214, 0.6);
   border-radius: 8px;
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.6) inset,
-    0 1px 3px rgba(12, 15, 36, 0.04),
-    0 12px 32px -16px rgba(12, 15, 36, 0.10),
-    0 24px 48px -24px rgba(12, 15, 36, 0.08);
+    0 1px 3px rgba(0, 0, 0, 0.04),
+    0 12px 32px -16px rgba(0, 0, 0, 0.10),
+    0 24px 48px -24px rgba(0, 0, 0, 0.08);
   overflow: visible;
-  background: linear-gradient(to bottom, #FBFAF7 0%, hsl(38 21% 95%) 100%);
+  background: #F4F4F4;
   padding: 6px;
   position: relative;
   z-index: 2;
@@ -107,7 +107,7 @@ realscout-simple-search::part(container) {
 
 /* Subtle tonal background for the search section, soft ivory gradient */
 .search-section {
-  background: linear-gradient(to bottom, #FAFAF8 0%, #F5F3EF 100%);
+  background: #F4F4F4;
 }
 .search-section::before,
 .search-section::after {
@@ -145,8 +145,8 @@ realscout-simple-search::part(container) {
 
 /* ─────────────────────────────────────────────────────────
    Section blending, soft but controlled.
-   Very faint cross-fade between warm-white (#FAF9F6) and
-   ivory (#F5F3EF) sections, plus a near-invisible 1px
+   Very faint cross-fade between warm-white (#F4F4F4) and
+   ivory (#F4F4F4) sections, plus a near-invisible 1px
    anchor line for editorial structure.
    No layout, spacing, or component changes.
    ───────────────────────────────────────────────────────── */
@@ -154,7 +154,7 @@ section {
   position: relative;
 }
 
-/* Warm-white sections, barely-there fade toward ivory */
+/* Section fades removed: hard white / #F4F4F4 edges */
 section.bg-background::before,
 section.bg-background::after {
   content: "";
@@ -167,11 +167,11 @@ section.bg-background::after {
 }
 section.bg-background::before {
   top: 0;
-  background: linear-gradient(to bottom, hsl(38 21% 95% / 0.22) 0%, hsl(38 21% 95% / 0) 100%);
+  display: none;
 }
 section.bg-background::after {
   bottom: 0;
-  background: linear-gradient(to top, hsl(38 21% 95% / 0.22) 0%, hsl(38 21% 95% / 0) 100%);
+  display: none;
 }
 
 /* Disable section fade overlays on Land Development page */
@@ -183,7 +183,7 @@ section.bg-background::after {
 }
 
 
-/* Ivory sections, barely-there fade toward warm white */
+
 section.bg-secondary::before,
 section.bg-secondary::after,
 section.bg-muted::before,
@@ -199,12 +199,12 @@ section.bg-muted::after {
 section.bg-secondary::before,
 section.bg-muted::before {
   top: 0;
-  background: linear-gradient(to bottom, hsl(40 33% 97% / 0.22) 0%, hsl(40 33% 97% / 0) 100%);
+  display: none;
 }
 section.bg-secondary::after,
 section.bg-muted::after {
   bottom: 0;
-  background: linear-gradient(to top, hsl(40 33% 97% / 0.22) 0%, hsl(40 33% 97% / 0) 100%);
+  display: none;
 }
 
 /* Section anchor hairline removed — was producing visible divider lines
@@ -245,67 +245,67 @@ section[class*="bg-navy"]::after {
 
 @layer base {
   :root {
-    /* ── Refined luxury palette, warm ivory system ── */
-    --gold: 41 34% 57%;              /* #b9a06c */
-    --gold-light: 41 35% 76%;        /* #D4C9A8 */
-    --gold-dark: 41 45% 30%;         /* #6F5E2A */
-    --gold-deep: 41 30% 40%;         /* #857548 */
-    --gold-highlight: 41 35% 68%;    /* #C5B88E */
-    --ev-red: 350 83% 42%;           /* #C41230, Engel & Völkers brand red */
+    /* ── Engel & Völkers Palette ── */
+    --gold: 0 0% 18.8%;              /* #303030 */
+    --gold-light: 0 0% 18.8%;        /* #303030 */
+    --gold-dark: 0 0% 18.8%;         /* #303030 */
+    --gold-deep: 0 0% 18.8%;         /* #303030 */
+    --gold-highlight: 0 0% 18.8%;    /* #303030 */
+    --ev-red: 0 100% 45.1%;
 
-    --background: 40 33% 97%;        /* #FAF9F6, warm white (primary) */
-    --foreground: 233 47% 9%;           /* #0C0F24 */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 18.8%;           /* #303030 */
 
     --card: 0 0% 100%;               /* #FFFFFF, clean white cards for contrast */
-    --card-foreground: 233 47% 9%;
+    --card-foreground: 0 0% 18.8%;
 
     --popover: 0 0% 100%;            /* #FFFFFF */
-    --popover-foreground: 233 47% 9%;
+    --popover-foreground: 0 0% 18.8%;
 
-    --primary: 233 47% 9%;              /* #0C0F24 */
-    --primary-foreground: 40 33% 97%; /* #FAF9F6 */
+    --primary: 0 0% 18.8%;              /* #303030 */
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 38 21% 95%;         /* #F5F3EF, ivory (alternating layer) */
-    --secondary-foreground: 233 47% 9%;
+    --secondary: 0 0% 95.7%;         /* #F4F4F4, ivory (alternating layer) */
+    --secondary-foreground: 0 0% 18.8%;
 
-    --muted: 38 21% 95%;             /* #F5F3EF, ivory for muted layers */
-    --muted-foreground: 233 20% 30%; /* #3D4257, readable navy-gray for secondary text */
+    --muted: 0 0% 95.7%;             /* #F4F4F4, ivory for muted layers */
+    --muted-foreground: 0 0% 25.1%;
 
-    --accent: 38 21% 95%;            /* #F5F3EF, ivory accent */
-    --accent-foreground: 233 47% 9%;
+    --accent: 0 0% 95.7%;            /* #F4F4F4, ivory accent */
+    --accent-foreground: 0 0% 18.8%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 30 18% 86%;
+    --border: 0 0% 83.9%;
     --input: 0 0% 100%;              /* #FFFFFF, clean white inputs */
-    --ring: 233 47% 9%;
+    --ring: 0 0% 18.8%;
 
     --radius: 0.25rem;
 
-    --warm-cream: 40 33% 97%;        /* #FAF9F6 */
+    --warm-cream: 0 0% 95.7%;
 
-    --black-soft: 233 47% 9%;           /* #0C0F24 */
-    --black-card: 233 47% 9%;           /* #0C0F24 */
-    --white-warm: 40 25% 95%;        /* #f6f4f0 */
-    --gray-mid: 30 3% 59%;           /* #9A9690 */
-    --gray-dark: 30 3% 28%;          /* #4A4844 */
-    --text-secondary: 25 4% 42%;     /* #6B6864 */
+    --black-soft: 0 0% 18.8%;           /* #303030 */
+    --black-card: 0 0% 18.8%;           /* #303030 */
+    --white-warm: 0 0% 95.7%;
+    --gray-mid: 0 0% 60%;
+    --gray-dark: 0 0% 25.1%;
+    --text-secondary: 0 0% 40%;
 
-    --sidebar-background: 40 25% 95%; /* #f6f4f0 */
-    --sidebar-foreground: 233 47% 9%;
-    --sidebar-primary: 233 47% 9%;
-    --sidebar-primary-foreground: 40 25% 95%; /* #f6f4f0 */
-    --sidebar-accent: 40 25% 95%;
-    --sidebar-accent-foreground: 233 47% 9%;
-    --sidebar-border: 30 18% 86%;
-    --sidebar-ring: 233 47% 9%;
+    --sidebar-background: 0 0% 95.7%;
+    --sidebar-foreground: 0 0% 18.8%;
+    --sidebar-primary: 0 0% 18.8%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 95.7%;
+    --sidebar-accent-foreground: 0 0% 18.8%;
+    --sidebar-border: 0 0% 83.9%;
+    --sidebar-ring: 0 0% 18.8%;
 
     --gradient-hero: none;
     --gradient-overlay: none;
 
-    --shadow-architectural: 0 25px 60px -15px hsl(233 47% 9% / 0.12);
-    --shadow-elegant: 0 8px 30px -12px hsl(233 47% 9% / 0.08);
+    --shadow-architectural: 0 25px 60px -15px hsl(0 0% 18.8% / 0.12);
+    --shadow-elegant: 0 8px 30px -12px hsl(0 0% 18.8% / 0.08);
 
     --transition-smooth: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     --transition-fast: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -470,7 +470,7 @@ section[class*="bg-navy"]::after {
   .hero-cta-gold {
     background: linear-gradient(
       180deg,
-      rgba(210, 182, 125, 0.50) 0%,
+      rgba(48, 48, 48, 0.50) 0%,
       rgba(180, 150, 95, 0.48) 100%
     ) !important;
     border-top: 1px solid rgba(225, 200, 150, 0.38) !important;
@@ -492,7 +492,7 @@ section[class*="bg-navy"]::after {
     background: linear-gradient(
       180deg,
       rgba(215, 188, 130, 0.58) 0%,
-      rgba(185, 155, 100, 0.55) 100%
+      rgba(0, 0, 0, 0.35) 100%
     ) !important;
     border-top: 1px solid rgba(230, 208, 160, 0.48) !important;
     border-left: 1px solid rgba(194, 164, 107, 0.38) !important;
@@ -520,7 +520,7 @@ section[class*="bg-navy"]::after {
   .hero-cta-light:focus {
     background: rgba(245, 243, 239, 0.95) !important;
     border: 1px solid rgba(245, 243, 239, 1) !important;
-    color: #0C0F24 !important;
+    color: #303030 !important;
     transform: translateY(-0.5px) scale(1.015) !important;
     box-shadow: 0 1px 8px -3px rgba(245, 243, 239, 0.06) !important;
   }
@@ -689,7 +689,7 @@ section[class*="bg-navy"]::after {
   .scroll-indicator-line {
     width: 2px;
     height: 52px;
-    background: linear-gradient(180deg, hsl(var(--gold-light) / 1), hsl(var(--gold) / 0.15));
+    background: hsl(var(--gold));
     border-radius: 1px;
     animation: scroll-line 2.2s cubic-bezier(0.25, 0.1, 0.25, 1) infinite;
     box-shadow: 0 0 10px hsl(var(--gold-light) / 0.35);
@@ -768,45 +768,45 @@ section[class*="bg-navy"]::after {
     text-transform: uppercase;
     font-weight: 400;
     padding: 14px 40px;
-    border: 1px solid #b9a06c;
+    border: 1px solid #303030;
     color: hsl(var(--foreground));
     background: transparent;
     transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease, transform 0.16s ease;
     text-decoration: none;
   }
   .cta-luxury:hover {
-    background: #b9a06c;
+    background: #303030;
     color: #fff;
-    border-color: #b9a06c;
+    border-color: #303030;
     transform: translateY(-1px);
   }
   .cta-luxury--ghost {
     border-color: hsl(var(--foreground) / 0.25);
   }
   .cta-luxury--ghost:hover {
-    background: #0C0F24;
+    background: #262626;
     color: #fff;
-    border-color: #0C0F24;
+    border-color: #303030;
   }
   .cta-luxury--on-dark {
     border-color: rgba(245, 243, 239, 0.5);
-    color: #F5F3EF;
+    color: #F4F4F4;
   }
   .cta-luxury--on-dark:hover {
-    background: #b9a06c;
+    background: #303030;
     color: #fff;
-    border-color: #b9a06c;
+    border-color: #303030;
   }
   /* Refined variant: softer border, ivory→gold wash, subtle text darkening */
   .cta-luxury--soft {
     padding: 17px 40px;
-    border-color: rgba(185, 160, 108, 0.55);
+    border-color: rgba(48, 48, 48, 0.55);
     transition: background 0.45s ease, color 0.45s ease, border-color 0.45s ease, transform 0.16s ease;
   }
   .cta-luxury--soft:hover {
-    background: rgba(185, 160, 108, 0.14);
-    color: #0C0F24;
-    border-color: rgba(185, 160, 108, 0.75);
+    background: rgba(48, 48, 48, 0.14);
+    color: #303030;
+    border-color: rgba(48, 48, 48, 0.75);
     transform: none;
   }
 }
@@ -826,10 +826,10 @@ a:hover .community-tile-img,
 
 /* ── Flat gold text, derived from Echelon brand tone ── */
 .gold-metallic-text {
-  color: #b9a06c;
+  color: #303030;
 }
 .gold-metallic-text:hover {
-  color: #b9a06c;
+  color: #303030;
 }
 
 /* ── Reusable gold hover underline ── */
@@ -844,7 +844,7 @@ a:hover .community-tile-img,
   transform: translateX(-50%);
   width: 0;
   height: 1px;
-  background: #b9a06c;
+  background: #303030;
   transition: width 0.5s cubic-bezier(0.25, 1, 0.5, 1);
 }
 .gold-underline-hover:hover::after {
@@ -853,7 +853,7 @@ a:hover .community-tile-img,
 
 /* ── Mapbox popup styling ── */
 .epg-mapbox-popup .mapboxgl-popup-content {
-  background: #faf8f4;
+  background: #F4F4F4;
   border-radius: 12px;
   padding: 16px 20px;
   box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.12);
@@ -873,7 +873,7 @@ a:hover .community-tile-img,
 }
 
 .epg-mapbox-popup .mapboxgl-popup-tip {
-  border-top-color: #faf8f4;
+  border-top-color: #F4F4F4;
 }
 
 .epg-popup-title {
@@ -888,7 +888,7 @@ a:hover .community-tile-img,
 .epg-popup-price {
   font-size: 15px;
   font-weight: 500;
-  color: #b9a06c;
+  color: #303030;
   margin-bottom: 2px;
 }
 
@@ -1051,7 +1051,7 @@ a:hover .community-tile-img,
 }
 
 #soro-blog .soro-blog-article-content a {
-  color: hsl(41 34% 57%) !important;
+  color: hsl(0 0% 18.8%) !important;
 }
 
 #soro-blog .soro-blog-back {
@@ -1145,10 +1145,10 @@ body.hcs-immersive nav.fixed {
    ────────────────────────────────────────────────────────── */
 :root {
   --ls-ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --ls-navy: #0C0F24;
-  --ls-ivory: #F5F3EF;
-  --ls-warm: #FAFAF8;
-  --ls-gold: #b9a06c;
+  --ls-navy: #303030;
+  --ls-ivory: #F4F4F4;
+  --ls-warm: #F4F4F4;
+  --ls-gold: #303030;
 }
 
 /* Slow, restrained Ken Burns on hero media */
@@ -1310,7 +1310,7 @@ body.hcs-immersive nav.fixed {
   width: 100%;
   height: 100%;
   border-radius: 9999px;
-  background-color: #b9a06c;
+  background-color: #303030;
   z-index: -1;
   pointer-events: none;
   transform: translate(-50%, -50%) scale(1);
@@ -1503,8 +1503,8 @@ body.hcs-immersive nav.fixed {
 }
 
 .echelon-dropdown-item:hover {
-  background-color: rgba(185, 160, 108, 0.06);
-  color: #0C0F24 !important;
+  background-color: rgba(48, 48, 48, 0.06);
+  color: #303030 !important;
 }
 .echelon-dropdown-item:hover .echelon-dropdown-bar {
   opacity: 1 !important;
@@ -1547,35 +1547,35 @@ body.hcs-immersive nav.fixed {
   line-height: 1.5;
 }
 .editorial-menu-close { flex-shrink: 0; color: hsl(var(--foreground)); border-radius: 0; }
-.editorial-menu-close:hover { color: #b9a06c; background: transparent; }
+.editorial-menu-close:hover { color: #303030; background: transparent; }
 .editorial-menu-scroll { overflow-y: auto; overscroll-behavior: contain; flex: 1; min-height: 0; }
 .editorial-menu-links { list-style: none; margin: 20px 0; padding: 0; }
 .editorial-menu-line { display: flex; align-items: center; gap: 24px; }
-.editorial-menu-number { font-family: 'Engel Voelkers Text', sans-serif; font-size: 10px; color: #b9a06c; width: 18px; flex-shrink: 0; }
+.editorial-menu-number { font-family: 'Engel Voelkers Text', sans-serif; font-size: 10px; color: #303030; width: 18px; flex-shrink: 0; }
 .editorial-menu-link {
   width: 100%; height: auto; min-height: 53px; padding: 8px 0;
   justify-content: space-between; gap: 16px;
   font-family: 'Engel Voelkers Head', serif; font-size: 25px; font-weight: 400; line-height: 1.4;
   color: hsl(var(--foreground)); border-radius: 0; white-space: normal; text-align: left;
 }
-.editorial-menu-link:hover { background: transparent; color: #b9a06c; }
-.editorial-menu-link[aria-current='page'] { color: #b9a06c; }
-.editorial-menu-link svg { color: #b9a06c; width: 18px; height: 18px; }
+.editorial-menu-link:hover { background: transparent; color: #303030; }
+.editorial-menu-link[aria-current='page'] { color: #303030; }
+.editorial-menu-link svg { color: #303030; width: 18px; height: 18px; }
 .editorial-menu-subsection { padding: 4px 0 18px 42px; }
 .editorial-menu-subsection a {
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
   min-height: 42px; font-family: 'Engel Voelkers Text', sans-serif; font-size: 15px; line-height: 1.5;
   color: hsl(var(--foreground)); transition: color 200ms ease;
 }
-.editorial-menu-subsection a:hover, .editorial-menu-subsection a[aria-current='page'] { color: #b9a06c; }
+.editorial-menu-subsection a:hover, .editorial-menu-subsection a[aria-current='page'] { color: #303030; }
 .editorial-menu-footer {
   border-top: 1px solid hsl(var(--foreground) / .12);
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
   padding: 24px 0 max(24px, env(safe-area-inset-bottom)); font-family: 'Engel Voelkers Text', sans-serif; font-size: 12px;
 }
 .editorial-menu-portal { border-radius: 0; padding: 0; font-weight: 400; color: hsl(var(--foreground)); }
-.editorial-menu-portal:hover { background: transparent; color: #b9a06c; }
-.editorial-menu-portal svg { color: #b9a06c; }
+.editorial-menu-portal:hover { background: transparent; color: #303030; }
+.editorial-menu-portal svg { color: #303030; }
 @keyframes editorial-menu-enter { from { transform: translateX(32px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
 .editorial-menu[data-state='open'] { animation: editorial-menu-enter 300ms ease-out; }
 @media (max-width: 600px) {
@@ -1601,14 +1601,14 @@ body.hcs-immersive nav.fixed {
 .home-advisory-button,
 .home-private-button {
   background: hsl(var(--primary-foreground) / 0.08) !important;
-  border: 1px solid #b9a06c !important;
+  border: 1px solid #303030 !important;
   color: hsl(var(--primary-foreground)) !important;
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   box-shadow: none !important;
 }
 .home-advisory-button:hover,
-.home-private-button:hover { background: #FAFAF8 !important; color: #0C0F24 !important; }
+.home-private-button:hover { background: #F4F4F4 !important; color: #303030 !important; }
 .home-shortcut { gap: 12px; text-decoration: none; }
 .home-community-shade { background: linear-gradient(to top, hsl(var(--primary) / 0.92) 0%, hsl(var(--primary) / 0.6) 40%, hsl(var(--primary) / 0.05) 75%); }
 .home-community-tile:hover .home-community-shade { opacity: 0.85; }
@@ -1638,7 +1638,7 @@ body.hcs-immersive nav.fixed {
   .home-editorial-nav:not(.is-scrolled) { border-bottom-color: transparent !important; backdrop-filter: none !important; }
   .home-editorial-nav:not(.is-scrolled) .nav-surface { background: transparent !important; }
   .home-editorial-nav:not(.is-scrolled) .group.cursor-pointer { color: hsl(var(--primary-foreground)) !important; }
-  .home-editorial-nav:not(.is-scrolled) .group.cursor-pointer:hover { color: #b9a06c !important; }
+  .home-editorial-nav:not(.is-scrolled) .group.cursor-pointer:hover { color: #303030 !important; }
   .home-editorial-nav .group.cursor-pointer { font-size: 12px !important; text-transform: uppercase !important; letter-spacing: 0 !important; }
 }
 @media (max-width: 767px) {
@@ -1660,8 +1660,8 @@ body.hcs-immersive nav.fixed {
   box-shadow: none !important;
 }
 .home-editorial-nav:not(.is-scrolled) .client-portal-btn:hover {
-  background: #FAFAF8 !important;
-  color: #0C0F24 !important;
+  background: #F4F4F4 !important;
+  color: #303030 !important;
 }
 
 /* Homepage neighborhood atlas: clear landscape images and editorial captions. */
@@ -1713,9 +1713,9 @@ body.hcs-immersive nav.fixed {
 .home-deck-copy { transition: opacity 600ms ease; }
 .home-deck-arrow {
   width: 48px; height: 48px; display: inline-flex; align-items: center; justify-content: center;
-  border: 1px solid #b9a06c; color: hsl(var(--foreground)); transition: background 400ms ease, color 400ms ease;
+  border: 1px solid #303030; color: hsl(var(--foreground)); transition: background 400ms ease, color 400ms ease;
 }
-.home-deck-arrow:hover { background: #b9a06c; color: hsl(var(--primary-foreground)); }
+.home-deck-arrow:hover { background: #303030; color: hsl(var(--primary-foreground)); }
 @media (prefers-reduced-motion: reduce) { .home-deck-card, .home-deck-copy { transition: none; } }
 
 /* Text-only counterpart to the homepage community deck. */
@@ -1776,3 +1776,12 @@ body.hcs-immersive nav.fixed {
 @media (prefers-reduced-motion: reduce) {
   .cmc-marker-pulse { animation: none; }
 }
+
+/* ── E&V palette guards: former gold accents on dark surfaces stay legible ── */
+:is(footer, .bg-primary, .bg-foreground, [class*="bg-black"], [class*="bg-[#262626]"], [class*="bg-[#303030]"]):not(.land-ranch-theme *):not(.commercial-theme *) :is(.text-gold, .text-gold-light, .text-gold-dark, .text-gold-highlight) { color: #FFFFFF !important; }
+:is(footer, .bg-primary, [class*="bg-black"]):not(.land-ranch-theme *):not(.commercial-theme *) :is(.border-gold, [class*="border-gold"]) { border-color: rgba(255, 255, 255, 0.6) !important; }
+:is(.bg-gold, .hover\:bg-gold:hover, .group:hover .group-hover\:bg-gold):not(.land-ranch-theme *):not(.commercial-theme *) { color: #FFFFFF !important; }
+footer, section.bg-primary { background-color: #262626 !important; }
+.hero-cta-gold { background: rgba(255, 255, 255, 0.12) !important; border-color: rgba(255, 255, 255, 0.6) !important; color: #FFFFFF !important; }
+.hero-cta-gold:hover { background: #FFFFFF !important; color: #303030 !important; }
+.gauge-dot-pulse, .gauge-dot-pulse::after, .cmc-marker { background-color: #E60000 !important; }

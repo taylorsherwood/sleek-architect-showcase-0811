@@ -103,7 +103,7 @@ const Hero = () => (
 // 2 · ADVISOR ANCHOR
 // ─────────────────────────────────────────────────────────────
 const AdvisorAnchor = () => (
-  <section className="relative bg-[#F3EEE4] py-20 md:py-32">
+  <section className="relative bg-[#F4F4F4] py-20 md:py-32">
     <div className="container mx-auto px-6 md:px-12">
       <div className="grid md:grid-cols-12 gap-12 md:gap-20 items-center max-w-6xl mx-auto">
         <div className="md:col-span-5 md:col-start-1">
@@ -298,7 +298,7 @@ const SixLenses = () => {
     <>
       {/* ── DESKTOP / TABLET: static editorial grid ───────────── */}
       <section
-        className="relative bg-[#F3EEE4] py-20 md:py-28 hidden md:block"
+        className="relative bg-[#F4F4F4] py-20 md:py-28 hidden md:block"
         aria-label="The Six Lenses framework"
       >
         <div className="container mx-auto px-6 md:px-12">
@@ -367,7 +367,7 @@ const SixLenses = () => {
       </section>
 
       {/* ── MOBILE: horizontal swipe carousel ─────────────────── */}
-      <section className="relative bg-[#F3EEE4] py-20 md:hidden">
+      <section className="relative bg-[#F4F4F4] py-20 md:hidden">
         <div className="container mx-auto px-6 mb-8">
           <p className="text-[#8A7450] mb-5" style={label}>
             SIGNATURE FRAMEWORK
@@ -400,7 +400,7 @@ const SixLenses = () => {
           {lenses.map((l) => (
             <article
               key={l.number}
-              className="flex-shrink-0 snap-start w-[82%] bg-[#F3EEE4] py-8 px-6"
+              className="flex-shrink-0 snap-start w-[82%] bg-[#F4F4F4] py-8 px-6"
               style={{ minHeight: "300px" }}
             >
               <div className="flex items-baseline gap-4 mb-5">
@@ -444,7 +444,7 @@ const SixLenses = () => {
 // 5 · REGIONAL MAP (single short caption)
 // ─────────────────────────────────────────────────────────────
 const RegionalMap = () => (
-  <section className="bg-[#F3EEE4] py-20 md:py-28">
+  <section className="bg-[#F4F4F4] py-20 md:py-28">
     <div className="container mx-auto px-6 md:px-12">
       <div className="max-w-2xl mb-10 md:mb-14">
         <p className="text-[#8A7450] mb-5" style={label}>
@@ -470,7 +470,7 @@ const RegionalMap = () => (
 // 6 · QUIET LIFESTYLE FRAME (image + Cinzel pull quote)
 // ─────────────────────────────────────────────────────────────
 const LifestyleQuote = () => (
-  <section className="relative bg-[#F3EEE4] py-24 md:py-32 overflow-hidden">
+  <section className="relative bg-[#F4F4F4] py-24 md:py-32 overflow-hidden">
     <div className="container mx-auto px-6 md:px-12">
       <div className="grid md:grid-cols-12 gap-12 md:gap-16 items-center max-w-6xl mx-auto">
         <div className="md:col-span-7 order-2 md:order-1">
@@ -554,7 +554,7 @@ const AdjacentMarkets = () => {
     .slice(0, 4);
 
   return (
-    <section className="bg-[#F3EEE4] py-20 md:py-28">
+    <section className="bg-[#F4F4F4] py-20 md:py-28">
       <div className="container mx-auto px-6 md:px-12">
         <div className="max-w-2xl mb-12 md:mb-14">
           <p className="text-[#8A7450] mb-5" style={label}>
@@ -605,7 +605,7 @@ const MeetAdvisor = () => (
   <section
     className="relative overflow-hidden"
     style={{
-      background: "#F3EEE4",
+      background: "#F4F4F4",
       paddingTop: "clamp(80px, 10vw, 120px)",
       paddingBottom: "clamp(80px, 10vw, 120px)",
     }}
@@ -762,9 +762,9 @@ const MeetAdvisor = () => (
               <Link
                 to="/sell"
                 className="inline-flex items-center justify-center px-8 py-4 md:px-10 md:py-[1.1rem] transition-colors duration-300 rounded-sm"
-                style={{ ...label, background: "#2F3A2C", color: "#F3EEE4", border: "1px solid #8A7450" }}
+                style={{ ...label, background: "#2F3A2C", color: "#F4F4F4", border: "1px solid #8A7450" }}
                 onMouseEnter={(e) => { e.currentTarget.style.background = "#8A7450"; e.currentTarget.style.color = "#FFFFFF"; }}
-                onMouseLeave={(e) => { e.currentTarget.style.background = "#2F3A2C"; e.currentTarget.style.color = "#F3EEE4"; }}
+                onMouseLeave={(e) => { e.currentTarget.style.background = "#2F3A2C"; e.currentTarget.style.color = "#F4F4F4"; }}
               >
                 Request a Land Evaluation →
               </Link>
@@ -780,7 +780,7 @@ const MeetAdvisor = () => (
 // BARBED WIRE DIVIDER (matches /land-ranch)
 // ─────────────────────────────────────────────────────────────
 const BarbedWireDivider = () => (
-  <section className="bg-[#F3EEE4] py-14 md:py-20" aria-hidden="true">
+  <section className="bg-[#F4F4F4] py-14 md:py-20" aria-hidden="true">
     <div className="container mx-auto px-6">
       <div className="flex items-center justify-center max-w-3xl mx-auto">
         <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#8A7450]/60" />
@@ -823,7 +823,7 @@ const HillCountryExperience = () => {
   const canonical = `/land-ranch/${SLUG}`;
 
   return (
-    <div className="land-ranch-theme min-h-screen" style={{ background: "#F3EEE4" }}>
+    <div className="land-ranch-theme min-h-screen" style={{ background: "#F4F4F4" }}>
       <SEOHead
         title="Texas Hill Country Ranches for Sale | Echelon Property Group"
         description="Hill Country ranches, live water tracts, hunting properties, and legacy acreage across Central Texas. Echelon Property Group advises buyers on Hill Country land."
@@ -852,7 +852,7 @@ const HillCountryExperience = () => {
       <OffMarketBand />
       <AdjacentMarkets />
       <BarbedWireDivider />
-      <div aria-hidden="true" className="bg-[#F3EEE4] h-16 md:h-28" />
+      <div aria-hidden="true" className="bg-[#F4F4F4] h-16 md:h-28" />
 
 
 

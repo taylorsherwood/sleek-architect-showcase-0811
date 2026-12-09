@@ -270,7 +270,7 @@ const ExoticWildlifeVideoBand = () => {
               <p
                 className="text-[11px] md:text-xs tracking-[0.32em] uppercase mb-4 md:mb-6"
                 style={{
-                  color: "#F3EEE4",
+                  color: "#F4F4F4",
                   fontFamily: "'Engel Voelkers Text', sans-serif",
                   textShadow: "0 1px 2px rgba(0,0,0,0.45), 0 2px 14px rgba(0,0,0,0.35)",
                 }}
@@ -387,7 +387,7 @@ const LandRanch = () => {
 
         <div className="relative z-10 flex h-full items-start px-6 pt-24 md:hidden">
           <div className="w-full max-w-[390px]">
-            <p className="mb-3" style={{ ...labelStyle, color: "#F3EEE4", textShadow: "0 1px 2px rgba(0,0,0,0.45)" }}>
+            <p className="mb-3" style={{ ...labelStyle, color: "#F4F4F4", textShadow: "0 1px 2px rgba(0,0,0,0.45)" }}>
               LAND & RANCH
             </p>
 
@@ -428,7 +428,7 @@ const LandRanch = () => {
         <div className="relative z-10 hidden h-full md:flex md:items-center md:pt-0 md:pb-0">
           <div className="container mx-auto px-6 md:px-12 md:-translate-y-16 lg:-translate-y-20">
             <div className="max-w-2xl">
-              <p className="mb-3 md:mb-5" style={{ ...labelStyle, color: "#F3EEE4", textShadow: "0 1px 2px rgba(0,0,0,0.45)" }}>
+              <p className="mb-3 md:mb-5" style={{ ...labelStyle, color: "#F4F4F4", textShadow: "0 1px 2px rgba(0,0,0,0.45)" }}>
                 LAND & RANCH
               </p>
 
@@ -655,7 +655,7 @@ const LandRanch = () => {
                     }}
                   />
                   <div className="absolute inset-x-0 bottom-0 p-7 md:p-8">
-                    <p className="mb-3" style={{ ...labelStyle, fontSize: "0.55rem", color: "#F3EEE4", textShadow: "0 1px 2px rgba(0,0,0,0.4)" }}>
+                    <p className="mb-3" style={{ ...labelStyle, fontSize: "0.55rem", color: "#F4F4F4", textShadow: "0 1px 2px rgba(0,0,0,0.4)" }}>
                       0{i + 1}
                     </p>
 
@@ -1101,7 +1101,7 @@ const LandRanch = () => {
       <section
         className="relative overflow-hidden"
         style={{
-          background: "#F5F3EF",
+          background: "#F4F4F4",
           paddingTop: "clamp(80px, 10vw, 120px)",
           paddingBottom: "clamp(80px, 10vw, 120px)",
         }}
@@ -1297,7 +1297,7 @@ const LandRanch = () => {
                   style={{
                     ...labelStyle,
                     background: "#2F3A2C",
-                    color: "#F5F3EF",
+                    color: "#F4F4F4",
                     border: "1px solid #8A7450",
                   }}
                   onMouseEnter={(e) => {
@@ -1306,7 +1306,7 @@ const LandRanch = () => {
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.background = "#2F3A2C";
-                    e.currentTarget.style.color = "#F5F3EF";
+                    e.currentTarget.style.color = "#F4F4F4";
                   }}
                 >
 
@@ -1425,7 +1425,7 @@ const LandRanch = () => {
 
               {/* Editorial ranch image */}
               <div className="relative mt-10 md:mt-12 md:pr-4">
-                <div className="group overflow-hidden rounded-[4px] aspect-[16/10] bg-[#F5F3EF]">
+                <div className="group overflow-hidden rounded-[4px] aspect-[16/10] bg-[#F4F4F4]">
                   <img
                     src={advisoryRanchImage}
                     alt="Texas Hill Country ranch landscape with oak trees and ridgeline view"
@@ -1437,7 +1437,7 @@ const LandRanch = () => {
 
                 {/* Quote card — slightly overlapping the image */}
                 <figure
-                  className="relative md:absolute md:right-6 md:-bottom-8 md:max-w-[300px] mt-5 md:mt-0 bg-[#FAFAF8] border-l-2 border-[#8A7450] pl-5 pr-5 py-5 shadow-[0_8px_24px_-12px_rgba(47,58,44,0.15)]"
+                  className="relative md:absolute md:right-6 md:-bottom-8 md:max-w-[300px] mt-5 md:mt-0 bg-[#F4F4F4] border-l-2 border-[#8A7450] pl-5 pr-5 py-5 shadow-[0_8px_24px_-12px_rgba(47,58,44,0.15)]"
                 >
                   <blockquote
                     className="font-display text-architectural text-[0.98rem] leading-[1.45] italic"
@@ -1469,7 +1469,7 @@ const LandRanch = () => {
                 ].map(([t, d], i) => (
                   <div
                     key={t}
-                    className="group relative grid grid-cols-[2.75rem_1fr] gap-5 md:gap-7 py-7 md:py-8 px-3 md:px-5 -mx-3 md:-mx-5 transition-colors duration-300 hover:bg-[#FAFAF8]"
+                    className="group relative grid grid-cols-[2.75rem_1fr] gap-5 md:gap-7 py-7 md:py-8 px-3 md:px-5 -mx-3 md:-mx-5 transition-colors duration-300 hover:bg-[#F4F4F4]"
                   >
                     {/* Animated left border on hover */}
                     <span

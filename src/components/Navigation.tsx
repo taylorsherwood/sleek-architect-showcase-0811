@@ -8,10 +8,11 @@ import openingMark from "@/assets/echelon-opening-mark.webp";
 
 const logoMobile = "/images/echelon-property-group-header.webp";
 const evMark = evLogoAsset.url;
+import evHeaderLogo from "@/assets/engel-voelkers-logo-2023.svg.asset.json";
 
-const BRONZE = "#b9a06c";
+const BRONZE = "#303030";
 const IVORY = "#FAF7F1";
-const CHARCOAL = "#0C0F24";
+const CHARCOAL = "#303030";
 
 interface NavChild {
   href: string;
@@ -137,7 +138,7 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
       className={`fixed top-0 left-0 right-0 z-50 h-32 md:h-28 lg:h-[6.5rem] ${editorialHome ? `home-editorial-nav ${pastHero ? "is-scrolled" : ""}` : ""}`}
       style={{
         overflow: "visible",
-        borderBottom: "1px solid rgba(12, 15, 36, 0.06)",
+        borderBottom: "1px solid rgba(0, 0, 0, 0.06)",
         WebkitBackdropFilter: "blur(6px)",
         backdropFilter: "blur(6px)",
       }}
@@ -193,11 +194,11 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             />
           </span>
           <img
-            src={evMark}
+            src={evHeaderLogo.url}
             alt="Brokered by Engel & Völkers Austin"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "46px", maxWidth: "112px", aspectRatio: "664 / 276", transform: "translateX(58px)" }}
+            style={{ height: "46px", maxWidth: "112px", aspectRatio: "580 / 250", transform: "translateX(58px)" }}
             loading="eager"
             decoding="async"
             width={664}
@@ -508,10 +509,10 @@ const DesktopDropdown = ({
       <div
         ref={ref}
         style={{
-          background: "#FAFAF8",
+          background: "#F4F4F4",
           borderRadius: "8px",
           padding: "6px 0",
-          boxShadow: "0 1px 2px rgba(12,15,36,0.02), 0 2px 8px -4px rgba(12,15,36,0.04)",
+          boxShadow: "0 1px 2px rgba(0, 0, 0,0.02), 0 2px 8px -4px rgba(0, 0, 0,0.04)",
           border: "1px solid #ECE8DF",
           minWidth: "220px",
           maxWidth: "300px",
@@ -552,17 +553,17 @@ const ClientPortalButton = () => (
       textTransform: "none",
       transition:
         "background 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease",
-      boxShadow: "0 1px 2px rgba(12,15,36,0.04)",
+      boxShadow: "0 1px 2px rgba(0, 0, 0,0.04)",
     }}
     onMouseEnter={(e) => {
       e.currentTarget.style.background = BRONZE;
       e.currentTarget.style.color = "#ffffff";
-      e.currentTarget.style.boxShadow = "0 6px 18px -6px rgba(185,160,108,0.55)";
+      e.currentTarget.style.boxShadow = "0 6px 18px -6px rgba(48, 48, 48,0.55)";
     }}
     onMouseLeave={(e) => {
       e.currentTarget.style.background = IVORY;
       e.currentTarget.style.color = CHARCOAL;
-      e.currentTarget.style.boxShadow = "0 1px 2px rgba(12,15,36,0.04)";
+      e.currentTarget.style.boxShadow = "0 1px 2px rgba(0, 0, 0,0.04)";
     }}
   >
     Client Portal

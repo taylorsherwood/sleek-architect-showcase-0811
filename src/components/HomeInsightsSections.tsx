@@ -99,9 +99,9 @@ const EditorialInsights = () => (
         <div className="text-center mb-16 md:mb-20">
           <ScrollReveal>
             <div className="flex items-center justify-center gap-4 md:gap-5 mb-6" aria-hidden="true">
-              <span className="block h-px w-10 md:w-14 bg-[#b9a06c]" />
-              <span className="block w-1.5 h-1.5 rotate-45 border border-[#b9a06c]" />
-              <span className="block h-px w-10 md:w-14 bg-[#b9a06c]" />
+              <span className="block h-px w-10 md:w-14 bg-[#303030]" />
+              <span className="block w-1.5 h-1.5 rotate-45 border border-[#303030]" />
+              <span className="block h-px w-10 md:w-14 bg-[#303030]" />
             </div>
           </ScrollReveal>
           <ScrollReveal delay={60}>
@@ -166,7 +166,7 @@ const EditorialInsights = () => (
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span aria-hidden="true" className="flex-1 h-px bg-[#b9a06c]/40" />
+                  <span aria-hidden="true" className="flex-1 h-px bg-[#303030]/40" />
                 </div>
 
                 {/* Image, taller, more editorial proportion with gentle zoom */}
@@ -232,7 +232,7 @@ const EditorialInsights = () => (
                     Read Insight
                     <span
                       aria-hidden="true"
-                      className="absolute left-0 -bottom-1 h-px bg-[#b9a06c] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                      className="absolute left-0 -bottom-1 h-px bg-[#303030] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
                       style={{ width: "100%" }}
                     />
                   </span>
@@ -246,7 +246,7 @@ const EditorialInsights = () => (
         {/* Footer rule + "View Journal" link */}
         <ScrollReveal delay={120}>
           <div className="mt-20 md:mt-24 flex flex-col items-center">
-            <span aria-hidden="true" className="block h-px w-24 bg-[#b9a06c] mb-8" />
+            <span aria-hidden="true" className="block h-px w-24 bg-[#303030] mb-8" />
             <Link
               to="/blog"
               className="group inline-flex items-center gap-3 text-architectural hover:text-gold transition-colors duration-300"
@@ -262,7 +262,7 @@ const EditorialInsights = () => (
                 Explore the Journal
                 <span
                   aria-hidden="true"
-                  className="absolute left-0 -bottom-1 h-px bg-[#b9a06c] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
+                  className="absolute left-0 -bottom-1 h-px bg-[#303030] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out"
                   style={{ width: "100%" }}
                 />
               </span>

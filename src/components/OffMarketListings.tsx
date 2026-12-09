@@ -29,7 +29,7 @@ const PadlockIcon = () => (
     height="28"
     viewBox="0 0 24 24"
     fill="none"
-    stroke="#b9a06c"
+    stroke="#303030"
     strokeWidth="1.4"
     strokeLinecap="round"
     strokeLinejoin="round"
@@ -148,17 +148,17 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   margin: "0 auto",
                 }}
               >
-                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to right, transparent, #b9a06c)" }} />
+                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to right, transparent, #303030)" }} />
                 <span
                   style={{
                     width: "6px",
                     height: "6px",
-                    background: "#b9a06c",
+                    background: "#303030",
                     transform: "rotate(45deg)",
                     display: "inline-block",
                   }}
                 />
-                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to left, transparent, #b9a06c)" }} />
+                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to left, transparent, #303030)" }} />
               </div>
             </div>
           </ScrollReveal>
@@ -186,7 +186,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       className="absolute inset-0"
                       style={{
                         background:
-                          "linear-gradient(135deg, #0C0F24 0%, #1a1f3a 50%, #0C0F24 100%)",
+                          "linear-gradient(135deg, #303030 0%, #1a1f3a 50%, #303030 100%)",
                       }}
                     />
                   )}
@@ -214,7 +214,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                           width: "72px",
                           height: "72px",
                           background: "rgba(10,10,12,0.45)",
-                          border: "1px solid rgba(185, 160, 108, 0.5)",
+                          border: "1px solid rgba(48, 48, 48, 0.5)",
                           backdropFilter: "blur(4px)",
                         }}
                       >
@@ -223,7 +223,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                           height="32"
                           viewBox="0 0 24 24"
                           fill="none"
-                          stroke="#b9a06c"
+                          stroke="#303030"
                           strokeWidth="1.4"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -246,7 +246,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                         fontWeight: 500,
                         letterSpacing: "0.25em",
                         textTransform: "uppercase",
-                        color: "#b9a06c",
+                        color: "#303030",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -259,7 +259,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                         fontWeight: 400,
                         lineHeight: 1.15,
                         letterSpacing: "0.02em",
-                        color: "#FAFAF8",
+                        color: "#F4F4F4",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -287,7 +287,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                         fontWeight: 500,
                         letterSpacing: "0.2em",
                         textTransform: "uppercase",
-                        color: "#b9a06c",
+                        color: "#303030",
                         position: "relative",
                         paddingBottom: "8px",
                         alignSelf: "flex-start",
@@ -306,7 +306,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                             bottom: "-6px",
                             height: "1px",
                             width: "24px",
-                            background: "#b9a06c",
+                            background: "#303030",
                             transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
                           }}
                         />
@@ -323,7 +323,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                     <Link
                       to={p.link}
                       className="expertise-card group relative block w-full overflow-hidden"
-                      style={{ aspectRatio: "4 / 5", background: "#0C0F24" }}
+                      style={{ aspectRatio: "4 / 5", background: "#303030" }}
                       aria-label={`${p.name}, ${p.subtitle}`}
                     >
                       {cardInner}
@@ -333,7 +333,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       type="button"
                       onClick={() => setOpen(true)}
                       className="expertise-card group relative block w-full overflow-hidden text-left"
-                      style={{ aspectRatio: "4 / 5", background: "#0C0F24", cursor: "pointer" }}
+                      style={{ aspectRatio: "4 / 5", background: "#303030", cursor: "pointer" }}
                       aria-label="Request access to view this off-market listing"
                     >
                       {cardInner}
@@ -348,7 +348,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               <Link
                 to="/off-market-real-estate-austin"
                 className="expertise-card group relative block w-full overflow-hidden"
-                style={{ aspectRatio: "4 / 5", background: "#0C0F24" }}
+                style={{ aspectRatio: "4 / 5", background: "#303030" }}
                 aria-label="Request access to more off-market opportunities"
               >
                 <div className="absolute inset-0 flex items-center justify-center">
@@ -385,7 +385,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       fontWeight: 500,
                       letterSpacing: "0.25em",
                       textTransform: "uppercase",
-                      color: "#b9a06c",
+                      color: "#303030",
                       marginBottom: "0.875rem",
                     }}
                   >
@@ -398,7 +398,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       fontWeight: 400,
                       lineHeight: 1.15,
                       letterSpacing: "0.02em",
-                      color: "#FAFAF8",
+                      color: "#F4F4F4",
                       marginBottom: "0.875rem",
                     }}
                   >
@@ -426,7 +426,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       fontWeight: 500,
                       letterSpacing: "0.2em",
                       textTransform: "uppercase",
-                      color: "#b9a06c",
+                      color: "#303030",
                       position: "relative",
                       paddingBottom: "8px",
                       alignSelf: "flex-start",
@@ -443,7 +443,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                           bottom: "-6px",
                           height: "1px",
                           width: "24px",
-                          background: "#b9a06c",
+                          background: "#303030",
                           transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
                         }}
                       />
@@ -474,7 +474,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
           <div
             onClick={(e) => e.stopPropagation()}
             style={{
-              background: "#FAFAF8",
+              background: "#F4F4F4",
               maxWidth: "440px",
               width: "100%",
               padding: "clamp(28px, 5vw, 44px)",
@@ -497,7 +497,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 border: "none",
                 fontSize: "1.5rem",
                 lineHeight: 1,
-                color: "#0C0F24",
+                color: "#303030",
                 cursor: "pointer",
               }}
             >
@@ -512,7 +512,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   width: "56px",
                   height: "56px",
                   borderRadius: "999px",
-                  border: "1px solid #b9a06c",
+                  border: "1px solid #303030",
                   marginBottom: "1rem",
                 }}
               >
@@ -525,7 +525,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   fontWeight: 500,
                   letterSpacing: "0.3em",
                   textTransform: "uppercase",
-                  color: "#b9a06c",
+                  color: "#303030",
                   marginBottom: "0.75rem",
                 }}
               >
@@ -535,7 +535,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 style={{
                   fontFamily: '"Engel Voelkers Head", serif',
                   fontSize: "clamp(1.25rem, 2.6vw, 1.5rem)",
-                  color: "#0C0F24",
+                  color: "#303030",
                   letterSpacing: "0.02em",
                   lineHeight: 1.3,
                   marginBottom: "0.5rem",
@@ -547,7 +547,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 style={{
                   fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.875rem",
-                  color: "rgba(12,15,36,0.7)",
+                  color: "rgba(0, 0, 0,0.7)",
                   lineHeight: 1.6,
                 }}
               >
@@ -580,7 +580,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 style={inputStyle}
               />
               {sent && (
-                <p role="status" style={{ marginTop: "16px", fontSize: "0.9rem", color: "#0C0F24" }}>
+                <p role="status" style={{ marginTop: "16px", fontSize: "0.9rem", color: "#303030" }}>
                   Thank you. The private listing details are on their way to {email}.
                 </p>
               )}
@@ -603,14 +603,14 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   required
                   checked={consent}
                   onChange={(e) => setConsent(e.target.checked)}
-                  style={{ marginTop: "3px", accentColor: "#b9a06c", flexShrink: 0 }}
+                  style={{ marginTop: "3px", accentColor: "#303030", flexShrink: 0 }}
                 />
                 <span
                   style={{
                     fontFamily: '"Engel Voelkers Text", sans-serif',
                     fontSize: "0.8rem",
                     lineHeight: 1.5,
-                    color: "rgba(12,15,36,0.7)",
+                    color: "rgba(0, 0, 0,0.7)",
                   }}
                 >
                   I agree to receive emails and text messages about off-market properties and market updates.
@@ -621,7 +621,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.7rem",
                   lineHeight: 1.5,
-                  color: "rgba(12,15,36,0.5)",
+                  color: "rgba(0, 0, 0,0.5)",
                 }}
               >
                 We respect your privacy. No spam — ever. Message and data rates may apply. Reply STOP to opt out at any time.
@@ -631,8 +631,8 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 disabled={submitting}
                 style={{
                   marginTop: "8px",
-                  background: "#0C0F24",
-                  color: "#FAFAF8",
+                  background: "#303030",
+                  color: "#F4F4F4",
                   padding: "14px 24px",
                   fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "0.75rem",
@@ -659,11 +659,11 @@ const OffMarketListings = ({ className }: { className?: string }) => {
 const inputStyle: React.CSSProperties = {
   width: "100%",
   padding: "12px 14px",
-  border: "1px solid rgba(12,15,36,0.2)",
+  border: "1px solid rgba(0, 0, 0,0.2)",
   background: "#fff",
   fontFamily: '"Engel Voelkers Text", sans-serif',
   fontSize: "0.9rem",
-  color: "#0C0F24",
+  color: "#303030",
   outline: "none",
 };
 

@@ -45,7 +45,7 @@ const RealScoutListings = ({
     el.setAttribute("property-types", "SFR,MF,TC,LAL,MOBILE,OTHER");
     el.setAttribute("include-co-listings", "true");
     el.setAttribute("include-seller-listings", "true");
-    el.style.setProperty("--rs-listing-divider-color", "#0c0f24");
+    el.style.setProperty("--rs-listing-divider-color", "#303030");
     el.style.width = "100%";
     containerRef.current!.replaceChildren(el);
 

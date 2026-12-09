@@ -1,5 +1,5 @@
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
+const NAVY = "#303030";
+const GOLD = "#303030";
 
 interface Stat {
   label: string;
@@ -35,7 +35,7 @@ export default function GatedCommunityGauge({
   return (
     <section
       className="py-8 md:py-10"
-      style={{ backgroundColor: "#FAFAF8" }}
+      style={{ backgroundColor: "#F4F4F4" }}
       aria-label="Gated community market conditions"
     >
       <div className="container mx-auto px-6">
@@ -90,7 +90,7 @@ export default function GatedCommunityGauge({
               >
                 <div
                   className="gauge-dot-pulse w-[14px] h-[14px] rounded-full"
-                  style={{ backgroundColor: GOLD, boxShadow: `0 0 0 3px #FAFAF8` }}
+                  style={{ backgroundColor: GOLD, boxShadow: `0 0 0 3px #F4F4F4` }}
                 />
               </div>
 

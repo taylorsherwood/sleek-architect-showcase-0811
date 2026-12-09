@@ -73,14 +73,14 @@ const LandRanchMap = () => {
         el.style.cssText = `
           width: 12px; height: 12px; border-radius: 50%;
           background: hsl(38 39% 61%); border: 2px solid #FCFBF9;
-          box-shadow: 0 2px 6px rgba(12, 15, 36, 0.35);
+          box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
           cursor: pointer;
         `;
         new mapboxgl.Marker({ element: el })
           .setLngLat(coords)
           .setPopup(
             new mapboxgl.Popup({ offset: 14, closeButton: false }).setHTML(
-              `<div style="font-family:'Engel Voelkers Text',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#0C0F24;padding:4px 2px;">${name}</div>`
+              `<div style="font-family:'Engel Voelkers Text',sans-serif;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#303030;padding:4px 2px;">${name}</div>`
             )
           )
           .addTo(m);
@@ -95,7 +95,7 @@ const LandRanchMap = () => {
   }, []);
 
   return (
-    <div className="relative w-full overflow-hidden border border-[rgba(12,15,36,0.06)] shadow-[0_12px_40px_-12px_rgba(12,15,36,0.10)]">
+    <div className="relative w-full overflow-hidden border border-[rgba(0, 0, 0,0.06)] shadow-[0_12px_40px_-12px_rgba(0, 0, 0,0.10)]">
       <div
         className="pointer-events-none absolute inset-x-0 top-0 z-10"
         style={{ height: 80, background: "linear-gradient(to bottom, hsl(var(--secondary) / 0.45), transparent)" }}

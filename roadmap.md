@@ -173,3 +173,4 @@
 - [x] Reduce the white footer villa by a third; verified desktop and phone.
 - [x] Make the desktop header villa feel visually centered between the header's left edge and the menu items; verified at 1280, 1440 and 1920 wide.
 - [x] Use the Echelon logo from under the homepage headshot in the pre-footer band at the same 260px width; verified desktop and phone.
+- [x] Use uploaded Engel & Völkers 2023 logo in desktop header instead of villa

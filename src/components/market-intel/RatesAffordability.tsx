@@ -10,8 +10,8 @@ import { fetchMetricsByMarketName, type MarketMetricsResponse } from "@/lib/agen
 // cost. Intentionally restrained: one hero rate, one paired affordability
 // figure, one short commentary block. No dashboard grids.
 
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
+const NAVY = "#303030";
+const GOLD = "#303030";
 
 interface Props {
   /** Assumed down-payment fraction. Defaults to 20% — the convention for the

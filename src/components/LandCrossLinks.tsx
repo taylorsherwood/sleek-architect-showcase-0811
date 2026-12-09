@@ -75,7 +75,7 @@ const LandCrossLinks = ({
           </div>
         )}
         <div
-          className={`grid grid-cols-1 ${cards.length === 2 ? "md:grid-cols-2" : ""} gap-px bg-[rgba(12,15,36,0.08)] border border-[rgba(12,15,36,0.08)] max-w-5xl mx-auto`}
+          className={`grid grid-cols-1 ${cards.length === 2 ? "md:grid-cols-2" : ""} gap-px bg-[rgba(0, 0, 0,0.08)] border border-[rgba(0, 0, 0,0.08)] max-w-5xl mx-auto`}
         >
           {cards.map((key) => {
             const c = CARDS[key];

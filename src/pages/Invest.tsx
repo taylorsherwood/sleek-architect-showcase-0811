@@ -351,8 +351,8 @@ const Invest = () => {
       {/* ──────────────────────── PRIVATE ACCESS HERO ──────────────────────── */}
       <InvestHeroSection>
         {/* overlay — reduced for image visibility */}
-        <div className="absolute inset-0 md:hidden" style={{ zIndex: 1, background: 'rgba(12,15,36,0.20)' }} />
-        <div className="absolute inset-0 hidden md:block" style={{ zIndex: 1, background: 'linear-gradient(to right, rgba(12,15,36,0.45) 0%, rgba(12,15,36,0.18) 42%, transparent 70%)' }} />
+        <div className="absolute inset-0 md:hidden" style={{ zIndex: 1, background: 'rgba(0, 0, 0,0.20)' }} />
+        <div className="absolute inset-0 hidden md:block" style={{ zIndex: 1, background: 'linear-gradient(to right, rgba(0, 0, 0,0.45) 0%, rgba(0, 0, 0,0.18) 42%, transparent 70%)' }} />
         <div className="relative container mx-auto px-6" style={{ zIndex: 2 }}>
           <div className="max-w-2xl">
             <p className="text-minimal text-gold mb-4 tracking-[0.22em]" style={{ textShadow: "0 0 20px rgba(0,0,0,0.6), 0 1px 4px rgba(0,0,0,0.4)" }}>INVESTMENT ADVISORY</p>

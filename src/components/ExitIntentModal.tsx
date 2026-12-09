@@ -159,7 +159,7 @@ const ExitIntentModal = () => {
         className="relative w-full max-w-[460px] mx-auto overflow-hidden"
         style={{
           background: "#FFFFFF",
-          border: "1px solid rgba(185, 160, 108, 0.22)",
+          border: "1px solid rgba(48, 48, 48, 0.22)",
           boxShadow:
             "0 30px 80px rgba(8, 11, 26, 0.35), 0 8px 24px rgba(8, 11, 26, 0.18)",
           padding: "clamp(36px, 5vw, 56px) clamp(28px, 4vw, 44px)",
@@ -182,9 +182,9 @@ const ExitIntentModal = () => {
 
         {/* Top hairline ornament */}
         <div className="flex items-center justify-center gap-3 mb-7">
-          <span style={{ width: "44px", height: "1px", background: "linear-gradient(to right, transparent, #b9a06c)" }} />
-          <span style={{ width: "5px", height: "5px", transform: "rotate(45deg)", border: "1px solid #b9a06c" }} />
-          <span style={{ width: "44px", height: "1px", background: "linear-gradient(to left, transparent, #b9a06c)" }} />
+          <span style={{ width: "44px", height: "1px", background: "linear-gradient(to right, transparent, #303030)" }} />
+          <span style={{ width: "5px", height: "5px", transform: "rotate(45deg)", border: "1px solid #303030" }} />
+          <span style={{ width: "44px", height: "1px", background: "linear-gradient(to left, transparent, #303030)" }} />
         </div>
 
         {!submitted ? (
@@ -256,7 +256,7 @@ const ExitIntentModal = () => {
                     borderRadius: 0,
                   }}
                   onFocus={(e) => {
-                    e.currentTarget.style.borderBottomColor = "#b9a06c";
+                    e.currentTarget.style.borderBottomColor = "#303030";
                   }}
                   onBlur={(e) => {
                     e.currentTarget.style.borderBottomColor = "rgba(0,0,0,0.18)";

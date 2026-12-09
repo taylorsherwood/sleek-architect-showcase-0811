@@ -114,17 +114,17 @@ const ExpertiseSection = () => {
                   margin: "0 auto",
                 }}
               >
-                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to right, transparent, #b9a06c)" }} />
+                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to right, transparent, #303030)" }} />
                 <span
                   style={{
                     width: "6px",
                     height: "6px",
-                    background: "#b9a06c",
+                    background: "#303030",
                     transform: "rotate(45deg)",
                     display: "inline-block",
                   }}
                 />
-                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to left, transparent, #b9a06c)" }} />
+                <span style={{ width: "64px", height: "1px", background: "linear-gradient(to left, transparent, #303030)" }} />
               </div>
             </div>
           </ScrollReveal>
@@ -184,7 +184,7 @@ const ExpertiseSection = () => {
                         fontWeight: 500,
                         letterSpacing: "0.25em",
                         textTransform: "uppercase",
-                        color: "#b9a06c",
+                        color: "#303030",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -197,7 +197,7 @@ const ExpertiseSection = () => {
                         fontWeight: 400,
                         lineHeight: 1.15,
                         letterSpacing: "0.02em",
-                        color: "#FAFAF8",
+                        color: "#F4F4F4",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -227,7 +227,7 @@ const ExpertiseSection = () => {
                         fontWeight: 500,
                         letterSpacing: "0.2em",
                         textTransform: "uppercase",
-                        color: "#b9a06c",
+                        color: "#303030",
                         position: "relative",
                         paddingBottom: "8px",
                         alignSelf: "flex-start",
@@ -244,7 +244,7 @@ const ExpertiseSection = () => {
                             bottom: "-6px",
                             height: "1px",
                             width: "0px",
-                            background: "#b9a06c",
+                            background: "#303030",
                             transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
                           }}
                         />

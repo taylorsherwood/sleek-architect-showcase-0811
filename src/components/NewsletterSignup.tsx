@@ -13,9 +13,9 @@ interface NewsletterSignupProps {
 const BREVO_FORM_ACTION =
   "https://00a111c2.sibforms.com/serve/MUIFAN8bXYcpoPm94yrwccMYEQRJ8Ifrxf2KRdAekdE_s9K6iWYcxrlTjQ4bz9AJ5VXKTBDTb34a6LjTvnVOO8AF2Ft9yDFzBTToQjBhGwnTqYwaTnFHCTbkSpaVy9K10aXlCQlFVxvvt4tx-290Jp14jL33mMx8VFtlL8j4Nu94VJYS-9M1ga5pNZBonjhUyXaj-a-Ls7Y8m252gA==";
 
-const NAVY = "#0C0F24";
-const GOLD = "#B9A06C";
-const IVORY = "#F5F3EF";
+const NAVY = "#303030";
+const GOLD = "#303030";
+const IVORY = "#F4F4F4";
 
 const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
   title = "The Echelon Insider",
@@ -199,7 +199,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
     <section
       className={`relative ${className}`}
       style={{
-        background: "#FAFAF8",
+        background: "#F4F4F4",
         paddingTop: "clamp(6rem, 12vw, 10rem)",
         paddingBottom: "clamp(8rem, 14vw, 12rem)",
       }}

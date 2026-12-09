@@ -84,14 +84,14 @@ const Card = ({ p }: { p: Profile }) => {
         className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-[1.06]"
       />
       <div
-        className="absolute inset-0 pointer-events-none transition-colors duration-500 group-hover:bg-[rgba(12,15,36,0.24)]"
-        style={{ backgroundColor: "rgba(12, 15, 36, 0.12)" }}
+        className="absolute inset-0 pointer-events-none transition-colors duration-500 group-hover:bg-[rgba(0, 0, 0,0.24)]"
+        style={{ backgroundColor: "rgba(0, 0, 0, 0.12)" }}
       />
       <div
         className="absolute inset-x-0 bottom-0 h-2/3 pointer-events-none"
         style={{
           background:
-            "linear-gradient(to top, rgba(12,15,36,0.82) 0%, rgba(12,15,36,0.48) 45%, rgba(12,15,36,0) 100%)",
+            "linear-gradient(to top, rgba(0, 0, 0,0.82) 0%, rgba(0, 0, 0,0.48) 45%, rgba(0, 0, 0,0) 100%)",
         }}
       />
 
@@ -102,7 +102,7 @@ const Card = ({ p }: { p: Profile }) => {
         <span
           aria-hidden="true"
           className="block h-px w-8 mb-2.5 origin-left transition-transform duration-700 ease-out group-hover:scale-x-[2.2]"
-          style={{ backgroundColor: "#b9a06c" }}
+          style={{ backgroundColor: "#303030" }}
         />
         <p
           className="text-white/80 text-[0.78rem] md:text-[0.8rem] leading-[1.5] max-w-[38ch]"
@@ -137,7 +137,7 @@ const ExoticWildlifeGallery = () => {
         {/* Mobile swipe hint */}
         <div className="md:hidden flex justify-start mb-4">
           <div
-            className="swipe-hint-pill inline-flex items-center gap-2.5 px-4 py-2 rounded-full border text-[#b9a06c] bg-[#b9a06c]/[0.06]"
+            className="swipe-hint-pill inline-flex items-center gap-2.5 px-4 py-2 rounded-full border text-[#303030] bg-[#303030]/[0.06]"
             style={{ fontFamily: "'Engel Voelkers Text', sans-serif", fontSize: "0.68rem", letterSpacing: "0.18em", textTransform: "uppercase", fontWeight: 500 }}
           >
             <span>Swipe to explore</span>
@@ -172,7 +172,7 @@ const ExoticWildlifeGallery = () => {
         {/* Fancy barbed wire divider */}
         <div className="mt-14 md:mt-20 container mx-auto px-6" aria-hidden="true">
           <div className="flex items-center justify-center max-w-3xl mx-auto">
-            <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#b9a06c]/60" />
+            <span className="h-px flex-1 bg-gradient-to-r from-transparent to-[#303030]/60" />
             <svg
               viewBox="0 0 240 24"
               className="w-48 h-5 mx-3"
@@ -182,25 +182,25 @@ const ExoticWildlifeGallery = () => {
               {/* Twisted strands */}
               <path
                 d="M0,12 C30,6 60,18 90,12 C120,6 150,18 180,12 C210,6 240,18 240,12"
-                stroke="#b9a06c"
+                stroke="#303030"
                 strokeWidth="1"
               />
               <path
                 d="M0,12 C30,18 60,6 90,12 C120,18 150,6 180,12 C210,18 240,6 240,12"
-                stroke="#b9a06c"
+                stroke="#303030"
                 strokeWidth="1"
               />
               {/* Barbs */}
               {[60, 120, 180].map((x) => (
                 <g key={x}>
-                  <line x1={x} y1="5" x2={x} y2="19" stroke="#b9a06c" strokeWidth="1" />
-                  <line x1={x - 5} y1="9" x2={x + 5} y2="15" stroke="#b9a06c" strokeWidth="1" />
-                  <line x1={x + 5} y1="9" x2={x - 5} y2="15" stroke="#b9a06c" strokeWidth="1" />
-                  <circle cx={x} cy="12" r="1.5" fill="#b9a06c" />
+                  <line x1={x} y1="5" x2={x} y2="19" stroke="#303030" strokeWidth="1" />
+                  <line x1={x - 5} y1="9" x2={x + 5} y2="15" stroke="#303030" strokeWidth="1" />
+                  <line x1={x + 5} y1="9" x2={x - 5} y2="15" stroke="#303030" strokeWidth="1" />
+                  <circle cx={x} cy="12" r="1.5" fill="#303030" />
                 </g>
               ))}
             </svg>
-            <span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#b9a06c]/60" />
+            <span className="h-px flex-1 bg-gradient-to-l from-transparent to-[#303030]/60" />
           </div>
         </div>
       </div>

@@ -69,14 +69,14 @@ const MarketIntelHero = ({ children }: { children: React.ReactNode }) => {
           className="absolute inset-0 md:hidden"
           style={{
             background:
-              "linear-gradient(180deg, rgba(12,15,36,0.58) 0%, rgba(12,15,36,0.4) 50%, rgba(12,15,36,0.62) 100%)",
+              "linear-gradient(180deg, rgba(0, 0, 0,0.58) 0%, rgba(0, 0, 0,0.4) 50%, rgba(0, 0, 0,0.62) 100%)",
           }}
         />
         <div
           className="absolute inset-0 hidden md:block"
           style={{
             background:
-              "linear-gradient(180deg, rgba(12,15,36,0.38) 0%, rgba(12,15,36,0.22) 45%, rgba(12,15,36,0.48) 100%)",
+              "linear-gradient(180deg, rgba(0, 0, 0,0.38) 0%, rgba(0, 0, 0,0.22) 45%, rgba(0, 0, 0,0.48) 100%)",
           }}
         />
         {/* Cinematic clarity layer — desktop only, subtle contrast lift */}
@@ -100,7 +100,7 @@ const MarketIntelHero = ({ children }: { children: React.ReactNode }) => {
       {/* Content — centered vertically; tighter padding on mobile */}
       <div className="relative z-10 pt-36 pb-10 md:pt-16 md:pb-16">
         <div className="container mx-auto px-6">
-          <div className="mx-auto text-center text-[#f5f3ef] max-w-3xl">
+          <div className="mx-auto text-center text-[#F4F4F4] max-w-3xl">
             {children}
           </div>
         </div>

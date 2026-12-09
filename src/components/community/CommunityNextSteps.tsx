@@ -65,7 +65,7 @@ const CommunityNextSteps = ({ communityName, communitySlug }: Props) => {
               onClick={onClick(r.label, r.href)}
               className="block"
             >
-              <span className="block w-8 h-px bg-[#b9a06c] mb-5 group-hover:w-14 transition-all duration-300" />
+              <span className="block w-8 h-px bg-[#303030] mb-5 group-hover:w-14 transition-all duration-300" />
               <span className="block text-lg md:text-xl font-display font-normal text-architectural mb-3 leading-snug group-hover:text-gold transition-colors">
                 {r.label}
               </span>

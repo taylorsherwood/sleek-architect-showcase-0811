@@ -5,8 +5,8 @@
 // charts, no figures. Reads as a publisher's forthcoming masthead — not a
 // product roadmap card grid.
 
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
+const NAVY = "#303030";
+const GOLD = "#303030";
 
 interface PlannedModule {
   folio: string;

@@ -114,8 +114,8 @@ const Blog = () => {
         />
         {/* Soft warm cinematic grade, no muddy blue overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-[#1a1410]/55" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0C0F24]/40 via-transparent to-transparent" />
-        <div className="absolute inset-0 bg-[#0C0F24]/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#303030]/40 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-[#262626]/20" />
 
         <div className="relative container mx-auto px-6 pt-12 md:pt-16 lg:pt-20 flex items-center min-h-[640px] md:min-h-[720px] lg:min-h-[820px] xl:min-h-[860px] 2xl:min-h-[880px]">
           <div className="max-w-xl reveal -translate-y-6 md:-translate-y-10 lg:-translate-y-12">
@@ -156,11 +156,11 @@ const Blog = () => {
               </a>
               <Link
                 to="/off-market-real-estate-austin"
-                className="group relative inline-flex items-center text-minimal text-primary-foreground/80 pb-1.5 transition-colors duration-500 hover:text-[#b9a06c]"
+                className="group relative inline-flex items-center text-minimal text-primary-foreground/80 pb-1.5 transition-colors duration-500 hover:text-[#303030]"
               >
                 ACCESS OFF-MARKET
                 <span className="ml-3 transition-transform duration-500 group-hover:translate-x-1">→</span>
-                <span className="pointer-events-none absolute left-0 bottom-0 h-px w-full origin-left scale-x-0 bg-[#b9a06c] transition-transform duration-500 group-hover:scale-x-100" />
+                <span className="pointer-events-none absolute left-0 bottom-0 h-px w-full origin-left scale-x-0 bg-[#303030] transition-transform duration-500 group-hover:scale-x-100" />
               </Link>
             </div>
           </div>
@@ -171,7 +171,7 @@ const Blog = () => {
       <section className="pt-20 md:pt-28 pb-6 md:pb-10">
         <div className="container mx-auto px-6">
           <div className="max-w-[780px] mx-auto">
-            <p className="text-[10px] tracking-[0.3em] uppercase text-[#b9a06c] mb-6">
+            <p className="text-[10px] tracking-[0.3em] uppercase text-[#303030] mb-6">
               The Echelon Journal
             </p>
             <h2 className="text-2xl sm:text-3xl md:text-[2.5rem] font-display font-normal text-architectural leading-[1.18] tracking-[-0.005em] mb-10">
@@ -179,17 +179,17 @@ const Blog = () => {
             </h2>
             <div className="space-y-8 text-muted-foreground leading-[1.75] text-[16px] md:text-[17px]">
               <p>
-                The Echelon Journal is our editorial record of Austin's high-end residential, land, and investment market. Every article is written by, or reviewed against, live transaction experience across <Link to="/communities/westlake-hills" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Westlake Hills</Link>, <Link to="/communities/tarrytown" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Tarrytown</Link>, <Link to="/communities/barton-creek" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Barton Creek</Link>, <Link to="/communities/rollingwood" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Rollingwood</Link>, <Link to="/communities/lake-austin" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Lake Austin</Link>, and the Hill Country. We publish what we would want to read if we were spending seven, eight, or nine figures in Central Texas, and nothing we would not.
+                The Echelon Journal is our editorial record of Austin's high-end residential, land, and investment market. Every article is written by, or reviewed against, live transaction experience across <Link to="/communities/westlake-hills" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Westlake Hills</Link>, <Link to="/communities/tarrytown" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Tarrytown</Link>, <Link to="/communities/barton-creek" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Barton Creek</Link>, <Link to="/communities/rollingwood" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Rollingwood</Link>, <Link to="/communities/lake-austin" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Lake Austin</Link>, and the Hill Country. We publish what we would want to read if we were spending seven, eight, or nine figures in Central Texas, and nothing we would not.
               </p>
               <p>
-                Austin's luxury tier behaves differently than the broader MLS. Inventory in the top brackets is thinner than most national commentary suggests, pricing power is concentrated in a handful of submarkets, and a meaningful share of the strongest opportunities never touch a public portal. Our reporting focuses on where value is actually moving, block by block, rather than on citywide averages that mask what is happening inside <Link to="/communities" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Austin's most desirable communities</Link>.
+                Austin's luxury tier behaves differently than the broader MLS. Inventory in the top brackets is thinner than most national commentary suggests, pricing power is concentrated in a handful of submarkets, and a meaningful share of the strongest opportunities never touch a public portal. Our reporting focuses on where value is actually moving, block by block, rather than on citywide averages that mask what is happening inside <Link to="/communities" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Austin's most desirable communities</Link>.
               </p>
             </div>
             <div className="mt-10">
               <a
                 href="#articles"
                 onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }}
-                className="inline-flex items-center text-[11px] tracking-[0.25em] uppercase text-foreground pb-1.5 border-b border-[#b9a06c] hover:text-[#b9a06c] transition-colors duration-500"
+                className="inline-flex items-center text-[11px] tracking-[0.25em] uppercase text-foreground pb-1.5 border-b border-[#303030] hover:text-[#303030] transition-colors duration-500"
               >
                 Browse the Journal
                 <span className="ml-3 transition-transform duration-500 group-hover:translate-x-1">↓</span>
@@ -206,7 +206,7 @@ const Blog = () => {
           <div className="container mx-auto px-6">
             <div className="max-w-6xl mx-auto">
               <div className="flex items-end justify-between mb-10 md:mb-14">
-                <p className="text-[10px] tracking-[0.35em] uppercase text-[#b9a06c]">
+                <p className="text-[10px] tracking-[0.35em] uppercase text-[#303030]">
                   Featured Insight
                 </p>
               </div>
@@ -228,10 +228,10 @@ const Blog = () => {
                   </div>
                   <div className="md:col-span-5 md:py-6 flex flex-col justify-center">
                     <div className="mb-6">
-                      <p className="text-[10px] tracking-[0.35em] uppercase text-[#b9a06c] mb-3">
+                      <p className="text-[10px] tracking-[0.35em] uppercase text-[#303030] mb-3">
                         THE ECHELON DIFFERENCE
                       </p>
-                      <div className="w-16 h-px bg-[#b9a06c]" />
+                      <div className="w-16 h-px bg-[#303030]" />
                     </div>
                     <h2 className="text-[1.65rem] md:text-3xl lg:text-[2.125rem] font-display font-normal leading-[1.18] tracking-[-0.005em] text-architectural mb-6 group-hover:text-foreground/75 transition-colors duration-500 whitespace-pre-line">
                       {featured.title}
@@ -244,7 +244,7 @@ const Blog = () => {
                       <span className="w-[3px] h-[3px] rounded-full bg-muted-foreground/40" />
                       <span>{featured.readTime}</span>
                     </div>
-                    <div className="mt-8 inline-flex items-center text-[11px] tracking-[0.25em] uppercase text-foreground pb-1.5 border-b border-[#b9a06c] group-hover:text-[#b9a06c] transition-colors duration-500">
+                    <div className="mt-8 inline-flex items-center text-[11px] tracking-[0.25em] uppercase text-foreground pb-1.5 border-b border-[#303030] group-hover:text-[#303030] transition-colors duration-500">
                       Read Article
                       <span className="ml-3 transition-transform duration-500 group-hover:translate-x-1">→</span>
                     </div>
@@ -285,8 +285,8 @@ const Blog = () => {
                     <span
                       className={`absolute bottom-0 left-0 right-0 h-px transition-transform duration-500 origin-left ${
                         activeCategory === category
-                          ? "scale-x-100 bg-[#b9a06c]"
-                          : "scale-x-0 bg-[#b9a06c]/60"
+                          ? "scale-x-100 bg-[#303030]"
+                          : "scale-x-0 bg-[#303030]/60"
                       }`}
                     />
                   </button>
@@ -337,7 +337,7 @@ const Blog = () => {
                         </div>
 
                         <div className="flex flex-col flex-1">
-                          <p className="text-[10px] tracking-[0.25em] uppercase text-[#b9a06c] mb-3">
+                          <p className="text-[10px] tracking-[0.25em] uppercase text-[#303030] mb-3">
                             {post.category}
                           </p>
                           <h2
@@ -375,7 +375,7 @@ const Blog = () => {
             {/* Subtle divider */}
             <div className="flex items-center gap-6 mb-16 md:mb-20">
               <span className="h-px flex-1 bg-foreground/10" />
-              <p className="text-[10px] tracking-[0.35em] uppercase text-[#b9a06c]">
+              <p className="text-[10px] tracking-[0.35em] uppercase text-[#303030]">
                 The Editorial
               </p>
               <span className="h-px flex-1 bg-foreground/10" />
@@ -390,7 +390,7 @@ const Blog = () => {
                 The Echelon Property Group journal is a trusted source for expert analysis of Austin's luxury real estate market. Whether you're a seasoned investor evaluating your next acquisition, a first-time luxury home buyer exploring Austin's premier neighborhoods, or a homeowner considering a strategic sale, our articles provide the data-driven insights and local expertise you need to make informed decisions.
               </p>
               <p>
-                Read alongside our ongoing <Link to="/austin-luxury-market-report" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Austin luxury market report</Link>, the Journal is designed to give buyers, sellers, and investors an honest picture of the market they are actually operating in.
+                Read alongside our ongoing <Link to="/austin-luxury-market-report" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Austin luxury market report</Link>, the Journal is designed to give buyers, sellers, and investors an honest picture of the market they are actually operating in.
               </p>
             </div>
 
@@ -399,19 +399,19 @@ const Blog = () => {
             </h2>
             <div className="space-y-8 text-muted-foreground leading-[1.75] text-[16px] md:text-[17px]">
               <p>
-                We organize coverage into a small set of durable categories so readers can navigate by intent, not by publish date. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Market Insights</a> tracks pricing, absorption, and inventory across Austin's luxury corridors. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Neighborhoods</a> and <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Luxury Living</a> go deep on individual communities, school districts, waterfront submarkets, and estate enclaves.
+                We organize coverage into a small set of durable categories so readers can navigate by intent, not by publish date. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Market Insights</a> tracks pricing, absorption, and inventory across Austin's luxury corridors. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Neighborhoods</a> and <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Luxury Living</a> go deep on individual communities, school districts, waterfront submarkets, and estate enclaves.
               </p>
               <p>
-                <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Buyer Strategy</a> and <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Seller Strategy</a> address the mechanics of high-end transactions, from representation agreements to negotiation posture and pre-market preparation. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Off-Market</a> covers the private inventory that shapes so much of the top end.
+                <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Buyer Strategy</a> and <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Seller Strategy</a> address the mechanics of high-end transactions, from representation agreements to negotiation posture and pre-market preparation. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Off-Market</a> covers the private inventory that shapes so much of the top end.
               </p>
               <p>
-                <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Investment</a> examines 1031 planning, commercial and multifamily positioning, and land banking. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Relocation</a> is written for buyers moving in from California, New York, and other high-tax states. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Land &amp; Ranch</a> extends the coverage into the Hill Country, waterfront acreage, and exotic wildlife properties beyond the city core.
+                <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Investment</a> examines 1031 planning, commercial and multifamily positioning, and land banking. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Relocation</a> is written for buyers moving in from California, New York, and other high-tax states. <a href="#articles" onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }} className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Land &amp; Ranch</a> extends the coverage into the Hill Country, waterfront acreage, and exotic wildlife properties beyond the city core.
               </p>
               <p>
-                Market reports analyze pricing trends, inventory levels, and demand drivers across neighborhoods like <Link to="/communities/westlake-hills" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Westlake Hills</Link>, <Link to="/communities/barton-creek" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Barton Creek</Link>, <Link to="/communities/lake-austin" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Lake Austin</Link>, <Link to="/communities/tarrytown" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Tarrytown</Link>, and <Link to="/communities/rollingwood" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Rollingwood</Link>. Neighborhood guides explore the lifestyle, amenities, schools, and investment potential of Austin's most sought-after communities.
+                Market reports analyze pricing trends, inventory levels, and demand drivers across neighborhoods like <Link to="/communities/westlake-hills" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Westlake Hills</Link>, <Link to="/communities/barton-creek" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Barton Creek</Link>, <Link to="/communities/lake-austin" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Lake Austin</Link>, <Link to="/communities/tarrytown" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Tarrytown</Link>, and <Link to="/communities/rollingwood" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Rollingwood</Link>. Neighborhood guides explore the lifestyle, amenities, schools, and investment potential of Austin's most sought-after communities.
               </p>
               <p>
-                Investment-focused content examines <Link to="/invest" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">commercial real estate opportunities</Link>, land acquisition strategies, 1031 exchange considerations, and portfolio diversification through Austin property. Our <Link to="/blog/moving-to-austin-texas-from-california" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">relocation guides</Link> help out-of-state buyers navigate Austin's neighborhoods, school districts, and lifestyle offerings with confidence.
+                Investment-focused content examines <Link to="/invest" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">commercial real estate opportunities</Link>, land acquisition strategies, 1031 exchange considerations, and portfolio diversification through Austin property. Our <Link to="/blog/moving-to-austin-texas-from-california" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">relocation guides</Link> help out-of-state buyers navigate Austin's neighborhoods, school districts, and lifestyle offerings with confidence.
               </p>
             </div>
 
@@ -429,13 +429,13 @@ const Blog = () => {
             </h2>
             <div className="space-y-8 text-muted-foreground leading-[1.75] text-[16px] md:text-[17px]">
               <p>
-                If you are new here, a good starting point is our long-form view on <Link to="/blog/austin-luxury-real-estate-market-outlook" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">the Austin luxury real estate market outlook</Link>, our field guide to <Link to="/blog/off-market-luxury-homes-austin" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">off-market luxury homes in Austin</Link>, and our reference on <Link to="/blog/lake-austin-luxury-real-estate-2026" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Lake Austin luxury real estate</Link>.
+                If you are new here, a good starting point is our long-form view on <Link to="/blog/austin-luxury-real-estate-market-outlook" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">the Austin luxury real estate market outlook</Link>, our field guide to <Link to="/blog/off-market-luxury-homes-austin" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">off-market luxury homes in Austin</Link>, and our reference on <Link to="/blog/lake-austin-luxury-real-estate-2026" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Lake Austin luxury real estate</Link>.
               </p>
               <p>
-                For buyers weighing school districts before neighborhood, our comparison of <Link to="/blog/austin-isd-vs-eanes-isd" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Austin ISD and Eanes ISD</Link> is the most requested piece in that category, and our <Link to="/blog/moving-to-austin-texas-from-california" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">California to Austin relocation guide</Link> and <Link to="/blog/1031-exchange-texas-investors" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">1031 exchange primer for Texas investors</Link> cover the two most common cross-state situations we handle.
+                For buyers weighing school districts before neighborhood, our comparison of <Link to="/blog/austin-isd-vs-eanes-isd" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Austin ISD and Eanes ISD</Link> is the most requested piece in that category, and our <Link to="/blog/moving-to-austin-texas-from-california" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">California to Austin relocation guide</Link> and <Link to="/blog/1031-exchange-texas-investors" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">1031 exchange primer for Texas investors</Link> cover the two most common cross-state situations we handle.
               </p>
               <p>
-                On the tax and ownership side, start with the <Link to="/blog/texas-homestead-exemption-travis-county" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Texas homestead exemption guide for Travis County</Link>, our primer on <Link to="/blog/austin-property-taxes-explained" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Austin property taxes explained</Link>, and our 2026 reference on <Link to="/blog/capital-gains-tax-home-sale-texas" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">capital gains tax when selling a house in Texas</Link>.
+                On the tax and ownership side, start with the <Link to="/blog/texas-homestead-exemption-travis-county" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Texas homestead exemption guide for Travis County</Link>, our primer on <Link to="/blog/austin-property-taxes-explained" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Austin property taxes explained</Link>, and our 2026 reference on <Link to="/blog/capital-gains-tax-home-sale-texas" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">capital gains tax when selling a house in Texas</Link>.
               </p>
             </div>
 
@@ -444,10 +444,10 @@ const Blog = () => {
             </h2>
             <div className="space-y-8 text-muted-foreground leading-[1.75] text-[16px] md:text-[17px]">
               <p>
-                The Journal is deliberately not a feed. We publish when we have something substantive to say, and every piece is intended to hold up months and years after it goes live. If you would rather have that intelligence delivered directly, our newsletter, <Link to="/connect" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">The Echelon Insider</Link>, sends the same reporting to a private list. To speak with us about a specific property, submarket, or scenario, <Link to="/contact" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">reach the team here</Link>.
+                The Journal is deliberately not a feed. We publish when we have something substantive to say, and every piece is intended to hold up months and years after it goes live. If you would rather have that intelligence delivered directly, our newsletter, <Link to="/connect" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">The Echelon Insider</Link>, sends the same reporting to a private list. To speak with us about a specific property, submarket, or scenario, <Link to="/contact" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">reach the team here</Link>.
               </p>
               <p>
-                Every article is written or reviewed by <Link to="/about" className="text-foreground hover:text-[#b9a06c] transition-colors underline underline-offset-4 decoration-border">Taylor Sherwood</Link>, a Certified Luxury Home Marketing Specialist and founder of Echelon Property Group. With deep experience across residential, commercial, land, and investment real estate in Austin, Taylor brings a practitioner's perspective that goes beyond surface-level commentary. Our insights are grounded in real transaction experience and hyperlocal market knowledge.
+                Every article is written or reviewed by <Link to="/about" className="text-foreground hover:text-[#303030] transition-colors underline underline-offset-4 decoration-border">Taylor Sherwood</Link>, a Certified Luxury Home Marketing Specialist and founder of Echelon Property Group. With deep experience across residential, commercial, land, and investment real estate in Austin, Taylor brings a practitioner's perspective that goes beyond surface-level commentary. Our insights are grounded in real transaction experience and hyperlocal market knowledge.
               </p>
             </div>
           </div>
@@ -462,9 +462,9 @@ const Blog = () => {
       <section className="py-20 bg-background">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center">
-            <p className="text-xs tracking-[0.2em] uppercase text-[#b9a06c] mb-6">Explore More</p>
+            <p className="text-xs tracking-[0.2em] uppercase text-[#303030] mb-6">Explore More</p>
             <p className="text-muted-foreground leading-[2] text-[15px]">
-              <Link to="/listings" className="text-foreground hover:text-[#b9a06c] transition-colors duration-300 underline underline-offset-4 decoration-border">Explore available homes</Link> across Austin's premier neighborhoods, <Link to="/about" className="text-foreground hover:text-[#b9a06c] transition-colors duration-300 underline underline-offset-4 decoration-border">learn about our team and approach</Link>, or <Link to="/contact" className="text-foreground hover:text-[#b9a06c] transition-colors duration-300 underline underline-offset-4 decoration-border">connect with us</Link> to discuss your real estate goals.
+              <Link to="/listings" className="text-foreground hover:text-[#303030] transition-colors duration-300 underline underline-offset-4 decoration-border">Explore available homes</Link> across Austin's premier neighborhoods, <Link to="/about" className="text-foreground hover:text-[#303030] transition-colors duration-300 underline underline-offset-4 decoration-border">learn about our team and approach</Link>, or <Link to="/contact" className="text-foreground hover:text-[#303030] transition-colors duration-300 underline underline-offset-4 decoration-border">connect with us</Link> to discuss your real estate goals.
             </p>
           </div>
         </div>

@@ -22,9 +22,9 @@ interface Props {
  *  - community_alert_impression   once per mount when scrolled into view
  *  - community_alert_submit       on successful subscription
  */
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
-const IVORY = "#F5F3EF";
+const NAVY = "#303030";
+const GOLD = "#303030";
+const IVORY = "#F4F4F4";
 
 const CommunityListingAlert = ({ communityName, communitySlug, compact = false }: Props) => {
   const [email, setEmail] = useState("");

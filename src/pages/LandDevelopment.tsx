@@ -28,7 +28,7 @@ import DevelopmentAdvisoryCTA from "@/components/DevelopmentAdvisoryCTA";
 
 
 const SITE = "https://www.echelonpropertygroup.com";
-const GOLD = "#b9a06c";
+const GOLD = "#303030";
 
 const labelStyle: React.CSSProperties = {
   fontSize: "0.6rem",
@@ -303,14 +303,14 @@ const LandDevelopment = () => {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(to right, rgba(12,15,36,0.62) 0%, rgba(12,15,36,0.40) 40%, rgba(12,15,36,0.18) 75%, rgba(12,15,36,0.10) 100%)",
+              "linear-gradient(to right, rgba(0, 0, 0,0.62) 0%, rgba(0, 0, 0,0.40) 40%, rgba(0, 0, 0,0.18) 75%, rgba(0, 0, 0,0.10) 100%)",
           }}
         />
         <div
           className="absolute inset-0 sm:hidden"
           style={{
             background:
-              "linear-gradient(to bottom, rgba(12,15,36,0.74) 0%, rgba(12,15,36,0.56) 46%, rgba(12,15,36,0.32) 100%)",
+              "linear-gradient(to bottom, rgba(0, 0, 0,0.74) 0%, rgba(0, 0, 0,0.56) 46%, rgba(0, 0, 0,0.32) 100%)",
           }}
         />
 
@@ -478,7 +478,7 @@ const LandDevelopment = () => {
                     {i < timeline.length - 1 && (
                       <div
                         className="col-span-1 h-px"
-                        style={{ backgroundColor: "rgba(185,160,108,0.45)" }}
+                        style={{ backgroundColor: "rgba(48, 48, 48,0.45)" }}
                         aria-hidden="true"
                       />
                     )}
@@ -507,7 +507,7 @@ const LandDevelopment = () => {
 
 
             {/* Mobile timeline */}
-            <ol className="md:hidden space-y-4 border-l border-[rgba(185,160,108,0.45)] pl-5">
+            <ol className="md:hidden space-y-4 border-l border-[rgba(48, 48, 48,0.45)] pl-5">
               {timeline.map((step) => (
                 <li key={step} className="relative">
                   <span
@@ -570,7 +570,7 @@ const LandDevelopment = () => {
                   className="absolute inset-0"
                   style={{
                     background:
-                      "linear-gradient(to top, rgba(12,15,36,0.88) 0%, rgba(12,15,36,0.52) 48%, rgba(12,15,36,0.08) 100%)",
+                      "linear-gradient(to top, rgba(0, 0, 0,0.88) 0%, rgba(0, 0, 0,0.52) 48%, rgba(0, 0, 0,0.08) 100%)",
                   }}
                   aria-hidden="true"
                 />
@@ -773,7 +773,7 @@ const LandDevelopment = () => {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(12,15,36,0.55) 0%, rgba(12,15,36,0.35) 45%, rgba(12,15,36,0.75) 100%)",
+              "linear-gradient(180deg, rgba(0, 0, 0,0.55) 0%, rgba(0, 0, 0,0.35) 45%, rgba(0, 0, 0,0.75) 100%)",
           }}
           aria-hidden="true"
         />
@@ -837,7 +837,7 @@ const LandDevelopment = () => {
             {corridors.map((c) => (
               <div
                 key={c.name}
-                className="group bg-primary p-5 md:p-6 transition-colors duration-500 hover:bg-[rgba(185,160,108,0.08)]"
+                className="group bg-primary p-5 md:p-6 transition-colors duration-500 hover:bg-[rgba(48, 48, 48,0.08)]"
               >
                 <div className="flex items-start gap-3 mb-2">
                   <span
@@ -911,7 +911,7 @@ const LandDevelopment = () => {
                       <span
                         aria-hidden="true"
                         className="absolute left-0 right-0 top-1/2 -translate-y-1/2 h-px"
-                        style={{ backgroundColor: "rgba(185,160,108,0.4)" }}
+                        style={{ backgroundColor: "rgba(48, 48, 48,0.4)" }}
                       />
                       <span
                         className="relative w-3 h-3 rounded-full"
@@ -1046,7 +1046,7 @@ const LandDevelopment = () => {
                     cx="250"
                     cy="200"
                     r="120"
-                    stroke="rgba(185,160,108,0.13)"
+                    stroke="rgba(48, 48, 48,0.13)"
                     strokeWidth="1"
                     strokeDasharray="2 4"
                     style={{
@@ -1058,7 +1058,7 @@ const LandDevelopment = () => {
                     cx="250"
                     cy="200"
                     r="170"
-                    stroke="rgba(185,160,108,0.07)"
+                    stroke="rgba(48, 48, 48,0.07)"
                     strokeWidth="1"
                     strokeDasharray="2 6"
                     style={{
@@ -1119,7 +1119,7 @@ const LandDevelopment = () => {
                   />
                   <circle
                     cx="250" cy="200" r="6" fill={GOLD}
-                    className="transition-all duration-500 group-hover:drop-shadow-[0_0_10px_rgba(185,160,108,0.85)]"
+                    className="transition-all duration-500 group-hover:drop-shadow-[0_0_10px_rgba(48, 48, 48,0.85)]"
                     style={{
                       opacity: relationshipInView ? 1 : 0,
                       transition: "opacity 0.45s ease 0.85s, filter 0.25s ease",

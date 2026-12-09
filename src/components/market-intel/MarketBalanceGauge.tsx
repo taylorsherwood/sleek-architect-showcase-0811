@@ -19,8 +19,8 @@ interface Props {
   hideLastUpdated?: boolean;
 }
 
-const NAVY = "#0C0F24";
-const GOLD = "#b9a06c";
+const NAVY = "#303030";
+const GOLD = "#303030";
 
 const SUPPORTING_METRICS = [
   "months_of_inventory",
@@ -190,7 +190,7 @@ export default function MarketBalanceGauge({
   return (
     <section
       className="py-8 md:py-10"
-      style={{ backgroundColor: "#FAFAF8" }}
+      style={{ backgroundColor: "#F4F4F4" }}
       aria-label={`${communityName} market conditions`}
     >
       <div className="container mx-auto px-6">
@@ -331,7 +331,7 @@ function Spectrum({ score }: { score: number }) {
       >
         <div
           className="gauge-dot-pulse w-[14px] h-[14px] rounded-full"
-          style={{ backgroundColor: GOLD, boxShadow: `0 0 0 3px #FAFAF8` }}
+          style={{ backgroundColor: GOLD, boxShadow: `0 0 0 3px #F4F4F4` }}
         />
       </div>
 

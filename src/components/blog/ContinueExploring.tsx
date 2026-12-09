@@ -85,7 +85,7 @@ const ContinueExploring = ({ category, articleId }: Props) => {
               onClick={onClick(dest.href, dest.label, idx)}
               className="block"
             >
-              <span className="block w-8 h-px bg-[#b9a06c] mb-5 group-hover:w-14 transition-all duration-300" />
+              <span className="block w-8 h-px bg-[#303030] mb-5 group-hover:w-14 transition-all duration-300" />
               <span className="block text-lg md:text-xl font-light text-architectural mb-3 leading-snug group-hover:text-foreground transition-colors">
                 {dest.label}
               </span>

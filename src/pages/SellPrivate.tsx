@@ -14,8 +14,8 @@ import BrokerageLogoBand from "@/components/BrokerageLogoBand";
 const SITE = "https://www.echelonpropertygroup.com";
 
 // Brand tokens
-const IVORY = "#F5F3EF";
-const NAVY = "#0C0F24";
+const IVORY = "#F4F4F4";
+const NAVY = "#303030";
 
 const eyebrowStyle = {
   fontSize: "0.62rem" as const,
@@ -102,9 +102,9 @@ const SellPrivate = () => {
   const fieldLabel = "block mb-2";
   const fieldLabelStyle = { ...eyebrowStyle, color: `${NAVY}B3` }; // ~70% navy
   const fieldInput =
-    "w-full bg-transparent border-b border-[#0C0F24]/25 focus:border-[hsl(var(--gold))] outline-none py-3 text-[#0C0F24] font-sans transition-colors placeholder:text-[#0C0F24]/40";
+    "w-full bg-transparent border-b border-[#303030]/25 focus:border-[hsl(var(--gold))] outline-none py-3 text-[#303030] font-sans transition-colors placeholder:text-[#303030]/40";
   const fieldSelect =
-    "w-full bg-transparent border-b border-[#0C0F24]/25 focus:border-[hsl(var(--gold))] outline-none py-3 text-[#0C0F24] font-sans transition-colors appearance-none cursor-pointer";
+    "w-full bg-transparent border-b border-[#303030]/25 focus:border-[hsl(var(--gold))] outline-none py-3 text-[#303030] font-sans transition-colors appearance-none cursor-pointer";
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: IVORY }}>
@@ -128,14 +128,14 @@ const SellPrivate = () => {
         <div className="container mx-auto px-6 h-16 md:h-20 flex items-center justify-between">
           <Link
             to="/"
-            className="text-[#F5F3EF] hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans"
+            className="text-[#F4F4F4] hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans"
             style={{ fontSize: "0.72rem" }}
           >
             Echelon Property Group
           </Link>
           <button
             onClick={() => scrollTo("private-sale-form")}
-            className="text-[hsl(var(--gold))] hover:text-[#F5F3EF] transition-colors tracking-[0.22em] uppercase font-sans"
+            className="text-[hsl(var(--gold))] hover:text-[#F4F4F4] transition-colors tracking-[0.22em] uppercase font-sans"
             style={{ fontSize: "0.7rem" }}
           >
             Request Strategy
@@ -168,7 +168,7 @@ const SellPrivate = () => {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(100deg, rgba(12,15,36,0.42) 0%, rgba(12,15,36,0.18) 65%, rgba(12,15,36,0.1) 100%)",
+                "linear-gradient(100deg, rgba(0, 0, 0,0.42) 0%, rgba(0, 0, 0,0.18) 65%, rgba(0, 0, 0,0.1) 100%)",
             }}
           />
         </div>
@@ -206,14 +206,14 @@ const SellPrivate = () => {
               <div className="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
                 <button
                   onClick={() => scrollTo("private-sale-form")}
-                  className="bg-[hsl(var(--gold))] hover:bg-[#F5F3EF] text-[#F5F3EF] hover:text-[hsl(var(--gold))] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
+                  className="bg-[hsl(var(--gold))] hover:bg-[#F4F4F4] text-[#F4F4F4] hover:text-[hsl(var(--gold))] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
                   style={{ fontSize: "0.7rem" }}
                 >
                   Request a Private Sale Strategy
                 </button>
                 <button
                   onClick={() => scrollTo("how-it-works")}
-                  className="text-[#F5F3EF] hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans border-b border-[#F5F3EF]/40 hover:border-[hsl(var(--gold))]/60 pb-1 self-start sm:self-auto"
+                  className="text-[#F4F4F4] hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans border-b border-[#F4F4F4]/40 hover:border-[hsl(var(--gold))]/60 pb-1 self-start sm:self-auto"
                   style={{ fontSize: "0.7rem" }}
                 >
                   How it Works
@@ -232,7 +232,7 @@ const SellPrivate = () => {
 
       {/* ─────────── TENSION STRIP ─────────── */}
       <div className="h-2 md:h-3" aria-hidden="true" style={{ backgroundColor: IVORY }} />
-      <section className="border-b" style={{ backgroundColor: IVORY, borderColor: "rgba(12,15,36,0.06)" }}>
+      <section className="border-b" style={{ backgroundColor: IVORY, borderColor: "rgba(0, 0, 0,0.06)" }}>
         <div className="container mx-auto px-6 py-7 md:py-10 max-w-5xl">
           <div className="grid md:grid-cols-[17rem_1fr] gap-7 md:gap-14 items-center">
             <div>
@@ -256,17 +256,17 @@ const SellPrivate = () => {
                 <li
                   key={item}
                   className="flex items-baseline gap-5 py-2.5 first:pt-0 last:pb-0 border-t first:border-t-0"
-                  style={{ borderColor: "rgba(12,15,36,0.06)" }}
+                  style={{ borderColor: "rgba(0, 0, 0,0.06)" }}
                 >
                   <span
                     className="font-sans tracking-[0.18em] shrink-0 tabular-nums"
-                    style={{ fontSize: "0.62rem", color: "rgba(12,15,36,0.4)" }}
+                    style={{ fontSize: "0.62rem", color: "rgba(0, 0, 0,0.4)" }}
                   >
                     0{i + 1}
                   </span>
                   <span
                     className="text-[0.95rem] md:text-base font-normal leading-[1.5]"
-                    style={{ color: "rgba(12,15,36,0.82)" }}
+                    style={{ color: "rgba(0, 0, 0,0.82)" }}
                   >
                     {item}
                   </span>
@@ -294,25 +294,25 @@ const SellPrivate = () => {
               </h2>
               <p
                 className="text-base md:text-[1.05rem] font-light leading-[1.6] mb-2.5"
-                style={{ color: "rgba(12,15,36,0.82)" }}
+                style={{ color: "rgba(0, 0, 0,0.82)" }}
               >
                 Not every home should start with broad public exposure.
               </p>
               <p
                 className="text-base font-light leading-[1.6] mb-2.5"
-                style={{ color: "rgba(12,15,36,0.72)" }}
+                style={{ color: "rgba(0, 0, 0,0.72)" }}
               >
                 For some sellers, a more discreet approach creates better control, better timing, and a cleaner decision-making process.
               </p>
               <p
                 className="text-base font-light leading-[1.6] mb-6"
-                style={{ color: "rgba(12,15,36,0.72)" }}
+                style={{ color: "rgba(0, 0, 0,0.72)" }}
               >
                 For some sellers, going public too early creates unnecessary friction.
               </p>
               <p
                 className="mb-3"
-                style={{ ...eyebrowStyle, color: "rgba(12,15,36,0.6)" }}
+                style={{ ...eyebrowStyle, color: "rgba(0, 0, 0,0.6)" }}
               >
                 A PRIVATE SALE STRATEGY CAN HELP YOU
               </p>
@@ -330,7 +330,7 @@ const SellPrivate = () => {
                     />
                     <span
                       className="text-base font-light leading-[1.55]"
-                      style={{ color: "rgba(12,15,36,0.85)" }}
+                      style={{ color: "rgba(0, 0, 0,0.85)" }}
                     >
                       {item}
                     </span>
@@ -339,14 +339,14 @@ const SellPrivate = () => {
               </ul>
               <p
                 className="text-[0.98rem] md:text-base font-light leading-[1.7] italic"
-                style={{ color: "rgba(12,15,36,0.72)" }}
+                style={{ color: "rgba(0, 0, 0,0.72)" }}
               >
                 In many cases, this approach creates stronger leverage, even if you ultimately decide to list publicly.
               </p>
             </div>
 
             <div className="relative order-first lg:order-last lg:-mr-[6vw] xl:-mr-[10vw]">
-              <div className="aspect-[3/2] sm:aspect-[16/9] lg:aspect-[16/9] overflow-hidden" style={{ backgroundColor: "rgba(12,15,36,0.05)" }}>
+              <div className="aspect-[3/2] sm:aspect-[16/9] lg:aspect-[16/9] overflow-hidden" style={{ backgroundColor: "rgba(0, 0, 0,0.05)" }}>
                 <img
                   src={sectionImage}
                   alt="Refined Austin luxury home exterior at dusk, discreet seller representation"
@@ -369,7 +369,7 @@ const SellPrivate = () => {
           />
           <p
             className="font-light leading-relaxed text-[0.92rem] md:text-[0.98rem]"
-            style={{ color: "rgba(12,15,36,0.62)" }}
+            style={{ color: "rgba(0, 0, 0,0.62)" }}
           >
             We work with buyers actively searching in <span style={{ color: NAVY }}>Barton Creek</span>,{" "}
             <span style={{ color: NAVY }}>West Lake Hills</span>,{" "}
@@ -449,7 +449,7 @@ const SellPrivate = () => {
           <div className="text-center">
             <button
               onClick={() => scrollTo("private-sale-form")}
-              className="bg-[hsl(var(--gold))] hover:bg-[#F5F3EF] text-[#F5F3EF] hover:text-[hsl(var(--gold))] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
+              className="bg-[hsl(var(--gold))] hover:bg-[#F4F4F4] text-[#F4F4F4] hover:text-[hsl(var(--gold))] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
               style={{ fontSize: "0.7rem" }}
             >
               Request a Private Sale Strategy
@@ -596,13 +596,13 @@ const SellPrivate = () => {
               </button>
               <p
                 className="text-center text-xs tracking-wide mt-4 font-light"
-                style={{ color: "rgba(12,15,36,0.65)" }}
+                style={{ color: "rgba(0, 0, 0,0.65)" }}
               >
                 Most inquiries are responded to within a few hours.
               </p>
               <p
                 className="text-center text-xs tracking-wide mt-1.5 font-light"
-                style={{ color: "rgba(12,15,36,0.5)" }}
+                style={{ color: "rgba(0, 0, 0,0.5)" }}
               >
                 No pressure. No obligation.
               </p>
@@ -622,7 +622,7 @@ const SellPrivate = () => {
           </h2>
           <p
             className="text-base md:text-[1.05rem] font-light leading-[1.75]"
-            style={{ color: "rgba(12,15,36,0.78)" }}
+            style={{ color: "rgba(0, 0, 0,0.78)" }}
           >
             That's completely fine. Many sellers begin here simply to understand their options before deciding how or when to move.
           </p>

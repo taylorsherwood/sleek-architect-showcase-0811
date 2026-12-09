@@ -18,7 +18,7 @@ const Footer = lazy(() => import("@/components/Footer"));
 
 const DEV_URL = "https://developments.echelonpropertygroup.com";
 const ARBORS_URL = `${DEV_URL}/communities/the-arbors`;
-const GOLD = "#b9a06c";
+const GOLD = "#303030";
 
 const eyebrowStyle: React.CSSProperties = {
   fontFamily: '"Engel Voelkers Text", sans-serif',
@@ -80,7 +80,7 @@ const PrimaryButton = ({
         e.currentTarget.style.color = "#ffffff";
       } else {
         e.currentTarget.style.background = "#ffffff";
-        e.currentTarget.style.color = "#0C0F24";
+        e.currentTarget.style.color = "#303030";
         e.currentTarget.style.borderColor = "#ffffff";
       }
     },
@@ -193,7 +193,7 @@ const Developments = () => {
 
       {/* Hero — editorial architectural journal opening */}
       <section className="relative h-[92vh] min-h-[720px] w-full overflow-hidden">
-        <div className="absolute inset-0 flex items-center justify-center overflow-hidden" style={{ background: "#0C0F24" }}>
+        <div className="absolute inset-0 flex items-center justify-center overflow-hidden" style={{ background: "#303030" }}>
           <img
             src={heroAsset.url}
             alt="New residences at The Arbors in West Austin"
@@ -208,7 +208,7 @@ const Developments = () => {
           className="absolute inset-0 pointer-events-none"
           style={{
             background:
-              "linear-gradient(90deg, rgba(12,15,36,0.62) 0%, rgba(12,15,36,0.32) 30%, rgba(12,15,36,0.10) 48%, rgba(12,15,36,0) 56%)",
+              "linear-gradient(90deg, rgba(0, 0, 0,0.62) 0%, rgba(0, 0, 0,0.32) 30%, rgba(0, 0, 0,0.10) 48%, rgba(0, 0, 0,0) 56%)",
           }}
         />
         {/* Top scrim for navigation readability over bright sky */}
@@ -216,7 +216,7 @@ const Developments = () => {
           className="absolute inset-x-0 top-0 h-48 pointer-events-none"
           style={{
             background:
-              "linear-gradient(180deg, rgba(12,15,36,0.32) 0%, rgba(12,15,36,0) 100%)",
+              "linear-gradient(180deg, rgba(0, 0, 0,0.32) 0%, rgba(0, 0, 0,0) 100%)",
           }}
         />
         {/* Bottom vignette for depth */}
@@ -237,7 +237,7 @@ const Developments = () => {
                   className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[130%] h-[130%] pointer-events-none"
                   style={{
                     background:
-                      "radial-gradient(ellipse at center, rgba(12,15,36,0.52) 0%, rgba(12,15,36,0.24) 48%, rgba(12,15,36,0) 72%)",
+                      "radial-gradient(ellipse at center, rgba(0, 0, 0,0.52) 0%, rgba(0, 0, 0,0.24) 48%, rgba(0, 0, 0,0) 72%)",
                   }}
                 />
                 <p className="relative mb-10 md:mb-12" style={{ ...eyebrowStyle, color: "#c9b078" }}>
@@ -272,7 +272,7 @@ const Developments = () => {
                     <span className="relative pb-1">
                       <span>View Concept Communities</span>
                       <span
-                        className="absolute bottom-0 left-0 h-px w-0 bg-[#b9a06c] transition-all duration-500 ease-out group-hover:w-full"
+                        className="absolute bottom-0 left-0 h-px w-0 bg-[#303030] transition-all duration-500 ease-out group-hover:w-full"
                         aria-hidden="true"
                       />
                     </span>
@@ -621,7 +621,7 @@ const Developments = () => {
       <DevelopmentAdvisoryCTA variant="ivory" />
 
       {/* Closing */}
-      <section className="relative py-28 md:py-40 overflow-hidden" style={{ background: "#0C0F24" }}>
+      <section className="relative py-28 md:py-40 overflow-hidden" style={{ background: "#303030" }}>
         <img
           src={aerialAsset.url}
           alt=""
@@ -629,7 +629,7 @@ const Developments = () => {
           loading="lazy"
           className="absolute inset-0 h-full w-full object-cover opacity-25"
         />
-        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(12,15,36,0.85) 0%, rgba(12,15,36,0.92) 100%)" }} />
+        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(0, 0, 0,0.85) 0%, rgba(0, 0, 0,0.92) 100%)" }} />
         <div className="relative container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center text-white">
             <p className="mb-6" style={{ ...eyebrowStyle, color: GOLD }}>

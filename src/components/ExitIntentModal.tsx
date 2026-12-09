@@ -183,7 +183,7 @@ const ExitIntentModal = () => {
         {/* Top hairline ornament */}
         <div className="flex items-center justify-center gap-3 mb-7">
           <span style={{ width: "44px", height: "1px", background: "linear-gradient(to right, transparent, #303030)" }} />
-          <span style={{ width: "5px", height: "5px", transform: "rotate(45deg)", border: "1px solid #303030" }} />
+          <span style={{ width: "5px", height: "5px", transform: "rotate(45deg)", border: "1px solid #E60000" }} />
           <span style={{ width: "44px", height: "1px", background: "linear-gradient(to left, transparent, #303030)" }} />
         </div>
 

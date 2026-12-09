@@ -100,7 +100,7 @@ const EditorialInsights = () => (
           <ScrollReveal>
             <div className="flex items-center justify-center gap-4 md:gap-5 mb-6" aria-hidden="true">
               <span className="block h-px w-10 md:w-14 bg-[#303030]" />
-              <span className="block w-1.5 h-1.5 rotate-45 border border-[#303030]" />
+              <span className="block w-1.5 h-1.5 rotate-45 border border-[#E60000]" />
               <span className="block h-px w-10 md:w-14 bg-[#303030]" />
             </div>
           </ScrollReveal>

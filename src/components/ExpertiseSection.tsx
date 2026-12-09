@@ -119,7 +119,7 @@ const ExpertiseSection = () => {
                   style={{
                     width: "6px",
                     height: "6px",
-                    background: "#303030",
+                    background: "#E60000",
                     transform: "rotate(45deg)",
                     display: "inline-block",
                   }}

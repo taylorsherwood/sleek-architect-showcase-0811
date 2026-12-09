@@ -9,11 +9,11 @@ const HomeValuationInline = () => (
     <div className="mx-auto px-6" style={{ maxWidth: "980px" }}>
       <div className="flex items-center justify-center gap-3 mb-9 md:mb-10" aria-hidden="true">
         <span className="block h-px w-16 md:w-20" style={{ background: "linear-gradient(to right, transparent, #303030)" }} />
-        <span className="block h-1.5 w-1.5 rotate-45" style={{ background: "#303030" }} />
+        <span className="block h-1.5 w-1.5 rotate-45" style={{ background: "#E60000" }} />
         <span className="block h-px w-6" style={{ background: "#303030" }} />
-        <span className="block h-2 w-2 rotate-45 border" style={{ borderColor: "#303030" }} />
+        <span className="block h-2 w-2 rotate-45 border" style={{ borderColor: "#E60000" }} />
         <span className="block h-px w-6" style={{ background: "#303030" }} />
-        <span className="block h-1.5 w-1.5 rotate-45" style={{ background: "#303030" }} />
+        <span className="block h-1.5 w-1.5 rotate-45" style={{ background: "#E60000" }} />
         <span className="block h-px w-16 md:w-20" style={{ background: "linear-gradient(to left, transparent, #303030)" }} />
       </div>
 

@@ -171,7 +171,7 @@ const Connect = () => {
 
           <div className="flex items-center justify-center gap-3 my-6 px-12">
             <div className="flex-1 h-px" style={{ background: "linear-gradient(90deg, transparent, #303030)" }} />
-            <div className="w-1.5 h-1.5 rotate-45" style={{ background: "#303030" }} />
+            <div className="w-1.5 h-1.5 rotate-45" style={{ background: "#E60000" }} />
             <div className="flex-1 h-px" style={{ background: "linear-gradient(90deg, #303030, transparent)" }} />
           </div>
 

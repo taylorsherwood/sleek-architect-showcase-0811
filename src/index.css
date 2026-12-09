@@ -34,10 +34,15 @@ html, body {
   width: 100%;
 }
 
-/* ── Global link hover, gold on hover (excludes buttons/CTAs) ── */
-a:not(button a):not(.cta-luxury):not([class*="bg-"]):not([class*="border-"]):hover {
+/* Plain links get one underline; custom line treatments own their decoration. */
+a:not(button a):not(.cta-luxury):not([class*="bg-"]):not([class*="border-"]):not(.gold-underline-hover):not(.ev-about .ev-link):not(.ev-motion-link):not(:has([class*="h-px"])):hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* Prevent native underlines from doubling animated rules, including arrow spans. */
+a:is(.gold-underline-hover, .ev-about .ev-link, .ev-motion-link, :has([class*="h-px"])):hover {
+  text-decoration: none !important;
 }
 
 /* ── Global image safeguards, prevent stretching, ensure sharpness ── */

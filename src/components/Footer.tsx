@@ -54,7 +54,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
 
             {/* Brand block */}
             <div className="flex flex-col items-start text-left order-1">
-              <div className="flex flex-col items-center self-start">
+              <div className="flex flex-col items-center self-start lg:-translate-x-8">
                 <Link to="/" className="inline-block mb-1">
                   <img
                     src={evVillaWhite.url}

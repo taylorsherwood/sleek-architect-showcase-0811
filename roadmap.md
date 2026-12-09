@@ -166,3 +166,8 @@
 # Header and footer villa updates
 - [x] Replace the footer brand block's gold Echelon Property Group logo with the existing white villa and verify desktop and phone presentation.
 - [x] Nudge the compact desktop header villa 28px toward the navigation menu without changing mobile.
+
+# Logo and header spacing pass
+- [x] Replace the pre-footer villa and wordmark band with the supplied Engel & Völkers Development Services logo on every page; verified desktop and phone.
+- [x] Pull the desktop header villa closer to the menu items (about 50px gap); verified at 1440 wide.
+- [x] Reduce the white footer villa by a third; verified desktop and phone.

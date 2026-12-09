@@ -59,7 +59,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                   src={evVillaWhite.url}
                   alt="Engel & Völkers"
                   title="Brokered by Engel & Völkers Austin"
-                  className="w-[136px] sm:w-[148px] md:w-[160px] max-w-none h-auto object-contain"
+                  className="w-[91px] sm:w-[99px] md:w-[107px] max-w-none h-auto object-contain"
                   loading="lazy" decoding="async"
                   width={1600} height={664}
                 />

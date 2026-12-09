@@ -158,7 +158,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h2 className="text-minimal text-muted-foreground mb-2">OFFICE</h2>
-                    <address className="text-lg not-italic">2105 East MLK Boulevard Ste 227<br />Austin, Texas 78702</address>
+                    <address className="text-lg not-italic">3700 Bee Caves Road, Ste. 102<br />Austin, Texas 78746</address>
                   </div>
                 </div>
 

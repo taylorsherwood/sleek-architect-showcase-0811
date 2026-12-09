@@ -77,6 +77,36 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                 >
                   Explore Private Access →
                 </Link>
+
+                <div className="mt-5 flex flex-col items-center gap-1 text-center">
+                  <a
+                    href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0"
+                    target="_blank"
+                    rel="noopener noreferrer nofollow"
+                    className="inline-block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
+                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.03em", lineHeight: 1.7 }}
+                  >
+                    Information About Brokerage Services (IABS)
+                  </a>
+                  <a
+                    href="https://tinyurl.com/3mcfufa8"
+                    target="_blank"
+                    rel="noopener noreferrer nofollow"
+                    className="block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
+                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.03em", lineHeight: 1.7 }}
+                  >
+                    Texas Real Estate Commission Consumer Protection Notice
+                  </a>
+                  <a
+                    href="https://www.evrealestate.com/en/shops/austin"
+                    target="_blank"
+                    rel="noopener noreferrer nofollow"
+                    className="block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
+                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "12px", color: "rgba(255, 255, 255, 0.8)", fontWeight: 700, letterSpacing: "0.03em", lineHeight: 1.7 }}
+                  >
+                    Brokered by Engel & Völkers Austin
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -227,33 +257,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
           <div className="w-full h-px mt-10 mb-5" style={{ background: "rgba(255, 255, 255,0.2)" }} />
 
           {/* ── Bottom bar ── */}
-          <div className="flex flex-col md:flex-row justify-between items-center gap-3 pb-6">
-            <div className="text-center md:text-left space-y-0.5">
-              <a
-                href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="inline-block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
-                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255,0.7)", letterSpacing: "0.03em" }}
-              >
-                Information About Brokerage Services (IABS)
-              </a>
-              <a
-                href="https://tinyurl.com/3mcfufa8"
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                className="block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
-                style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255,0.7)", letterSpacing: "0.03em" }}
-              >
-                Texas Real Estate Commission Consumer Protection Notice
-              </a>
-              <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "12px", color: "rgba(255, 255, 255,0.8)", fontWeight: 700 }}>
-                <a href="https://www.evrealestate.com/en/shops/austin" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]">
-                  Brokered by Engel & Völkers Austin
-                </a>
-                <span className="block font-normal" style={{ fontSize: "11px", color: "rgba(255, 255, 255, 0.7)" }}>{"\n"}</span>
-              </p>
-            </div>
+          <div className="flex justify-center md:justify-end pb-6">
             <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.05em" }}>
               © {new Date().getFullYear()} Echelon Property Group
             </p>

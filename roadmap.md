@@ -171,3 +171,5 @@
 - [x] Replace the pre-footer villa and wordmark band with the supplied Engel & Völkers Development Services logo on every page; verified desktop and phone.
 - [x] Pull the desktop header villa closer to the menu items (about 50px gap); verified at 1440 wide.
 - [x] Reduce the white footer villa by a third; verified desktop and phone.
+- [x] Make the desktop header villa feel visually centered between the header's left edge and the menu items; verified at 1280, 1440 and 1920 wide.
+- [x] Use the Echelon logo from under the homepage headshot in the pre-footer band at the same 260px width; verified desktop and phone.

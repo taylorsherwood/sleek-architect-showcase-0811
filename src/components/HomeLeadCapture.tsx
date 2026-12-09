@@ -36,6 +36,11 @@ const LeadCapture = () => {
       <div className="container mx-auto px-6">
         <div className="max-w-[460px] mx-auto text-center">
           <ScrollReveal>
+            <div className="flex items-center justify-center gap-8 md:gap-10 mb-6" aria-hidden="true">
+              <span className="block h-px w-20 md:w-28 bg-[#303030]" />
+              <span className="block w-3 h-3 rotate-45 border border-[#E60000]" />
+              <span className="block h-px w-20 md:w-28 bg-[#303030]" />
+            </div>
             <p className="text-minimal text-gold mb-3">EXCLUSIVE ACCESS</p>
           </ScrollReveal>
           <ScrollReveal delay={80}>

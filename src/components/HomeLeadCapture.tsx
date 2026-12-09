@@ -40,7 +40,7 @@ const LeadCapture = () => {
           </ScrollReveal>
           <ScrollReveal delay={80}>
             <h2 className="font-display text-2xl md:text-[1.85rem] font-normal mb-3 leading-[1.15] tracking-[0.03em] text-foreground">
-              Private Opportunities, Before They're Public
+              Private Opportunities, before They're Public
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={150}>

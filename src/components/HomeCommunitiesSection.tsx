@@ -25,7 +25,7 @@ const CommunitiesSection = () => {
       </Suspense>
       <div className="container mx-auto px-6 text-center pt-12 md:pt-16">
         <p className="text-xs text-gold uppercase mb-4">AUSTIN MICRO MARKETS</p>
-        <p className="font-display font-normal text-lg md:text-2xl mb-6">each neighborhood has a story.<br />One discerning point of view.</p>
+        <p className="font-display font-normal text-lg md:text-2xl mb-6">Each neighborhood has a story.<br />One discerning point of view.</p>
         <Button asChild variant="outline" className="rounded-none border-gold bg-transparent text-xs hover:bg-primary hover:text-primary-foreground">
           <Link to="/communities">EXPLORE EVERY COMMUNITY</Link>
         </Button>

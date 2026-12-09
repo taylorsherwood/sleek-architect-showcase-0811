@@ -185,7 +185,7 @@ const About = () => (
 
       <section className="ev-rules" aria-label="Client review">
         <figure className="ev-quote">
-          <blockquote>"{clientQuote.quote}"</blockquote>
+          <blockquote><span style={{ color: "#E60000" }}>"</span>{clientQuote.quote}<span style={{ color: "#E60000" }}>"</span></blockquote>
           <figcaption className="ev-kicker">{clientQuote.name}, {clientQuote.context.replace(/^Sold/, "sold")}</figcaption>
           <Link to="/reviews" className="ev-link">More client reviews</Link>
         </figure>

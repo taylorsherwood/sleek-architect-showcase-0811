@@ -242,7 +242,7 @@ const TestimonialsSection = () => {
                   fontWeight: 400,
                   fontSize: "clamp(7rem, 11vw, 11rem)",
                   lineHeight: 1,
-                  color: "#303030",
+                  color: "#E60000",
                   opacity: revealed ? 0.12 : 0,
                   transition: "opacity 0.9s ease 0.1s",
                   zIndex: 0,

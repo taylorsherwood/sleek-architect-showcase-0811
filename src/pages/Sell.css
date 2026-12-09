@@ -122,6 +122,8 @@
 .ev-sell .ev-review blockquote { font-family: "Engel Voelkers Head", "Engel Voelkers Text", sans-serif; font-size: 28px; font-style: normal; line-height: 1.4; margin-bottom: 32px; }
 .ev-sell .ev-review figcaption { color: hsl(var(--ev-secondary)); font-size: 11px; text-transform: uppercase; line-height: 1.8; letter-spacing: .16em; }
 .ev-sell .ev-review-controls { display: flex; justify-content: center; align-items: center; gap: 24px; margin: 32px 0 20px; }
+.ev-sell .ev-review-controls .ev-label { color: hsl(var(--ev-marker)); }
+.ev-sell .ev-quote-mark { color: hsl(var(--ev-marker)); }
 .ev-sell .ev-text-button { background: transparent !important; color: hsl(var(--ev-secondary)); font-family: "Engel Voelkers Text", "Engel Voelkers Text", sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: .16em; font-weight: 400; padding: 12px 0; height: 44px; }
 .ev-sell .ev-text-button:hover { color: hsl(var(--ev-ink)); }
 .ev-sell #consultation { scroll-margin-top: 110px; }

@@ -301,7 +301,7 @@ const ExpandableQuote = ({ text }: { text: string }) => {
   return (
     <div>
       <p className="text-foreground/[0.88] text-[0.95rem] leading-[1.8] font-light italic">
-        &ldquo;{display}&rdquo;
+        <span style={{ color: "#E60000" }}>&ldquo;</span>{display}<span style={{ color: "#E60000" }}>&rdquo;</span>
       </p>
       {isLong && (
         <button
@@ -623,7 +623,7 @@ const Reviews = () => {
                   {supporting && (
                     <div className="bg-white border-l-2 border-gold pl-5 pr-5 py-4 mb-3">
                       <p className="text-[0.92rem] italic text-foreground/80 leading-relaxed font-light">
-                        &ldquo;{supporting.quote}&rdquo;
+                        <span style={{ color: "#E60000" }}>&ldquo;</span>{supporting.quote}<span style={{ color: "#E60000" }}>&rdquo;</span>
                       </p>
                       <p className="text-[0.7rem] tracking-[0.18em] text-architectural font-medium uppercase mt-3">
                         — {supporting.name}

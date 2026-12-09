@@ -87,8 +87,8 @@ const SellerTestimonials = () => {
                   aria-label={`${index + 1} of ${testimonials.length}`}
                 >
                   <div className="flex items-start justify-between mb-3 sm:mb-6">
-                    <span className="text-gold font-display text-5xl sm:text-7xl leading-none" aria-hidden="true">“</span>
-                    <span className="text-gold font-display text-sm">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="font-display text-5xl sm:text-7xl leading-none" style={{ color: "#E60000" }} aria-hidden="true">“</span>
+                    <span className="font-display text-sm" style={{ color: "#E60000" }}>{String(index + 1).padStart(2, "0")}</span>
                   </div>
                   {!front && position <= 3 && (
                     <Button variant="ghost" className="absolute inset-0 w-full h-full rounded-none p-0 hover:bg-transparent" tabIndex={-1} aria-label={`Show review by ${review.name}`} onClick={() => jump(index)} />

@@ -92,8 +92,6 @@ const HomeBelowFold = () => (
 
     <CommunitiesSection />
 
-    <div className="h-12 md:h-20 bg-background" aria-hidden="true" />
-
     <LeadCapture />
 
     <div className="h-12 md:h-20 bg-background" aria-hidden="true" />

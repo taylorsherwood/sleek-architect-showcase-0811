@@ -32,7 +32,7 @@ const LeadCapture = () => {
   };
 
   return (
-    <section className="bg-background" style={{ padding: "clamp(64px, 10vw, 120px) 0" }}>
+    <section className="bg-background" style={{ paddingTop: "clamp(24px, 4vw, 48px)", paddingBottom: "clamp(48px, 7vw, 88px)" }}>
       <div className="container mx-auto px-6">
         <div className="max-w-[460px] mx-auto text-center">
           <ScrollReveal>

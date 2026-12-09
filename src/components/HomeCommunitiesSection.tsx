@@ -7,7 +7,7 @@ const HomeCommunitiesScroll = lazy(chunkRetry(() => import("@/components/HomeCom
 
 const CommunitiesSection = () => {
   return (
-    <section className="bg-background py-12 md:py-20">
+    <section className="bg-background pt-12 md:pt-20 pb-8 md:pb-12">
       <div className="container mx-auto px-6 mb-10 md:mb-14">
         <div className="flex items-center justify-center pb-8 md:pb-12" aria-hidden="true">
           <div className="flex items-center gap-4 max-w-[280px] w-full">

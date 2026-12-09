@@ -6,7 +6,6 @@ import { ArrowUpRight, Menu, Minus, Plus, X } from "lucide-react";
 import evLogoAsset from "@/assets/engel-volkers-villa-logo.webp.asset.json";
 import openingMark from "@/assets/echelon-opening-mark.webp";
 
-const logo = "/images/echelon-logo.webp";
 const logoMobile = "/images/echelon-property-group-header.webp";
 const evMark = evLogoAsset.url;
 
@@ -194,15 +193,15 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             />
           </span>
           <img
-            src={logo}
-            alt="Echelon Property Group"
-            title="Echelon Property Group, Austin Luxury Real Estate"
-            className={`nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain`}
-            style={{ height: "140%", maxHeight: "140%", maxWidth: "310px", aspectRatio: "200 / 80" }}
+            src={evMark}
+            alt="Brokered by Engel & Völkers Austin"
+            title="Brokered by Engel & Völkers Austin"
+            className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
+            style={{ height: "72px", maxWidth: "174px", aspectRatio: "664 / 276" }}
             loading="eager"
             decoding="async"
-            width={200}
-            height={80}
+            width={664}
+            height={276}
           />
         </Link>
 

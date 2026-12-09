@@ -36,13 +36,6 @@ const LeadCapture = () => {
       <div className="container mx-auto px-6">
         <div className="max-w-[460px] mx-auto text-center">
           <ScrollReveal>
-            <div className="flex items-center justify-center pb-8 md:pb-12" aria-hidden="true">
-              <div className="flex items-center gap-4 max-w-[280px] w-full">
-                <div className="flex-1 h-px bg-gradient-to-r from-transparent to-[#303030]" />
-                <div className="w-1.5 h-1.5 rotate-45 border border-[#E60000]" />
-                <div className="flex-1 h-px bg-gradient-to-l from-transparent to-[#303030]" />
-              </div>
-            </div>
             <p className="text-minimal text-gold mb-3">EXCLUSIVE ACCESS</p>
           </ScrollReveal>
           <ScrollReveal delay={80}>
@@ -85,6 +78,13 @@ const LeadCapture = () => {
                 </button>
               </form>
             )}
+            <div className="flex items-center justify-center pt-8 md:pt-12" aria-hidden="true">
+              <div className="flex items-center gap-4 max-w-[280px] w-full">
+                <div className="flex-1 h-px bg-gradient-to-r from-transparent to-[#303030]" />
+                <div className="w-1.5 h-1.5 rotate-45 border border-[#E60000]" />
+                <div className="flex-1 h-px bg-gradient-to-l from-transparent to-[#303030]" />
+              </div>
+            </div>
           </ScrollReveal>
         </div>
       </div>

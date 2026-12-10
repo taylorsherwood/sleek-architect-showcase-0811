@@ -95,7 +95,7 @@ const PastTransactions = () => {
         </div>
       </section>
       <div id="transactions" className="h-16 md:h-24" />
-      <RealScoutListings title="recently sold" />
+      <RealScoutListings title="Recently Sold" />
 
       {/* ── Past Transactions Map ── */}
       <section className="pt-28 md:pt-36 pb-12 md:pb-16 bg-secondary">

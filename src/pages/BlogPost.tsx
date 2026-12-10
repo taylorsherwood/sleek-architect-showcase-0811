@@ -192,7 +192,7 @@ const BlogPost = () => {
                   </div>
 
 
-                  <h1 className={`text-2xl sm:text-4xl md:text-6xl font-light text-architectural mb-6 whitespace-pre-wrap ${post.id === "home-sales-2010-low-austin-housing-market" ? "border-b border-[#E60000] pb-6" : ""}`}>
+                  <h1 className={`text-2xl sm:text-4xl md:text-6xl font-light text-architectural mb-6 whitespace-pre-wrap ${["home-sales-2010-low-austin-housing-market", "rent-vs-buy-austin"].includes(post.id) ? "border-b border-[#E60000] pb-6" : ""}`}>
                     {post.title}
                   </h1>
 
@@ -226,7 +226,7 @@ const BlogPost = () => {
 
             <ContinueExploring category={post.category} articleId={post.id} />
 
-            <AuthorBio detailed={post.id === "home-sales-2010-low-austin-housing-market"} />
+            <AuthorBio detailed={["home-sales-2010-low-austin-housing-market", "rent-vs-buy-austin"].includes(post.id)} />
             
             {/* Related Posts */}
             {filledRelatedPosts.length > 0 && (

@@ -239,8 +239,484 @@ import blogHoustonVsAustinHero from "@/assets/blog/houston-vs-austin.webp.asset.
 import blogMarbleFallsJohnsonCityHero from "@/assets/blog/living-in-marble-falls-johnson-city-tx.webp.asset.json";
 
 import blogHomeSales2010LowHero from "@/assets/blog/home-sales-2010-low-austin-hero.webp.asset.json";
+import blogRentVsBuyHero from "@/assets/blog/rent-vs-buy-austin-hero.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    content: `:::callout
+label: The short answer
+class: answer-box
+Renting costs far less per month than owning in Austin today. A median-priced home costs about $4,627 a month to own at a 7.21% rate, versus $1,729 median gross rent ([Census Bureau](https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225)) and a $1,817 two-bedroom HUD rent ([HUD](https://www.huduser.gov/datasets/fmr/fmr2027/summary?hmfa=METRO12420M12420&reporttype=hmfa&year=2027)). Buying pays off only if you stay long enough and prices hold.
+:::
+
+This article is general information for people weighing rent vs buy in Austin. I am a REALTOR®, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, every worked example is labeled hypothetical, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+- **Owning a median-priced Austin home costs about $4,627 a month in year one.** My hypothetical total for the $565,833 City of Austin median with 20% down at 7.21%, about $2,898 a month above the $1,729 Census median gross rent.
+- **Rents are soft.** HUD's Austin metro two-bedroom Fair Market Rent fell 1.9% to $1,817, and 2025 rental vacancy rose to 13.7% from 8.2%.
+- **Buying wins on a long horizon with price growth.** Over 10 years, a median-priced purchase breaks even against a $2,794 first-year rent at 3% growth, or $4,009 if prices stay flat.
+- **Rates matter a lot.** 7.21% versus 6.19% a year earlier adds about $306 a month in principal and interest on a $452,666 loan.
+- **Buyers have leverage.** The median Austin home sold 3.08% below final list, with 4.97 months of inventory and 42 days on market.
+- **Texas has no rent cap.** Cities can adopt rent control only after a declared disaster and the governor's approval.
+:::
+
+If you want the buying side first, start with my guide on [whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin). If you are earlier in the process, my [Austin home buyer programs guide](/blog/first-time-home-buyer-austin) covers price limits and down payment help.
+
+## How do you compare renting and buying fairly in Austin?
+
+**Same period, same area, same assumptions.** I compare the City of Austin and show Travis County and a few ZIP codes where the picture differs.
+
+**Home prices.** Agent Intel's MLS data comes from Unlock MLS via MLS Grid. I pulled it on December 10, 2026. Every housing figure is residential, for the 12 months from December 1, 2025 through November 30, 2026, unless I say otherwise. I did not split the data by property type.
+
+**Rents.** Agent Intel does not carry rental data, so I use government sources only: the Census Bureau's American Community Survey (2020 to 2024), HUD's FY2027 Fair Market Rents, and the Census Bureau's Housing Vacancy Survey. None of these is the asking rent for a specific home, and I say what each one measures.
+
+**Rates and taxes.** The mortgage rate is the Freddie Mac Primary Mortgage Market Survey average. The tax rates are the 2026 adopted rates from the Travis County Tax Office. Both are cited where I use them.
+
+**Assumptions.** Whenever I need a number that no agency publishes, such as appreciation, maintenance, or selling costs, I label it a hypothetical assumption and show the math. Nothing here is a forecast.
+
+## Is it better to rent or buy in Austin?
+
+**The cash math favors renting on a short horizon.** At a $565,833 purchase price and a 7.21% rate, the monthly cost of owning is far above any neutral rent figure I can find. Over 3 to 5 years, the up-front cash, selling costs, and slow early principal paydown usually outweigh the equity gained.
+
+**The math improves for owners the longer they stay.** In my hypothetical model, a 10-year stay with 3% annual price growth lowers the break-even rent to $2,794 a month.
+
+**My view (opinion):** buying makes sense when you plan to stay at least 7 years, can pay the costs without draining savings, and want control of the property. Renting makes sense when your timeline is uncertain, when you would rather keep cash flexible, or when you expect to need the cash for other goals. Neither is right for every household, and the answer can change as rates and prices move.
+
+## What does it cost to rent in Austin?
+
+### What is the average rent in Austin?
+
+**Census median gross rent: $1,729.** The Census Bureau's 2020 to 2024 American Community Survey five-year estimate for the City of Austin is a median gross rent of $1,729 a month. Gross rent includes utilities. It covers all renter-occupied units, including leases signed years ago, so it can lag today's asking rents ([Census QuickFacts, Austin city](https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225)).
+
+**HUD Fair Market Rent: $1,817 for two bedrooms.** HUD publishes Fair Market Rents by metro area. For the Austin-Round Rock-San Marcos metro, which covers Bastrop, Caldwell, Hays, Travis, and Williamson counties, the FY2027 figures effective October 1, 2026 are below. HUD describes them as the 40th percentile of gross rent for recent movers in standard units, so they sit below the median by design ([HUD, FY2027 Fair Market Rents](https://www.huduser.gov/datasets/fmr/fmr2027/summary?hmfa=METRO12420M12420&reporttype=hmfa&year=2027)).
+
+:::compare-table
+Unit size | FY2027 Fair Market Rent | FY2026 Fair Market Rent
+Efficiency | $1,447 | $1,474
+One bedroom | $1,530 | $1,562
+Two bedroom | $1,817 | $1,852
+Three bedroom | $2,292 | $2,347
+Four bedroom | $2,689 | $2,760
+:::
+
+Source: HUD, FY2027 Fair Market Rents, Austin-Round Rock-San Marcos, TX MSA. Percent change in the two-bedroom figure is my arithmetic.
+
+**What the metro numbers do not show.** A Fair Market Rent is a benchmark for a housing program, not a list of what landlords ask. A rental house in a sought-after location can cost more than the 40th percentile figure. I could not find a neutral government source for rent on a house comparable to a $566,000 purchase, so later in this guide I solve for the rent that would make buying break even instead of guessing one.
+
+## How much is rent in Austin by ZIP code?
+
+HUD also publishes Small Area Fair Market Rents by ZIP code. These are the FY2027 figures for several Austin ZIP codes:
+
+:::compare-table
+ZIP code | One bedroom | Two bedroom | Three bedroom
+78701 (downtown) | $2,300 | $2,730 | $3,440
+78702 | $2,050 | $2,440 | $3,080
+78704 | $1,730 | $2,050 | $2,590
+78745 | $1,590 | $1,890 | $2,380
+78753 | $1,450 | $1,720 | $2,170
+78759 | $1,690 | $2,010 | $2,540
+:::
+
+Source: [HUD, FY2027 Small Area Fair Market Rents, Austin-Round Rock-San Marcos MSA](https://www.huduser.gov/datasets/fmr/fmr2027/summary?hmfa=METRO12420M12420&mode=safmr&reporttype=hmfa&year=2027). Fair Market Rents are 40th percentile gross rents, not averages.
+
+**Downtown costs the most.** The 78701 two-bedroom figure of $2,730 is about 50% above the metro figure of $1,817 and about 59% above the 78753 figure of $1,720 (my arithmetic).
+
+## Is the Austin rental market soft or tight?
+
+**Vacancy has risen.** The Census Bureau's Housing Vacancy Survey estimates a 13.7% rental vacancy rate for the Austin-Round Rock metro in 2025, compared with 8.2% in 2024, 9.0% in 2023, and 5.6% in 2022. The average across the 75 largest metros was 7.2% in 2025. The 2025 estimate uses 11 months of data because the survey did not collect October 2025 data during the federal funding lapse ([Census Bureau, Table 6](https://www.census.gov/housing/hvs/files/annual25/ann25t_6.xlsx)).
+
+**Texas peers.** The same table shows 10.4% for Dallas-Fort Worth-Arlington and 11.5% for Houston-The Woodlands-Sugar Land in 2025. If you are comparing Texas metros, see my posts on [Austin vs Dallas](/blog/austin-vs-dallas), [Austin vs San Antonio](/blog/austin-vs-san-antonio), and [Houston vs Austin](/blog/houston-vs-austin).
+
+## Can landlords raise rent as much as they want in Texas?
+
+**Mostly yes.** Under [Texas Local Government Code 214.902](https://law.justia.com/codes/texas/local-government-code/title-7/subtitle-a/chapter-214/subchapter-z/section-214-902/), a city may adopt rent control only if it finds a housing emergency caused by a disaster and the governor approves the ordinance. The Texas State Law Library notes there is no statewide limit on how much a landlord can raise rent at renewal, though a landlord cannot raise it to punish a tenant for using a legal right ([Texas State Law Library](https://guides.sll.texas.gov/landlord-tenant-law/rent)).
+
+**Deposits are regulated.** A landlord generally must refund a security deposit by the 30th day after you move out, with an itemized list of deductions if any part is kept, provided you give a forwarding address ([Texas Attorney General, renters' rights](https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/renters-rights)). Read your lease and confirm current rules with the Attorney General or a Texas attorney.
+
+## What does it cost to buy in Austin?
+
+### What is the median home price in Austin?
+
+:::compare-table
+Measure (12 months ending Nov. 30, 2026) | City of Austin | Travis County
+Median sale price | $565,833 | $495,000
+Average sale price | $765,674 | $700,806
+Median price per sq ft | $294 | $259
+Homes sold | 10,612 | 14,077
+Active listings | 3,995 | 5,747
+Months of inventory | 4.97 | 5.31
+Median days on market | 42 | 50
+Median sale price vs final list price | -3.08% | -2.97%
+Median final list vs original list | -3.81% | -4.09%
+Change in median vs prior 12 months | -1.59% | -2.94%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential, pulled December 10, 2026.
+
+**What this tells a buyer.** The median Austin home closed about 3% under its final asking price after a median of 42 days. Sellers also reduced asking prices by a median of about 3.8% before that. That gap is room to negotiate, and I use recent sales on the specific street to set an offer, not the citywide median.
+
+**The average is far above the median.** The City of Austin average of $765,674 is about 35% above the median of $565,833 (my arithmetic). A smaller group of high-priced sales pulls the average up, so I use the median for a typical purchase.
+
+### How have Austin home prices changed since 2020?
+
+:::compare-table
+12 months ending | Median price | Homes sold | Months of inventory | Sale vs list price | Median days on market
+Nov. 30, 2020 | $430,000 | 15,618 | 1.66 | -0.37% | 10
+Nov. 30, 2021 | $550,525 | 16,332 | 0.88 | +5.10% | 5
+Nov. 30, 2022 | $610,000 | 12,616 | 2.03 | +2.43% | 8
+Nov. 30, 2023 | $571,000 | 10,288 | 3.81 | -2.80% | 34
+Nov. 30, 2024 | $570,000 | 9,956 | 4.77 | -2.84% | 41
+Nov. 30, 2025 | $575,000 | 10,138 | 5.42 | -3.24% | 47
+Nov. 30, 2026 | $565,833 | 10,612 | 4.97 | -3.08% | 42
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), City of Austin, residential, pulled December 10, 2026.
+
+**The path was not a straight line.** The median rose about 41.9% from the 2020 window to the 2022 window, then fell about 7.2% by 2026 (my arithmetic). Over the full six years, the median is about 31.6% higher than 2020. That is why my model includes flat and falling scenarios, not only rising ones.
+
+**Past prices do not predict future prices.** For an outlook, see my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027) and my [home prices by ZIP code](/blog/austin-home-prices-by-zip-code) guide.
+
+### How do prices vary by ZIP code?
+
+:::compare-table
+ZIP code | Median price | Median price per sq ft | Homes sold | Months of inventory | Median days on market | Sale vs list price
+78701 | $647,000 | $691 | 224 | 13.0 | 86 | -4.95%
+78704 | $850,000 | $514 | 571 | 6.77 | 55 | -3.92%
+78745 | $460,000 | $306 | 661 | 5.18 | 41 | -3.06%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential, 12 months ending November 30, 2026, pulled December 10, 2026.
+
+**Downtown is the slowest to sell.** ZIP 78701 had 13.0 months of inventory and a median of 86 days on market. Its price per square foot is high because homes there tend to be smaller. I have not split condos from houses in this data, so use it as a rough guide. My [downtown Austin condos guide](/blog/downtown-austin-condos-2026) goes deeper.
+
+## What does it cost to own a median-priced Austin home each month?
+
+### What are my assumptions?
+
+:::compare-table
+Assumption (hypothetical unless sourced) | Value
+Purchase price | $565,833, the City of Austin median (Agent Intel, pulled Dec. 10, 2026)
+Down payment | 20%, or $113,167
+Loan amount | $452,666
+Mortgage rate | 7.21%, 30-year fixed ([Freddie Mac PMMS](https://www.freddiemac.com/pmms), Dec. 3, 2026)
+Property tax | 2026 Austin rates with a homestead exemption (details below)
+Homeowners insurance | $3,489 a year, the 2025 preliminary Texas average ([TDI](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)); your quote will differ
+Maintenance | 1% of price a year ($5,658), my assumption
+HOA dues | $0, my assumption; many communities charge dues
+Buyer closing costs and prepaids | 2% of price ($11,317), my assumption
+Selling costs when you sell | 6% of sale price, my assumption
+Growth in insurance, maintenance, and rent | 3% a year, my assumption
+:::
+
+**Why 20% down.** Freddie Mac's survey rate applies to conventional purchase loans with 20% down and excellent credit. A smaller down payment changes the loan amount, the rate, and may add mortgage insurance, which I do not model. Get a quote from a licensed lender for your own numbers.
+
+**Why $0 HOA.** Dues vary widely, and I have no neutral source for an Austin average. My [HOA and POA guide](/blog/hoa-poa-guide-austin) explains what to request, and my [MUD and PID tax guide](/blog/mud-pid-taxes-austin) covers special districts that add to the tax bill.
+
+### What is the property tax on an Austin home?
+
+The 2026 adopted rates for a home inside the City of Austin and Austin ISD are below. Texas has no state property tax, and each local unit sets its own rate.
+
+:::compare-table
+Taxing unit (2026) | Rate per $100 | Homestead exemption
+City of Austin | $0.579948 | 20% of value (minimum $5,000)
+Austin ISD | $0.918400 | $140,000
+Travis County | $0.386210 | 20% of value
+Travis Central Health | $0.132863 | 20% of value
+Austin Community College | $0.103643 | 1% of value
+Combined | $2.121064 |
+:::
+
+Sources: [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls) and [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf). The combined rate is my sum. A MUD, PID, or other special district can add to it.
+
+**Hypothetical result at $565,833.** With a homestead exemption, the annual tax is about $9,466, or $789 a month. Without one, it is about $12,002, or $1,000 a month (my arithmetic, treating the price as the taxable value, which is a simplification because Travis CAD sets the appraisal). The effective rate with the homestead exemption is about 1.67% of price.
+
+**You must apply for the homestead exemption.** It does not transfer from the seller, and the 10% annual cap on a homestead's appraised value starts the year after you first qualify ([Texas Comptroller, appraisal and tax limitations](https://comptroller.texas.gov/taxes/property-tax/appraisal-tax-limitations.php)). My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026), [Austin property taxes explained](/blog/austin-property-taxes-explained), and [Travis County protest guide](/blog/travis-county-property-tax-protest-guide) cover the steps.
+
+### What is the total monthly cost?
+
+:::compare-table
+Year-one monthly cost (hypothetical) | Amount
+Principal and interest, $452,666 at 7.21%, 30 years | about $3,076
+Property tax with homestead exemption | about $789
+Homeowners insurance | about $291
+Maintenance reserve (1% of price a year) | about $472
+HOA dues | $0
+Total | about $4,627
+:::
+
+Hypothetical: my arithmetic, using the assumptions above. Components are rounded. The maintenance reserve is money you set aside, not a bill that arrives monthly.
+
+**Compare that with rent.** The monthly gap is about $2,898 versus the Census median gross rent of $1,729, about $2,810 versus the HUD two-bedroom rent of $1,817, and about $2,335 versus the HUD three-bedroom rent of $2,292 (my arithmetic). Principal paid down is part of that cost but is equity you keep. In year one, only about $4,400 of the $36,900 in annual principal and interest reduces the loan (my arithmetic).
+
+**Why existing owners pay less.** Census reports a median monthly owner cost of $2,679 for Austin owners with a mortgage and $1,034 without one (2020 to 2024). Many have older loans and lower purchase prices, so that median does not represent a buyer today.
+
+### How much does the interest rate change the payment?
+
+Freddie Mac's 30-year average was 7.21% on December 3, 2026, unchanged from the prior week and up from 6.19% a year earlier ([Freddie Mac](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-hold-steady-721)). The next survey is released today, December 10, at noon Eastern, after this article was written, so check [Freddie Mac](https://www.freddiemac.com/pmms) for the latest number.
+
+:::compare-table
+Rate (hypothetical) | Principal and interest on $452,666 | Difference vs 7.21%
+7.21% (Dec. 3, 2026 average) | about $3,076 | n/a
+6.19% (a year earlier, per Freddie Mac) | about $2,770 | about $306 less
+6.00% | about $2,714 | about $362 less
+:::
+
+Hypothetical: my arithmetic. Your rate depends on your credit, loan type, points, and lender. For ways to reduce the rate, see my guides on [rate buydowns paid by sellers](/blog/seller-paid-rate-buydown-austin), [assumable mortgages](/blog/assumable-mortgage-austin), and the [impact of mortgage rates in Austin](/blog/austin-mortgage-rate-impact).
+
+### Does buying save money on federal taxes?
+
+**It depends on your whole return.** For 2026, the standard deduction is $32,200 for joint filers and $16,100 for single filers. The deduction for state and local taxes, which includes property taxes, is limited to $40,400, and it phases down for modified adjusted gross income above $505,000 ([IRS, Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf); [IRS, 2026 Schedule A instructions](https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf)).
+
+**What the example shows.** In year one of my hypothetical loan, interest is about $32,493 and property tax is about $9,466, a combined $41,959 (my arithmetic). That exceeds the joint standard deduction, but a deduction reduces taxable income and is not a dollar-for-dollar reduction in tax. Itemizing only helps if your itemized total beats the standard deduction. Ask a tax professional about your situation. I do not model any tax benefit in the break-even tables below, which keeps them conservative for owners.
+
+## How long do you have to stay to make buying worth it?
+
+### What is the break-even point for renting vs buying?
+
+**The method.** I solve for the first-year monthly rent that would make renting cost the same as owning over a chosen stay. The owner's side is all cash spent (down payment, closing costs, mortgage payments, property tax, insurance, maintenance) minus what you would net at sale (sale price less 6% selling costs less the loan balance). The renter's side is 12 months of rent that rises 3% a year. If a comparable home rents for more than the break-even figure, buying has been cheaper over that stay.
+
+**How I model taxes.** I assume the taxable value rises with the appreciation scenario, capped at 10% a year, and never falls. I hold the homestead exemption in place for the whole stay. This is a simplification.
+
+**Break-even first-year monthly rent for a $565,833 purchase (hypothetical)**
+
+:::compare-table
+Annual price change (hypothetical) | 3 years | 5 years | 7 years | 10 years
+Prices fall 2% a year | $6,193 | $5,512 | $5,127 | $4,717
+Prices flat | $5,349 | $4,710 | $4,364 | $4,009
+Prices rise 3% a year | $4,046 | $3,433 | $3,111 | $2,794
+Prices rise 5% a year | $3,133 | $2,492 | $2,142 | $1,779
+:::
+
+Hypothetical: my arithmetic using the assumptions in the earlier table. These are scenarios, not forecasts. No agency or MLS data supports any particular future appreciation rate. Austin's median fell 7.2% from the 2022 window to the 2026 window, as shown above, so a flat or falling scenario is not far-fetched.
+
+**How to read it.** If a comparable rental costs more than the number in the cell, buying has been cheaper over that stay. For example, with 3% growth and a 10-year stay, a rental would need to start above $2,794 a month. The HUD four-bedroom rent in the Austin metro is $2,689. I cannot tell you what a comparable house rents for, so compare real listings for the size and area you would buy.
+
+### What happens to your equity?
+
+:::compare-table
+After | Loan balance | Principal paid | Net sale proceeds if prices are flat | Net sale proceeds if prices rise 3% a year
+5 years | $427,045 | $25,621 | $104,838 | $189,554
+10 years | $390,341 | $62,325 | $141,542 | $324,465
+:::
+
+Hypothetical: my arithmetic. Net proceeds equal the sale price less 6% selling costs less the loan balance, before any tax. Your up-front cash in this example is $124,483 (the $113,167 down payment plus $11,317 closing costs and prepaids).
+
+**Early payments are mostly interest.** After 5 years, only about 5.7% of the original loan has been repaid, because most of each payment goes to interest in the early years (my arithmetic). That is why a short stay with flat prices returns less than the cash you put in.
+
+### What if I invest my down payment instead?
+
+**A renter can invest the cash.** If the $124,483 would otherwise earn a hypothetical 4% a year, the break-even rent rises, because the owner gives up that return. At 3% price growth, the first-year break-even rent becomes $4,465 at 3 years, $3,856 at 5, $3,539 at 7, and $3,229 at 10 (my arithmetic). The 4% is an assumption and not a forecast. Your own savings rate, the stock market, and risk tolerance will differ.
+
+### How sensitive is the answer to rates and selling costs?
+
+**Break-even first-year monthly rent, $565,833, prices rise 3% a year (hypothetical)**
+
+:::compare-table
+Variation | 3 years | 5 years | 7 years | 10 years
+Base case: 7.21%, 6% selling costs | $4,046 | $3,433 | $3,111 | $2,794
+Rate at 6.19% | $3,671 | $3,068 | $2,758 | $2,457
+Rate at 6.00% | $3,601 | $3,001 | $2,692 | $2,395
+Selling costs of 3% instead of 6% | $3,546 | $3,124 | $2,884 | $2,628
+:::
+
+Hypothetical: my arithmetic. Selling costs depend on the commission agreed and the concessions negotiated. My [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin) guide walks through real scenarios, and my [buyer agent commission guide](/blog/buyer-agent-commission-texas) explains how commissions work in Texas now.
+
+**A lower rate helps more than anything else you can control.** In this example, dropping from 7.21% to 6.19% lowers the 5-year break-even rent by $365 a month (my arithmetic). If the rate falls after you buy, you can look at refinancing, but a refinance has its own costs and is not guaranteed.
+
+### Does a lower-priced ZIP code change the answer?
+
+**Yes, because price drives the gap.** ZIP 78745 had a median sale price of $460,000 (Agent Intel, pulled December 10, 2026). Using the same assumptions, a 20% down payment of $92,000 and a loan of $368,000, the year-one monthly cost is about $3,796: $2,500 principal and interest, $621 property tax with a homestead exemption, $291 insurance, and $383 maintenance (my arithmetic).
+
+**Break-even first-year monthly rent for a $460,000 purchase (hypothetical)**
+
+:::compare-table
+Annual price change (hypothetical) | 3 years | 5 years | 7 years | 10 years
+Prices fall 2% a year | $5,069 | $4,517 | $4,204 | $3,871
+Prices flat | $4,384 | $3,865 | $3,584 | $3,296
+Prices rise 3% a year | $3,324 | $2,826 | $2,566 | $2,308
+Prices rise 5% a year | $2,582 | $2,062 | $1,778 | $1,483
+:::
+
+Hypothetical: my arithmetic, same assumptions as the first table, with a $460,000 price. The HUD three-bedroom Small Area Fair Market Rent for 78745 is $2,380. At 3% growth and a 10-year stay, the break-even rent of $2,308 is close to that figure, but a rent for a specific house is not the same as a Fair Market Rent.
+
+## What is the price-to-rent ratio in Austin?
+
+A price-to-rent ratio divides a home price by a year of rent. A lower ratio generally favors buying, and a higher ratio generally favors renting. I show it only to illustrate how rough the shortcut is.
+
+:::compare-table
+Measure | Price | Annual rent used | Ratio (my arithmetic)
+City of Austin median price vs Census median gross rent | $565,833 | $20,748 ($1,729 x 12) | 27.3
+ZIP 78701 median price vs HUD two-bedroom | $647,000 | $32,760 ($2,730 x 12) | 19.7
+ZIP 78704 median price vs HUD two-bedroom | $850,000 | $24,600 ($2,050 x 12) | 34.6
+ZIP 78745 median price vs HUD two-bedroom | $460,000 | $22,680 ($1,890 x 12) | 20.3
+:::
+
+Sources: Agent Intel (Unlock MLS via MLS Grid), pulled December 10, 2026; Census QuickFacts; HUD FY2027 Small Area Fair Market Rents.
+
+**Treat these ratios as rough.** The price covers all homes that sold, while the rent is for a two-bedroom unit or the median of all renters. A 78704 house on a larger lot is not like a two-bedroom apartment. I have not found a government threshold for what ratio favors buying, so I rely on the break-even tables.
+
+## What costs do buyers forget?
+
+**Maintenance and repairs.** Roofs, HVAC, appliances, foundation work, and fences are the owner's cost. I used 1% of price a year as a placeholder, and a newer home may cost less while an older one may cost more. My [Austin home inspection checklist](/blog/austin-home-inspection-checklist) lists what to check before your option period ends.
+
+**Insurance.** The Texas Department of Insurance reports a 2025 preliminary statewide average annual homeowners premium of $3,489 across 8,233,096 active policies ([TDI](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)). I will not quote a typical Austin premium because it depends on the home, roof, claims history, and coverage. Get written quotes before your option period ends. My [homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) has more.
+
+**Flood.** Ask your insurance agent whether flood is covered, because many standard homeowners policies exclude it. Check the property on [FEMA's Flood Map Service Center](https://msc.fema.gov/portal/home) and read my guide to [Austin flood zones](/blog/austin-flood-zones-homebuyers).
+
+**Closing costs.** I assumed 2% of price for the buyer's costs and prepaids, but your amount depends on the loan, the date you close, and any seller credits. My [closing costs in Texas guide](/blog/closing-costs-in-texas) shows an itemized example for Austin.
+
+**Association dues and special districts.** Dues and special-district taxes can add hundreds of dollars a month in some communities. Ask for the dues and the tax units before you make an offer.
+
+## What do renters need to plan for?
+
+**Rent changes at renewal.** Texas law has no statewide rent cap, as described above, so compare the total cost of living in the unit after a likely increase, not only the first-year rent.
+
+**Renters insurance and flood.** A landlord's policy typically covers the building, not your belongings. Ask an insurance agent about a renters policy, and about flood coverage if your unit is near a creek.
+
+**Flexibility has value.** A lease lets you move for a job or a change of plans without paying 6% in selling costs.
+
+## What if I already own and am thinking of moving?
+
+If you own a home and plan to move, renting it out is a separate decision. I cover it in my guide on whether to [sell or rent your house in Austin](/blog/sell-or-rent-my-house-austin) and my guide to [Austin cap rates](/blog/austin-cap-rates). If you are relocating to Austin from out of state, my [Austin relocation guide](/blog/moving-to-austin-texas-complete-relocation-guide) explains how to rent first, then buy, and what to check when you do.
+
+## Should you rent first, then buy in Austin?
+
+**It can be a reasonable plan, especially if you are new to the area.** Renting for 6 to 12 months lets you test neighborhoods, commutes, and traffic before you commit to a purchase. The cost is paying rent while prices and rates may change, which is a risk in either direction.
+
+**Prices have softened, not collapsed.** The City of Austin median is down about 7.2% from the 2022 window, and inventory is at 4.97 months versus 0.88 months in 2021. I cannot say whether prices will fall further. See my guide on [how to buy a home in Austin in a buyers' market](/blog/how-to-buy-home-austin-buyers-market-2026).
+
+**Get your terms in writing.** If you decide to buy with an agent, my [buyer representation agreement guide](/blog/buyer-representation-agreement-texas) explains the written agreement and what to look for.
+
+## Which should you pick? (My view)
+
+I would lean toward **buying** if:
+
+- You expect to stay at least 7 years.
+- You can fund the down payment, closing costs, and a repair reserve and still have an emergency fund.
+- The monthly cost, including tax, insurance, and maintenance, fits comfortably in your budget at today's rate.
+- You value control of the property, such as making changes or having a fixed principal and interest payment.
+
+I would lean toward **renting** if:
+
+- Your timeline is under 3 to 5 years or is uncertain.
+- Buying would use most of your savings.
+- You expect rates or prices to move in a way that matters to you and want the option to wait. I cannot predict either.
+- You prefer not to handle maintenance or have flexibility to move.
+
+The assumption behind this view is that Austin prices stay roughly flat to modestly higher over the next several years and rates stay in the current range. If prices fall further or rates drop sharply, the picture changes, so rerun the numbers at that time.
+
+## What should you do before deciding?
+
+1. **Pick your timeline.** Decide how many years you expect to stay, then find that column in the break-even tables.
+2. **Price comparable rentals.** Look at actual listings for the size and area you would buy, not the Fair Market Rent.
+3. **Get a lender quote.** Ask for the rate, points, and cash to close for your credit and down payment.
+4. **Check the tax units.** Look up the address on Travis CAD and note any MUD, PID, or other district.
+5. **Get an insurance quote.** Include flood where relevant.
+6. **Look up association dues.** Ask for the budget and recent assessments.
+7. **Keep a cash reserve.** Plan for repairs after closing.
+8. **Review how you would exit.** Estimate selling costs and what you would owe at 3 and 5 years.
+9. **Ask a tax professional** about deductions and your filing status.
+10. **Re-run the math** if rates move by 0.5 points or more.
+
+## What does this guide not tell you?
+
+- **What a specific home rents for.** I use government rent measures, and none is the rent on a comparable house. Compare real listings.
+- **Your tax situation.** I model no federal tax benefit.
+- **Future prices or rates.** All appreciation, rent growth, and return figures are hypothetical.
+- **Your loan.** I assume 20% down and a Freddie Mac average rate. A smaller down payment can mean mortgage insurance and a different rate.
+- **Insurance, HOA, and special districts.** I used a statewide insurance average and $0 for dues.
+- **Condo vs house differences.** Agent Intel's data here is not split by property type.
+- **Suburbs.** Rents, prices, and tax rates differ in Round Rock, Pflugerville, Cedar Park, and other cities. HUD's metro figures cover five counties.
+
+:::cta
+eyebrow: Private consultation
+heading: Want to run these numbers for a specific home?
+subheading: I can pull recent sales on a specific street, check the tax units and exemptions at an address, and list the questions to take to your lender, insurance agent, and inspector.
+button: Request a private consult
+href: /contact
+:::
+
+If you would rather start with the bigger picture, read my [cost of living in Austin](/blog/cost-of-living-in-austin) guide.
+
+If these rates have you weighing a lease instead, my [rent vs buy in Austin cost comparison](/blog/rent-vs-buy-austin) runs the numbers.
+
+## Frequently Asked Questions
+
+:::faq
+Q: Is it better to rent or buy in Austin?
+A: It depends on how long you will stay. At the $565,833 City of Austin median and a 7.21% rate, I estimate owning costs about $4,627 a month in year one versus $1,729 median gross rent. Buying becomes more competitive over 7 to 10 years if prices hold or rise.
+
+Q: Is it cheaper to rent or buy in Austin?
+A: Renting is cheaper per month. HUD's Austin metro two-bedroom rent is $1,817, while my hypothetical cost to own a median-priced home is about $4,627 with 20% down. Buying can still win over a long stay: with 3% yearly price growth, the 10-year break-even rent is $2,794.
+
+Q: What is the average rent in Austin?
+A: The Census Bureau's 2020 to 2024 median gross rent for the City of Austin is $1,729 a month, including utilities. HUD's FY2027 Fair Market Rent for the Austin metro is $1,817 for two bedrooms and $2,292 for three bedrooms. These are benchmarks, not asking rents for a specific listing.
+
+Q: Is it better to rent or buy a house right now?
+A: Right now, rates are high and rents are soft. Freddie Mac's 30-year average was 7.21% on December 3, 2026, and the Austin metro's 2025 rental vacancy rate was 13.7%. Buyers also have leverage, with homes selling about 3% under list. Your time horizon and savings matter more than timing the market.
+
+Q: When is it better to rent or buy a house?
+A: Buying tends to make more sense when you plan to stay seven years or more, can afford the down payment and a repair reserve, and the monthly cost fits your budget. Renting tends to make more sense for short or uncertain timelines. My break-even tables show how the numbers shift by stay length.
+
+Q: Is buying always better than renting?
+A: No. Buying adds up-front cash, closing costs, maintenance, insurance, and selling costs. In my hypothetical model, flat prices leave a median-priced Austin buyer about $104,838 in net proceeds after five years, less than the $124,483 put in. With 3% yearly growth, that proceeds figure rises to $189,554.
+
+Q: What is the rent vs buy rule of thumb?
+A: Rules of thumb, such as comparing price to a year of rent, are quick shortcuts. I have not found an official threshold, and the ratios I calculated range from 19.7 to 34.6 across Austin ZIP codes. I rely on break-even rent tables, which account for rates, taxes, insurance, equity, and selling costs.
+
+Q: What is the average rent in downtown Austin?
+A: I do not have an average. HUD's FY2027 Small Area Fair Market Rent for ZIP 78701, which is a 40th percentile benchmark, is $2,300 for one bedroom, $2,730 for two bedrooms, and $3,440 for three bedrooms. That is about 50% above the metro two-bedroom figure of $1,817.
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid): City of Austin, Travis County, ZIP 78701, ZIP 78704, and ZIP 78745, residential, 12 months ending November 30, 2026, and the City of Austin windows ending November 30 of 2020 to 2025, pulled December 10, 2026
+- [Census Bureau, QuickFacts, Austin city, Texas](https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225) (American Community Survey 2020 to 2024)
+- [Census Bureau, Housing Vacancy Survey, annual 2025, Table 6](https://www.census.gov/housing/hvs/files/annual25/ann25t_6.xlsx)
+- [HUD, FY2027 Fair Market Rents, Austin-Round Rock-San Marcos MSA](https://www.huduser.gov/datasets/fmr/fmr2027/summary?hmfa=METRO12420M12420&reporttype=hmfa&year=2027) and [Small Area Fair Market Rents](https://www.huduser.gov/datasets/fmr/fmr2027/summary?hmfa=METRO12420M12420&mode=safmr&reporttype=hmfa&year=2027)
+- [Freddie Mac Primary Mortgage Market Survey](https://www.freddiemac.com/pmms) and [December 3, 2026 release](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-hold-steady-721)
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+- [Texas Comptroller, appraisal and tax limitations](https://comptroller.texas.gov/taxes/property-tax/appraisal-tax-limitations.php)
+- [Texas Department of Insurance, homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)
+- [Texas Local Government Code 214.902, rent control](https://law.justia.com/codes/texas/local-government-code/title-7/subtitle-a/chapter-214/subchapter-z/section-214-902/)
+- [Texas State Law Library, rent increases](https://guides.sll.texas.gov/landlord-tenant-law/rent)
+- [Texas Attorney General, renters' rights](https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/renters-rights)
+- [IRS, Rev. Proc. 2025-32 (2026 inflation adjustments)](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) and [2026 Schedule A instructions (draft)](https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf)
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+- [Texas Real Estate Commission, contract forms](https://www.trec.texas.gov/agency-information/contracts)
+
+This article is not financial, tax, insurance, or legal advice. Prices, rates, taxes, rents, and premiums change, and every household and property is different. Confirm costs and taxes with the relevant agency or a licensed tax professional, confirm loan terms with a licensed lender, confirm coverage and price with a licensed insurance agent, and consult a licensed Texas attorney about lease terms, contract rights, and deed restrictions. Confirm current TREC forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).`,
+    id: "rent-vs-buy-austin",
+    title: "Rent vs Buy in Austin: 2026 Cost Comparison",
+    metaTitle: "Rent vs Buy in Austin: 2026 Cost Comparison",
+    seoFullTitle: "Rent vs Buy in Austin: 2026 Cost Comparison | Echelon Property Group",
+    excerpt: "Owning a median-priced Austin home costs about $4,627 a month versus $1,729 median rent. Break-even rents, ZIP code data and the math by stay length.",
+    author: "Taylor Sherwood",
+    date: "2026-12-10",
+    dateModified: "2026-12-10",
+    readTime: "22 min read",
+    category: "BUYER STRATEGY",
+    keywords: "rent vs buy Austin, is it better to rent or buy in Austin, average rent in Austin, Austin rent by ZIP code, cost to own a home in Austin, Austin break-even rent, Austin price-to-rent ratio, Austin property tax 2026, Austin rental vacancy rate",
+    aboutPlaces: ["Austin, Texas"],
+    image: blogRentVsBuyHero.url,
+    heroImage: blogRentVsBuyHero.url,
+    ogImage: blogRentVsBuyHero.url,
+    imageAlt: "A renter receiving apartment keys beside moving boxes, and a buyer receiving house keys across a table",
+    relatedPostIds: ["is-it-a-good-time-to-buy-a-house-in-austin", "first-time-home-buyer-austin", "cost-of-living-in-austin", "home-sales-2010-low-austin-housing-market"],
+    schemaType: "NewsArticle",
+    speakableSelectors: [".answer-box", ".key-takeaways"],
+    citation: [
+      "https://www.census.gov/quickfacts/fact/table/austincitytexas/PST045225",
+      "https://www.huduser.gov/datasets/fmr/fmr2027/summary?hmfa=METRO12420M12420&reporttype=hmfa&year=2027",
+      "https://www.census.gov/housing/hvs/files/annual25/ann25t_6.xlsx",
+      "https://www.freddiemac.com/pmms",
+      "https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html",
+      "https://comptroller.texas.gov/taxes/property-tax/appraisal-tax-limitations.php"
+    ],
+  },
   {
     id: "home-sales-2010-low-austin-housing-market",
     title: "U.S. Home Sales Just Hit a 2010 Low. Here's What It Means for the Austin Housing Market",
@@ -2832,7 +3308,10 @@ href: /contact
 
 Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
-Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.
+
+Before you apply for a program, compare the monthly cost of owning with renting in my [rent vs buy in Austin guide](/blog/rent-vs-buy-austin).
+`,
   },
 
   {
@@ -3706,7 +4185,10 @@ href: /luxury-homes
 
 Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
-Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.
+
+If you are still deciding whether to own at all, my [rent vs buy in Austin cost comparison](/blog/rent-vs-buy-austin) shows break-even rents by how long you stay.
+`,
   },
 
   {
@@ -4087,7 +4569,10 @@ This article is not financial, tax, insurance, or legal advice. Prices, rates, t
 
 **Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI** is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #303030-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
 
-Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.`,
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. <taylor@echelonpropertygroup.com> | (512) 661-3843.
+
+For a line-by-line look at housing costs, see my [rent vs buy in Austin comparison](/blog/rent-vs-buy-austin).
+`,
   },
 
   {

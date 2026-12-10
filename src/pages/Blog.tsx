@@ -119,7 +119,7 @@ const Blog = () => {
 
         <div className="relative container mx-auto px-6 pt-12 md:pt-16 lg:pt-20 flex items-center min-h-[640px] md:min-h-[720px] lg:min-h-[820px] xl:min-h-[860px] 2xl:min-h-[880px]">
           <div className="max-w-xl reveal -translate-y-6 md:-translate-y-10 lg:-translate-y-12">
-            <p className="text-minimal text-gold mb-4">CURATED ECHELON INSIGHTS</p>
+            <p className="text-minimal text-primary-foreground mb-4">CURATED ECHELON INSIGHTS</p>
             <h1 className="text-3xl sm:text-2xl sm:text-4xl md:text-6xl font-display font-normal text-primary-foreground leading-[1.1] mb-6">
               Austin
               <br />
@@ -129,7 +129,7 @@ const Blog = () => {
             </h1>
             <p className="text-primary-foreground/70 text-lg max-w-lg mb-8 reveal-delayed">
               Hyperlocal analysis, off-market strategy, and neighborhood expertise across Austin's most desirable communities. Written by founder{" "}
-              <Link to="/taylor-sherwood" className="underline decoration-[hsl(var(--gold)/0.5)] underline-offset-4 hover:text-primary-foreground hover:decoration-[hsl(var(--gold))] transition-colors duration-300">
+              <Link to="/taylor-sherwood" className="underline decoration-[rgba(255,255,255,0.5)] underline-offset-4 hover:text-primary-foreground hover:decoration-[#FFFFFF] transition-colors duration-300">
                 Taylor Sherwood
               </Link>.
             </p>
@@ -139,28 +139,28 @@ const Blog = () => {
                 onClick={(e) => { e.preventDefault(); smoothScrollTo("articles"); }}
                 className="inline-block text-minimal px-8 py-3.5 transition-all duration-300"
                 style={{
-                  border: "1px solid hsl(var(--gold))",
-                  color: "hsl(var(--gold))",
+                  border: "1px solid rgba(255,255,255,0.6)",
+                  color: "#FFFFFF",
                   background: "rgba(255,255,255,0.08)",
                   backdropFilter: "blur(12px)",
                   WebkitBackdropFilter: "blur(12px)",
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.background = "hsl(var(--gold))";
-                  e.currentTarget.style.color = "#fff";
+                  e.currentTarget.style.background = "#FFFFFF";
+                  e.currentTarget.style.color = "#303030";
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = "transparent";
-                  e.currentTarget.style.color = "hsl(var(--gold))";
+                  e.currentTarget.style.background = "rgba(255,255,255,0.08)";
+                  e.currentTarget.style.color = "#FFFFFF";
                 }}>EXPLORE ARTICLES
               </a>
               <Link
                 to="/off-market-real-estate-austin"
-                className="group relative inline-flex items-center text-minimal text-primary-foreground/80 pb-1.5 transition-colors duration-500 hover:text-[#303030]"
+                className="group relative inline-flex items-center text-minimal text-primary-foreground/80 pb-1.5 transition-colors duration-500 hover:text-primary-foreground"
               >
                 ACCESS OFF-MARKET
                 <span className="ml-3 transition-transform duration-500 group-hover:translate-x-1">→</span>
-                <span className="pointer-events-none absolute left-0 bottom-0 h-px w-full origin-left scale-x-0 bg-[#303030] transition-transform duration-500 group-hover:scale-x-100" />
+                <span className="pointer-events-none absolute left-0 bottom-0 h-px w-full origin-left scale-x-0 bg-white transition-transform duration-500 group-hover:scale-x-100" />
               </Link>
             </div>
           </div>

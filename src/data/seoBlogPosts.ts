@@ -320,6 +320,9 @@ Intel, residential, not seasonally adjusted.
 The table says it in one line: the country is falling into the hole
 Austin already climbed out of.
 
+:::intel-gauge-austin-metro
+:::
+
 :::callout
 label: Key takeaways
 class: key-takeaways

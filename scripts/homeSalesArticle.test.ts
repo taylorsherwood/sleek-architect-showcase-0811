@@ -20,6 +20,14 @@ describe("December 2026 national and Austin home sales article", () => {
     expect(article).not.toContain("—");
   });
 
+  test("shows the Greater Austin all-price-points balance gauge above the key takeaways", () => {
+    const gauge = article.indexOf(":::intel-gauge-austin-metro");
+    const takeaways = article.indexOf("class: key-takeaways");
+    expect(gauge).toBeGreaterThan(-1);
+    expect(takeaways).toBeGreaterThan(gauge);
+    expect(article.slice(gauge, takeaways)).toContain(":::\n\n:::callout\nlabel: Key takeaways");
+  });
+
   test("uses the supplied national low and Austin trailing-12-month figures", () => {
     expect(article).toContain("3.49 million");
     expect(article).toContain("slowest pace since July 2010");

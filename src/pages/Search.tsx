@@ -107,7 +107,7 @@ const SearchPage = () => {
         <div className="relative container mx-auto px-6 pt-4 md:pt-8 lg:pt-10">
           <div className="max-w-xl">
             <p
-              className="text-minimal text-gold mb-4 reveal"
+              className="text-minimal text-primary-foreground mb-4 reveal"
               style={{ textShadow: "0 0 24px rgba(0, 0, 0, 0.85), 0 2px 16px rgba(0, 0, 0, 0.7)" }}
             >
               AUSTIN REAL ESTATE

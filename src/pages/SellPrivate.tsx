@@ -128,14 +128,14 @@ const SellPrivate = () => {
         <div className="container mx-auto px-6 h-16 md:h-20 flex items-center justify-between">
           <Link
             to="/"
-            className="text-[#F4F4F4] hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans"
+            className="text-[#F4F4F4] hover:text-[#FFFFFF] transition-colors tracking-[0.22em] uppercase font-sans"
             style={{ fontSize: "0.72rem" }}
           >
             Echelon Property Group
           </Link>
           <button
             onClick={() => scrollTo("private-sale-form")}
-            className="text-[hsl(var(--gold))] hover:text-[#F4F4F4] transition-colors tracking-[0.22em] uppercase font-sans"
+            className="text-[rgba(244,244,244,0.78)] hover:text-[#F4F4F4] transition-colors tracking-[0.22em] uppercase font-sans"
             style={{ fontSize: "0.7rem" }}
           >
             Request Strategy
@@ -175,7 +175,7 @@ const SellPrivate = () => {
 
         <div className="relative z-10 container mx-auto px-5 sm:px-6 pt-20 pb-12 md:pt-24 md:pb-16">
           <div className="max-w-2xl">
-            <p className="text-[hsl(var(--gold))] mb-5" style={eyebrowStyle}>
+            <p className="text-[#F4F4F4] mb-5" style={eyebrowStyle}>
               Private Seller Advisory
             </p>
             <h1
@@ -191,7 +191,7 @@ const SellPrivate = () => {
               A more controlled way to explore a sale in Austin, without open houses, excessive showings, or public days on market.
             </p>
             <p
-              className="font-semibold tracking-[0.18em] uppercase mb-5 text-[hsl(var(--gold))]"
+              className="font-semibold tracking-[0.18em] uppercase mb-5 text-[#F4F4F4]"
               style={{ fontSize: "0.62rem", fontFamily: '"Engel Voelkers Text", sans-serif' }}
             >
               For homeowners who value discretion over exposure.
@@ -206,14 +206,14 @@ const SellPrivate = () => {
               <div className="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
                 <button
                   onClick={() => scrollTo("private-sale-form")}
-                  className="bg-[hsl(var(--gold))] hover:bg-[#F4F4F4] text-[#F4F4F4] hover:text-[hsl(var(--gold))] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
+                  className="bg-[#F4F4F4] hover:bg-[#FFFFFF] text-[#303030] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
                   style={{ fontSize: "0.7rem" }}
                 >
                   Request a Private Sale Strategy
                 </button>
                 <button
                   onClick={() => scrollTo("how-it-works")}
-                  className="text-[#F4F4F4] hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans border-b border-[#F4F4F4]/40 hover:border-[hsl(var(--gold))]/60 pb-1 self-start sm:self-auto"
+                  className="text-[#F4F4F4] hover:text-[#FFFFFF] transition-colors tracking-[0.22em] uppercase font-sans border-b border-[#F4F4F4]/40 hover:border-[#FFFFFF]/60 pb-1 self-start sm:self-auto"
                   style={{ fontSize: "0.7rem" }}
                 >
                   How it Works
@@ -382,7 +382,7 @@ const SellPrivate = () => {
       <section id="how-it-works" className="py-14 md:py-20" style={{ backgroundColor: NAVY }}>
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="text-center mb-12 md:mb-16">
-            <p className="text-[hsl(var(--gold))] mb-5" style={eyebrowStyle}>
+            <p className="text-[#F4F4F4] mb-5" style={eyebrowStyle}>
               The Process
             </p>
             <h2
@@ -414,11 +414,11 @@ const SellPrivate = () => {
               <div
                 key={step.num}
                 className="border-t pt-6 md:pt-8"
-                style={{ borderColor: "hsl(var(--gold) / 0.4)" }}
+                style={{ borderColor: "rgba(244, 244, 244, 0.35)" }}
               >
                 <p
                   className="font-display font-light mb-5"
-                  style={{ fontSize: "1.05rem", letterSpacing: "0.15em", color: "hsl(var(--gold))" }}
+                  style={{ fontSize: "1.05rem", letterSpacing: "0.15em", color: "#F4F4F4" }}
                 >
                   {step.num}
                 </p>
@@ -449,7 +449,7 @@ const SellPrivate = () => {
           <div className="text-center">
             <button
               onClick={() => scrollTo("private-sale-form")}
-              className="bg-[hsl(var(--gold))] hover:bg-[#F4F4F4] text-[#F4F4F4] hover:text-[hsl(var(--gold))] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
+              className="bg-[#F4F4F4] hover:bg-[#FFFFFF] text-[#303030] px-9 py-[1.05rem] transition-colors duration-300 tracking-[0.22em] uppercase font-sans font-medium"
               style={{ fontSize: "0.7rem" }}
             >
               Request a Private Sale Strategy
@@ -462,7 +462,7 @@ const SellPrivate = () => {
       <section id="private-sale-form" className="py-14 md:py-20" style={{ backgroundColor: NAVY }}>
         <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
           <div className="text-center mb-9 md:mb-11">
-            <p className="text-[hsl(var(--gold))] mb-5" style={eyebrowStyle}>
+            <p className="text-[#F4F4F4] mb-5" style={eyebrowStyle}>
               Confidential Inquiry
             </p>
             <h2
@@ -479,7 +479,7 @@ const SellPrivate = () => {
             </p>
             <p
               className="font-light tracking-[0.18em] uppercase"
-              style={{ fontSize: "0.6rem", color: "hsl(var(--gold))", fontFamily: '"Engel Voelkers Text", sans-serif' }}
+              style={{ fontSize: "0.6rem", color: "rgba(244, 244, 244, 0.82)", fontFamily: '"Engel Voelkers Text", sans-serif' }}
             >
               All inquiries are handled confidentially.
             </p>
@@ -586,7 +586,7 @@ const SellPrivate = () => {
                   color: IVORY,
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = "hsl(var(--gold))";
+                  e.currentTarget.style.backgroundColor = "#404040";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.backgroundColor = NAVY;
@@ -638,7 +638,7 @@ const SellPrivate = () => {
         <div className="container mx-auto px-6 text-center">
           <Link
             to="/"
-            className="hover:text-[hsl(var(--gold))] transition-colors tracking-[0.22em] uppercase font-sans"
+            className="hover:text-[#F4F4F4] transition-colors tracking-[0.22em] uppercase font-sans"
             style={{ fontSize: "0.7rem", color: "rgba(244, 244, 244,0.7)" }}
           >
             Echelon Property Group · Austin, Texas

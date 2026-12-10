@@ -4,10 +4,12 @@ import { Button } from "@/components/ui/button";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowUpRight, Menu, Minus, Plus, X } from "lucide-react";
 import evWordmarkAsset from "@/assets/engel-voelkers-wordmark.png.asset.json";
+import evCombinedAsset from "@/assets/engel-volkers-echelon-logo.png.asset.json";
 import openingMark from "@/assets/echelon-opening-mark.webp";
 
 const logoMobile = "/images/echelon-property-group-header.webp";
 const evWordmark = evWordmarkAsset.url;
+const evCombined = evCombinedAsset.url;
 
 const BRONZE = "#303030";
 const IVORY = "#F4F4F4";
@@ -193,15 +195,15 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
             />
           </span>
           <img
-            src={evWordmark}
+            src={evCombined}
             alt="Brokered by Engel & Völkers Austin"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "22px", maxWidth: "none", aspectRatio: "1066 / 137", transform: "translate(28px, -3px)" }}
+            style={{ height: "30px", maxWidth: "none", aspectRatio: "1916 / 398", transform: "translate(28px, -3px)" }}
             loading="eager"
             decoding="async"
-            width={1066}
-            height={137}
+            width={1916}
+            height={398}
           />
         </Link>
 

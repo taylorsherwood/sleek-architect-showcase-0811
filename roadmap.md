@@ -184,3 +184,8 @@
 - [x] Site-wide WCAG AA contrast audit (1440 + 390) with before/after counts
 - [x] Add JamesEdition logo to Featured Syndications strip
 - [x] JamesEdition logo reduced 50%, grayscale
+
+# Header logo and contrast follow-up
+- [x] Fix contrast misses on the Insights hero and the private seller page's dark sections; extend the light-panel-in-dark-surface exception so dark ink survives.
+- [x] Show the same Engel & Völkers Echelon Property Group logo used under the headshot in the desktop header, sized slightly larger.
+- [ ] Add the Greater Austin all-price-points buyer/seller market condition slider above Key Takeaways in the December 2026 home sales article.

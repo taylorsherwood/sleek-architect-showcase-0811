@@ -251,6 +251,9 @@ Renting costs far less per month than owning in Austin today. A median-priced ho
 
 This article is general information for people weighing rent vs buy in Austin. I am a REALTOR®, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, every worked example is labeled hypothetical, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
+:::intel-gauge-austin-metro
+:::
+
 :::callout
 label: Key takeaways
 class: key-takeaways

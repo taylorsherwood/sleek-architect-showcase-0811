@@ -95,7 +95,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                     className="block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
                     style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.03em", lineHeight: 1.7 }}
                   >
-                    TREC Consumer Protection Notice
+                    Texas Real Estate Commission{"\n"}{"\u00a0"}Consumer Protection Notice
                   </a>
                   <a
                     href="https://www.evrealestate.com/en/shops/austin"

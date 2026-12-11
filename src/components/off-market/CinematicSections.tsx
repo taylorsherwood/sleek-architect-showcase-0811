@@ -439,7 +439,7 @@ const CinematicSections = ({ formNode }: Props) => {
               }}
             />
             <div className="absolute inset-x-0 bottom-0 px-7 pb-12">
-              <p className="mb-4 font-bold" style={{ ...labelStyle, color: "#303030" }}>
+              <p className="mb-4 font-bold" style={{ ...labelStyle, color: "#FFFFFF" }}>
                 OFF-MARKET
               </p>
               <h2
@@ -637,19 +637,19 @@ const CinematicSections = ({ formNode }: Props) => {
             className="split-stat font-display font-light leading-[1.15] mb-5 max-w-[90vw] will-change-[opacity,transform,filter]"
             style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F4F4F4" }}
           >
-            <span style={{ color: "#303030" }}>$1.2B</span> in active private luxury inventory
+            <span style={{ color: "#FFFFFF" }}>$1.2B</span> in active private luxury inventory
           </p>
           <p
             className="split-stat font-display font-light leading-[1.15] mb-5 max-w-[90vw] will-change-[opacity,transform,filter]"
             style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F4F4F4" }}
           >
-            <span style={{ color: "#303030" }}>15–20%</span> of $2M+ homes close off-market
+            <span style={{ color: "#FFFFFF" }}>15–20%</span> of $2M+ homes close off-market
           </p>
           <p
             className="split-stat font-display font-light leading-[1.15] max-w-[90vw] will-change-[opacity,transform,filter]"
             style={{ fontSize: "clamp(1.5rem, 3.4vw, 2.6rem)", color: "#F4F4F4" }}
           >
-            <span style={{ color: "#303030" }}>$4.6B</span> in Austin luxury sales 2025
+            <span style={{ color: "#FFFFFF" }}>$4.6B</span> in Austin luxury sales 2025
           </p>
           </div>
         </div>
@@ -681,7 +681,7 @@ const CinematicSections = ({ formNode }: Props) => {
         />
         {/* Overlay text */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-8">
-          <p className="drone-reveal mb-6 font-bold" style={{ ...labelStyle, color: "#303030", fontSize: "0.9rem", letterSpacing: "0.2em" }}>
+          <p className="drone-reveal mb-6 font-bold" style={{ ...labelStyle, color: "#FFFFFF", fontSize: "0.9rem", letterSpacing: "0.2em" }}>
             OFF-MARKET
           </p>
           <h2
@@ -719,7 +719,7 @@ const CinematicSections = ({ formNode }: Props) => {
         <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-8">
           <p
             className="bridge-eyebrow mb-6 font-bold opacity-0"
-            style={{ ...labelStyle, color: "#303030" }}
+            style={{ ...labelStyle, color: "#FFFFFF" }}
           >
             THE ECHELON INSIDER ADVANTAGE
           </p>
@@ -727,9 +727,9 @@ const CinematicSections = ({ formNode }: Props) => {
             className="bridge-headline font-display font-light text-white leading-[1.05] max-w-[18ch] opacity-0"
             style={{ fontSize: "clamp(2.5rem, 5vw, 5rem)" }}
           >
-            Where Austin's <span style={{ color: "#303030" }}>quietest</span> homes change hands.
+            Where Austin's <span style={{ color: "#FFFFFF" }}>quietest</span> homes change hands.
           </h2>
-          <div className="bridge-rule mt-10 h-px bg-[#303030] opacity-0" style={{ width: 0 }} />
+          <div className="bridge-rule mt-10 h-px bg-[#E60000] opacity-0" style={{ width: 0 }} />
         </div>
       </section>
 

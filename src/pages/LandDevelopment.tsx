@@ -29,6 +29,7 @@ import DevelopmentAdvisoryCTA from "@/components/DevelopmentAdvisoryCTA";
 
 const SITE = "https://www.echelonpropertygroup.com";
 const GOLD = "#303030";
+const GOLD_ON_DARK = "rgba(255,255,255,0.85)";
 
 const labelStyle: React.CSSProperties = {
   fontSize: "0.6rem",
@@ -317,7 +318,7 @@ const LandDevelopment = () => {
         <div className="relative z-10 flex h-full items-center pb-16 md:pb-24 lg:pb-32">
           <div className="container mx-auto px-6 md:px-12">
             <div className="max-w-3xl text-white">
-              <p className="mb-4 md:mb-6" style={{ ...labelStyle, color: GOLD }}>
+              <p className="mb-4 md:mb-6" style={{ ...labelStyle, color: GOLD_ON_DARK }}>
                 Land Development &mdash; Central Texas
               </p>
               <h1
@@ -347,7 +348,7 @@ const LandDevelopment = () => {
                 <Link
                   to="/contact"
                   className="inline-flex min-h-[48px] items-center justify-center px-6 py-3 text-white transition-colors duration-300 hover:bg-[hsl(var(--gold-deep))]"
-                  style={{ ...labelStyle, backgroundColor: GOLD }}
+                  style={{ ...labelStyle, backgroundColor: GOLD_ON_DARK }}
                 >
                   Discuss a Development Opportunity
                 </Link>
@@ -779,7 +780,7 @@ const LandDevelopment = () => {
         />
         <div className="relative z-10 h-full container mx-auto px-6 md:px-12 flex flex-col justify-center py-12 md:py-16">
           <div className="max-w-2xl">
-            <p className="mb-4" style={{ ...labelStyle, color: GOLD }}>
+            <p className="mb-4" style={{ ...labelStyle, color: GOLD_ON_DARK }}>
               The Region In Motion
             </p>
             <h2
@@ -811,7 +812,7 @@ const LandDevelopment = () => {
 
         <div className="relative z-10 container mx-auto px-6 md:px-12 py-16 md:py-24">
           <div className="max-w-3xl mb-10 md:mb-14">
-            <p className="mb-5" style={{ ...labelStyle, color: GOLD }}>
+            <p className="mb-5" style={{ ...labelStyle, color: GOLD_ON_DARK }}>
               Where Growth Is Moving
             </p>
             <h2
@@ -842,7 +843,7 @@ const LandDevelopment = () => {
                 <div className="flex items-start gap-3 mb-2">
                   <span
                     className="mt-2 inline-block h-px w-5 flex-shrink-0"
-                    style={{ backgroundColor: GOLD }}
+                    style={{ backgroundColor: GOLD_ON_DARK }}
                     aria-hidden="true"
                   />
                   <h3
@@ -1304,7 +1305,7 @@ const LandDevelopment = () => {
         <div className="relative z-10 container mx-auto px-6 md:px-12 py-20 md:py-28 text-center">
           <p
             className="mb-6"
-            style={{ ...labelStyle, color: GOLD }}
+            style={{ ...labelStyle, color: GOLD_ON_DARK }}
           >
             A Confidential Conversation
           </p>
@@ -1329,7 +1330,7 @@ const LandDevelopment = () => {
             <Link
               to="/contact"
               className="inline-flex min-h-[48px] items-center justify-center px-7 py-3 text-white transition-colors duration-300 hover:bg-[hsl(var(--gold-deep))]"
-              style={{ ...labelStyle, backgroundColor: GOLD }}
+              style={{ ...labelStyle, backgroundColor: GOLD_ON_DARK }}
             >
               Schedule a Consultation
             </Link>

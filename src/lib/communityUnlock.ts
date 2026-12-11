@@ -14,26 +14,49 @@ import { supabase } from "@/integrations/supabase/client";
 import type { CommunityRecord } from "@/types/community";
 
 const DATA_PREFIX = "echelon_community_unlock_v2_";
+const TOKEN_PREFIX = "echelon_community_report_token_v3_";
 const LEGACY_FLAG_PREFIX = "echelon_community_unlock_";
 const TTL_MS = 30 * 24 * 60 * 60 * 1000;
 
-interface CachedUnlock {
+interface CachedToken {
   expires: number;
-  community: CommunityRecord;
+  token: string;
 }
 
-export function getCachedUnlock(slug: string): CommunityRecord | null {
-  if (typeof window === "undefined") return null;
+function readToken(slug: string): string | null {
   try {
-    const raw = localStorage.getItem(DATA_PREFIX + slug);
+    localStorage.removeItem(DATA_PREFIX + slug); // never keep report contents in the browser
+    const raw = localStorage.getItem(TOKEN_PREFIX + slug);
     if (!raw) return null;
-    const parsed = JSON.parse(raw) as CachedUnlock;
-    if (!parsed?.community || typeof parsed.expires !== "number") return null;
-    if (Date.now() > parsed.expires) {
-      localStorage.removeItem(DATA_PREFIX + slug);
+    const parsed = JSON.parse(raw) as CachedToken;
+    if (typeof parsed?.token !== "string" || typeof parsed.expires !== "number" || Date.now() > parsed.expires) {
+      localStorage.removeItem(TOKEN_PREFIX + slug);
       return null;
     }
-    return parsed.community;
+    return parsed.token;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Re-verifies a remembered report link with the server on every visit.
+ * Only the access token is stored locally; the report itself is returned
+ * only while the server-side grant is still valid.
+ */
+export async function getCachedUnlock(slug: string): Promise<CommunityRecord | null> {
+  if (typeof window === "undefined") return null;
+  const token = readToken(slug);
+  if (!token) return null;
+  try {
+    const { data, error } = await supabase.functions.invoke("get-community-report", {
+      body: { slug, token },
+    });
+    if (error || !data?.community) {
+      localStorage.removeItem(TOKEN_PREFIX + slug);
+      return null;
+    }
+    return data.community as CommunityRecord;
   } catch {
     return null;
   }
@@ -105,7 +128,7 @@ export async function redeemReportTokenFromUrl(slug: string): Promise<CommunityR
     if (error || !data?.community) return null;
     const community = data.community as CommunityRecord;
     try {
-      localStorage.setItem(DATA_PREFIX + slug, JSON.stringify({ expires: Date.now() + TTL_MS, community }));
+      localStorage.setItem(TOKEN_PREFIX + slug, JSON.stringify({ expires: Date.now() + TTL_MS, token }));
       clearLegacyUnlockFlag(slug);
     } catch { /* ignore */ }
     window.dispatchEvent(new CustomEvent("echelon:community-unlocked", { detail: { slug, community } }));
@@ -140,11 +163,6 @@ export async function fetchUnlockedReport(
     if (error || !data?.community) return null;
     const community = data.community as CommunityRecord;
     try {
-      const payload: CachedUnlock = {
-        expires: Date.now() + TTL_MS,
-        community,
-      };
-      localStorage.setItem(DATA_PREFIX + slug, JSON.stringify(payload));
       clearLegacyUnlockFlag(slug);
       window.dispatchEvent(
         new CustomEvent("echelon:community-unlocked", {
@@ -174,7 +192,7 @@ export function getUtmParams(): Record<string, string> {
 // --- Legacy named exports retained so any straggling imports do not crash ---
 // These are intentional no-ops; unlock state is now driven by getCachedUnlock.
 export function isUnlocked(slug: string): boolean {
-  return getCachedUnlock(slug) !== null;
+  return typeof window !== "undefined" && readToken(slug) !== null;
 }
 
 export function setUnlocked(_slug: string): void {

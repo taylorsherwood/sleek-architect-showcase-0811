@@ -50,13 +50,16 @@ const CommunityReportPage = () => {
       .then(({ data }) => {
         const teaser = data ? toCommunityRecord(data) : null;
         // Only trust a saved report while the community is still published.
-        const cached = teaser ? getCachedUnlock(slug) : null;
-        if (!teaser) {
-          try { localStorage.removeItem(`echelon_community_unlock_v2_${slug}`); } catch { /* ignore */ }
-        }
-        setCommunity(cached || teaser);
-        setUnlockedState(!!cached);
+        setCommunity(teaser);
+        setUnlockedState(false);
         setLoading(false);
+        if (teaser) {
+          getCachedUnlock(slug).then((cached) => {
+            if (!cached) return;
+            setCommunity(cached);
+            setUnlockedState(true);
+          });
+        }
       });
 
     const onUnlock = (e: Event) => {

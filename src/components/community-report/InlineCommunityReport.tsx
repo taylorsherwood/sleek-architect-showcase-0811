@@ -57,9 +57,17 @@ const InlineCommunityReport = ({ slug, unlockedExtras, hideListings = false }: I
         setCommunity(record);
         setUnlockedState(true);
       } else {
-        const cached = getCachedUnlock(slug);
-        setCommunity(cached || record);
-        setUnlockedState(!!cached);
+        setCommunity(record);
+        setUnlockedState(false);
+        setLoading(false);
+        if (record) {
+          getCachedUnlock(slug).then((cached) => {
+            if (cancelled || !cached) return;
+            setCommunity(cached);
+            setUnlockedState(true);
+          });
+        }
+        return;
       }
       setLoading(false);
     });

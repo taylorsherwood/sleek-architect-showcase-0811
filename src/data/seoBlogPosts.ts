@@ -270,7 +270,7 @@ For the cost side first, read my [cost to sell a house in Austin](/blog/cost-to-
 
 ## How I built this guide
 
-**Contract language comes from the forms.** I read TREC’s residential resale contract (form 20-19), the Seller’s Disclosure Notice (form 55-1), and the owners association addendum (form 36-11) at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts). TREC lists 20-19 as effective July 1, 2026. Your signed contract controls.
+**Contract language comes from the forms.** I read TREC’s residential resale contract (form 20-19), the Seller’s Disclosure Notice (form 55-1), and the owners association addendum (form 36-11) at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts). TREC lists 20-19 as effective July 1, 2026. 
 
 **Market data comes from two named pulls.** Austin figures are Agent Intel (Unlock MLS via MLS Grid), and statewide and other metro figures are Agent Intel (Redfin Data Center), both pulled December 11, 2026, for residential sales in the 12 months ending November 30, 2026. The sources define some measures differently, so I do not compare them number for number. Where no agency publishes a number, I use a labeled assumption and show the arithmetic.
 

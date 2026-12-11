@@ -240,8 +240,422 @@ import blogMarbleFallsJohnsonCityHero from "@/assets/blog/living-in-marble-falls
 
 import blogHomeSales2010LowHero from "@/assets/blog/home-sales-2010-low-austin-hero.webp.asset.json";
 import blogRentVsBuyHero from "@/assets/blog/rent-vs-buy-austin-hero.webp.asset.json";
+import blogSellingTexasHero from "@/assets/blog/selling-a-house-in-texas-hero.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    content: `:::callout
+label: The short answer
+class: answer-box
+Selling a house in Texas follows one path: set a price, disclose the property’s condition, accept an offer on the TREC contract, clear the buyer’s option period and title work, then close. Brokerage fees are negotiable ([TREC contract 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)), and Texas charges no transfer tax ([Texas Constitution Art. 8, Sec. 29](https://tcss.legis.texas.gov/resources/CN/htm/CN.8/CN.8.29.htm)).
+:::
+
+This article is general information for people thinking about selling a house in Texas. I am a REALTOR®, not an attorney, tax professional, lender, or financial advisor, and this is not legal, tax, or financial advice. Every figure carries its source and date, every worked example is labeled hypothetical, and my own views are labeled as opinion. Confirm contract terms with a licensed Texas attorney, tax questions with a tax professional, and current forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+- **The TREC resale contract assigns most costs.** In form 20-19, the seller pays lien releases, tax certificates, deed preparation, and half the escrow fee. The owner’s title policy and survey are checkboxes the two sides negotiate.
+- **Commissions are not set by law.** The contract says brokerage compensation “is not set by law and is fully negotiable” (Paragraph 12B). No percentage in this guide is a market rate.
+- **Texas has no state income tax and no transfer tax.** Federal tax can still apply to a gain above the $250,000 single or $500,000 joint home sale exclusion ([IRS Topic 701](https://www.irs.gov/taxtopics/tc701)).
+- **Disclosure is a signed written form.** Property Code Section 5.008 requires the Seller’s Disclosure Notice for most home sales, and a buyer who did not get it can terminate within 7 days of receiving it.
+- **Austin sellers face a negotiating market.** The City of Austin median home sold 3.08% below its final list price, with 4.97 months of inventory and a median of 42 days on market (Agent Intel (Unlock MLS via MLS Grid), pulled December 11, 2026).
+- **Rates shape your buyer pool.** Freddie Mac’s 30-year average was 7.23% on December 10, 2026, versus 6.22% a year earlier.
+:::
+
+For the cost side first, read my [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin) guide. For taxes, start with [capital gains tax on a Texas home sale](/blog/capital-gains-tax-home-sale-texas).
+
+## How I built this guide
+
+**Contract language comes from the forms.** I read TREC’s residential resale contract (form 20-19), the Seller’s Disclosure Notice (form 55-1), and the owners association addendum (form 36-11) at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts). TREC lists 20-19 as effective July 1, 2026. Your signed contract controls.
+
+**Market data comes from two named pulls.** Austin figures are Agent Intel (Unlock MLS via MLS Grid), and statewide and other metro figures are Agent Intel (Redfin Data Center), both pulled December 11, 2026, for residential sales in the 12 months ending November 30, 2026. The sources define some measures differently, so I do not compare them number for number. Where no agency publishes a number, I use a labeled assumption and show the arithmetic.
+
+## What is the process of selling a house in Texas?
+
+**Ten steps, from decision to tax reporting.** Some overlap, and a cash buyer can compress the middle.
+
+:::compare-table
+Step | What happens | Where the rule or clock lives
+1. Decide | Confirm payoff, next move, timing | No form
+2. Price | Set a list price from recent sales | No form
+3. Prepare | Gather documents, repairs, photos | See [preparing a house for sale](/blog/how-to-prepare-house-for-sale-austin)
+4. List | Sign a listing agreement, or market it yourself | TREC has no promulgated listing agreement
+5. Disclose | Seller’s Disclosure Notice and statutory notices | Property Code 5.008; TREC 20-19, Paragraphs 6E, 7B
+6. Contract | Review offers, sign the TREC contract and addenda | TREC 20-19
+7. Option period | Buyer inspects, may terminate, asks for repairs | Paragraphs 5B, 7A, 7D
+8. Title and lender | Commitment, survey, objections, appraisal | Paragraph 6
+9. Close | Deed, costs, funding, possession | Paragraphs 9, 10, 12
+10. Report | Keep records for your tax return | [IRS Topic 701](https://www.irs.gov/taxtopics/tc701)
+:::
+
+Sources: TREC contract 20-19; Texas Property Code 5.008; IRS Topic 701; [TREC FAQ on promulgated forms](https://www.trec.texas.gov/can-non-license-holder-use-promulgated-contract-forms).
+
+## What is the Texas market doing for sellers right now?
+
+**Austin is a negotiating market.** In the City of Austin, 10,612 residential homes sold in the 12 months ending November 30, 2026 at a median of $565,833, down 1.59% year over year. The median sale came 3.08% below the final list price, with a median of 42 days on market and 4.97 months of inventory (Agent Intel (Unlock MLS via MLS Grid), pulled December 11, 2026).
+
+**Price cuts and unsold listings are common.** Agent Intel counted 9,822 price reductions against those 10,612 sales. A listing can be reduced more than once, so that is not a share of listings. The same pull shows 2,405 expired and 4,555 withdrawn listings, which left the market without a recorded sale. My [why didn’t my house sell in Austin](/blog/why-didnt-my-house-sell-austin) guide covers the usual reasons. Travis County’s median was $495,000 across 14,079 sales, with 5.31 months of inventory and 50 median days on market.
+
+### How do other Texas markets compare?
+
+The table uses Redfin Data Center figures. Austin’s Unlock MLS row is for reference only, because the two sources count days on market and price ratios differently.
+
+:::compare-table
+Market | Median sale price | Median days on market | Sale price vs final list | Sold below final list | Months of inventory
+Texas (statewide) | $332,341 | 71 | 97.1% | 56.1% | 5.67
+Houston metro | $330,433 | 65 | 96.7% | 65.5% | 5.40
+Dallas metro | $401,564 | 66 | 97.3% | 66.1% | 5.14
+San Antonio metro | $304,326 | 87 | 97.2% | 58.9% | 6.09
+City of Austin (Unlock MLS) | $565,833 | 42 | 96.9% | not reported | 4.97
+:::
+
+Sources: Agent Intel (Redfin Data Center), pulled December 11, 2026; Austin row from Agent Intel (Unlock MLS via MLS Grid), pulled December 11, 2026. Austin’s 96.9% is my arithmetic (100% minus 3.08%).
+
+**What the statewide numbers say.** Across Texas, 70.1% of homes sold below their original list price and 9.1% sold above it (Agent Intel (Redfin Data Center), pulled December 11, 2026). Price adjustments are normal, and a listing that starts too high usually pays for it in time.
+
+### What do mortgage rates mean for your buyers?
+
+Freddie Mac’s 30-year fixed average was 7.23% on December 10, 2026, up from 7.21% a week earlier and 6.22% a year earlier ([Freddie Mac](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-remain-narrow-range-723/)). The survey covers conforming purchase loans for borrowers with 20% down and excellent credit, so a given buyer’s rate can differ.
+
+**Hypothetical effect.** On a $452,666 loan, which is 80% of the $565,833 Austin median, principal and interest is about $3,082 a month at 7.23% and $2,778 at 6.22%, a gap of $304 (my arithmetic). A buyer holding the payment at $2,778 can borrow about $408,000 at 7.23%, roughly $44,600 less. That is why I discuss [seller-paid rate buydowns](/blog/seller-paid-rate-buydown-austin) with sellers.
+
+## Step 1: When should you sell?
+
+**No month guarantees a result.** Agent Intel’s monthly figures for the Austin metro (Bastrop, Caldwell, Hays, Travis, and Williamson counties) show a seasonal pattern.
+
+:::compare-table
+Month | Median days on market | Sale price vs final list
+December 2025 | 82 | 3.48% below
+January 2026 | 80 | 3.37% below
+February 2026 | 83 | 2.92% below
+March 2026 | 71 | 2.69% below
+April 2026 | 41 | 2.33% below
+May 2026 | 37 | 2.37% below
+June 2026 | 43 | 2.40% below
+July 2026 | 45 | 2.56% below
+August 2026 | 50 | 2.72% below
+September 2026 | 61 | 2.72% below
+October 2026 | 67 | 2.79% below
+November 2026 | 64 | 3.00% below
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), Austin metro, monthly, pulled December 11, 2026. Each row covers that month’s sales.
+
+**My reading (opinion).** Spring showed the shortest time on market and the smallest discount, and winter the longest time and largest discount. That is one year in one metro, so treat it as context. My [best time to sell in Austin](/blog/best-time-to-sell-a-house-austin) and [sell now or wait](/blog/should-i-sell-my-house-now-or-wait-austin) guides go deeper.
+
+**Other clocks matter more than the month.**
+
+- **Your next move.** See [buy before you sell](/blog/buy-before-you-sell-austin) and [sell or rent my house](/blog/sell-or-rent-my-house-austin).
+- **Your tax clock.** The federal exclusion requires 24 months of ownership and use as a main home within the 5 years before the sale ([IRS Topic 701](https://www.irs.gov/taxtopics/tc701)). Check your dates before you list.
+- **Your property tax clock.** Texas appraises on January 1, and a tax lien attaches that day ([Travis County Tax Office](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)). A March closing and a September closing split the year’s tax very differently.
+- **How long it takes.** See [how long it takes to sell a house in Austin](/blog/how-long-to-sell-house-austin).
+
+## Step 2: How do you price a house in Texas?
+
+**Price from closed sales of similar nearby homes**, adjusted for size, condition, lot, and location, plus what is competing with you now. In Austin, the typical sale closed 3.08% below the final list price, and statewide 70.1% of homes sold below their original list price (Agent Intel, sources below).
+
+**Hypothetical example.** To net the $565,833 Austin median after a 3.08% concession from the final list price, the final list price would be about $583,800 (my arithmetic: $565,833 divided by 0.9692). Starting higher to “leave room” can backfire, because buyers in this market are already negotiating below asking.
+
+**Do not price from an online estimate alone.** My [Zestimate accuracy in Texas](/blog/zestimate-accuracy-texas) guide explains why. A written comparative market analysis from a licensed agent is the standard tool, and my [home value page](/home-value-austin) is where to start. The appraisal district’s January 1 value is a tax number, not a price recommendation ([Austin property taxes explained](/blog/austin-property-taxes-explained)).
+
+**Two checks I run (opinion).** Read the sale-to-list gap for your price band and area, and decide your floor before you list.
+
+## Step 3: How do you prepare a house to sell?
+
+**Preparation is mostly documents and decisions.** For cosmetics and staging, read [how to prepare a house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin). Here is the paperwork list:
+
+- **Loan payoff.** Ask your lender for a payoff statement. At closing there can be no liens that are not satisfied from your proceeds (TREC 20-19, Paragraph 9B(4)).
+- **Survey and affidavit.** Paragraph 6C has an option where the seller furnishes an existing survey and a T-47 Affidavit or T-47.1 Declaration promulgated by the Texas Department of Insurance.
+- **HOA documents.** For mandatory-membership associations, one option in TREC addendum 36-11 has the seller obtain, pay for, and deliver the subdivision information and resale certificate.
+- **Repair records.** Receipts and permits help you complete the disclosure form accurately.
+- **Leases.** If anyone rents the home, or you lease solar panels, propane tanks, a water softener, or a security system, those leases go into the contract.
+- **Mold certificates.** If the property was remediated for mold, you must provide each certificate issued in the 5 years before the sale (Paragraph 6E(11)).
+
+**Pre-listing inspection (opinion).** It is optional and does not remove your duty to disclose what you learn, but for an older home I would rather find surprises before a buyer’s option period gives them leverage. My [Austin home inspection checklist](/blog/austin-home-inspection-checklist) shows what inspectors look at.
+
+## Step 4: How do you list the house?
+
+**You list through a written agreement with a broker, or you market it yourself.** TREC does not promulgate a listing agreement; its FAQ calls it a private contract between a broker and a property owner ([TREC](https://www.trec.texas.gov/can-non-license-holder-use-promulgated-contract-forms)). Its terms, including fee, length, and cancellation rights, are negotiable. Read it closely, and ask a Texas attorney about anything unclear.
+
+**Fair housing applies to every listing.** Advertising and showing a home must follow federal and state fair housing law.
+
+## What do you have to disclose when selling a house in Texas?
+
+**You must give the buyer a written Seller’s Disclosure Notice for most home sales.** Property Code Section 5.008 requires the seller of residential property with no more than one dwelling unit to give the buyer a notice in the statutory form or a substantially similar one ([Property Code 5.008](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008)). TREC’s version is form 55-1, which calls itself “a disclosure of Seller’s knowledge of the condition of the Property as of the date signed by Seller” and “not a warranty of any kind by Seller or Seller’s agents” ([TREC 55-1](https://www.trec.texas.gov/sites/default/files/pdf-forms/55-1.pdf)).
+
+**What it covers and how to answer.** The form asks about appliances and systems, structural conditions, water penetration, flooding history, flood insurance, floodplain location, and other defects. You complete it “to the best of seller’s belief and knowledge,” and if you do not know an answer you say so (Section 5.008(d)).
+
+**Timing and the buyer’s remedy.** Deliver it on or before the contract’s effective date. If a contract is signed without it, the buyer may terminate for any reason within 7 days after receiving it (Section 5.008(f)). TREC 20-19 Paragraph 7B has three boxes: buyer received it, seller will deliver it within a set number of days, or seller is not required to furnish it.
+
+**Who is exempt.** Section 5.008(e) exempts, among others, court-ordered transfers and foreclosures, transfers by a fiduciary administering an estate, guardianship or trust, transfers between co-owners, transfers to a spouse or to relatives in the direct line, transfers under a divorce decree, and the first sale of a new residence never occupied. See [selling an inherited house in Texas](/blog/selling-inherited-house-texas) and [selling a house in a divorce in Texas](/blog/selling-house-divorce-texas).
+
+**Other disclosures that may apply, depending on the property:**
+
+- **Lead-based paint, homes built before 1978.** Federal rules require disclosure of known information and available records, an EPA-approved hazard information pamphlet, and a 10-day testing opportunity unless the parties agree otherwise in writing ([EPA](https://www.epa.gov/lead/frequent-questions-about-epahud-real-estate-notification-disclosure-rule)).
+- **Owners association subdivision information** (addendum 36-11; Property Code 207.003).
+- **Utility or other special districts.** Water Code Chapter 49 requires a statutory notice before the contract is finally signed (Paragraph 6E(3)).
+- **Public improvement district** notice under Property Code 5.014, **annexation and extraterritorial jurisdiction** notice under Section 5.011, and **private transfer fee** notice (Paragraph 6E).
+- **Seller’s Water Disclosure** unless you meet all five conditions in Paragraph 7I(3).
+
+**What you need not disclose.** Section 5.008(c) says a seller or agent has no duty to disclose whether a death by natural causes, suicide, or an accident unrelated to the property’s condition occurred there, or whether an earlier occupant had an HIV-related illness. It does not excuse hiding a known physical defect.
+
+**Two cross-references.** Floods get close attention in Austin; see [Austin flood zones for homebuyers](/blog/austin-flood-zones-homebuyers). “Non-disclosure state” refers to sale prices in public records, a different topic ([Texas non-disclosure state](/blog/texas-non-disclosure-state)).
+
+**My advice (opinion).** Answer completely and keep a copy. If you are unsure whether something is a defect, write what you know.
+
+## Step 5: How do offers and the TREC contract work?
+
+**Most Texas home sales use TREC’s residential resale contract.** License holders must use TREC forms, and TREC lists 20-19 as effective July 1, 2026 ([TREC contracts](https://www.trec.texas.gov/agency-information/contracts)). It is not for condominiums, which have their own contract.
+
+**What an offer contains.** The price and cash versus financing (Paragraph 3), earnest money and option fee (Paragraph 5), title policy and survey (Paragraph 6), closing date (Paragraph 9), possession (Paragraph 10), seller contributions (Paragraph 12), and addenda such as the Third Party Financing Addendum (Paragraph 22).
+
+**Earnest money and the option fee.** The buyer delivers both to the escrow agent within 3 days after the effective date. The option fee is released to the seller and credited to the price at closing (Paragraph 5A).
+
+**Seller contributions.** Paragraph 12A(1)(b) lets the seller agree to pay up to a stated amount toward the buyer’s expenses other than brokerage compensation. Paragraph 12B separately lets either side contribute toward the other side’s broker, and says those contributions “shall not change the parties’ obligations to pay compensation pursuant to” their separate written agreements.
+
+**Back-up offers.** Unless a written agreement prohibits it, the seller may accept back-up offers (Paragraph 19).
+
+**Comparing offers (opinion).** Compare net proceeds, risk, and timing, not only price. A slightly lower price with a larger down payment, a shorter option period, and no financing contingency can beat a higher price with weak terms.
+
+**Get legal help where needed.** Paragraph 23 says brokers cannot give legal advice and urges each side to consult an attorney.
+
+## Step 6: What happens during the option period?
+
+**The option period is the buyer’s unrestricted right to terminate.** For the agreed number of days, the buyer can terminate for any reason by notice by 5:00 p.m. local time on the last day. The option fee is not refunded, and the earnest money returns to the buyer (Paragraph 5B).
+
+**Expect an inspection.** The seller must allow access and keep utilities on (Paragraph 7A).
+
+**What “as is” means.** The form defines As Is as “the present condition of the Property with any and all defects and without warranty except for the warranties of title and the warranties in this contract.” It does not stop the buyer from inspecting, negotiating repairs by amendment, or terminating during the option period (Paragraph 7D).
+
+**Repairs.** You can agree, counter, or decline a repair request. Agreed repairs go in a written amendment. Unless otherwise agreed, the seller completes them before closing with licensed or commercially engaged providers, supplies documentation, and arranges transfer of transferable warranties (Paragraph 7F).
+
+**Lender-required repairs.** Unless agreed otherwise in writing, neither side must pay for them, including wood-destroying insect treatment, and the buyer may terminate if they exceed 5% of the sales price (Paragraph 7E).
+
+**Casualty.** If the property is damaged after the effective date, the seller must restore it before closing, or the buyer may terminate, extend up to 15 days, or accept it damaged with insurance proceeds and a deductible credit (Paragraph 14). Keep your homeowners policy in force until closing.
+
+## Step 7: What happens with title, survey, and the lender?
+
+**The title clock starts at the contract.** Within 20 days after the title company receives the contract, the seller furnishes a title commitment (Paragraph 6B). If it is late, the deadline extends by up to 15 days or to 3 days before closing, whichever is earlier, and the buyer may terminate if it still does not arrive.
+
+**Survey.** Paragraph 6C gives three boxes: the seller provides an existing survey plus a T-47 affidavit or T-47.1 declaration, the buyer gets a new survey at the buyer’s expense, or the seller furnishes a new one at the seller’s expense.
+
+**Objections.** The buyer may object in writing to defects on the survey or commitment. If the seller is not obligated to incur expense, the seller cures timely objections within 15 days, and the buyer may terminate or waive within 5 days after the cure period (Paragraph 6D).
+
+**Owner’s title policy.** TDI sets the basic premium. For a policy over $100,000 up to $1 million, the rate effective March 1, 2026 is $780 plus $4.94 per $1,000 over $100,000 ([TDI](https://www.tdi.texas.gov/title/titlerates2026.html)). On $565,833, that is about $3,081 (my arithmetic, basic premium only). A box in Paragraph 6A decides who pays.
+
+**Financing.** If the buyer uses a loan, the Third Party Financing Addendum controls approval deadlines and any appraisal-related right to terminate. Ask your agent or attorney to explain the version attached to your contract.
+
+## Step 8: What do you sign and pay at closing?
+
+**You sign a general warranty deed and clear your liens.** The seller delivers the deed, tax statements or certificates showing no delinquent taxes, and the documents reasonably required to close and issue the title policy (Paragraph 9B). Paragraph 12A(1)(a) assigns the seller “releases of existing liens, including prepayment penalties and recording fees; release of Seller’s loan liability; tax statements or certificates; preparation of deed; one-half of escrow fee; and other expenses payable by Seller under this contract.”
+
+:::compare-table
+Cost | Who pays under TREC 20-19 | Notes
+Lien payoff and release | Seller | Lender payoff statement
+Brokerage compensation | Each party under its own written agreement | “Not set by law and is fully negotiable” (12B)
+Owner’s title policy | Box in Paragraph 6A | TDI sets the basic premium
+Survey | Box in Paragraph 6C | Depends on option chosen
+Escrow fee | One-half each | Set by the title company
+Tax certificates | Seller | Collector fee capped at $10 each ([Tax Code 31.08](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.31.htm#31.08))
+Deed preparation | Seller | Paragraph 12A(1)(a)
+Current-year property taxes | Prorated through closing | Paragraph 13
+HOA resale certificate | Box in addendum 36-11 | Fee capped at $375 ([Property Code 207.003](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=207.003))
+Repairs, credits, warranty | Seller only if agreed | Paragraphs 7 and 12
+Transfer tax | No one | None imposed in Texas
+:::
+
+Source: TREC contract 20-19; Texas Tax Code 31.08; Property Code 207.003; Texas Constitution Art. 8, Sec. 29.
+
+**Possession.** Unless a written lease says otherwise, the seller delivers possession at closing and funding. Occupancy outside that creates a tenancy at sufferance (Paragraph 10A). The seller also hands over smart device access (Paragraph 10B). If you need to stay after closing, ask about TREC’s temporary residential lease and call your insurance agent first.
+
+**Funding.** Ask the title company for an estimated settlement statement before closing so no number surprises you.
+
+## How much does it cost to sell a house in Texas?
+
+**It depends on what you negotiate and what you owe.** For more detail, see [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin), [closing costs in Texas](/blog/closing-costs-in-texas), and [buyer agent commission in Texas](/blog/buyer-agent-commission-texas).
+
+### What is the realtor fee for selling a house in Texas?
+
+**Whatever you and your broker agree to in writing.** The TREC contract states that brokerage compensation “is not set by law and is fully negotiable” (Paragraph 12B). I do not give a percentage as a market rate because neither TREC nor my data publishes one. The table tests three assumptions so you can see the effect. None is a quote.
+
+### Hypothetical seller net sheet
+
+**Assumptions (all hypothetical):** a $565,833 sale price (City of Austin median, Agent Intel (Unlock MLS via MLS Grid), pulled December 11, 2026); a $300,000 loan payoff; an owner’s title policy at the TDI rate, about $3,081; $1,500 for other closing items (escrow half, deed preparation, lien release recording, tax certificate); $5,000 for agreed repairs or a buyer credit; and a June 30 closing with property tax prorated on an annual bill of $9,466. That bill is my model from the 2026 Travis County rate stack of $2.121064 per $100 with a homestead exemption, treating the sale price as taxable value, which is a simplification ([Travis County Tax Office, 2026 rates](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)). The 4%, 5%, and 6% total compensation figures are placeholders, not market rates.
+
+:::compare-table
+Line | At 4% | At 5% | At 6%
+Sale price | $565,833 | $565,833 | $565,833
+Brokerage compensation (assumed) | $22,633 | $28,292 | $33,950
+Owner’s title policy | $3,081 | $3,081 | $3,081
+Other closing items (assumed) | $1,500 | $1,500 | $1,500
+Repairs or credit (assumed) | $5,000 | $5,000 | $5,000
+Property tax, January 1 to June 30 (181 of 365 days) | $4,694 | $4,694 | $4,694
+Loan payoff (assumed) | $300,000 | $300,000 | $300,000
+Estimated net proceeds | $228,925 | $223,266 | $217,608
+:::
+
+Source: my arithmetic from the assumptions above; TDI title rates; Travis County 2026 tax rates. Not a quote or a prediction.
+
+**How to read it.** Each point of total compensation moves net proceeds by about $5,658 at this price. The tax line is not an extra cost, since you would owe it as the owner, but it comes out of proceeds at closing. A March 31 closing would use about 90 days of the same bill ($2,334), and a September 30 closing about 273 days ($7,080) (my arithmetic).
+
+## Who pays property taxes when you sell a house in Texas?
+
+**You and the buyer split the year, by contract.** Paragraph 13 prorates taxes for the current year through the Closing Date, may account for changes in exemptions that affect the current year’s taxes, and requires an adjustment if the actual bill differs once statements are available.
+
+**Why the timing matters.** Travis County’s collection period begins October 1 and the last day to pay without penalty is January 31 ([Travis County Tax Office](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)). In a June closing the current year’s bill usually has not been paid, so the proration often shows as a credit on the settlement statement. Ask your title company how it will appear.
+
+**Your exemptions do not transfer.** The buyer must apply for their own homestead exemption. See [Texas homestead exemption](/blog/texas-homestead-exemption-2026). Delinquent taxes are paid from your proceeds, because the seller must deliver tax certificates showing none (Paragraph 9B(1)).
+
+## Do you pay taxes when selling a house in Texas?
+
+**No Texas income tax and no transfer tax, but federal tax can apply.** Texas has no state personal income tax ([Texas.gov](https://www.texas.gov/business-taxes/taxes)), and the Constitution bars any transfer tax on a transaction conveying fee simple title ([Art. 8, Sec. 29](https://tcss.legis.texas.gov/resources/CN/htm/CN.8/CN.8.29.htm)).
+
+**The federal exclusion.** If you meet the ownership and use tests, you may exclude up to $250,000 of gain, or $500,000 on a joint return. You must have owned and lived in the home at least 24 months in the 5 years before the sale, and generally cannot have excluded gain on another home in the prior 2 years. If you get Form 1099-S, you must report the sale even if the gain is excludable ([IRS Topic 701](https://www.irs.gov/taxtopics/tc701)).
+
+**Hypothetical examples.** In the 5% scenario above, selling expenses (compensation, title policy, other closing items, repairs, excluding the tax proration) are about $37,873, leaving an amount realized near $527,960.
+
+:::compare-table
+Assumed purchase price plus improvements | Estimated gain | Single filer ($250,000 exclusion) | Joint filers ($500,000 exclusion)
+$390,000 | $137,960 | Fully excluded if tests are met | Fully excluded if tests are met
+$175,000 | $352,960 | About $102,960 above the exclusion | Fully excluded if tests are met
+:::
+
+Source: my arithmetic; exclusion amounts from IRS Topic 701. Actual adjusted basis includes purchase costs and capital improvements. An illustration, not tax advice. More situations are in my [capital gains tax on a Texas home sale](/blog/capital-gains-tax-home-sale-texas) guide.
+
+## Can you sell a house in Texas without a realtor?
+
+**Yes, and TREC’s forms are public.** TREC says its contract forms are available for public use and a non-license holder can use them. It warns that the forms are intended primarily for trained license holders, that a mistake can cause financial loss or an unenforceable contract, and that the user “assumes all risks associated with its use” ([TREC FAQ](https://www.trec.texas.gov/can-non-license-holder-use-promulgated-contract-forms)). TREC also tells people who obtain forms for a transaction to contact a license holder or an attorney.
+
+**The paperwork.** A sale by owner typically needs a purchase contract and addenda (TREC 20-19 or an attorney-drafted contract), the Seller’s Disclosure Notice, the lead-based paint disclosure for pre-1978 homes, HOA subdivision information if applicable, any district, PID, or annexation notices, a title company or attorney to handle escrow and closing, plus your payoff statement and tax certificates.
+
+**What you take on.** You keep the fee a listing broker would have earned, but you handle pricing, marketing, showings, negotiation, contract deadlines, and accurate disclosure. See [how to sell privately the right way](/blog/how-to-sell-privately-the-right-way).
+
+**My view (opinion).** The right to sell your own home is clear. The hard parts are deadlines, disclosure accuracy, and negotiation. If you go alone, I would pay a Texas real estate attorney to review the contract and disclosure before you sign, because one mistake can cost more than the fee you saved.
+
+## Can you sell a house in Texas as is?
+
+**Yes, and you still disclose.** Selling as is changes who bears repair costs. It does not remove the duty to deliver the Seller’s Disclosure Notice where Section 5.008 applies. In the TREC contract, As Is means present condition “with any and all defects and without warranty except for the warranties of title and the warranties in this contract” (Paragraph 7D).
+
+**What the buyer can still do.** Inspect, negotiate repairs by amendment, and terminate during the option period (Paragraph 7D). Lender-required repairs fall under Paragraph 7E, and federal and state notices still apply.
+
+## How long are you liable after selling a house in Texas?
+
+**There is no single number, and I am not a lawyer.** The TREC contract says covenants, representations, and warranties “survive closing,” and that an untrue seller representation on the Closing Date puts the seller in default (Paragraph 19).
+
+**Statutes of limitation set outside deadlines for suits.** A fraud suit must be brought not later than 4 years after the cause of action accrues ([Civil Practice and Remedies Code 16.004](https://statutes.capitol.texas.gov/Docs/CP/htm/CP.16.htm#16.004)). Actions with no express period generally have a 4-year residual period ([Section 16.051](https://statutes.capitol.texas.gov/Docs/CP/htm/CP.16.htm#16.051)). Deceptive Trade Practices Act actions must be commenced within 2 years after the act or its discovery ([Business and Commerce Code 17.565](https://statutes.capitol.texas.gov/Docs/BC/htm/BC.17.htm#17.565)).
+
+**What this means (not legal advice).** These are filing deadlines. They do not say whether a claim would succeed, and rules on when a claim accrues matter. What helps most is ordinary care: complete the disclosure honestly, keep the form, inspection reports, and repair receipts, and ask a Texas attorney about specific situations.
+
+## What special situations change the process?
+
+- **Inherited property or divorce.** Both have exemptions under Section 5.008 and their own authority and timing issues; see the guides linked above.
+- **Solar panels.** Fixtures subject to fixture leases, such as solar panels or propane tanks, require the Addendum Regarding Fixture Leases (Paragraph 4B). Review lease transfer terms early with the lessor and an attorney.
+- **Tenants.** A leased property requires the Addendum Regarding Residential Leases, and the seller may not create or change a lease after the effective date without the buyer’s written consent (Paragraph 4A).
+- **HOA and districts.** Resale certificates and notices add steps; see my [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin).
+
+## What should you do before you list?
+
+Get your payoff in writing and run a net sheet at three prices. Check your IRS ownership and use dates if you expect a gain. Gather the Step 3 documents and read the disclosure form line by line. Request a written comparative market analysis and set your floor. For a second set of eyes, [contact me](/contact) or see my [sell page](/sell).
+
+## What does this guide not tell you?
+
+**It does not replace your contract.** Paragraph numbers refer to TREC form 20-19 as published and may change when TREC updates forms. Condominiums, new construction, farm and ranch property, and seller-financed deals use different forms. Market data is backward looking; my [Austin housing market forecast](/blog/austin-housing-market-forecast-2027) covers the outlook. The net sheet and gain examples use assumptions I chose, and your numbers will differ.
+
+## Frequently Asked Questions
+
+:::faq
+Q: What is the process of selling a house in Texas?
+A: You decide to sell, price from recent sales, gather documents, list, deliver the Seller’s Disclosure Notice, accept an offer on the TREC contract, clear the option period, title, survey, and lender steps, then sign a general warranty deed at closing and report the sale for taxes if required.
+
+Q: How much does it cost to sell a house in Texas?
+A: It depends on your agreements and what you owe. The TREC contract makes the seller pay lien releases, tax certificates, deed preparation, and half the escrow fee, while brokerage compensation, the title policy, survey, and repairs are negotiated. My hypothetical net sheet shows how three fee assumptions change proceeds.
+
+Q: What percentage do realtors get for selling a house in Texas?
+A: No percentage is set by law. The TREC contract says brokerage compensation is not set by law and is fully negotiable, and each party pays their broker under separate written agreements. I do not quote a market rate, so compare written proposals and read the listing agreement before signing.
+
+Q: Do you pay taxes when selling a house in Texas?
+A: Texas has no state personal income tax and no transfer tax, but federal tax can apply to a gain. A main home may qualify for a $250,000 exclusion, or $500,000 if filing jointly, when ownership and use tests are met. Current-year property taxes are also prorated at closing.
+
+Q: Can you sell a house in Texas without a realtor?
+A: Yes, TREC says its contract forms are public and a non-license holder can use them, but warns that mistakes can cause losses or an unenforceable contract. You still must disclose, meet contract deadlines, and use a title company to close. I suggest an attorney review the paperwork.
+
+Q: Can you sell a house in Texas as is?
+A: Yes, an as-is sale means the buyer accepts the property’s present condition without seller warranties beyond title and the contract. You still deliver the Seller’s Disclosure Notice where required, and the buyer can inspect, negotiate repairs, or terminate during the option period.
+
+Q: What do you have to disclose when selling a house in Texas?
+A: Most sellers must deliver a written Seller’s Disclosure Notice under Property Code Section 5.008, completed to the best of your knowledge. Depending on the property, you may also owe lead-based paint, HOA, special district, flood, and water-rights notices. Exempt transfers exist, so confirm with an attorney.
+
+Q: Who pays property taxes when you sell a house in Texas?
+A: Under TREC Paragraph 13, current-year property taxes are prorated through the closing date, so you pay your share for the days you owned the home and the buyer pays the rest. Because the bill comes later, the buyer usually receives a credit at closing and pays the full bill when due.
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid): City of Austin, Travis County, and Austin metro monthly, residential, 12 months ending November 30, 2026, pulled December 11, 2026
+- Agent Intel (Redfin Data Center): Texas, Houston metro, Dallas metro, and San Antonio metro, 12 months ending November 30, 2026, pulled December 11, 2026
+- [TREC, residential resale contract, form 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)
+- [TREC, Seller’s Disclosure Notice, form 55-1](https://www.trec.texas.gov/sites/default/files/pdf-forms/55-1.pdf)
+- [TREC, owners association addendum, form 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)
+- [TREC, contract forms and effective dates](https://www.trec.texas.gov/agency-information/contracts)
+- [TREC, Can a non-license holder use the promulgated contract forms?](https://www.trec.texas.gov/can-non-license-holder-use-promulgated-contract-forms)
+- [Texas Property Code 5.008](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008)
+- [Texas Property Code 207.003](https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=207.003)
+- [Texas Tax Code 31.08](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.31.htm#31.08)
+- [Texas Civil Practice and Remedies Code 16.004](https://statutes.capitol.texas.gov/Docs/CP/htm/CP.16.htm#16.004) and [16.051](https://statutes.capitol.texas.gov/Docs/CP/htm/CP.16.htm#16.051)
+- [Texas Business and Commerce Code 17.565](https://statutes.capitol.texas.gov/Docs/BC/htm/BC.17.htm#17.565)
+- [Texas Constitution Art. 8, Sec. 29](https://tcss.legis.texas.gov/resources/CN/htm/CN.8/CN.8.29.htm)
+- [Texas.gov, Texas taxes](https://www.texas.gov/business-taxes/taxes)
+- [Texas Department of Insurance, title insurance basic premium rates](https://www.tdi.texas.gov/title/titlerates2026.html)
+- [Travis County Tax Office, property tax important dates](https://tax-office.traviscountytx.gov/properties/taxes/important-dates)
+- [Travis County Tax Office, 2026 jurisdiction tax rates (XLS)](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+- [Freddie Mac Primary Mortgage Market Survey, December 10, 2026 release](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-remain-narrow-range-723/)
+- [IRS, Topic no. 701, Sale of your home](https://www.irs.gov/taxtopics/tc701)
+- [EPA, Real Estate Notification and Disclosure Rule FAQ](https://www.epa.gov/lead/frequent-questions-about-epahud-real-estate-notification-disclosure-rule)
+
+:::cta
+eyebrow: Private consultation
+heading: Thinking about selling a house in Texas?
+subheading: I can pull recent sales near your home, walk through the contract boxes that affect your net, and build a net sheet from your actual payoff.
+button: Request a private consult
+href: /contact
+:::
+
+Prefer to start with numbers? Try my [home value page](/home-value-austin).
+
+This article is not legal, tax, or financial advice. Laws, forms, rates, and markets change, and every property and household is different. Confirm contract and disclosure questions with a licensed Texas attorney, tax questions with a tax professional, and current forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+`,
+    id: "selling-a-house-in-texas",
+    title: "Selling a House in Texas: The 2026 Step-by-Step Guide",
+    metaTitle: "Selling a House in Texas: 2026 Step-by-Step Guide",
+    seoFullTitle: "Selling a House in Texas: 2026 Step-by-Step Guide | Echelon Property Group",
+    excerpt: "The Texas home sale process step by step: pricing, the Seller's Disclosure Notice, the TREC contract, option period, closing costs and taxes, with Austin data.",
+    author: "Taylor Sherwood",
+    date: "2026-12-11",
+    dateModified: "2026-12-11",
+    readTime: "28 min read",
+    category: "SELLER STRATEGY",
+    keywords: "selling a house in Texas, how to sell a house in Texas, process of selling a house in Texas, cost to sell a house in Texas, realtor fee Texas, Texas seller disclosure, TREC contract 20-19, option period Texas, sell house as is Texas, sell house without realtor Texas, taxes when selling a house in Texas",
+    aboutPlaces: ["Texas", "Austin, Texas"],
+    image: blogSellingTexasHero.url,
+    heroImage: blogSellingTexasHero.url,
+    ogImage: blogSellingTexasHero.url,
+    imageAlt: "A listing advisor talking with a couple on the lawn of a brick home beside an Engel & Völkers sign",
+    relatedPostIds: ["cost-to-sell-a-house-austin", "capital-gains-tax-home-sale-texas", "how-to-prepare-house-for-sale-austin", "best-time-to-sell-a-house-austin"],
+    schemaType: "NewsArticle",
+    speakableSelectors: [".answer-box", ".key-takeaways"],
+    citation: [
+      "https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf",
+      "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=PR&Value=5.008",
+      "https://www.irs.gov/taxtopics/tc701",
+      "https://www.tdi.texas.gov/title/titlerates2026.html",
+      "https://tax-office.traviscountytx.gov/properties/taxes/important-dates",
+      "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-remain-narrow-range-723/"
+    ],
+  },
   {
     content: `:::callout
 label: The short answer
@@ -5920,7 +6334,10 @@ href: /contact
 
 Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB | <taylor@echelonpropertygroup.com> | (512) 661-3843
 
-This article is for general information only. It is not legal advice and not a substitute for advice from a licensed Texas attorney, a title company, or the official association documents. Forms, statutes, City ordinances, and association rules can change. Confirm the current official text before you rely on it.`,
+This article is for general information only. It is not legal advice and not a substitute for advice from a licensed Texas attorney, a title company, or the official association documents. Forms, statutes, City ordinances, and association rules can change. Confirm the current official text before you rely on it.
+
+For the full process from pricing to closing, read my [step-by-step guide to selling a house in Texas](/blog/selling-a-house-in-texas).
+`,
   },
 
   {
@@ -10616,6 +11033,8 @@ A: Citywide, homes closed 3.05 percent under final list price and 3.92 percent u
 :::
 
 Prices set the starting point; appraisals have to support them. See our [guide to the new appraisal report](/blog/new-appraisal-report-2026-austin), and if your value rose, our [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide).
+
+For the full process from pricing to closing, read my [step-by-step guide to selling a house in Texas](/blog/selling-a-house-in-texas).
 `,
   },
   {
@@ -15924,7 +16343,10 @@ A: Above roughly $2M, seriously consider it. The buyer pool is small enough that
 
 ## Deciding Your Path
 
-The right answer is property-specific, and it starts with an honest read of your buyer pool, your timeline, and how much privacy is worth to you. Echelon Property Group runs this analysis before any listing decision, public or private, including what comparable homes actually netted on each path. [Reach out to Taylor Sherwood at Echelon Property Group](/contact) for a confidential conversation about which path fits your home.`,
+The right answer is property-specific, and it starts with an honest read of your buyer pool, your timeline, and how much privacy is worth to you. Echelon Property Group runs this analysis before any listing decision, public or private, including what comparable homes actually netted on each path. [Reach out to Taylor Sherwood at Echelon Property Group](/contact) for a confidential conversation about which path fits your home.
+
+For the full process from pricing to closing, read my [step-by-step guide to selling a house in Texas](/blog/selling-a-house-in-texas).
+`,
   },
   {
 
@@ -17053,7 +17475,9 @@ Taylor Sherwood | Echelon Property Group | 512.661.3843 | taylor@echelonproperty
 
 :::cta-anchor
 :::
-    `,
+
+For the full process from pricing to closing, read my [step-by-step guide to selling a house in Texas](/blog/selling-a-house-in-texas).
+`,
   },
   {
     id: "capital-gains-tax-home-sale-texas",

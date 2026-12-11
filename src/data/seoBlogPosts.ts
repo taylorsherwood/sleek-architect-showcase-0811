@@ -317,7 +317,7 @@ Sources: Agent Intel (Redfin Data Center), pulled December 11, 2026; Austin row 
 
 **What the statewide numbers say.** Across Texas, 70.1% of homes sold below their original list price and 9.1% sold above it (Agent Intel (Redfin Data Center), pulled December 11, 2026). Price adjustments are normal, and a listing that starts too high usually pays for it in time.
 
-### What do mortgage rates mean for your buyers?
+### What do mortgage rates mean for potential buyers?
 
 Freddie Mac’s 30-year fixed average was 7.23% on December 10, 2026, up from 7.21% a week earlier and 6.22% a year earlier ([Freddie Mac](https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-remain-narrow-range-723/)). The survey covers conforming purchase loans for borrowers with 20% down and excellent credit, so a given buyer’s rate can differ.
 

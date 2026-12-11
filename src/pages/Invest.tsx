@@ -530,7 +530,7 @@ const Invest = () => {
                 afterImage={kitchen03After}
               />
               <div className="mt-5">
-                <h3 className="text-base font-display font-normal text-foreground tracking-wide">Kitchen Refresh, westlake hills</h3>
+                <h3 className="text-base font-display font-normal text-foreground tracking-wide">Kitchen Refresh, Westlake Hills</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
                 <p className="text-[0.82rem] text-muted-foreground leading-relaxed">Updated surfaces, hardware, and lighting to modernize the space without over-improving for the neighborhood. This property generated over 150 showings and multiple offers.</p>
               </div>
@@ -543,12 +543,11 @@ const Invest = () => {
                 afterImage={kitchenAfter}
               />
               <div className="mt-5">
-                <h3 className="text-base font-display font-normal text-foreground tracking-wide">Kitchen Transformation, south austin</h3>
+                <h3 className="text-base font-display font-normal text-foreground tracking-wide">Kitchen Transformation, South Austin</h3>
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
                 <p className="text-[0.82rem] text-muted-foreground leading-relaxed">
                   Repositioned through layout updates, finish upgrades, and improved flow to maximize buyer appeal.
                   <br />
-                  Designed and implemented by <a href="https://www.newedgeren.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">New Edge Renovations</a>
                 </p>
               </div>
             </ScrollReveal>

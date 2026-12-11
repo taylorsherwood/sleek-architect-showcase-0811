@@ -309,7 +309,7 @@ const AustinLuxuryMarketTrends = () => {
           </p>
           <Link
             to="/buy"
-            className="inline-flex items-center gap-2 bg-accent-gold text-white px-8 py-3.5 text-sm tracking-widest uppercase hover:bg-accent-gold/90 transition-colors duration-300"
+            className="inline-flex items-center gap-2 bg-primary text-white px-8 py-3.5 text-sm tracking-widest uppercase hover:bg-primary/90 transition-colors duration-300"
           >
             Explore Austin Luxury Homes
             <span className="ml-1">→</span>

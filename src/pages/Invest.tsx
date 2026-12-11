@@ -888,7 +888,7 @@ const Invest = () => {
               <button
                 type="submit"
                 disabled={submitting}
-                className="w-full sm:w-auto px-10 py-4 bg-primary-foreground text-foreground font-medium text-sm tracking-wide hover:bg-gold hover:text-white transition-colors duration-300 disabled:opacity-50 inline-flex items-center justify-center gap-2"
+                className="w-full sm:w-auto px-10 py-4 bg-primary-foreground text-foreground font-medium text-sm tracking-wide hover:bg-secondary hover:text-foreground transition-colors duration-300 disabled:opacity-50 inline-flex items-center justify-center gap-2"
               >
                 {submitting ? "Submitting..." : "Submit Your Criteria"}
                 {!submitting && <ArrowRight className="w-4 h-4" />}

@@ -1,4 +1,5 @@
 # Project architecture
+- Let active CTA hover fills override static surface text guards, including labels and arrows: white ink on charcoal fills and charcoal ink on white fills prevent disappearing actions.
 - Let links with custom animated rules or bottom borders own their underline; exclude them from the global hover decoration to prevent doubled lines and underlined arrows.
 - Load uploaded brokerage heading and text font faces through page-scoped CSS on the brokerage page; shared navigation, footer, and other pages retain the site typography.
 - Serve public market figures only for approved site markets, metrics and periods through canonical cached requests; require admin authentication for other paid API queries so visitor access does not become an unrestricted proxy.

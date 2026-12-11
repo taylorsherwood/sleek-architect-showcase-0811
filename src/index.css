@@ -1822,6 +1822,16 @@ footer, section.bg-primary { background-color: #262626 !important; }
 :is(footer, .bg-primary, [class*="bg-black"], [class*="bg-[#262626]"], [class*="bg-[#303030]"], [style*="background: rgb(38, 38, 38)"], [style*="background-color: rgb(38, 38, 38)"], [style*="background: rgb(48, 48, 48)"], [style*="background-color: rgb(48, 48, 48)"]) :is(.bg-background, .bg-white, .bg-card, .bg-secondary, .bg-muted, .bg-primary-foreground, [class*="bg-[#F4F4F4]"], [class*="bg-[#FFFFFF]"], [style*="background: rgb(244, 244, 244)"], [style*="background-color: rgb(244, 244, 244)"], [style*="background: rgb(255, 255, 255)"], [style*="background-color: rgb(255, 255, 255)"]):is(.text-gold, [class*="text-[hsl(var(--gold))]"], [class*="text-[#303030]"], .text-primary, .text-foreground, .ev-label, [style*="color: rgb(48, 48, 48)"], [style*="color: hsl(var(--gold))"]):not(#_) {
   color: #303030 !important;
 }
+/* Active charcoal CTA fills outrank nested-light-panel ink resets. */
+:is(a, button, [role="button"]):is(.hover\:bg-white:hover, .hover\:bg-background:hover):not(.land-ranch-theme *):not(.commercial-theme *):not(#_):not(#_),
+:is(a, button, [role="button"]):is(.hover\:bg-white:hover, .hover\:bg-background:hover):not(.land-ranch-theme *):not(.commercial-theme *):not(#_):not(#_) :is(span, svg) {
+  color: #303030 !important;
+}
+:is(a, button, [role="button"], span):is(.hover\:bg-gold:hover, .group:hover .group-hover\:bg-gold):not(.land-ranch-theme *):not(.commercial-theme *):not(#_):not(#_),
+:is(a, button, [role="button"], span):is(.hover\:bg-gold:hover, .group:hover .group-hover\:bg-gold):not(.land-ranch-theme *):not(.commercial-theme *):not(#_):not(#_) :is(span, svg) {
+  color: #FFFFFF !important;
+}
+
 /* Light ink on light surfaces (former cream-on-navy text) */
 :is(.bg-background, .bg-white, .bg-card, .bg-secondary, .bg-muted):not(:is(footer, .bg-primary, [class*="bg-black"], [class*="bg-[#262626]"]) *) > * :is(.text-warm-cream, [class*="text-warm-cream/"]) { color: #303030 !important; }
 

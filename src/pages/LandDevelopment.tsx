@@ -348,7 +348,7 @@ const LandDevelopment = () => {
                 <Link
                   to="/contact"
                   className="inline-flex min-h-[48px] items-center justify-center px-6 py-3 text-white transition-colors duration-300 hover:bg-[hsl(var(--gold-deep))]"
-                  style={{ ...labelStyle, backgroundColor: GOLD_ON_DARK }}
+                  style={{ ...labelStyle, backgroundColor: GOLD }}
                 >
                   Discuss a Development Opportunity
                 </Link>
@@ -1330,7 +1330,7 @@ const LandDevelopment = () => {
             <Link
               to="/contact"
               className="inline-flex min-h-[48px] items-center justify-center px-7 py-3 text-white transition-colors duration-300 hover:bg-[hsl(var(--gold-deep))]"
-              style={{ ...labelStyle, backgroundColor: GOLD_ON_DARK }}
+              style={{ ...labelStyle, backgroundColor: GOLD }}
             >
               Schedule a Consultation
             </Link>

@@ -164,6 +164,10 @@
 # Blog market slider solid gold
 - [x] Make the balance dots solid gold with no wave animation, travel the largest marker dot from zero, then pulse it alone; verified desktop/phone on all three comparison posts.
 
+# CTA hover visibility
+- [x] Fix the Invest criteria button and shared former-gold hover text override.
+- [x] Exercise 174 hovered CTAs across 46 public pages; fix matching conflicts and visually verify the remaining photo-background flag.
+
 # Buyer and seller opening headers
 - [x] Match homepage transparent opening navigation on /buy and /sell, revealing the solid header after the opening section; verified desktop and phone, including scrolling back up.
 

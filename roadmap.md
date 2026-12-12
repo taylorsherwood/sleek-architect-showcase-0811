@@ -192,4 +192,8 @@
 # Header logo and contrast follow-up
 - [x] Fix contrast misses on the Insights hero and the private seller page's dark sections; extend the light-panel-in-dark-surface exception so dark ink survives.
 - [x] Show the same Engel & Völkers Echelon Property Group logo used under the headshot in the desktop header, sized slightly larger.
-- [ ] Add the Greater Austin all-price-points buyer/seller market condition slider above Key Takeaways in the December 2026 home sales article.
+- [x] Add the Greater Austin all-price-points buyer/seller market condition slider above Key Takeaways in the December 2026 home sales article.
+
+# Texas HOA laws guide
+- [x] Publish the supplied Texas HOA guide and cover with tables, FAQs, sources, disclaimer, consultation CTA, and Greater Austin market slider.
+- [x] Add contextual backlinks from related articles and community pages, refresh the sitemap, and verify desktop and phone rendering.

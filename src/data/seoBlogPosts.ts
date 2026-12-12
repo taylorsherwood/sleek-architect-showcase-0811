@@ -241,8 +241,395 @@ import blogMarbleFallsJohnsonCityHero from "@/assets/blog/living-in-marble-falls
 import blogHomeSales2010LowHero from "@/assets/blog/home-sales-2010-low-austin-hero.webp.asset.json";
 import blogRentVsBuyHero from "@/assets/blog/rent-vs-buy-austin-hero.webp.asset.json";
 import blogSellingTexasHero from "@/assets/blog/selling-a-house-in-texas-hero.webp.asset.json";
+import blogTexasHoaLawsHero from "@/assets/blog/texas-hoa-laws-and-rules-hero.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    content: `:::callout
+label: The short answer
+class: answer-box
+Texas HOA laws sit mainly in Property Code Chapter 209, which sets notice, hearing, fine, payment plan, records, voting, and foreclosure rules for most residential associations. Chapter 202 limits what restrictions can say, and Chapter 207 controls the resale certificate ([Texas Property Code Chapter 209](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm)).
+:::
+
+This article is general information for people who own, buy, or sell a home in Austin and Central Texas. I am a REALTOR®, not an attorney, and this is not legal advice. Statutes change, your recorded documents may add or limit rights, and a Texas attorney should review any dispute, lien, or foreclosure threat. Every statutory number below was read in the official Texas Legislature text on December 12, 2026.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+- **Chapter 209 is the main rulebook.** It covers most residential subdivisions with mandatory assessments, whatever the association calls itself, and it excludes condominiums ([Sec. 209.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.003)).
+- **Fines need a certified notice first.** The owner can request a hearing within 30 days of the mailing, and a fine cannot be assessed if a curable violation is fixed in time ([Sec. 209.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.006)).
+- **Foreclosure has hard stops.** An association cannot foreclose over fines alone, and it generally needs a court order first ([Secs. 209.009 and 209.0092](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0092)).
+- **Resale certificate fees are capped.** The cap is $375 for a certificate and $75 for an update under Chapter 207, and $375 for condominiums since September 1, 2025.
+- **2025 changed several rules.** Senate Bill 711, Senate Bill 2629, and three House bills took effect in 2025, and no regular session was held in 2026.
+- **Austin buyers have time to read the file.** The City of Austin median home sold in 42 days, with 4.97 months of inventory (Agent Intel (Unlock MLS via MLS Grid), pulled December 12, 2026).
+:::
+
+If you are comparing association types before you buy, start with my [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin). This article goes deeper on the law itself.
+
+## How I built this guide
+
+**The statutes come from the legislature.** I read Property Code Chapters 209, 202, 207, and 82 on the Texas Legislature’s statute site, plus the 2025 enrolled bills, and I read TREC’s owners association addendum (form 36-11, dated 05-04-2026) and resale contract (form 20-19) on [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts). I did not rely on memory for any deadline or dollar cap.
+
+**The market data comes from one named pull.** Austin, Travis County, ZIP 78746, ZIP 78701, and Lakeway figures are Agent Intel (Unlock MLS via MLS Grid), pulled December 12, 2026, for residential sales in the 12 months from December 1, 2025 through November 30, 2026. Examples are labeled hypothetical and my opinions are labeled as opinion.
+
+## Which Texas laws govern an HOA?
+
+**Four chapters of the Property Code do most of the work, and your recorded declaration sits underneath them.** The statute sets the floor. The declaration, bylaws, and rules fill in the details, and they must be filed in county records to have any effect ([Sec. 202.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.006)).
+
+:::compare-table
+Source | What it covers | Source line
+Chapter 209, Texas Residential Property Owners Protection Act | Notices, hearings, fines, payment plans, collections, liens, foreclosure, records, board meetings, elections, architectural review appeals | [Tex. Prop. Code Ch. 209](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm)
+Chapter 202, Construction and Enforcement of Restrictive Covenants | How covenants are read, filing, and a list of restrictions an association cannot enforce | [Tex. Prop. Code Ch. 202](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm)
+Chapter 207, Disclosure of Information by Property Owners’ Associations | Delivery of governing documents and the resale certificate, fee caps, remedies | [Tex. Prop. Code Ch. 207](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm)
+Chapter 82, Uniform Condominium Act | Condominium unit owners’ associations, lien, resale certificate | [Tex. Prop. Code Ch. 82](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm)
+TREC form 36-11 | Contract addendum for a home with mandatory association membership, not for condominiums | [TREC 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)
+:::
+
+Chapter 209 applies to a residential subdivision whose declaration authorizes assessments on all or a majority of the lots, and it applies regardless of the name the association uses. A “homeowners association,” “property owners association,” “community association,” or “civic association” can all be covered ([Sec. 209.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.003)). Condominiums fall under Chapter 82 instead, which I compare below.
+
+Some Austin neighborhoods have no mandatory association, while others have a master association, a sub-association, or both. Do not assume. The contract asks the question directly, and Paragraph 6E(2) of TREC 20-19 has the seller check whether the property is or is not subject to mandatory membership ([TREC 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)).
+
+## Are Texas HOA rules legally binding?
+
+**Generally yes, if they are properly recorded and within the association’s authority.** Texas treats recorded covenants as enforceable, and the statutes lean toward the association’s reading unless it overreaches.
+
+- **Liberal construction.** A restrictive covenant is to be liberally construed to give effect to its purposes and intent ([Sec. 202.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.003)).
+- **Presumption of reasonableness.** An association’s exercise of discretion is presumed reasonable unless a court finds by a preponderance of the evidence that it was arbitrary, capricious, or discriminatory ([Sec. 202.004](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.004)).
+- **Court damages are capped per day.** A court may assess damages for a covenant violation up to $200 for each day of the violation (same section).
+- **Unfiled rules do nothing.** A dedicatory instrument has no effect until it is filed in the real property records, and an association cannot collect a regular assessment if the instrument authorizing it was never filed ([Sec. 202.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.006)).
+- **Some provisions are void by statute.** Examples include restrictions on solar devices outside the listed exceptions ([Sec. 202.010](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.010)) and on water conservation measures ([Sec. 202.007](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.007)).
+
+“Unenforceable HOA rules in Texas” is a common Google autocomplete suggestion for a reason. A rule can be unenforceable because it was never recorded, because a statute overrides it, or because the association skipped the required notice. A rule you dislike is not automatically unenforceable. Ask for the recorded document before you argue.
+
+## What changed in the 2025 Texas HOA laws?
+
+**Five 2025 acts changed Chapters 202, 209, and 82, and all took effect in 2025.** Texas has no regular session in 2026. The 90th Legislature convenes January 12, 2027 ([Legislative Reference Library](https://www.lrl.texas.gov/sessions/sessionYears.cfm)), so any new bill filed then would not apply to you until it passes and takes effect.
+
+:::compare-table
+Act | Effective | What the enacted text does
+[S.B. 711](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00711F.htm) | September 1, 2025 | Adds online posting of governing documents for condominiums of at least 60 units or those using a management company; adds transfer fee information and electronic TREC filing to condominium management certificates; caps the condominium resale certificate fee at $375; changes who may serve on an architectural review authority and how volunteers are solicited for associations over 40 lots; protects fencing installed before September 1, 2025
+[S.B. 2629](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02629F.htm) | September 1, 2025 | Allows association meetings, board meetings, and voting by electronic and telephonic means for condominium and property owners’ associations
+[H.B. 517](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00517F.htm) | September 1, 2025 | Bars turf or brown-lawn fines during a residential watering restriction and until the 60th day after it is lifted ([Sec. 202.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.008))
+[H.B. 431](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00431F.htm) | May 29, 2025 | Adds solar roof tiles to the solar device rule ([Sec. 202.010](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.010))
+[H.B. 621](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00621F.htm) | September 1, 2025 | Limits association regulation of assembly and speech related to officials and candidates ([Sec. 202.013](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.013))
+:::
+
+Two earlier acts still matter. House Bill 886 (effective September 1, 2023) created the two-notice sequence before a lien filing, and House Bill 614 (effective January 1, 2024) requires a written fine policy. Effective dates come from the Acts citations in the official statutes.
+
+## What must an HOA do before it fines you?
+
+**It must send a written notice by certified mail first.** That applies before the association suspends use of a common area, charges for property damage, levies a fine, reports a delinquency to a credit service, or sues over most non-assessment matters ([Sec. 209.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.006)).
+
+The notice must:
+
+1.  Describe the violation or damage and any amount due.
+2.  Tell the owner there is a reasonable period to cure if the violation is curable and not a threat to public health or safety.
+3.  Tell the owner they may request a hearing on or before the 30th day after the notice was mailed.
+4.  Include the Servicemembers Civil Relief Act language for owners on active military duty.
+5.  Give the cure date, when cure applies.
+
+If the owner cures before the deadline, the association cannot assess a fine for that violation. The statute lists examples. Parking and maintenance violations are curable. Fireworks, a non-ongoing noise violation, property damage including removal or alteration of landscape, and a prohibited garage sale are uncurable. A repeat violation after notice within the preceding six months does not require a new notice.
+
+### What does the HOA fine policy have to say?
+
+Under Section 209.0061, the board must adopt an enforcement policy for fines. The policy must list general categories of covenants that can be fined, give a schedule of fines for each category, and describe the hearing right. The association must either post it on its website or send it to owners annually. The board may reserve the right to vary a fine from the schedule case by case ([Sec. 209.0061](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0061)).
+
+### How does the owner hearing work?
+
+If you request a hearing, the association must hold it within 30 days after the board receives the request, and it must give at least 10 days’ notice of the date, time, and place. Either side may request a postponement of up to 10 days. At least 10 days before the hearing, the association must give you a packet of the documents, photographs, and communications it plans to use. If it does not, you get an automatic 15-day postponement. Either side may use alternative dispute resolution ([Sec. 209.007](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.007)).
+
+The hearing right does not apply if the association files a suit for a temporary restraining order or injunction, or a suit that includes foreclosure (same section, Subsection (d)).
+
+### Can the HOA charge you for its attorney?
+
+Only after a written notice that attorney’s fees will be charged if the delinquency or violation continues past a stated date. You are not liable for fees incurred before the hearing concludes, or before your hearing request deadline passes if you do not ask for one. On written request, the association must send invoices for the matter ([Sec. 209.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.008)).
+
+## Can an HOA foreclose on your home in Texas?
+
+**Yes, but only for unpaid assessments and related charges, and the process has several mandatory steps.** It cannot foreclose when the debt consists solely of fines, attorney’s fees tied to fines, or certain amounts added to the account under the records and recount provisions ([Sec. 209.009](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.009)).
+
+Here is the sequence the statutes require, in order.
+
+:::compare-table
+Step | Rule | Section
+1. Payment plan opportunity | Associations with more than 14 lots must adopt guidelines. Minimum plan term is 3 months. | [209.0062](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0062)
+2. First delinquency notice | By first class mail or by e-mail to an address the owner provided | [209.0094](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0094)
+3. Second delinquency notice | By certified mail, not earlier than the 30th day after the first | 209.0094
+4. Lien filing | Not before the 90th day after the second notice is sent | 209.0094
+5. Collection agent fees | Chargeable only after a certified notice that gives at least 45 days to cure | [209.0064](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0064)
+6. Junior lienholder notice | Notice to junior deed of trust lienholders with a cure opportunity | [209.0091](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0091)
+7. Court order | Expedited or judicial foreclosure is required unless the owner waives it in writing when foreclosure is sought; a waiver cannot be a condition of a title transfer | [209.0092](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0092)
+8. Post-sale notice | Mailed within 30 days of the sale | [209.010](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.010)
+9. Redemption | Owner may redeem through the 180th day after the association mails the sale notice | [209.011](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.011)
+:::
+
+**A hypothetical timeline.** Assume an owner misses assessments and the association sends the first notice on day 0 and the certified second notice on day 30, the earliest the statute allows. The earliest the association could then file a lien is day 120, because the statute bars filing before the 90th day after the second notice. That is an example of the statutory minimums, not a prediction of what any association will do.
+
+### What payments does the HOA apply first?
+
+Payments are applied to delinquent assessments, then current assessments, then attorney’s fees tied to lien-eligible charges, then other attorney’s fees, then fines, then other amounts ([Sec. 209.0063](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0063)).
+
+### What caps apply to foreclosure attorney’s fees?
+
+If the documents allow nonjudicial foreclosure, the attorney’s fees that can be included in the sale are limited to the greater of one-third of actual costs and assessments (excluding attorney’s fees, plus interest and court costs where permitted) or $2,500 ([Sec. 209.008(f)](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.008)). The same section lets the association collect more by other lawful means.
+
+### Can the HOA report you to a credit bureau?
+
+Only after it sends a detailed report of delinquent charges at least 30 business days before reporting, and only if you have had the chance to enter a payment plan. It cannot report amounts under a pending dispute, and it cannot charge you a fee for the reporting ([Sec. 209.0065](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0065)).
+
+### How does redemption work after a foreclosure sale?
+
+The owner, or a lienholder of record, may redeem from the purchaser through the 180th day after the association mails written notice of the sale. A lienholder cannot redeem before day 90. If the association bought the property, the redeeming owner pays all amounts owed at the time of sale, interest at the declared rate or 10 percent if none is stated, foreclosure costs including reasonable attorney’s fees, later assessments, and the association’s reasonable carrying costs, less certain credits. A person who buys an occupied property must file a forcible entry and detainer action to recover possession ([Sec. 209.011](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.011)).
+
+If you are at any stage of this process, call a Texas attorney now. The deadlines run on mailing dates.
+
+## What are the Texas HOA meeting and election rules?
+
+**Board meetings must be open to owners, with a short list of closed-session topics.** Regular and special meetings are open, but the board may move to executive session for personnel, pending or threatened litigation, contract negotiations, enforcement actions, attorney communications, privacy matters, and confidential matters. Decisions made in closed session must be summarized orally and placed in the minutes ([Sec. 209.0051](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0051)).
+
+Key meeting rules:
+
+- **Notice.** Mail notice 10 to 60 days ahead, or post it and e-mail it at least 144 hours before a regular meeting and at least 72 hours before a special meeting.
+- **Location.** In the county or an adjacent county, or electronic with owner listening access.
+- **Votes in the open.** Votes on fines, damage assessments, foreclosure, assessment increases, special assessments, architectural appeals, the budget, adopting or amending dedicatory instruments, borrowing, buying or selling property, filling vacancies, capital improvements, and electing officers cannot be taken outside a noticed open meeting.
+- **Minutes.** Written minutes must be available to a member on written request.
+
+Notice of an election or vote must go out 10 to 60 days before a meeting vote, or at least 20 days before the latest ballot date for a vote without a meeting ([Sec. 209.0056](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0056)). Ballots may be absentee, proxy, or electronic, at least one method must be offered, and an in-person vote supersedes earlier ballots ([Sec. 209.00592](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.00592)). A recount demand must be made within 15 days ([Sec. 209.0057](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0057)).
+
+Some voting and board rules protect owners. A provision that would disqualify an owner from voting is void ([Sec. 209.0059](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0059)). Restrictions on running for the board are void with limited exceptions, bylaws may require some but not all board members to live in the subdivision, board members who share a residence cannot serve together (unless the association has fewer than 10 residences), and a felony or moral turpitude conviction within 20 years makes a board member ineligible. Declarant control must end by the 120th day after 75 percent of lots are conveyed ([Sec. 209.00591](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.00591)).
+
+To amend a declaration, 67 percent of the total votes is needed unless the declaration says otherwise ([Sec. 209.0041](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0041)).
+
+## What are your rights to HOA records and transparency?
+
+**You can request books and records in writing, and the association must respond on a clock.** Send the request by certified mail to the address on the management certificate. The association must respond by the 10th business day. If it cannot produce the records by then, it must send a written notice with a date not later than the 15th business day after that notice ([Sec. 209.005](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.005)).
+
+- **Costs.** The association may charge only under a recorded policy and may not exceed the state rule’s cost limits.
+- **Withheld records.** Violation history and payment records of an individual owner are withheld unless that owner approves or a court orders release.
+- **Retention.** Associations of more than 14 lots must adopt a retention policy. Governing documents are kept permanently, financial books and minutes for 7 years, current owner account records for 5 years, and contracts of one year or more for 4 years after expiry.
+- **Enforcement.** You can petition a justice court after giving 10 business days’ notice of your intent to sue, and Section 209.017 lets you bring a violation action in the justice court of a precinct where the subdivision is located.
+- **Website posting.** Associations of at least 60 lots, or those using a management company, must post current dedicatory instruments online ([Sec. 207.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm#207.006)).
+
+Every association must record a management certificate in each county, amend it within 30 days of a change, and file it electronically with TREC within 7 days after recording ([Sec. 209.004](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.004)). The state’s public lookup is the [Management Certificate Search](https://hoa.texas.gov/management-certificates-search), which allows searching by name, county, city, or ZIP code.
+
+### What is the architectural review appeal process?
+
+If an architectural review authority denies your plans, the association must send a written denial by certified mail, hand delivery, or electronic delivery. You may request a board hearing, which must be held within 30 days of the request with at least 10 days’ notice. For associations of more than 40 lots, 2025 S.B. 711 changed who can serve on the review authority: current board members, their spouses, and members of their households are excluded, with an exception where vacancies remain, and owners must be given at least 10 days’ notice of a solicitation for candidates ([Secs. 209.00505, 209.00506, and 209.00507](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.00505)).
+
+For Austin owners planning a renovation, pool, guest house, or rebuild, get the review authority’s written response before a contractor mobilizes, and keep it with your closing file.
+
+## What can an HOA not restrict in Texas?
+
+**Chapter 202 lists restrictions an association cannot adopt or enforce.** The rules have exceptions, so read the section before you rely on it.
+
+:::compare-table
+Topic | What the statute says | Section
+Solar energy devices | Restrictions are void except for listed cases, such as unsafe or unlawful devices, common areas, roofline, slope, color tones, and installation without required approval. Written reasons are required to deny a compliant device. | [202.010](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.010)
+Water conservation | No ban on composting, rain barrels, rainwater harvesting, efficient irrigation, drought-resistant landscaping, or water-conserving natural turf. The association may restrict the type of turf in new planting. | [202.007](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.007)
+Turf fines in a drought | No fines for brown or discolored turf during a residential watering restriction and until the 60th day after it lifts | [202.008](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.008)
+Roofing | Wind and hail resistant, energy efficient, or solar shingles that resemble authorized shingles may not be prohibited | [202.011](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.011)
+Flags | U.S., Texas, and armed forces flags may be displayed; the association may regulate size, number, and location but must allow at least one pole up to 20 feet in the front yard or one attached to the dwelling | [202.012](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.012)
+Religious items | Display of religious items is protected, with listed exceptions such as safety hazards and common property | [202.018](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.018)
+Standby generators | Permanent standby generators may not be prohibited, but installation and code compliance can be regulated | [202.019](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.019)
+Firearms | No provision may restrict lawful possession, transport, or storage of a firearm or ammunition | [202.021](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.021)
+Pool enclosures | Qualifying mesh or clear panel enclosures up to six feet may not be prohibited; appearance limits are allowed | [202.022](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.022)
+Security measures | Cameras, motion detectors, and perimeter fences may not be barred, with exceptions for fence type, drainage easements, sidewalks, and gate setbacks of at least 10 feet | [202.023](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.023)
+Method of rent payment | A tenant cannot be discriminated against based on method of payment | [202.024](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.024)
+:::
+
+### What is the Texas law on HOA solar panels?
+
+Section 202.010 voids most restrictions on installing solar devices, but an association can still enforce limited provisions, including a ban on devices in common areas, a rule that roof panels not extend above or beyond the roofline, a requirement that the frame and visible hardware be silver, bronze, or black, and a requirement for prior approval by a committee that decides within a reasonable time. It may not withhold approval for a device that meets those terms unless it determines in writing that the proposed placement substantially interferes with the use and enjoyment of land ([Sec. 202.010](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.010)). On a large Hill Country lot, document the placement and the written approval.
+
+### What about fences and gates on large Austin lots?
+
+The 2025 changes protect security fencing installed before September 1, 2025, and require an association to allow enhanced security fencing where an owner’s address is exempt from public disclosure or the owner has law enforcement documentation of need ([Sec. 202.023](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.023)). If you are buying a home with an existing fence, confirm what approvals exist in the file before you rely on the grandfathering language.
+
+## Can an HOA restrict leases and short-term rentals in Texas?
+
+**A Texas association can adopt occupancy and leasing restrictions, but it cannot require tenant approval.** Section 209.016 prohibits provisions that require a rental applicant or tenant to be submitted to and approved by the association, or that require credit reports or rental applications to be submitted. It does not prohibit enforcing a restriction relating to occupancy or leasing, and it allows the association to ask for tenant contact information and the lease start date and term ([Sec. 209.016](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.016)).
+
+Whether a short-term rental is allowed depends on three layers: your recorded declaration, the leasing language in it, and City of Austin rules. This post does not summarize city rules. For that, read my guides to [Austin short-term rental rules in 2026](/blog/austin-short-term-rental-rules-2026) and [Austin short-term rental regulations](/blog/austin-short-term-rental-regulations).
+
+## How does the resale certificate protect buyers and sellers?
+
+**Chapter 207 requires delivery of the governing documents and a resale certificate within 10 business days of a written request.** That covers the restrictions, bylaws, rules, and a certificate prepared not earlier than the 60th day before delivery. The certificate has 16 required items, including assessments, reserves, the budget, lawsuits, insurance, transfer fees, and a statement on foreclosure ([Sec. 207.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm#207.003)).
+
+:::compare-table
+Item | Rule | Source
+Delivery deadline | By the 10th business day after a written request | Sec. 207.003
+Certificate age | Prepared not earlier than the 60th day before delivery | Sec. 207.003
+Maximum fee | Not more than $375 | Sec. 207.003
+Update fee | Not more than $75; update within 7 business days if requested within 180 days by the original requester | Sec. 207.003
+If the association fails | Second request by certified mail; after the 5th business day, remedies include a court order, a judgment up to $5,000, costs and fees, and an affidavit ending the association’s lien on amounts due | [Sec. 207.004](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm#207.004)
+Condominiums | Chapter 207 does not apply; use Chapter 82 | [Sec. 207.002](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm#207.002)
+:::
+
+TREC’s owners association addendum allocates the delivery of this information in the contract. The seller can obtain and pay for the Subdivision Information, in which case the buyer can terminate within 3 days after receiving it, or the buyer can obtain it at the buyer’s expense. If the seller is to deliver it and the buyer never receives it, the form gives the buyer a right to terminate before closing as the sole remedy ([TREC 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)). The form says it is not for use with condominiums.
+
+### What should a buyer read in the file?
+
+My opinion: read these before the termination window closes.
+
+- **Assessments and transfer fees.** The amount, how often, and what is charged at closing.
+- **Reserves and the budget.** A thin reserve with large shared items can lead to special assessments.
+- **Pending suits and insurance.** Both are on the certificate.
+- **Violation notices.** Ask whether the property has open notices, and whether the board is aware of any unapproved alterations.
+- **Architectural history.** For a home with a pool, addition, or fence, ask for the approval.
+
+For the broader due diligence picture, see my [Austin home inspection checklist](/blog/austin-home-inspection-checklist), my guide to [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin), and [closing costs in Texas](/blog/closing-costs-in-texas).
+
+## What should an Austin seller do about the HOA?
+
+**Order the resale package early and price in its contents.** Under the TREC addendum, a buyer who has not yet received the Subdivision Information can walk, and a delay in delivery can start the termination clock later than you expected. Request the certificate as soon as you list, because Section 207.003 gives the association up to 10 business days.
+
+The Seller’s Disclosure Notice also asks about association fees and assessments and about common areas co-owned with others (TREC form 55-1, Paragraph 9). I cover the disclosure and contract steps in my [guide to selling a house in Texas](/blog/selling-a-house-in-texas) and the costs in [cost to sell a house in Austin](/blog/cost-to-sell-a-house-austin). For luxury sellers, [selling a luxury home in Austin](/blog/selling-a-luxury-home-in-austin) covers pricing and marketing.
+
+If the association is slow, remember the Section 207.004 remedies above. Settle unpaid fines or fees before closing.
+
+## How does a Texas condominium association differ?
+
+**Condominiums follow Chapter 82, with a different resale certificate, a lien that is created by the declaration, and a shorter redemption window.** For Austin downtown condo owners, the difference matters in every transaction.
+
+:::compare-table
+Topic | Property owners’ association (Ch. 209, 207) | Condominium association (Ch. 82)
+Who it covers | Residential subdivisions with mandatory assessments | Units in a condominium regime
+Resale certificate fee cap | $375, update $75 | $375 since September 1, 2025 ([Sec. 82.157(f)](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm#82.157))
+Certificate delivery | 10th business day; prepared within 60 days | 10th day after the owner’s written request; prepared within 3 months
+Lien | Filed after required notices (Sec. 209.0094) | Created by recording the declaration; no separate recording needed unless the declaration provides otherwise ([Sec. 82.113](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm#82.113))
+Foreclosure | Court order or owner waiver; not for fines alone | Judicial or nonjudicial under the declaration; not for a lien that consists solely of fines
+Redemption | 180th day after the sale notice is mailed | Not later than the 90th day after the foreclosure sale
+Online documents | Associations of at least 60 lots or with a management company | Condominiums of at least 60 units or with a management company ([Sec. 82.1142](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm#82.1142))
+:::
+
+A condominium assessment is a personal obligation secured by a continuing lien that includes fines, interest, collection costs, and attorney’s fees, which are enforceable as assessments unless the declaration says otherwise. The lien has priority over most other liens, with exceptions for taxes, earlier-recorded liens, and first mortgage liens recorded before the assessment became delinquent. A condo owner may avoid a nonjudicial foreclosure by paying all amounts due before the sale ([Sec. 82.113](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm#82.113)).
+
+A condo resale certificate must include the operating budget, reserve amounts, unsatisfied judgments, pending suits, insurance, and all transfer-related fees, and it must be issued by the association. If the association misses the 10-day deadline, the selling owner can give the buyer a sworn affidavit instead, and the two sides can agree in writing to waive the certificate ([Sec. 82.157](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm#82.157)).
+
+In ZIP 78701, the downtown core, the market is slower than the city as a whole, which gives a buyer time to read the certificate. For a deeper dive, read my [downtown Austin condos guide](/blog/downtown-austin-condos-2026) and the [downtown community page](/communities/downtown).
+
+## What do Austin and Central Texas market numbers say about HOA due diligence?
+
+**Longer selling times give buyers room to read the file, and sellers should deliver it early.** The table is residential sales for the 12 months from December 1, 2025 through November 30, 2026.
+
+:::compare-table
+Market | Median sale price | Homes sold | Median days on market | Months of inventory
+City of Austin | $565,180 | 10,613 | 42 | 4.97
+Travis County | $495,000 | 14,082 | 50 | 5.31
+ZIP 78746 (West Austin, including Westlake) | $1,847,500 | 320 | 46 | 4.86
+ZIP 78701 (downtown) | $647,000 | 224 | 86 | 13.0
+Lakeway | $728,250 | 288 | 48 | 5.39
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 12, 2026.
+
+My read, which is opinion: at roughly 4.9 to 5.4 months of inventory in ZIP 78746, Lakeway, and the city overall, a buyer who asks for the Subdivision Information early and a seller who delivers it quickly are both better off. In ZIP 78701, with 13.0 months of inventory, a clean certificate can be a selling point. Figures change monthly.
+
+If you are weighing a specific Austin area, my community pages cover [Westlake Hills](/communities/westlake-hills), [Barton Creek](/communities/barton-creek), [Tarrytown](/communities/tarrytown), [Lakeway](/communities/lakeway), and [Bee Cave](/communities/bee-cave). The [gated communities guide](/blog/gated-communities-austin) and the [78746 luxury homes guide](/blog/78746-luxury-homes-guide-for-smart-buyers) cover where private roads and shared amenities come up. My [Austin property taxes explained](/blog/austin-property-taxes-explained) guide covers the tax bill that sits next to your assessments.
+
+## What is an HOA owner’s checklist for Texas?
+
+1.  **Get the recorded documents.** Request the declaration, bylaws, rules, and any amendments, and confirm they are filed in the county records.
+2.  **Look up the management certificate.** Use the state’s [Management Certificate Search](https://hoa.texas.gov/management-certificates-search) and check who receives your records requests.
+3.  **Read the fine policy.** Find the schedule and the hearing procedure.
+4.  **Keep notices.** Save every certified-mail envelope and its mailing date.
+5.  **Calendar the deadlines.** Start with the 30-day hearing request and the records response clock.
+6.  **Get approvals in writing.** Keep every architectural approval with your closing file.
+7.  **Ask for a payment plan early.** The plan right depends on the association’s size and the cure period.
+8.  **Attend or review the open meeting.** Budget, special assessments, and rule changes must be voted in an open meeting.
+9.  **Ask about leases before you buy.** Occupancy and leasing restrictions are allowed.
+10. **Talk to a Texas attorney.** Do this before signing any waiver of expedited foreclosure.
+
+## Frequently Asked Questions
+
+:::faq
+Q: Can an HOA foreclose on a home in Texas?
+A: Yes, but only for unpaid assessments and related charges, not for fines alone. The association generally must send two delinquency notices, wait before filing a lien, and obtain a court order unless the owner waives it in writing. After a sale, the owner can redeem through the 180th day after the sale notice is mailed ([Sec. 209.0092](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0092)).
+
+Q: Can an HOA legally fine you in Texas?
+A: Yes, if the documents authorize fines and the board follows the process. The association must adopt a fine policy and send a certified-mail notice describing the violation, with a cure period when the violation is curable and a hearing request right within 30 days of the mailing. A fine is barred if you cure in time ([Sec. 209.006](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.006)).
+
+Q: Are HOA rules legally binding in Texas?
+A: Generally yes. Texas law says restrictive covenants are liberally construed, and an association’s discretionary decisions are presumed reasonable unless arbitrary, capricious, or discriminatory. A rule must be filed in the county records to have effect, and some provisions are void by statute, including certain solar and water conservation restrictions ([Sec. 202.003](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.003)).
+
+Q: What are the Texas HOA law changes for 2025?
+A: Senate Bill 711 added condominium online posting, a $375 condominium resale certificate fee cap, and architectural review changes. Senate Bill 2629 allowed electronic meetings and voting. House bills barred drought-period turf fines, added solar roof tiles, and limited rules on speech about officials and candidates. All took effect in 2025 ([S.B. 711](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00711F.htm)).
+
+Q: What is the Texas law on HOA solar panels?
+A: Property Code Section 202.010 voids most restrictions on solar energy devices. An association may still limit devices in common areas, require roof panels to stay within the roofline and follow the slope, and require prior approval within a reasonable time. It cannot withhold approval for a compliant device without a written determination ([Sec. 202.010](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm#202.010)).
+
+Q: Can an HOA in Texas prohibit short-term rentals?
+A: It depends on your recorded declaration. Texas law lets an association adopt and enforce occupancy and leasing restrictions, but it cannot require tenant approval or a credit report. City of Austin short-term rental rules apply separately, so read both the declaration and the city requirements before you list ([Sec. 209.016](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.016)).
+
+Q: Can an HOA be dissolved in Texas?
+A: Chapter 209 does not create a general right to leave or dissolve an association. What is possible depends on your recorded declaration, which controls how it can be amended or ended. Section 209.0041 sets a 67 percent vote to amend a declaration unless the declaration says otherwise. A Texas attorney should review the documents ([Sec. 209.0041](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.0041)).
+
+Q: How do I use the Texas HOA management certificate database?
+A: Go to the state’s Management Certificate Search at hoa.texas.gov and search by association name, county, city, or ZIP code. Click a row to view or download the certificate as a PDF. Associations must record the certificate with the county and file it electronically with TREC within 7 days ([Sec. 209.004](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm#209.004)).
+:::
+
+## Sources
+
+- [Texas Property Code Chapter 209](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm), read December 12, 2026
+- [Texas Property Code Chapter 202](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm), read December 12, 2026
+- [Texas Property Code Chapter 207](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm), read December 12, 2026
+- [Texas Property Code Chapter 82](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm), read December 12, 2026
+- [89th Legislature, S.B. 711, enrolled text](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00711F.htm) and [bill history](https://capitol.texas.gov/billlookup/History.aspx?Bill=SB711&LegSess=89R)
+- [89th Legislature, S.B. 2629, enrolled text](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02629F.htm)
+- [89th Legislature, H.B. 431, enrolled text](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00431F.htm)
+- [89th Legislature, H.B. 517, enrolled text](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00517F.htm)
+- [89th Legislature, H.B. 621, enrolled text](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00621F.htm)
+- [Texas Legislative Reference Library, sessions and years](https://www.lrl.texas.gov/sessions/sessionYears.cfm)
+- [TREC, Addendum for Property Subject to Mandatory Membership in a Property Owners Association, form 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)
+- [TREC, residential resale contract, form 20-19](https://www.trec.texas.gov/sites/default/files/pdf-forms/20-19.pdf)
+- [TREC, Seller’s Disclosure Notice, form 55-1](https://www.trec.texas.gov/sites/default/files/pdf-forms/55-1.pdf)
+- [TREC, contract forms and effective dates](https://www.trec.texas.gov/agency-information/contracts)
+- [State of Texas, HOA Management Certificate Search](https://hoa.texas.gov/management-certificates-search)
+- Agent Intel (Unlock MLS via MLS Grid), City of Austin, Travis County, ZIP 78746, ZIP 78701, and Lakeway residential sales, 12 months ending November 30, 2026, pulled December 12, 2026
+
+:::cta
+eyebrow: Private consultation
+heading: Questions about an HOA in Austin or Central Texas?
+subheading: I can pull the recorded documents, review the resale package with you before your termination window closes, and compare it against neighborhoods across Austin.
+button: Request a private consult
+href: /contact
+:::
+
+Explore my [Austin luxury real estate](/luxury-real-estate-austin) coverage, or start with my [home value page](/home-value-austin).
+
+This article is not legal, tax, or financial advice. Laws, forms, and markets change, and every property and governing document is different. Confirm any dispute, notice, lien, waiver, or foreclosure question with a licensed Texas attorney, and confirm current forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
+`,
+    id: "texas-hoa-laws-and-rules",
+    title: "Texas HOA Laws and Rules: Austin Owner and Buyer Guide",
+    metaTitle: "Texas HOA Laws and Rules: Austin Guide",
+    seoFullTitle: "Texas HOA Laws and Rules: Austin Guide | Echelon Property Group",
+    excerpt: "Texas HOA laws explained for Austin owners and buyers: fines, hearings, foreclosure, records, resale certificates, leasing, solar rules and 2025 changes.",
+    author: "Taylor Sherwood",
+    date: "2026-12-12",
+    dateModified: "2026-12-12",
+    readTime: "26 min read",
+    category: "BUYER STRATEGY",
+    keywords: "Texas HOA laws, Texas HOA rules, Austin HOA guide, HOA fines Texas, HOA foreclosure Texas, HOA resale certificate Texas, HOA solar panels Texas, HOA short term rentals Texas, Texas Property Code Chapter 209",
+    aboutPlaces: ["Texas", "Austin, Texas", "Travis County, Texas"],
+    image: blogTexasHoaLawsHero.url,
+    heroImage: blogTexasHoaLawsHero.url,
+    ogImage: blogTexasHoaLawsHero.url,
+    imageAlt: "Neighbors reviewing a community map at an outdoor table in an Austin neighborhood",
+    relatedPostIds: ["hoa-poa-guide-austin", "austin-home-inspection-checklist", "closing-costs-in-texas", "downtown-austin-condos-2026"],
+    schemaType: "NewsArticle",
+    speakableSelectors: [".answer-box", ".key-takeaways"],
+    citation: [
+      "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm",
+      "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.202.htm",
+      "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.207.htm",
+      "https://statutes.capitol.texas.gov/Docs/PR/htm/PR.82.htm",
+      "https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf",
+      "https://hoa.texas.gov/management-certificates-search"
+    ],
+  },
   {
     content: `:::callout
 label: The short answer
@@ -370,7 +757,7 @@ Source: Agent Intel (Unlock MLS via MLS Grid), Austin metro, monthly, pulled Dec
 
 - **Loan payoff.** Ask your lender for a payoff statement. At closing there can be no liens that are not satisfied from your proceeds (TREC 20-19, Paragraph 9B(4)).
 - **Survey and affidavit.** Paragraph 6C has an option where the seller furnishes an existing survey and a T-47 Affidavit or T-47.1 Declaration promulgated by the Texas Department of Insurance.
-- **HOA documents.** For mandatory-membership associations, one option in TREC addendum 36-11 has the seller obtain, pay for, and deliver the subdivision information and resale certificate.
+- **HOA documents.** For mandatory-membership associations, one option in TREC addendum 36-11 has the seller obtain, pay for, and deliver the subdivision information and resale certificate. My [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules) explains the delivery deadlines and owner rights.
 - **Repair records.** Receipts and permits help you complete the disclosure form accurately.
 - **Leases.** If anyone rents the home, or you lease solar panels, propane tanks, a water softener, or a security system, those leases go into the contract.
 - **Mold certificates.** If the property was remediated for mold, you must provide each certificate issued in the 5 years before the sale (Paragraph 6E(11)).
@@ -3502,7 +3889,7 @@ For homes in a property owners' association, three things can appear.
 
 **Transfer fees, deposits, and reserves.** Paragraph C of the same addendum says the buyer pays association fees, deposits, reserves, and other transfer charges up to a dollar amount written in the blank, and the seller pays any excess. Regular dues are not part of that cap; they are prorated under Paragraph 13 of the contract ([TREC 36-11](https://www.trec.texas.gov/sites/default/files/pdf-forms/36-11.pdf)).
 
-In my opinion, that blank in Paragraph C is one of the most overlooked negotiating points in an Austin offer. Ask for the association's fee schedule before you fill it in. My [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin) covers the rest.
+In my opinion, that blank in Paragraph C is one of the most overlooked negotiating points in an Austin offer. Ask for the association's fee schedule before you fill it in. My [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin) covers the documents, and my [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules) explains the statutory fee caps and deadlines.
 
 ## Can the seller pay your closing costs in Texas?
 
@@ -6099,7 +6486,7 @@ This article is general information for Austin buyers and sellers, not legal adv
 - There is a statutory cap on the fee for assembling the resale certificate packet. I have not found a matching statutory cap on regular dues, special assessments, or capital contribution fees. Those amounts come from the association’s documents and must be disclosed on the resale certificate and, for transfer-related fees, on the [management certificate](https://hoa.texas.gov/management-certificates-search).
 - A City of Austin short-term rental license does not override association restrictions. City rules and HOA or POA rules both have to be checked.
 
-This guide covers association due diligence. For the inspection and option-period process, use the [Austin home inspection checklist](/blog/austin-home-inspection-checklist). For the seller’s pre-listing file, including HOA documents, use [how to prepare your house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin). For the broader buying path, start with [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026).
+This guide covers association due diligence. For the statutory rules on fines, hearings, records and foreclosure, read my [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules). For the inspection and option-period process, use the [Austin home inspection checklist](/blog/austin-home-inspection-checklist). For the seller’s pre-listing file, including HOA documents, use [how to prepare your house for sale in Austin](/blog/how-to-prepare-house-for-sale-austin). For the broader buying path, start with [how to buy a home in Austin](/blog/how-to-buy-home-austin-buyers-market-2026).
 
 
 :::intel-gauge-austin-metro
@@ -6743,7 +7130,7 @@ Also look up the address in the [FEMA Flood Map Service Center](https://msc.fema
 
 If the property has mandatory membership in a property owners association, the current TREC form is the [Addendum for Property Subject to Mandatory Membership in a Property Owners Association, Form 36-11](https://www.trec.texas.gov/forms/addendum-property-subject-mandatory-membership-property-owners-association) (effective July 1, 2026). TREC’s description is that the addendum is used when membership is required and it allows the buyer to elect to receive, or not receive, information about the association. It is not for use with condominiums.
 
-During the option period, read the restrictions, the resale certificate, fees, special assessments, and architectural or use rules, and compare them with how you plan to use the property. Association documents matter in many [gated communities in Austin](/blog/gated-communities-austin) and in planned developments. Physical inspection and document review are different tasks. You need both.
+During the option period, read the restrictions, the resale certificate, fees, special assessments, and architectural or use rules, and compare them with how you plan to use the property. Association documents matter in many [gated communities in Austin](/blog/gated-communities-austin) and in planned developments. My [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules) covers the notice, hearing and records rights behind those documents. Physical inspection and document review are different tasks. You need both.
 
 ## What is a printable room-by-room home inspection checklist?
 
@@ -14855,7 +15242,7 @@ Nothing scares a first time high rise buyer like a $2,400 monthly HOA line, and 
 
 Run the fee as dollars per square foot per month and the downtown market clusters tightly: roughly $0.85 to $1.10 at The Austonian, $1.25 to $1.75 at the Four Seasons Residences where hotel services ride along, and a broad $800 to $1,500 monthly band across the newer non-hotel towers. Against that fee, a house owner self-insures the same line items one contractor invoice at a time: roof, exterior, landscaping, pool, gym membership, security, structural insurance, water, trash, and in most buildings a concierge who accepts every package you will ever order. On a per foot basis, a well run tower is not dramatically more expensive to occupy than a well maintained Tarrytown house. It is simply honest about the cost, twelve months a year, in one line.
 
-What the fee can hide is the part that deserves your diligence. Three questions separate a sound building from a future headache. How funded are the reserves relative to the reserve study, because an underfunded tower eventually sends every owner a special assessment letter. What happened at the last insurance renewal, because high rise premiums repriced sharply across the country after 2021 and a building that ate a 40 percent renewal without adjusting dues is quietly draining its reserves. And what is the investor to owner-occupant ratio, because buildings that tip too far toward investors, hotel operations, or active litigation can become non-warrantable, which means conventional financing dries up, buyers need portfolio loans with bigger down payments and higher rates, and the resale buyer pool shrinks exactly when you need it. Under Texas Property Code Chapter 82, every condo resale comes with a resale certificate disclosing dues, reserves, assessments, and litigation. Read it like an underwriter, because it is the building's balance sheet, and downtown you are not just buying a unit, you are buying 1/180th of a corporation.
+What the fee can hide is the part that deserves your diligence. Three questions separate a sound building from a future headache. How funded are the reserves relative to the reserve study, because an underfunded tower eventually sends every owner a special assessment letter. What happened at the last insurance renewal, because high rise premiums repriced sharply across the country after 2021 and a building that ate a 40 percent renewal without adjusting dues is quietly draining its reserves. And what is the investor to owner-occupant ratio, because buildings that tip too far toward investors, hotel operations, or active litigation can become non-warrantable, which means conventional financing dries up, buyers need portfolio loans with bigger down payments and higher rates, and the resale buyer pool shrinks exactly when you need it. Under Texas Property Code Chapter 82, every condo resale comes with a resale certificate disclosing dues, reserves, assessments, and litigation. Read it like an underwriter, because it is the building's balance sheet, and downtown you are not just buying a unit, you are buying 1/180th of a corporation. My [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules) compares Chapter 82 condominium rules with the Chapter 209 rules for property owners associations.
 
 ## Worked Example One: The True Monthly Cost of a $1.5 Million Downtown Condo
 

@@ -72,6 +72,8 @@ For city boundaries, lot and tree rules, Eanes ISD campuses and 2026 tax rates, 
 
 For the November 2026 comparison of West Lake Hills pricing, selling time and negotiation with other Austin markets, read our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive).
 
+For association rules, resale certificates, architectural review and owner rights, read our [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules).
+
 ### Location & Setting
 
 This incorporated city offers rolling terrain, mature live oaks, and panoramic hilltop views. The retreat-like atmosphere is just minutes from downtown Austin's energy and culture.
@@ -602,6 +604,8 @@ The proximity to downtown and South Congress makes properties attractive for:
     priceRange: formatNeighborhoodMedian("downtown"),
     image: downtownImg,
     overview: `Downtown Austin's luxury condo market represents the urban pinnacle of Central Texas living. Over two decades of high-rise development has created a vibrant, walkable urban core.
+
+For condominium resale certificates, association liens and the differences between Chapter 82 and Chapter 209, read our [Texas HOA laws and rules guide](/blog/texas-hoa-laws-and-rules).
 
 ### Premier Buildings
 

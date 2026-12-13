@@ -82,12 +82,12 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
       href: "/search",
       label: "Search",
       children: [
+        { href: "/search", label: "Echelon Listings" },
         { href: "/austin-luxury-homes-for-sale", label: "Austin Luxury Homes" },
         { href: "/listings/commercial-investment-austin", label: "Commercial & Investment" },
         { href: "/land-ranch", label: "Land & Ranch" },
         { href: "/land-development", label: "Land Development" },
         { href: "/past-transactions", label: "Past Transactions" },
-        { href: "/search", label: "Search All Listings" },
       ],
     },
     { href: "/buy", label: "Buy" },

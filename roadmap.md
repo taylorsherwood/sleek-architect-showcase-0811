@@ -1,3 +1,7 @@
+# Market Intelligence refinement
+- [x] Tighten the headline gap and verify desktop and phone presentation.
+- [x] Compare the chart background with the supplied gray swatches: current #D6D6D6 is in the saved site palette, not in this screenshot; closest listed shade is #CCCCCC. No additional color change requested.
+
 # Footer villa divider
 - [x] Make the global E&V red divider 2px; verified nine pages and mobile Search.
 

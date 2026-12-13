@@ -70,7 +70,8 @@
 .ev-sell .ev-hero-video-playing { visibility: visible; }
 /* Buy hero: the poster is a bright daylight aerial, so the phone scrim runs deeper to keep the headline and buttons readable */
 @media (max-width: 767px) {
-  .ev-sell .ev-hero-buy::after { background: hsl(var(--ev-ink) / .62); }
+  .ev-sell .ev-hero-buy::after,
+  .ev-sell .ev-hero-search::after { background: hsl(var(--ev-ink) / .62); }
 }
 /* Buy: the relocation guide sits on the Engel & Völkers light gray so the white cover reads against the page */
 .ev-sell .ev-container.ev-guide-band { background: hsl(var(--ev-rule)); padding-block: clamp(2.5rem, 5vw, 4rem); padding-inline: clamp(1.75rem, 4vw, 3.5rem); }

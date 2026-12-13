@@ -1,15 +1,17 @@
-import { lazy, Suspense, useMemo } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import AboutBlock from "@/components/AboutBlock";
 import OptimizedImage from "@/components/OptimizedImage";
 import Navigation from "@/components/Navigation";
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { realEstateAgentSchema, createFAQSchema, createBreadcrumbSchema } from "@/components/SchemaMarkup";
 import ScrollReveal from "@/components/ScrollReveal";
+import { Button } from "@/components/ui/button";
 import { Link, useSearchParams } from "react-router-dom";
-import heroSearchImgAsset from "@/assets/hero-search-austin.png.asset.json";
-const heroSearchImg = heroSearchImgAsset.url;
+import searchHeroVideo from "@/assets/search-hero-video.mp4.asset.json";
+import searchHeroPoster from "@/assets/search-hero-poster.webp.asset.json";
 import killeenPortfolio from "@/assets/commercial-killeen-portfolio.jpg";
 import s11thStreet from "@/assets/commercial-s-11th-street.webp";
+import "./Sell.css";
 
 const LOCATION_LABELS: Record<string, string> = {
   "westlake-hills": "West Lake Hills",
@@ -64,9 +66,40 @@ const slowScrollTo = (elementId: string, duration = 1800) => {
 };
 const SearchPage = () => {
   const [searchParams] = useSearchParams();
+  const heroVideoRef = useRef<HTMLVideoElement>(null);
+  const [heroVideoPlaying, setHeroVideoPlaying] = useState(false);
   const location = searchParams.get("location") || "";
   const price = searchParams.get("price") || "";
   const beds = searchParams.get("beds") || "";
+
+  useEffect(() => {
+    const video = heroVideoRef.current;
+    if (!video) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const update = () => {
+      setHeroVideoPlaying(false);
+      if (motion.matches || !desktop.matches) {
+        video.pause();
+        video.removeAttribute("src");
+        video.load();
+      } else {
+        video.muted = true;
+        if (!video.getAttribute("src")) {
+          video.src = searchHeroVideo.url;
+          video.load();
+        }
+        void video.play().catch(() => setHeroVideoPlaying(false));
+      }
+    };
+    update();
+    motion.addEventListener("change", update);
+    desktop.addEventListener("change", update);
+    return () => {
+      motion.removeEventListener("change", update);
+      desktop.removeEventListener("change", update);
+    };
+  }, []);
 
   const filterSummary = useMemo(() => {
     const parts: string[] = [];
@@ -89,123 +122,72 @@ const SearchPage = () => {
         { name: "Search Homes", url: "https://www.echelonpropertygroup.com/search" },
       ])} />
       <SchemaMarkup schema={createFAQSchema(searchFaqs)} />
-      <Navigation />
+      <Navigation editorialHome openingSectionSelector=".ev-hero-search" />
 
       {/* ── Hero ── */}
-      <section className="relative min-h-[640px] md:min-h-[720px] lg:h-[820px] xl:h-[860px] 2xl:h-[880px] flex items-center overflow-hidden bg-primary">
-        <div className="absolute inset-0">
-          <img
-            src={heroSearchImg}
-            alt="Lake Austin waterfront great room with floor-to-ceiling glass, limestone fireplace, and panoramic water views"
-            title="Search Austin homes for sale"
-            className="w-full h-full object-cover"
-            loading="eager"
-            decoding="async"
+      <div className="ev-sell">
+        <section className="ev-hero ev-photo ev-hero-search" aria-labelledby="search-title">
+          <OptimizedImage
+            src={searchHeroPoster.url}
+            alt="Aerial view of the downtown Austin skyline overlooking Lady Bird Lake"
+            width={1920}
+            height={1080}
+            priority
+            className="ev-photo-media"
+            sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[#262626]/45" />
-        </div>
-        <div className="relative container mx-auto px-6 pt-4 md:pt-8 lg:pt-10">
-          <div className="max-w-xl">
-            <p
-              className="text-minimal text-primary-foreground mb-4 reveal"
-              style={{ textShadow: "0 0 24px rgba(0, 0, 0, 0.85), 0 2px 16px rgba(0, 0, 0, 0.7)" }}
-            >
-              AUSTIN REAL ESTATE
-            </p>
-            <h1
-              className="text-3xl sm:text-2xl sm:text-4xl md:text-6xl font-display font-normal text-primary-foreground leading-[1.1] mb-6 reveal"
-              style={{ textShadow: "0 0 40px rgba(0, 0, 0, 0.85), 0 2px 28px rgba(0, 0, 0, 0.75), 0 1px 4px rgba(0, 0, 0, 0.6)" }}
-            >
-              Search All
-              <br />
+          <video
+            ref={heroVideoRef}
+            poster={searchHeroPoster.url}
+            muted
+            playsInline
+            loop
+            preload="metadata"
+            onPlaying={() => setHeroVideoPlaying(true)}
+            onPause={() => setHeroVideoPlaying(false)}
+            onWaiting={() => setHeroVideoPlaying(false)}
+            onError={() => setHeroVideoPlaying(false)}
+            aria-hidden="true"
+            className={`ev-photo-media hidden md:block ${heroVideoPlaying ? "ev-hero-video-playing" : "ev-hero-video-pending"}`}
+            width={1920}
+            height={1080}
+          />
+          <div className="ev-container">
+            <p className="ev-label">AUSTIN REAL ESTATE</p>
+            <h1 id="search-title">
+              Search All{" "}<br className="hidden md:block" />
               Listings
             </h1>
-            <p
-              className="text-primary-foreground/85 text-lg max-w-lg mb-8 reveal-delayed"
-              style={{ textShadow: "0 0 28px rgba(0, 0, 0, 0.85), 0 2px 18px rgba(0, 0, 0, 0.7)" }}
-            >
+            <p className="ev-body">
               Explore every available home across Austin, from luxury estates to condos, new construction, and investment opportunities.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 mb-8 reveal-delayed-2">
-              <button
+            <div className="ev-actions">
+              <Button
                 type="button"
+                variant="outline"
+                className="ev-button"
                 onClick={() => slowScrollTo("echelon-listings")}
-                className="inline-block text-center px-6 py-[14px] cursor-pointer"
-                style={{
-                  fontFamily: '"Engel Voelkers Text", sans-serif',
-                  fontSize: "11px",
-                  letterSpacing: "0.18em",
-                  textTransform: "uppercase",
-                  fontWeight: 500,
-                  border: "2px solid #303030",
-                  color: "#fff",
-                  background: "#303030",
-                  boxShadow: "0 2px 8px rgba(0,0,0,0.4)",
-                  transform: "translateX(0) translateZ(0)",
-                  willChange: "transform, box-shadow",
-                  transition:
-                    "transform 250ms ease, box-shadow 250ms ease, background 250ms ease, border-color 250ms ease, color 250ms ease",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = "translateX(3px) translateZ(0)";
-                  e.currentTarget.style.background = "#fff";
-                  e.currentTarget.style.borderColor = "#fff";
-                  e.currentTarget.style.color = "#303030";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.transform = "translateX(0) translateZ(0)";
-                  e.currentTarget.style.background = "#303030";
-                  e.currentTarget.style.borderColor = "#303030";
-                  e.currentTarget.style.color = "#fff";
-                }}
               >
-                &nbsp;SEE ECHELON LISTINGS
-              </button>
-              <button
+                See Echelon Listings
+              </Button>
+              <Button
                 type="button"
+                variant="outline"
+                className="ev-button"
                 onClick={() => slowScrollTo("off-market-access")}
-                className="inline-block text-center px-6 py-[14px] cursor-pointer"
-                style={{
-                  fontFamily: '"Engel Voelkers Text", sans-serif',
-                  fontSize: "11px",
-                  letterSpacing: "0.18em",
-                  textTransform: "uppercase",
-                  fontWeight: 400,
-                  border: "1px solid rgba(255,255,255,0.52)",
-                  color: "rgba(255,255,255,0.95)",
-                  background: "rgba(10,14,25,0.28)",
-                  backdropFilter: "blur(8px)",
-                  WebkitBackdropFilter: "blur(8px)",
-                  transform: "translateX(0) translateZ(0)",
-                  willChange: "transform, background, border-color",
-                  transition:
-                    "transform 250ms ease, background 250ms ease, border-color 250ms ease, color 250ms ease",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = "translateX(3px) translateZ(0)";
-                  e.currentTarget.style.background = "#303030";
-                  e.currentTarget.style.borderColor = "#303030";
-                  e.currentTarget.style.color = "#fff";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.transform = "translateX(0) translateZ(0)";
-                  e.currentTarget.style.background = "rgba(10,14,25,0.28)";
-                  e.currentTarget.style.borderColor = "rgba(255,255,255,0.52)";
-                  e.currentTarget.style.color = "rgba(255,255,255,0.95)";
-                }}
               >
                 Access Off-Market Listings
-              </button>
+              </Button>
             </div>
             {filterSummary && (
-              <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-warm-cream/20 text-warm-cream/80 text-sm font-light reveal-delayed-2">
+              <div className="inline-flex items-center gap-2 mt-6 px-4 py-2 border border-white/30 text-white/90 text-sm font-light">
                 <span>Filtering:</span>
-                <span className="text-gold font-medium">{filterSummary}</span>
+                <span className="font-medium text-white">{filterSummary}</span>
               </div>
             )}
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       {/* RealScout Search Widget */}
       <section className="py-10 md:py-14 bg-background">

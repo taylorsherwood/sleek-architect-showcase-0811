@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import OptimizedImage from "@/components/OptimizedImage";
 import Footer from "@/components/Footer";
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup, { createBreadcrumbSchema } from "@/components/SchemaMarkup";
@@ -67,14 +68,36 @@ const approach = [
 ];
 
 export default function WhyEngelVolkers() {
-  const [showVideo, setShowVideo] = useState(false);
+  const heroVideoRef = useRef<HTMLVideoElement>(null);
+  const [heroVideoPlaying, setHeroVideoPlaying] = useState(false);
 
   useEffect(() => {
-    const media = window.matchMedia("(min-width: 768px) and (prefers-reduced-motion: no-preference)");
-    const update = () => setShowVideo(media.matches);
+    const video = heroVideoRef.current;
+    if (!video) return;
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const update = () => {
+      setHeroVideoPlaying(false);
+      if (motion.matches || !desktop.matches) {
+        video.pause();
+        video.removeAttribute("src");
+        video.load();
+      } else {
+        video.muted = true;
+        if (!video.getAttribute("src")) {
+          video.src = heroVideo.url;
+          video.load();
+        }
+        void video.play().catch(() => setHeroVideoPlaying(false));
+      }
+    };
     update();
-    media.addEventListener("change", update);
-    return () => media.removeEventListener("change", update);
+    motion.addEventListener("change", update);
+    desktop.addEventListener("change", update);
+    return () => {
+      motion.removeEventListener("change", update);
+      desktop.removeEventListener("change", update);
+    };
   }, []);
 
   return (
@@ -85,21 +108,30 @@ export default function WhyEngelVolkers() {
         { name: "Meet the Team", url: "https://www.echelonpropertygroup.com/about" },
         { name: "Why Engel & Völkers", url: "https://www.echelonpropertygroup.com/why-engel-volkers" },
       ])} />
-      <Navigation />
+      <Navigation editorialHome openingSectionSelector=".ev-brokerage-hero" />
       <main className="ev-brokerage-content">
-        <section className="ev-brokerage-hero relative h-[92svh] min-h-[700px] w-full overflow-hidden bg-primary">
-          {showVideo ? (
-            <video src={heroVideo.url} poster={heroPoster.url} autoPlay muted loop playsInline preload="metadata" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover" />
-          ) : (
-            <img src={heroPoster.url} alt="" className="absolute inset-0 h-full w-full object-cover" width={1600} height={900} fetchPriority="high" />
-          )}
-          <div className="absolute inset-0 bg-black/10" aria-hidden="true" />
-          <div className="relative container mx-auto px-6 md:px-10 flex h-full items-center justify-center pt-10 md:pt-14 text-center text-primary-foreground">
-            <div className="max-w-3xl">
-              <p className="text-[0.68rem] md:text-xs font-normal leading-[1.5] tracking-[0.1em] uppercase text-primary-foreground">Our Brokerage</p>
-              <h1 className="font-sans font-light text-[2.6rem] md:text-6xl lg:text-7xl leading-[1.3] tracking-normal mt-6">Why Engel&nbsp;&amp;&nbsp;Völkers</h1>
-              <p className="text-base md:text-lg font-light leading-[1.5] text-primary-foreground mt-6 max-w-xl mx-auto">The perspective of a global brand. The judgment of a local advisor. Echelon Property Group is brokered by Engel &amp; Völkers Austin.</p>
-            </div>
+        <section className="ev-brokerage-hero" aria-labelledby="why-ev-title">
+          <OptimizedImage src={heroPoster.url} alt="Engel & Völkers global luxury real estate showcase" width={1920} height={1080} priority className="ev-brokerage-hero-media" sizes="100vw" />
+          <video
+            ref={heroVideoRef}
+            poster={heroPoster.url}
+            muted
+            playsInline
+            loop
+            preload="metadata"
+            onPlaying={() => setHeroVideoPlaying(true)}
+            onPause={() => setHeroVideoPlaying(false)}
+            onWaiting={() => setHeroVideoPlaying(false)}
+            onError={() => setHeroVideoPlaying(false)}
+            aria-hidden="true"
+            className={`ev-brokerage-hero-media hidden md:block ${heroVideoPlaying ? "ev-brokerage-hero-video-playing" : "ev-brokerage-hero-video-pending"}`}
+            width={1920}
+            height={1080}
+          />
+          <div className="ev-brokerage-hero-container">
+            <p className="ev-brokerage-hero-label">Our Brokerage</p>
+            <h1 id="why-ev-title">Why Engel&nbsp;&amp;&nbsp;Völkers</h1>
+            <p className="ev-brokerage-hero-body">The perspective of a global brand. The judgment of a local advisor. Echelon Property Group is brokered by Engel &amp; Völkers Austin.</p>
           </div>
         </section>
 

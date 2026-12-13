@@ -230,19 +230,18 @@ const SearchPage = () => {
       </Suspense>
 
       {/* Listings widget */}
-      <section id="echelon-listings" className="py-16 md:py-24 bg-background scroll-mt-24">
+      <section id="echelon-listings" className="py-0 bg-background scroll-mt-24">
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <Suspense
               fallback={
-                <div className="min-h-[400px] flex items-center justify-center text-muted-foreground">
-                  Loading listings…
-                </div>
+                <div className="min-h-[1px]" />
               }
             >
               <RealScoutListings
                 listingStatus="For Sale,In Contract"
-                heading="\n"
+                heading=""
+                title=""
                 subheading="ON MARKET"
               />
             </Suspense>
@@ -252,7 +251,7 @@ const SearchPage = () => {
 
       {/* Off-Market Listings */}
       <Suspense fallback={<div className="min-h-[400px] bg-background" />}>
-        <OffMarketListings className="!pt-10 md:!pt-14 lg:!pt-16" />
+        <OffMarketListings className="!pt-6 md:!pt-8 lg:!pt-10" />
       </Suspense>
 
       {/* ── Current Commercial Listings ── */}

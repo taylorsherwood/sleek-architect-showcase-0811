@@ -17,7 +17,7 @@ const ChimeListingsWidget = () => {
     return () => window.removeEventListener("message", onMessage);
   }, []);
   return (
-    <section className="py-16 md:py-24 bg-background">
+    <section className="pt-12 md:pt-16 pb-4 md:pb-6 bg-background">
       <div className="container mx-auto px-6">
         <iframe
           ref={ref}

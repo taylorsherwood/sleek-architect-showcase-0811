@@ -11,7 +11,7 @@ const RealScoutListings = ({
   listingStatus = "Sold",
   heading = "ECHELON RESULTS",
   subheading = "Recently Closed",
-  title = "\n",
+  title = "",
 }: RealScoutListingsProps) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const sectionRef = useRef<HTMLElement>(null);
@@ -56,20 +56,26 @@ const RealScoutListings = ({
     };
   }, [visible, listingStatus]);
 
+  const cleanHeading = heading.replace(/\\n/g, "").trim();
+  const cleanTitle = title.replace(/\\n/g, "").trim();
+  const hasHeader = Boolean(cleanHeading || cleanTitle);
+
   return (
-    <section ref={sectionRef} className="pt-4 pb-4 bg-background">
+    <section ref={sectionRef} className={hasHeader ? "pt-4 pb-4 bg-background" : "bg-background"}>
       <div className="container mx-auto px-6">
         <div className="max-w-7xl mx-auto">
-          <p className="text-minimal text-gold mb-4 font-extrabold whitespace-pre-line">{heading}</p>
-          <h2 className="font-display font-normal text-architectural mb-8 text-5xl">
-            {title}
-          </h2>
+          {cleanHeading && (
+            <p className="text-minimal text-gold mb-4 font-extrabold whitespace-pre-line">{cleanHeading}</p>
+          )}
+          {cleanTitle && (
+            <h2 className="font-display font-normal text-architectural mb-8 text-5xl">
+              {cleanTitle}
+            </h2>
+          )}
           {visible ? (
             <div ref={containerRef} className="w-full overflow-hidden" />
           ) : (
-            <div className="w-full min-h-[200px] flex items-center justify-center">
-              <div className="w-6 h-6 border-2 border-gold border-t-gold rounded-full animate-spin" />
-            </div>
+            <div className={hasHeader ? "w-full min-h-[200px] flex items-center justify-center" : "w-full min-h-[1px]"} />
           )}
         </div>
       </div>

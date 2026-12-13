@@ -242,7 +242,7 @@ const SearchPage = () => {
             >
               <RealScoutListings
                 listingStatus="For Sale,In Contract"
-                heading="ECHELON LISTINGS"
+                heading="\n"
                 subheading="ON MARKET"
               />
             </Suspense>

@@ -183,7 +183,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2" style={{ gap: "16px" }}>
+          <div className="mx-auto grid w-full max-w-[840px] grid-cols-1 md:grid-cols-2" style={{ gap: "16px" }}>
             {properties.map((p, index) => {
               const cardInner = (
                 <>
@@ -257,7 +257,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
 
                   <div
                     className="absolute inset-0 flex flex-col justify-end"
-                    style={{ padding: "clamp(24px, 3.5vw, 40px)" }}
+                    style={{ padding: "clamp(20px, 2.45vw, 28px)" }}
                   >
                     <p
                       style={{
@@ -414,7 +414,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 />
                 <div
                   className="absolute inset-0 flex flex-col justify-end"
-                  style={{ padding: "clamp(24px, 3.5vw, 40px)" }}
+                  style={{ padding: "clamp(20px, 2.45vw, 28px)" }}
                 >
                   <p
                     style={{

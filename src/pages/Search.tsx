@@ -38,7 +38,7 @@ const searchFaqs = [
 
 const Footer = lazy(() => import("@/components/Footer"));
 const RealScoutSearch = lazy(() => import("@/components/RealScoutSearch"));
-const Testimonials = lazy(() => import("@/components/Testimonials"));
+const SellerTestimonials = lazy(() => import("@/components/SellerTestimonials"));
 const ChimeListingsWidget = lazy(() => import("@/components/ChimeListingsWidget"));
 const OffMarketListings = lazy(() => import("@/components/OffMarketListings"));
 
@@ -333,26 +333,6 @@ const SearchPage = () => {
               ))}
             </div>
 
-            <Suspense fallback={<div className="min-h-[200px]" />}>
-              <Testimonials />
-            </Suspense>
-
-            <div className="text-center mt-10">
-              <Link
-                to="/reviews"
-                className="inline-block text-gold hover:text-foreground transition-colors duration-300"
-                style={{
-                  fontFamily: '"Engel Voelkers Text", sans-serif',
-                  fontSize: "0.7rem",
-                  letterSpacing: "0.25em",
-                  textTransform: "uppercase",
-                  fontWeight: 500,
-                }}
-              >
-                Read More Reviews →
-              </Link>
-            </div>
-
             <h3 className="text-2xl font-display font-normal text-architectural mt-10 mb-6">
               Explore Austin Real Estate
             </h3>
@@ -369,6 +349,10 @@ const SearchPage = () => {
           </div>
         </div>
       </section>
+
+      <Suspense fallback={<div className="min-h-[200px] bg-background" />} >
+        <SellerTestimonials />
+      </Suspense>
 
       <AboutBlock />
 

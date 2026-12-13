@@ -1,3 +1,8 @@
+# Search testimonials and card sizing
+- [x] Reuse the homepage review presentation on Search without a watermark and verify review navigation.
+- [x] Reduce the private inventory card grid to 70% of its former desktop width, preserving readable phone cards, and verify dimensions.
+- [x] Confirm Search uses the supplied RealScout advanced-search element, script URL, and styling; external search controls are not confirmed in the sandbox.
+
 # Search widget and Temple private card
 - [x] Apply the supplied 500px white/charcoal RealScout advanced-search styling on Search.
 - [x] Add the confirmed 717 S 11th Street Temple property as the third private card with its existing photo and six-unit details; verify the card.

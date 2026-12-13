@@ -9,6 +9,7 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
   const frameRef = useRef<HTMLIFrameElement>(null);
   const cropRef = useRef<HTMLDivElement>(null);
   const [cropHeight, setCropHeight] = useState(1983);
+  const [headerHeight, setHeaderHeight] = useState(243);
   const [reportedHeight, setReportedHeight] = useState(0);
 
   useEffect(() => {
@@ -24,7 +25,9 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
       const desktopHeight = reportedHeight > 2000
         ? (reportedHeight % 440) + 4 * 440 - 70
         : width <= 960 ? 1803 : 1983;
-      setCropHeight(width < 640 ? Math.floor(63 + 4 * (width * 0.64 + 171)) : desktopHeight);
+      const topCrop = width < 640 ? 63 : desktopHeight - 1740;
+      setHeaderHeight(topCrop);
+      setCropHeight(width < 640 ? Math.floor(4 * (width * 0.64 + 171)) : 1740);
     });
     observer.observe(crop);
     return () => observer.disconnect();
@@ -71,7 +74,7 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
             loading="lazy"
             scrolling="no"
             className="block w-full border-0"
-            style={{ height: 720 }}
+            style={{ height: 720, transform: `translateY(-${headerHeight}px)` }}
           />
           <noscript>
             <p className="text-center text-muted-foreground">

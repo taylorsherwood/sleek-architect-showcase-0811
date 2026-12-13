@@ -4,6 +4,8 @@ import { createPortal } from "react-dom";
 import ScrollReveal from "@/components/ScrollReveal";
 import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { supabase } from "@/integrations/supabase/client";
+import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
+import georgetownAsset from "@/assets/georgetown-104-rocky-river-road.webp.asset.json";
 
 type OffMarketProperty = {
   image?: string;
@@ -13,13 +15,23 @@ type OffMarketProperty = {
   link: string;
 };
 
-// Pre-unlock teaser placeholders. No real property names, addresses, pricing,
-// or imagery ship in the client bundle — those are fetched from the
-// offmarket-listings edge function after a verified lead submission.
-const TEASER_PLACEHOLDERS: OffMarketProperty[] = [
-  { badge: "PRIVATE", name: "Off-Market Estate", subtitle: "Details available upon request", link: "/contact" },
-  { badge: "PRIVATE", name: "Off-Market Estate", subtitle: "Details available upon request", link: "/contact" },
-  { badge: "PRIVATE", name: "Off-Market Estate", subtitle: "Details available upon request", link: "/contact" },
+// Owner-approved private offerings shown on the Search page. Imagery reuses the
+// same assets as the homepage deck so both surfaces stay in sync.
+const PRIVATE_PROPERTIES: OffMarketProperty[] = [
+  {
+    image: w33rdAsset.url,
+    badge: "Private Offering · Bryker Woods",
+    name: "1902 W 33rd Street",
+    subtitle: "1902 W 33rd Street, Austin 78703. Two leased units on an 11,694 SF lot. $1,195,000.",
+    link: "https://1902w33rd.com",
+  },
+  {
+    image: georgetownAsset.url,
+    badge: "Private Offering · Georgetown",
+    name: "104 Rocky River Road",
+    subtitle: "104 Rocky River Road, Georgetown, TX. $849,000.",
+    link: "/contact",
+  },
 ];
 
 
@@ -41,8 +53,8 @@ const PadlockIcon = () => (
 );
 
 const OffMarketListings = ({ className }: { className?: string }) => {
-  const [unlocked, setUnlocked] = useState(false);
-  const [properties, setProperties] = useState<OffMarketProperty[]>(TEASER_PLACEHOLDERS);
+  const [unlocked, setUnlocked] = useState(true);
+  const [properties, setProperties] = useState<OffMarketProperty[]>(PRIVATE_PROPERTIES);
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -317,17 +329,35 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 </>
               );
 
+              const cardClasses = "expertise-card group relative block w-full overflow-hidden";
+              const cardStyle = { aspectRatio: "4 / 5", background: "#303030" } as const;
+              const cardLabel = `${p.name}, ${p.subtitle}`;
+              const isExternal = /^https?:/i.test(p.link);
+
               return (
                 <ScrollReveal key={index} delay={index * 100}>
                   {unlocked ? (
-                    <Link
-                      to={p.link}
-                      className="expertise-card group relative block w-full overflow-hidden"
-                      style={{ aspectRatio: "4 / 5", background: "#303030" }}
-                      aria-label={`${p.name}, ${p.subtitle}`}
-                    >
-                      {cardInner}
-                    </Link>
+                    isExternal ? (
+                      <a
+                        href={p.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={cardClasses}
+                        style={cardStyle}
+                        aria-label={cardLabel}
+                      >
+                        {cardInner}
+                      </a>
+                    ) : (
+                      <Link
+                        to={p.link}
+                        className={cardClasses}
+                        style={cardStyle}
+                        aria-label={cardLabel}
+                      >
+                        {cardInner}
+                      </Link>
+                    )
                   ) : (
                     <button
                       type="button"

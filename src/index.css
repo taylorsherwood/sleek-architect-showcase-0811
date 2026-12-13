@@ -142,7 +142,8 @@ realscout-simple-search::part(container) {
   --brokerage-band-private-background: #FFFFFF;
 }
 
-#inventory-trends {
+#inventory-trends,
+#market-pulse {
   background-color: hsl(var(--chart-surface));
 }
 

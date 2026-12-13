@@ -115,7 +115,7 @@ const MarketIntelligence = () => {
           Market Intelligence Briefing
         </p>
         <h1 className="text-[2rem] sm:text-4xl md:text-[3.25rem] font-display font-normal mb-4 md:mb-6 leading-[1.08]" style={{ color: "#F4F4F4", textShadow: "0 2px 24px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)" }}>
-          Austin Real Estate,<br className="sm:hidden" /> Read by Advisors
+          Austin Real Estate<br className="sm:hidden" /><br className="hidden sm:block" /><br className="hidden sm:block" />Read by Advisors
         </h1>
 
         <p className="text-[0.95rem] md:text-lg leading-relaxed max-w-prose mx-auto" style={{ color: "rgba(244, 244, 244,0.92)", textShadow: "0 1px 10px rgba(0,0,0,0.5)" }}>

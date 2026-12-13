@@ -9,6 +9,7 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
   const frameRef = useRef<HTMLIFrameElement>(null);
   const cropRef = useRef<HTMLDivElement>(null);
   const [cropHeight, setCropHeight] = useState(1983);
+  const [reportedHeight, setReportedHeight] = useState(0);
 
   useEffect(() => {
     const crop = cropRef.current;
@@ -17,11 +18,17 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
     // desktop/tablet, and 0.64-width images plus 171px details on phones.
     const observer = new ResizeObserver(([entry]) => {
       const width = entry.contentRect.width;
-      setCropHeight(width < 640 ? 63 + 4 * (width * 0.64 + 171) : width <= 960 ? 1803 : 1983);
+      // The widget can hide its filters independently of the iframe width.
+      // Its full height includes 440px row pitches and 70px trailing space;
+      // retain the actual header remainder instead of assuming filter height.
+      const desktopHeight = reportedHeight > 2000
+        ? (reportedHeight % 440) + 4 * 440 - 70
+        : width <= 960 ? 1803 : 1983;
+      setCropHeight(width < 640 ? Math.floor(63 + 4 * (width * 0.64 + 171)) : desktopHeight);
     });
     observer.observe(crop);
     return () => observer.disconnect();
-  }, []);
+  }, [reportedHeight]);
 
   useEffect(() => {
     const onMessage = (e: MessageEvent) => {
@@ -30,6 +37,7 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
         const data = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
         if (data?.from === "chimeSite" && data.event === "updateBodyRect" && data.data?.height) {
           frameRef.current.style.height = `${data.data.height}px`;
+          setReportedHeight(Number(data.data.height));
         }
       } catch {
         /* ignore unrelated messages */

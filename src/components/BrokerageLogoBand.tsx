@@ -6,7 +6,7 @@ const BrokerageLogoBand = ({ privateSeller = false }: { privateSeller?: boolean 
       src={evVillaDark.url}
       alt="Engel & Völkers"
       title="Brokered by Engel & Völkers Austin"
-      className="w-full max-w-[173px] h-auto object-contain"
+      className="w-full max-w-[155.7px] h-auto object-contain"
       loading="lazy"
       decoding="async"
       width={664}

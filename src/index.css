@@ -137,6 +137,7 @@ realscout-simple-search::part(container) {
 
 .brokerage-logo-band {
   background: var(--brokerage-band-background);
+  border-bottom: 1px solid #E60000;
   padding-top: clamp(40px, 5vw, 64px);
   padding-bottom: clamp(24px, 3vw, 36px);
 }

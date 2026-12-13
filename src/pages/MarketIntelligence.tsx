@@ -195,6 +195,7 @@ const MarketIntelligence = () => {
 
               <InventoryTrends
                 id="inventory-trends"
+                palette="ev-blue"
                 standfirst={
                   <>
                     Twelve months of active, new, and sold inventory across the Austin market. Useful for

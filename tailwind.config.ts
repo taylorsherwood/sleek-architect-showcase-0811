@@ -24,6 +24,12 @@ export default {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        chart: {
+          active: "hsl(var(--chart-active))",
+          new: "hsl(var(--chart-new))",
+          pending: "hsl(var(--chart-pending))",
+          sold: "hsl(var(--chart-sold))",
+        },
         gold: {
           DEFAULT: "hsl(var(--gold))",
           deep: "hsl(var(--gold-deep))",

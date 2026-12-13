@@ -220,7 +220,7 @@ const MarketIntelligence = () => {
       </section>
 
       {/* Section 2 — Private Intelligence Report */}
-      <section className="py-16 md:py-20 bg-[#F4F4F4] dark:bg-[hsl(38_15%_12%/0.3)] border-y border-border/50" aria-labelledby="private-heading">
+      <section className="py-16 md:py-20 bg-white border-y border-border/50" aria-labelledby="private-heading">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
             <header className="mb-10 md:mb-12 max-w-3xl">

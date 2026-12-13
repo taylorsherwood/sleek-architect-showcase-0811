@@ -40,7 +40,6 @@ const searchFaqs = [
 
 const Footer = lazy(() => import("@/components/Footer"));
 const RealScoutSearch = lazy(() => import("@/components/RealScoutSearch"));
-const RealScoutListings = lazy(() => import("@/components/RealScoutListings"));
 const Testimonials = lazy(() => import("@/components/Testimonials"));
 const ChimeListingsWidget = lazy(() => import("@/components/ChimeListingsWidget"));
 const OffMarketListings = lazy(() => import("@/components/OffMarketListings"));
@@ -207,29 +206,11 @@ const SearchPage = () => {
       </section>
 
       {/* Featured properties (mirrors home page) */}
-      <Suspense fallback={<div className="min-h-[400px] bg-secondary" />}>
-        <ChimeListingsWidget />
-      </Suspense>
-
-      {/* Listings widget */}
-      <section id="echelon-listings" className="py-0 bg-background scroll-mt-24">
-        <div className="container mx-auto px-6">
-          <ScrollReveal>
-            <Suspense
-              fallback={
-                <div className="min-h-[1px]" />
-              }
-            >
-              <RealScoutListings
-                listingStatus="For Sale,In Contract"
-                heading=""
-                title=""
-                subheading="ON MARKET"
-              />
-            </Suspense>
-          </ScrollReveal>
-        </div>
-      </section>
+      <div id="echelon-listings" className="scroll-mt-24">
+        <Suspense fallback={<div className="min-h-[400px] bg-secondary" />}>
+          <ChimeListingsWidget />
+        </Suspense>
+      </div>
 
       {/* Off-Market Listings */}
       <Suspense fallback={<div className="min-h-[400px] bg-background" />}>

@@ -132,7 +132,7 @@ const Hero = () => {
             { number: "02", label: "Private Access", href: "/off-market-real-estate-austin" },
             { number: "03", label: "Explore Austin", href: "/communities" },
           ].map((item) => (
-            <Button asChild variant="link" key={item.number} className="home-shortcut h-auto p-0 justify-center whitespace-normal text-primary-foreground hover:text-gold">
+            <Button asChild variant="link" key={item.number} className="home-shortcut h-auto p-0 justify-center whitespace-normal text-primary-foreground">
               {item.href.startsWith("#") ? (
                 <a href={item.href} onClick={(event) => {
                   const target = document.getElementById(item.href.slice(1));

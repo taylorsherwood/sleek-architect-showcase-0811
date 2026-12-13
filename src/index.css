@@ -1643,6 +1643,11 @@ body.hcs-immersive nav.fixed {
 .home-advisory-button:hover,
 .home-private-button:hover { background: #F4F4F4 !important; color: #303030 !important; }
 .home-shortcut { gap: 12px; text-decoration: none; }
+/* Hero shortcuts sit over the video: white ink in both states, no underline. */
+.home-shortcut, .home-shortcut:hover {
+  color: hsl(var(--primary-foreground)) !important;
+  text-decoration: none !important;
+}
 .home-community-shade { background: linear-gradient(to top, hsl(var(--primary) / 0.92) 0%, hsl(var(--primary) / 0.6) 40%, hsl(var(--primary) / 0.05) 75%); }
 .home-community-tile:hover .home-community-shade { opacity: 0.85; }
 .home-editorial-nav .nav-surface { transition: background 300ms ease; }

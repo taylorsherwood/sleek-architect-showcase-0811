@@ -2,7 +2,7 @@ import { ReactNode, useEffect, useState, useMemo } from "react";
 import { fetchAgentIntel, formatLastUpdated, AgentIntelResponse } from "@/lib/agentIntel";
 import InsightCard from "./InsightCard";
 
-interface Props { standfirst?: ReactNode; interpretation?: ReactNode; id?: string; palette?: "default" | "ev-blue" }
+interface Props { standfirst?: ReactNode; interpretation?: ReactNode; id?: string; palette?: "default" | "ev-brown" }
 
 interface Point {
   month: string;
@@ -22,7 +22,7 @@ const SERIES_META: Record<(typeof SERIES_KEYS)[number], { label: string; bar: st
   sold:    { label: "Sold",    bar: "bg-muted-foreground/60", dot: "bg-muted-foreground/60" },
 };
 
-const BLUE_SERIES: Record<(typeof SERIES_KEYS)[number], string> = {
+const BROWN_SERIES: Record<(typeof SERIES_KEYS)[number], string> = {
   active: "bg-chart-active",
   new: "bg-chart-new",
   pending: "bg-chart-pending",
@@ -89,7 +89,7 @@ export const InventoryTrends = ({ standfirst, interpretation, id, palette = "def
                     return (
                       <div
                         key={k}
-                        className={`w-1.5 md:w-2 ${palette === "ev-blue" ? BLUE_SERIES[k] : SERIES_META[k].bar} transition-[height] duration-500`}
+                        className={`w-1.5 md:w-2 ${palette === "ev-brown" ? BROWN_SERIES[k] : SERIES_META[k].bar} transition-[height] duration-500`}
                         style={{ height: `${h}%` }}
                         title={`${SERIES_META[k].label}: ${v.toLocaleString()}`}
                       />
@@ -106,7 +106,7 @@ export const InventoryTrends = ({ standfirst, interpretation, id, palette = "def
           <div className="flex flex-wrap gap-5 mt-5 text-xs text-muted-foreground">
             {SERIES_KEYS.map((k) => (
               <span key={k} className="inline-flex items-center gap-2">
-                <span className={`inline-block w-2 h-2 ${palette === "ev-blue" ? BLUE_SERIES[k] : SERIES_META[k].dot}`} />
+                <span className={`inline-block w-2 h-2 ${palette === "ev-brown" ? BROWN_SERIES[k] : SERIES_META[k].dot}`} />
                 {SERIES_META[k].label}
               </span>
             ))}

@@ -129,22 +129,15 @@ realscout-simple-search::part(container) {
 
 :root {
   color-scheme: light only;
-  /* Supplied E&V chart palette: #284B6E, #325F82, #9BB4D2, #E1E6F0. */
-  --chart-active: 210 46.666666667% 29.411764706%;
-  --chart-new: 206.25 44.444444444% 35.294117647%;
-  --chart-pending: 212.727272727 37.931034483% 71.568627451%;
-  --chart-sold: 220 33.333333333% 91.176470588%;
-  /* E&V Gray 7 (#CCCCCC), from the supplied brand swatches. */
-  --chart-surface: 0 0% 80%;
+  /* Supplied E&V browns: #4B2E23, #724535, #AB8E75, #D7C6B0. */
+  --chart-active: 16.5 36.363636364% 21.568627451%;
+  --chart-new: 15.737704918 36.526946108% 32.745098039%;
+  --chart-pending: 27.777777778 24.324324324% 56.470588235%;
+  --chart-sold: 33.846153846 32.773109244% 76.666666667%;
   --guide-paper-shadow: 0 18px 48px -18px hsl(var(--foreground) / .23), 0 2px 8px hsl(var(--foreground) / .07);
   --guide-spine-shadow: 0 0 15px 3px hsl(var(--foreground) / .12);
   --brokerage-band-background: #FFFFFF;
   --brokerage-band-private-background: #FFFFFF;
-}
-
-#inventory-trends,
-#market-pulse {
-  background-color: hsl(var(--chart-surface));
 }
 
 .brokerage-logo-band {

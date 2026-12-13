@@ -1,6 +1,6 @@
 # Market Intelligence refinement
 - [x] Tighten the headline gap and verify desktop and phone presentation.
-- [x] Use E&V Gray 7 (#CCCCCC) from the supplied swatches for the chart background and verify desktop and phone.
+- [x] Restore both original light-gray backgrounds and use the supplied E&V brown chart palette; verify desktop and phone.
 
 # Footer villa divider
 - [x] Make the global E&V red divider 2px; verified nine pages and mobile Search.

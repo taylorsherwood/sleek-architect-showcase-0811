@@ -145,6 +145,25 @@ realscout-simple-search::part(container) {
   background: var(--brokerage-band-private-background);
 }
 
+/* The section immediately before any footer villa is one white surface,
+   including newsletters, homepage links, and the private-seller close. */
+.brokerage-logo-band:not(#_),
+*:has(+ .brokerage-logo-band):not(#_),
+*:has(+ footer > .brokerage-logo-band:first-child):not(#_) {
+  background: #FFFFFF !important;
+}
+
+*:has(+ .brokerage-logo-band)::before,
+*:has(+ .brokerage-logo-band)::after {
+  display: none !important;
+}
+
+/* Pages without a newsletter can close inside a main/container wrapper. */
+:is(main, div):has(+ footer > .brokerage-logo-band:first-child) > :last-child:not(#_),
+:is(main, div):has(+ footer > .brokerage-logo-band:first-child) > :last-child > section:last-child:not(#_) {
+  background: #FFFFFF !important;
+}
+
 /* Pure-white run on the homepage: brokerage mark, listings feed,
    and the section beneath it, so the three read as one surface. */
 .home-white-band {

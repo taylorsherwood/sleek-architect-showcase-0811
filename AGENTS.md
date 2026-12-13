@@ -9,7 +9,7 @@
 - Keep brokerage identity content on its own lazy-loaded, indexable page linked from the shared About menu; this separates brokerage context from team biographies and keeps both navigation formats synchronized.
 - Keep brokerage specialty descriptions linked to their official divisions and the uploaded brand film in the standard page container below Marketing Reach with muted inline autoplay; this separates specialist designations from local advisory and preserves the film's original sizing.
 - Keep the collapsible navigation in a focus-trapped Radix dialog with its own scroll area and semantic menu styles; this preserves keyboard access and prevents background interaction without changing desktop navigation.
-- Keep the homepage office inventory feed separate from the consolidated seller editorial page so seller presentation does not alter inventory elsewhere.
+- Keep the homepage office inventory feed separate from seller editorial content; crop its cross-origin frame using measured widget breakpoints while preserving full iframe height so later rows stay hidden without internal scrolling.
 - Reuse the testimonial data on the homepage and Sell, with a seller-only single-quote presentation so review content stays synchronized without coupling page layouts.
 - Scope seller typography, palette and editorial layout to the seller content and its newsletter only; preserve shared navigation, footer marks, footer navigation and advisor styling outside that scope.
 - Load the uploaded brokerage heading and text faces in seller-scoped CSS, including its newsletter, and reuse existing font assets; this applies seller typography without changing shared navigation, footer marks, or other pages.

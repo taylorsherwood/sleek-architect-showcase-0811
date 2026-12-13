@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type HomeOfficeListingsProps = {
   /** Spacing above the section heading, so each page can match its own rhythm. */
@@ -7,6 +7,21 @@ type HomeOfficeListingsProps = {
 
 const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsProps) => {
   const frameRef = useRef<HTMLIFrameElement>(null);
+  const cropRef = useRef<HTMLDivElement>(null);
+  const [cropHeight, setCropHeight] = useState(1983);
+
+  useEffect(() => {
+    const crop = cropRef.current;
+    if (!crop) return;
+    // The cross-origin widget uses 420px cards with 20px row gaps on
+    // desktop/tablet, and 0.64-width images plus 171px details on phones.
+    const observer = new ResizeObserver(([entry]) => {
+      const width = entry.contentRect.width;
+      setCropHeight(width < 640 ? 63 + 4 * (width * 0.64 + 171) : width <= 960 ? 1803 : 1983);
+    });
+    observer.observe(crop);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const onMessage = (e: MessageEvent) => {
@@ -35,13 +50,18 @@ const HomeOfficeListings = ({ topSpacing = "pt-4 md:pt-8" }: HomeOfficeListingsP
         </div>
       </div>
       <div className="container mx-auto px-6">
-        <div className="max-w-[1200px] mx-auto">
+        <div
+          ref={cropRef}
+          className="max-w-[1200px] mx-auto overflow-clip"
+          style={{ height: cropHeight }}
+        >
           <iframe
             ref={frameRef}
             id="chimeWidget"
             title="Featured Austin listings"
             src="https://www.austinareahomesearch.com/api-site/widget/95237"
             loading="lazy"
+            scrolling="no"
             className="block w-full border-0"
             style={{ height: 720 }}
           />

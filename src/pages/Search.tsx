@@ -40,7 +40,7 @@ const Footer = lazy(() => import("@/components/Footer"));
 const RealScoutSearch = lazy(() => import("@/components/RealScoutSearch"));
 const RealScoutListings = lazy(() => import("@/components/RealScoutListings"));
 const Testimonials = lazy(() => import("@/components/Testimonials"));
-const FeaturedProperties = lazy(() => import("@/components/FeaturedProperties"));
+const ChimeListingsWidget = lazy(() => import("@/components/ChimeListingsWidget"));
 const OffMarketListings = lazy(() => import("@/components/OffMarketListings"));
 
 // Slow, eased scroll for hero CTAs (≈1.8s, easeInOutCubic)
@@ -226,7 +226,7 @@ const SearchPage = () => {
 
       {/* Featured properties (mirrors home page) */}
       <Suspense fallback={<div className="min-h-[400px] bg-secondary" />}>
-        <FeaturedProperties />
+        <ChimeListingsWidget />
       </Suspense>
 
       {/* Listings widget */}

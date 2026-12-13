@@ -134,7 +134,8 @@ realscout-simple-search::part(container) {
   --chart-new: 206.25 44.444444444% 35.294117647%;
   --chart-pending: 212.727272727 37.931034483% 71.568627451%;
   --chart-sold: 220 33.333333333% 91.176470588%;
-  --chart-surface: 0 0% 83.921568627%;
+  /* E&V Gray 7 (#CCCCCC), from the supplied brand swatches. */
+  --chart-surface: 0 0% 80%;
   --guide-paper-shadow: 0 18px 48px -18px hsl(var(--foreground) / .23), 0 2px 8px hsl(var(--foreground) / .07);
   --guide-spine-shadow: 0 0 15px 3px hsl(var(--foreground) / .12);
   --brokerage-band-background: #FFFFFF;

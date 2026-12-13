@@ -3,7 +3,7 @@ import { createElement, useEffect, useRef, useState } from "react";
 const GOLD_HSL = "hsl(41, 36%, 57%)";
 const REALSCOUT_URL = "https://taylorsherwood.realscout.com/";
 
-const RealScoutSearch = () => {
+const RealScoutSearch = ({ compact = false }: { compact?: boolean }) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const [isMobile] = useState(() => window.innerWidth < 768);
 
@@ -27,8 +27,9 @@ const RealScoutSearch = () => {
         [class*="Submit"],
         [class*="submit"],
         input[type="submit"] {
-          background-color: ${GOLD_HSL} !important;
-          border-color: ${GOLD_HSL} !important;
+          background-color: ${compact ? "#404040" : GOLD_HSL} !important;
+          border-color: ${compact ? "#404040" : GOLD_HSL} !important;
+          ${compact ? "color: #ffffff !important;" : ""}
         }
       `;
       widget.shadowRoot.appendChild(style);
@@ -46,13 +47,33 @@ const RealScoutSearch = () => {
       observer.disconnect();
       timers.forEach(clearTimeout);
     };
-  }, [isMobile]);
+  }, [isMobile, compact]);
 
   return (
-    <section id="realscout-search" className="bg-background pt-16 pb-12 md:pt-20 md:pb-16">
+    <section id="realscout-search" className={compact ? "bg-background pt-8 pb-6 md:pt-10 md:pb-8 realscout-search-compact" : "bg-background pt-16 pb-12 md:pt-20 md:pb-16"}>
+      {compact && <style>{`
+        .realscout-search-compact realscout-advanced-search {
+          --rs-as-button-text-color: #ffffff;
+          --rs-as-background-color: #ffffff;
+          --rs-as-button-color: #404040;
+          --rs-as-button-hover-color: #404040;
+          --rs-as-widget-width: 500px !important;
+          width: 500px;
+          max-width: 100% !important;
+          display: block;
+          margin-inline: auto;
+          background: #ffffff !important;
+        }
+        .realscout-search-compact realscout-advanced-search::part(search-button),
+        .realscout-search-compact realscout-advanced-search::part(button) {
+          background-color: #404040 !important;
+          border-color: #404040 !important;
+          color: #ffffff !important;
+        }
+      `}</style>}
       <div className="container mx-auto px-6">
           <div className="mx-auto max-w-3xl">
-            <header className="mb-12 md:mb-16 text-center">
+            <header className={compact ? "mb-6 md:mb-8 text-center" : "mb-12 md:mb-16 text-center"}>
               <p
                 className="text-[10px] md:text-[11px] tracking-[0.4em] uppercase mb-5 font-medium text-muted-foreground"
               >

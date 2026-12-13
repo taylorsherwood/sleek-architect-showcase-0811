@@ -1,4 +1,5 @@
 # Project architecture
+- Scope the compact RealScout advanced-search appearance to Search through its presentation prop; reuse the shared script loader and preserve other pages and mobile portal behavior.
 - Let active CTA hover fills override static surface text guards, including labels and arrows: white ink on charcoal fills and charcoal ink on white fills prevent disappearing actions.
 - Let links with custom animated rules or bottom borders own their underline; exclude them from the global hover decoration to prevent doubled lines and underlined arrows.
 - Load uploaded brokerage heading and text font faces through page-scoped CSS on the brokerage page; shared navigation, footer, and other pages retain the site typography.

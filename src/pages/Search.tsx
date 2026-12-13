@@ -9,8 +9,6 @@ import { Button } from "@/components/ui/button";
 import { Link, useSearchParams } from "react-router-dom";
 import searchHeroVideo from "@/assets/search-hero-video.mp4.asset.json";
 import searchHeroPoster from "@/assets/search-hero-poster.webp.asset.json";
-import killeenPortfolio from "@/assets/commercial-killeen-portfolio.jpg";
-import s11thStreet from "@/assets/commercial-s-11th-street.webp";
 import "./Sell.css";
 
 const LOCATION_LABELS: Record<string, string> = {
@@ -189,7 +187,7 @@ const SearchPage = () => {
       </div>
 
       {/* RealScout Search Widget */}
-      <section className="py-10 md:py-14 bg-background">
+      <section className="py-4 md:py-6 bg-background">
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <Suspense
@@ -199,7 +197,7 @@ const SearchPage = () => {
                 </div>
               }
             >
-              <RealScoutSearch />
+              <RealScoutSearch compact />
             </Suspense>
           </ScrollReveal>
         </div>
@@ -216,76 +214,6 @@ const SearchPage = () => {
       <Suspense fallback={<div className="min-h-[400px] bg-background" />}>
         <OffMarketListings className="!pt-6 md:!pt-8 lg:!pt-10" />
       </Suspense>
-
-      {/* ── Current Commercial Listings ── */}
-      <section className="py-6 md:py-10 bg-background border-t border-border">
-        <div className="container mx-auto px-6">
-          <div className="max-w-6xl mx-auto">
-            <div className="mb-16">
-              <p className="text-gold text-center mb-4 font-bold" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>ECHELON COMMERCIAL PROPERTIES</p>
-              <h2 className="font-display text-2xl md:text-3xl font-light text-foreground text-center mb-4">
-                Current Commercial Listings
-              </h2>
-              <p className="text-muted-foreground text-sm text-center max-w-2xl mx-auto">
-                Available commercial, land, and investment opportunities represented by Echelon Property Group.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {/* 717 S. 11th St */}
-              <div className="border border-border/60 overflow-hidden group bg-card hover:border-gold hover:shadow-[0_0_0_1px_hsl(var(--gold))] transition-colors duration-500 flex flex-col">
-                <div className="relative overflow-hidden">
-                  <OptimizedImage src={s11thStreet} alt="717 S. 11th St, Temple TX, 6-unit multifamily" width={900} height={600} className="w-full aspect-[3/2] object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <span className="absolute top-4 left-4 text-minimal bg-gold text-white px-3 py-1 font-extrabold">MULTIFAMILY</span>
-                  <span className="absolute bottom-3 right-3 text-white text-sm font-light  bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-sm">Price Upon Request</span>
-                </div>
-                <div className="p-6 flex flex-col flex-grow">
-                  <h3 className="text-lg font-light text-foreground mb-1 ">717 S. 11th St.</h3>
-                  <p className="text-muted-foreground mb-2 ">Temple, TX</p>
-                  <div className="grid grid-cols-2 gap-3 mb-4">
-                    <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>ASSET TYPE</p>
-                      <p className="text-foreground font-medium text-sm ">6-Unit Multifamily</p>
-                    </div>
-                    <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>CONDITION</p>
-                      <p className="text-foreground font-medium text-sm ">Recently Renovated</p>
-                    </div>
-                  </div>
-                  <p className="text-muted-foreground text-sm leading-relaxed  mb-4 flex-grow">Recently renovated 6-unit multifamily property in Temple, TX. Contact for pricing and additional details.</p>
-                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
-                </div>
-              </div>
-
-              {/* Small Killeen Rental Portfolio */}
-              <div className="border border-border/60 overflow-hidden group bg-card hover:border-gold hover:shadow-[0_0_0_1px_hsl(var(--gold))] transition-colors duration-500 flex flex-col">
-                <div className="relative overflow-hidden">
-                  <OptimizedImage src={killeenPortfolio} alt="Small Killeen Rental Portfolio, 9 rentable units, 100% occupied" width={900} height={600} className="w-full aspect-[3/2] object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <span className="absolute top-4 left-4 text-minimal bg-gold text-white px-3 py-1 font-extrabold">SOLD</span>
-                  <span className="absolute bottom-3 right-3 text-white text-sm font-light  bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-sm">$550,000</span>
-                </div>
-                <div className="p-6 flex flex-col flex-grow">
-                  <h3 className="text-lg font-light text-foreground mb-1 ">Small Killeen Rental Portfolio</h3>
-                  <p className="text-muted-foreground mb-2 ">Killeen, TX</p>
-                  <div className="grid grid-cols-2 gap-3 mb-4">
-                    <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>UNITS</p>
-                      <p className="text-foreground font-medium text-sm ">9 Rentable Units</p>
-                    </div>
-                    <div>
-                      <p className="text-muted-foreground mb-1" style={{ fontSize: "0.6rem", letterSpacing: "0.3em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif' }}>OCCUPANCY</p>
-                      <p className="text-foreground font-medium text-sm ">100% Occupied</p>
-                    </div>
-                  </div>
-                  <p className="text-muted-foreground text-sm leading-relaxed  mb-4 flex-grow">9-unit rental portfolio in Killeen, TX. Fully occupied with a 14% cap rate.</p>
-                  <Link to="/contact" className="border border-border/50 rounded-sm px-6 py-2 text-muted-foreground hover:bg-gold hover:text-white hover:border-gold transition-all duration-300 ease-out self-center" style={{ fontSize: "0.6rem", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: '"Engel Voelkers Text", sans-serif', fontWeight: 500 }}>REQUEST INFORMATION</Link>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </div>
-      </section>
 
       <div className="h-12 md:h-20 bg-background" aria-hidden="true" />
 

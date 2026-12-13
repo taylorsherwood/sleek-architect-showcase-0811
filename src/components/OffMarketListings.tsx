@@ -6,6 +6,7 @@ import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { supabase } from "@/integrations/supabase/client";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 import georgetownAsset from "@/assets/georgetown-104-rocky-river-road.webp.asset.json";
+import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
 
 type OffMarketProperty = {
   image?: string;
@@ -30,6 +31,13 @@ const PRIVATE_PROPERTIES: OffMarketProperty[] = [
     badge: "Private Offering · Georgetown",
     name: "104 Rocky River Road",
     subtitle: "104 Rocky River Road, Georgetown, TX. $849,000.",
+    link: "/contact",
+  },
+  {
+    image: templeAsset.url,
+    badge: "Private Offering · Temple",
+    name: "717 S 11th Street",
+    subtitle: "Recently renovated six-unit multifamily property in Temple, TX. Contact for pricing and additional details.",
     link: "/contact",
   },
 ];

@@ -1,3 +1,9 @@
+# Search widget and Temple private card
+- [x] Apply the supplied 500px white/charcoal RealScout advanced-search styling on Search.
+- [x] Add the confirmed 717 S 11th Street Temple property as the third private card with its existing photo and six-unit details; verify the card.
+- [x] Tighten spacing between the Search widgets and verify the page.
+- [x] Remove the screenshot’s Temple and Killeen commercial cards, keeping the new Temple private card; verify the page.
+
 # National home sales article
 - [x] Add the supplied December 2026 national and Austin market article with the uploaded ATX cover, 19 tables, two interactive charts, eight FAQs, sources and consultation CTA.
 - [x] Add four contextual backlinks, refresh the sitemap, and verify article metadata, current-page schema cleanup, Insights navigation and desktop/phone presentation; 15 tests passed.

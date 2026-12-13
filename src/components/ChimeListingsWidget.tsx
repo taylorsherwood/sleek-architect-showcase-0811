@@ -26,7 +26,7 @@ const ChimeListingsWidget = () => {
   }, []);
 
   return (
-    <section className="pt-12 md:pt-16 pb-4 md:pb-6 bg-background">
+    <section className="pt-4 md:pt-6 pb-4 md:pb-6 bg-background">
       <div className="container mx-auto px-6">
         <div style={{ height: Math.round(height * SCALE), overflow: "hidden" }}>
           <iframe

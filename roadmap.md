@@ -1,3 +1,6 @@
+# Footer villa divider
+- [x] Make the global E&V red divider 2px; verified nine pages and mobile Search.
+
 # Search testimonials and card sizing
 - [x] Reuse the homepage review presentation on Search without a watermark and verify review navigation.
 - [x] Reduce the private inventory card grid to 70% of its former desktop width, preserving readable phone cards, and verify dimensions.

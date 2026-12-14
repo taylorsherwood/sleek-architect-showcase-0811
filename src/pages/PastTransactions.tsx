@@ -66,7 +66,7 @@ const PastTransactions = () => {
             decoding="async"
             fetchPriority="high"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0A0E19]/60 via-[#0A0E19]/30 to-transparent" style={{ width: '60%' }} />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#262626]/60 via-[#262626]/30 to-transparent" style={{ width: '60%' }} />
         </div>
         <div className="relative container mx-auto px-6 pt-12 md:pt-16 lg:pt-20">
           <div className="max-w-xl">

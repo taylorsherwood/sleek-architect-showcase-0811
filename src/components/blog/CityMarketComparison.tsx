@@ -52,16 +52,16 @@ function MarketBalance({ name, balance, signals, delay }: Pick<Market, "name" | 
         className="mt-8"
       >
         <div className="relative flex h-8 items-center justify-between" aria-hidden="true">
-          <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-foreground/15" />
+          <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-chart-sold" />
           {ticks.map(({ position, major }) => (
             <span
               key={position}
-              className={`relative z-10 rounded-full ${position <= score ? "bg-gold" : "bg-foreground/25"}`}
+              className={`relative z-10 rounded-full ${position <= score ? "bg-chart-new" : "bg-chart-sold"}`}
               style={{ height: major ? "5px" : "3px", width: major ? "5px" : "3px" }}
             />
           ))}
           <span
-            className={`absolute left-0 top-1/2 z-20 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold ring-4 ring-secondary ${shown && !reduced ? "cmc-marker-pulse" : ""}`}
+            className={`absolute left-0 top-1/2 z-20 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-chart-active ring-4 ring-secondary ${shown && !reduced ? "cmc-marker-pulse" : ""}`}
             style={{
               left: `${shown ? score : 0}%`,
               transition: reduced ? "none" : `left 1.6s cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms`,
@@ -113,7 +113,7 @@ export default function CityMarketComparison({ body, cities, title = "Austin & D
         ))}
       </div>
 
-      <footer className="mt-12 border-t border-foreground/15 pt-6 md:mt-16">
+      <footer className="ev-chart-footer mt-12 border-t border-foreground/15 pt-6 md:mt-16">
         <p className="max-w-3xl text-xs leading-relaxed text-muted-foreground">Calculated from inventory, days on market, sale-to-list price and above-list sales using the same scoring method for both cities. A dated comparison, not a live reading or a forecast.</p>
         <p className="mt-4 text-[0.65rem] uppercase leading-relaxed tracking-[0.2em] text-muted-foreground">AgentIntel · Redfin Data Center · All residential property types · 12 months ending October 31, 2026 · Retrieved {retrieved}</p>
       </footer>

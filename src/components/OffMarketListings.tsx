@@ -206,7 +206,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       className="absolute inset-0"
                       style={{
                         background:
-                          "linear-gradient(135deg, #303030 0%, #1a1f3a 50%, #303030 100%)",
+                          "linear-gradient(135deg, #303030 0%, #262626 50%, #303030 100%)",
                       }}
                     />
                   )}
@@ -215,13 +215,13 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                     className="absolute inset-0 transition-opacity duration-700"
                     style={{
                       background:
-                        "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
+                        "linear-gradient(to top, rgba(38,38,38,0.94) 0%, rgba(38,38,38,0.86) 24%, rgba(38,38,38,0.62) 44%, rgba(38,38,38,0.24) 68%, rgba(38,38,38,0.06) 100%)",
                     }}
                   />
                   <div
                     aria-hidden="true"
                     className="expertise-card__darken absolute inset-0 opacity-0 transition-opacity duration-700"
-                    style={{ background: "rgba(10,10,12,0.14)" }}
+                    style={{ background: "rgba(38,38,38,0.14)" }}
                   />
                   {!unlocked && (
                     <div
@@ -233,7 +233,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                         style={{
                           width: "72px",
                           height: "72px",
-                          background: "rgba(10,10,12,0.45)",
+                          background: "rgba(38,38,38,0.45)",
                           border: "1px solid rgba(48, 48, 48, 0.5)",
                           backdropFilter: "blur(4px)",
                         }}
@@ -404,13 +404,13 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   className="absolute inset-0 transition-opacity duration-700"
                   style={{
                     background:
-                      "linear-gradient(to top, rgba(10,10,12,0.94) 0%, rgba(10,10,12,0.86) 24%, rgba(10,10,12,0.62) 44%, rgba(10,10,12,0.24) 68%, rgba(10,10,12,0.06) 100%)",
+                      "linear-gradient(to top, rgba(38,38,38,0.94) 0%, rgba(38,38,38,0.86) 24%, rgba(38,38,38,0.62) 44%, rgba(38,38,38,0.24) 68%, rgba(38,38,38,0.06) 100%)",
                   }}
                 />
                 <div
                   aria-hidden="true"
                   className="expertise-card__darken absolute inset-0 opacity-0 transition-opacity duration-700"
-                  style={{ background: "rgba(10,10,12,0.14)" }}
+                  style={{ background: "rgba(38,38,38,0.14)" }}
                 />
                 <div
                   className="absolute inset-0 flex flex-col justify-end"
@@ -623,7 +623,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                 </p>
               )}
               {error && (
-                <p style={{ color: "#a23a3a", fontSize: "0.8rem", fontFamily: '"Engel Voelkers Text", sans-serif' }}>
+                <p style={{ color: "#404040", fontSize: "0.8rem", fontFamily: '"Engel Voelkers Text", sans-serif' }}>
                   {error}
                 </p>
               )}

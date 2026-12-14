@@ -242,7 +242,7 @@ const TestimonialsSection = () => {
                   fontWeight: 400,
                   fontSize: "clamp(7rem, 11vw, 11rem)",
                   lineHeight: 1,
-                  color: "#E60000",
+                  color: "#303030",
                   opacity: revealed ? 0.12 : 0,
                   transition: "opacity 0.9s ease 0.1s",
                   zIndex: 0,
@@ -464,9 +464,9 @@ const TestimonialsSection = () => {
                 animation: "fadeUp 0.6s ease both",
                 whiteSpace: "pre-wrap",
               }}>
-                <span style={{ color: "#E60000", marginRight: "0.15em" }}>&ldquo;</span>
+                <span style={{ color: "#303030", marginRight: "0.15em" }}>&ldquo;</span>
                 {t.quote}
-                <span style={{ color: "#E60000", marginLeft: "0.15em" }}>&rdquo;</span>
+                <span style={{ color: "#303030", marginLeft: "0.15em" }}>&rdquo;</span>
               </p>
             </div>
 

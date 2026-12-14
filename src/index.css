@@ -1384,12 +1384,12 @@ body.hcs-immersive nav.fixed {
    elevated white "card-light" + "surface-light" annual-report sections.
    ============================================================ */
 .commercial-theme {
-  --cm-graphite: #1B1E24;
-  --cm-graphite-soft: #252932;
-  --cm-graphite-deep: #14171B;
-  --cm-brass: #A68A5B;
-  --cm-brass-soft: #C2A472;
-  --cm-stone: #F7F5F2;
+  --cm-graphite: #262626;
+  --cm-graphite-soft: #303030;
+  --cm-graphite-deep: #262626;
+  --cm-brass: #666666;
+  --cm-brass-soft: #999999;
+  --cm-stone: #FFFFFF;
   --cm-bone: #FFFFFF;
 }
 
@@ -1421,7 +1421,7 @@ body.hcs-immersive nav.fixed {
 .commercial-theme .cm-surface-graphite .text-foreground,
 .commercial-theme .cm-surface-charcoal .text-foreground { color: var(--cm-stone) !important; }
 .commercial-theme .cm-surface-graphite .text-muted-foreground,
-.commercial-theme .cm-surface-charcoal .text-muted-foreground { color: rgba(247,245,242,0.65) !important; }
+.commercial-theme .cm-surface-charcoal .text-muted-foreground { color: rgba(255,255,255,0.65) !important; }
 .commercial-theme .cm-surface-graphite .border-border,
 .commercial-theme .cm-surface-graphite .border-b,
 .commercial-theme .cm-surface-graphite .border-t,
@@ -1431,7 +1431,7 @@ body.hcs-immersive nav.fixed {
 .commercial-theme .cm-surface-graphite .bg-card,
 .commercial-theme .cm-surface-charcoal .bg-card { background-color: rgba(255,255,255,0.025) !important; }
 .commercial-theme .cm-surface-graphite .bg-secondary,
-.commercial-theme .cm-surface-charcoal .bg-secondary { background-color: rgba(166,138,91,0.14) !important; color: var(--cm-stone) !important; }
+.commercial-theme .cm-surface-charcoal .bg-secondary { background-color: rgba(255,255,255,0.14) !important; color: var(--cm-stone) !important; }
 .commercial-theme .cm-surface-graphite .bg-primary,
 .commercial-theme .cm-surface-charcoal .bg-primary { background-color: var(--cm-brass) !important; color: var(--cm-graphite) !important; }
 .commercial-theme .cm-surface-graphite .bg-background,
@@ -1442,20 +1442,20 @@ body.hcs-immersive nav.fixed {
 .commercial-theme .cm-surface-light h2,
 .commercial-theme .cm-surface-light h3 { color: var(--cm-graphite); }
 .commercial-theme .cm-surface-light .text-foreground { color: var(--cm-graphite) !important; }
-.commercial-theme .cm-surface-light .text-muted-foreground { color: rgba(27,30,36,0.62) !important; }
+.commercial-theme .cm-surface-light .text-muted-foreground { color: rgba(38,38,38,0.62) !important; }
 .commercial-theme .cm-surface-light .border-border,
 .commercial-theme .cm-surface-light .border-b,
-.commercial-theme .cm-surface-light .border-t { border-color: rgba(27,30,36,0.10) !important; }
+.commercial-theme .cm-surface-light .border-t { border-color: rgba(38,38,38,0.10) !important; }
 .commercial-theme .cm-surface-light .bg-card { background-color: #FFFFFF !important; }
 .commercial-theme .cm-surface-light .bg-primary { background-color: var(--cm-graphite) !important; color: var(--cm-stone) !important; }
-.commercial-theme .cm-surface-light .bg-secondary { background-color: rgba(27,30,36,0.04) !important; color: var(--cm-graphite) !important; }
+.commercial-theme .cm-surface-light .bg-secondary { background-color: rgba(38,38,38,0.04) !important; color: var(--cm-graphite) !important; }
 
 /* Inventory listing cards = elevated white memorandum on dark */
 .commercial-theme .cm-listing-card {
   position: relative;
   background-color: #FFFFFF !important;
   color: var(--cm-graphite);
-  border: 1px solid rgba(27,30,36,0.06) !important;
+  border: 1px solid rgba(38,38,38,0.06) !important;
   box-shadow:
     0 1px 0 rgba(255,255,255,0.04),
     0 30px 70px -32px rgba(0,0,0,0.55);
@@ -1473,16 +1473,16 @@ body.hcs-immersive nav.fixed {
     0 40px 80px -28px rgba(0,0,0,0.65);
 }
 .commercial-theme .cm-listing-card .text-foreground { color: var(--cm-graphite) !important; }
-.commercial-theme .cm-listing-card .text-muted-foreground { color: rgba(27,30,36,0.62) !important; }
+.commercial-theme .cm-listing-card .text-muted-foreground { color: rgba(38,38,38,0.62) !important; }
 .commercial-theme .cm-listing-card .border-border,
 .commercial-theme .cm-listing-card .border-border\/50,
-.commercial-theme .cm-listing-card .border-border\/60 { border-color: rgba(27,30,36,0.12) !important; }
+.commercial-theme .cm-listing-card .border-border\/60 { border-color: rgba(38,38,38,0.12) !important; }
 
 /* Memorandum panel (white card on dark section) */
 .commercial-theme .cm-mem-card {
   background-color: #FFFFFF;
   color: var(--cm-graphite);
-  border: 1px solid rgba(27,30,36,0.06);
+  border: 1px solid rgba(38,38,38,0.06);
   box-shadow:
     0 1px 0 rgba(255,255,255,0.04),
     0 30px 70px -32px rgba(0,0,0,0.55);
@@ -1502,10 +1502,10 @@ body.hcs-immersive nav.fixed {
 }
 .commercial-theme .cm-mem-card h3,
 .commercial-theme .cm-mem-card .text-foreground { color: var(--cm-graphite) !important; }
-.commercial-theme .cm-mem-card .text-muted-foreground { color: rgba(27,30,36,0.62) !important; }
+.commercial-theme .cm-mem-card .text-muted-foreground { color: rgba(38,38,38,0.62) !important; }
 .commercial-theme .cm-mem-card .border-border,
 .commercial-theme .cm-mem-card .border-b,
-.commercial-theme .cm-mem-card .border-t { border-color: rgba(27,30,36,0.10) !important; }
+.commercial-theme .cm-mem-card .border-t { border-color: rgba(38,38,38,0.10) !important; }
 
 .commercial-theme .cm-brass-rule {
   height: 1px;
@@ -1523,7 +1523,7 @@ body.hcs-immersive nav.fixed {
 }
 
 .commercial-theme .cm-hero-glow {
-  text-shadow: 0 1px 20px rgba(27,30,36,0.55), 0 1px 3px rgba(27,30,36,0.35);
+  text-shadow: 0 1px 20px rgba(38,38,38,0.55), 0 1px 3px rgba(38,38,38,0.35);
 }
 
 /* -- Desktop navigation dropdown ---------------------------------------- */
@@ -1874,3 +1874,22 @@ nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important
 .tour-map-pin.is-selected { background:hsl(var(--primary-foreground));color:hsl(var(--primary)) !important;border-color:hsl(var(--primary));box-shadow:0 0 0 4px hsl(var(--primary) / .18); }
 .tour-map-start { border-radius:6px;background:hsl(var(--primary-foreground));color:hsl(var(--primary)) !important;border-color:hsl(var(--primary)); }
 .tour-map-unavailable { position:absolute;bottom:30px;left:20px;right:20px;background:hsl(var(--background));padding:12px;font-size:12px; }
+
+/* Manual-compliant corrections only on in-scope routes; preserve house-style panels/rules. */
+.ev-approved-palette { --destructive: 0 0% 25.098%; --destructive-foreground: 0 0% 100%;
+ --gauge-track: #D7C6B0; --gauge-buyer: #D7C6B0; --gauge-balanced: #AB8E75; --gauge-seller: #724535; --gauge-marker: #4B2E23; }
+.ev-approved-palette footer:not(.brokerage-logo-band):not(.tour-contact-footer):not(.ev-about footer):not(.ev-chart-footer) { background-color: #303030 !important; }
+.ev-approved-palette .gauge-dot-pulse,.ev-approved-palette .gauge-dot-pulse::after,
+.ev-approved-palette .ev-sell .ev-market .gauge-dot-pulse::before { background-color: var(--gauge-marker) !important; }
+.ev-approved-palette .ev-sell .ev-process-grid .ev-label,
+.ev-approved-palette .ev-sell .ev-review-controls .ev-label,
+.ev-approved-palette .ev-sell .ev-quote-mark { color: #303030; }
+.ev-approved-palette .tour-itinerary .tour-contact-footer { background: #303030 !important; }
+.ev-approved-palette .ev-chart-footer { background: transparent !important; }
+.ev-approved-palette .commercial-theme > section:first-of-type { color: #FFFFFF; }
+.ev-approved-palette .commercial-theme > section:first-of-type :is(h1,p,a,span),
+.ev-approved-palette .commercial-theme .cm-surface-graphite :is(.text-gold,.text-warm-cream),
+.ev-approved-palette .commercial-theme .cm-surface-charcoal :is(.text-gold,.text-warm-cream) { color: #FFFFFF !important; }
+.ev-approved-palette .commercial-theme > section:first-of-type a:hover { background: #FFFFFF !important; color: #303030 !important; }
+
+.ev-approved-palette .commercial-theme article .text-warm-cream { color: #FFFFFF !important; }

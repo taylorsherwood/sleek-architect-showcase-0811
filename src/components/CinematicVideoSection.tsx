@@ -116,7 +116,7 @@ const CinematicVideoSection = () => {
                 className="font-display font-medium leading-[0.95] mb-2"
                 style={{
                   ...reveal(visible, 120),
-                  color: "#F5F5F5",
+                  color: "#F4F4F4",
                   fontSize: "clamp(2rem, 3.5vw, 2.75rem)",
                   letterSpacing: "-0.02em",
                   textShadow: "0 1px 2px rgba(0,0,0,0.25)",
@@ -169,7 +169,7 @@ const CinematicVideoSection = () => {
               <div style={reveal(visible, 480)}>
                 <Link
                   to="/contact"
-                  className="group inline-flex items-center gap-2 text-[11px] font-medium text-[#F5F5F58C] hover:text-gold transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-x-1 gold-underline-hover pb-0.5"
+                  className="group inline-flex items-center gap-2 text-[11px] font-medium text-[#F4F4F48C] hover:text-gold transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] hover:translate-x-1 gold-underline-hover pb-0.5"
                   style={{ letterSpacing: "0.18em" }}
                 >
                   SEE HOW YOUR PROPERTY WOULD BE POSITIONED

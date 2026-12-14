@@ -117,7 +117,7 @@ const HomeValueAustin = () => {
     "w-full bg-transparent border border-border px-4 py-3 text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-foreground transition-colors duration-300";
   const selectClass =
     "w-full bg-background border border-border px-4 py-3 text-foreground focus:outline-none focus:border-foreground transition-colors duration-300";
-  const errorClass = "text-red-500 text-xs mt-1";
+  const errorClass = "text-destructive text-xs mt-1";
 
   return (
     <div className="min-h-screen bg-background">

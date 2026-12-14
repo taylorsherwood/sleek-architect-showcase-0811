@@ -140,7 +140,7 @@ const CommercialHeroVideo = () => {
 
 const CommercialInvestment = () => {
   return (
-    <div className="commercial-theme min-h-screen" style={{ backgroundColor: "#1B1E24" }}>
+    <div className="commercial-theme min-h-screen" style={{ backgroundColor: "#FFFFFF" }}>
       <SEOHead
         title="Austin Commercial Investment | Echelon Property Group"
         description="Austin commercial and investment real estate: multifamily, retail, office, land, and income-producing properties. Expert advisory from Echelon Property Group."
@@ -162,14 +162,14 @@ const CommercialInvestment = () => {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(to bottom, rgba(27,30,36,0.55) 0%, rgba(27,30,36,0.30) 30%, rgba(27,30,36,0.55) 70%, rgba(27,30,36,0.88) 100%)",
+                "linear-gradient(to bottom, rgba(38,38,38,0.55) 0%, rgba(38,38,38,0.30) 30%, rgba(38,38,38,0.55) 70%, rgba(38,38,38,0.88) 100%)",
             }}
           />
         </div>
 
         <div className="relative z-10 w-full container mx-auto px-6 pb-0">
           <div className="max-w-4xl">
-            <p className="cm-kicker cm-hero-glow mb-6" style={{ color: "rgba(247,245,242,0.85)" }}>
+            <p className="cm-kicker cm-hero-glow mb-6" style={{ color: "rgba(255,255,255,0.85)" }}>
               INVESTOR MEMORANDUM · ECHELON COMMERCIAL &amp; INVESTMENT
             </p>
 
@@ -185,11 +185,11 @@ const CommercialInvestment = () => {
             </h1>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-warm-cream/70 text-[11px] md:text-xs tracking-[0.22em] uppercase cm-hero-glow mb-10">
               <span>Multifamily</span>
-              <span style={{ color: "#A68A5B" }}>·</span>
+              <span style={{ color: "#666666" }}>·</span>
               <span>Development Land</span>
-              <span style={{ color: "#A68A5B" }}>·</span>
+              <span style={{ color: "#666666" }}>·</span>
               <span>Income-Producing Assets</span>
-              <span style={{ color: "#A68A5B" }}>·</span>
+              <span style={{ color: "#666666" }}>·</span>
               <span>Off-Market Pipeline</span>
             </div>
 
@@ -201,7 +201,7 @@ const CommercialInvestment = () => {
                 { label: "Investor Clients", value: "50+" },
               ].map((s) => (
                 <div key={s.label}>
-                  <p className="cm-kicker cm-hero-glow mb-2" style={{ color: "rgba(247,245,242,0.6)" }}>{s.label}</p>
+                  <p className="cm-kicker cm-hero-glow mb-2" style={{ color: "rgba(255,255,255,0.6)" }}>{s.label}</p>
                   <p className="font-display text-warm-cream cm-hero-glow" style={{ fontSize: "clamp(1.35rem, 2.4vw, 1.95rem)", letterSpacing: "0.03em" }}>{s.value}</p>
                 </div>
               ))}
@@ -211,9 +211,9 @@ const CommercialInvestment = () => {
               <Link
                 to="/contact"
                 className="cm-kicker text-warm-cream px-8 py-4 transition-colors duration-300"
-                style={{ background: "#252932", border: "1px solid #A68A5B" }}
-                onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(166,138,91,0.12)"; }}
-                onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#252932"; }}
+                style={{ background: "#303030", border: "1px solid #666666" }}
+                onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.12)"; }}
+                onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#303030"; }}
               >
                 Discuss an Acquisition
               </Link>
@@ -348,7 +348,7 @@ const CommercialInvestment = () => {
                   <div className="flex items-center justify-between mb-8">
                     <span
                       className="px-3 py-1.5"
-                      style={{ ...labelStyle, color: "#B5946A", border: "1px solid rgba(156,123,74,0.45)", letterSpacing: "0.34em" }}
+                      style={{ ...labelStyle, color: "#666666", border: "1px solid rgba(102,102,102,0.45)", letterSpacing: "0.34em" }}
                     >
                       {listing.type}
                     </span>
@@ -377,7 +377,7 @@ const CommercialInvestment = () => {
                   </div>
 
                   <p className="text-sm text-muted-foreground leading-relaxed mb-8 flex-grow">
-                    <span style={{ ...labelStyle, color: "#B5946A" }} className="block mb-2">Investment Thesis</span>
+                    <span style={{ ...labelStyle, color: "#666666" }} className="block mb-2">Investment Thesis</span>
                     {listing.highlights}
                   </p>
                   <div className="pt-6 border-t border-border">
@@ -403,7 +403,7 @@ const CommercialInvestment = () => {
           <div className="max-w-7xl mx-auto">
             <div className="grid md:grid-cols-12 gap-16 items-start">
               <div className="md:col-span-5">
-                <p className="cm-kicker mb-6" style={{ color: "#A68A5B" }}>Investment Search</p>
+                <p className="cm-kicker mb-6" style={{ color: "#666666" }}>Investment Search</p>
                 <h2 className="font-display uppercase leading-[1.1] mb-8" style={{ fontSize: "clamp(1.75rem, 3.2vw, 2.5rem)", letterSpacing: "0.03em", fontWeight: 500 }}>
                   Find Your Next Austin Investment Property
                 </h2>
@@ -416,15 +416,15 @@ const CommercialInvestment = () => {
                 <Link
                   to="/contact"
                   className="cm-kicker inline-block px-8 py-4 transition-colors duration-300"
-                  style={{ background: "#1B1E24", color: "#F4F4F4", border: "1px solid #A68A5B" }}
-                  onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(166,138,91,0.12)"; (e.currentTarget as HTMLElement).style.color = "#1B1E24"; }}
-                  onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#1B1E24"; (e.currentTarget as HTMLElement).style.color = "#F4F4F4"; }}
+                  style={{ background: "#262626", color: "#F4F4F4", border: "1px solid #666666" }}
+                  onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "#FFFFFF"; (e.currentTarget as HTMLElement).style.color = "#262626"; }}
+                  onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#262626"; (e.currentTarget as HTMLElement).style.color = "#F4F4F4"; }}
                 >
                   Share Your Investment Criteria
                 </Link>
               </div>
               <div className="md:col-span-7">
-                <p className="cm-kicker mb-6" style={{ color: "#A68A5B" }}>Asset Classes Underwritten</p>
+                <p className="cm-kicker mb-6" style={{ color: "#666666" }}>Asset Classes Underwritten</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 border-t border-foreground/10">
                   {[
                     { t: "Multifamily", b: "5+ doors · value-add and stabilized" },
@@ -535,7 +535,7 @@ const CommercialInvestment = () => {
       {/* ── FINAL CTA ── */}
       <section className="cm-surface-charcoal py-24 md:py-32">
         <div className="container mx-auto px-6 max-w-2xl text-center">
-          <p className="cm-kicker mb-6" style={{ color: "#A68A5B" }}>Engage Echelon</p>
+          <p className="cm-kicker mb-6" style={{ color: "#666666" }}>Engage Echelon</p>
           <h2 className="font-display uppercase leading-[1.1] mb-6" style={{ fontSize: "clamp(1.75rem, 3.4vw, 2.75rem)", letterSpacing: "0.03em", fontWeight: 500 }}>
             Looking for a Commercial Acquisition?
           </h2>
@@ -548,16 +548,16 @@ const CommercialInvestment = () => {
             <Link
               to="/contact"
               className="cm-kicker inline-block px-10 py-4 transition-colors duration-300"
-              style={{ background: "#252932", color: "#F4F4F4", border: "1px solid #A68A5B" }}
-              onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(166,138,91,0.14)"; }}
-              onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#252932"; }}
+              style={{ background: "#303030", color: "#F4F4F4", border: "1px solid #666666" }}
+              onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.14)"; }}
+              onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = "#303030"; }}
             >
               Share Investment Criteria
             </Link>
             <Link
               to="/contact"
               className="cm-kicker inline-block px-10 py-4 transition-colors duration-300"
-              style={{ color: "rgba(247,245,242,0.9)", border: "1px solid rgba(255,255,255,0.25)" }}
+              style={{ color: "rgba(255,255,255,0.9)", border: "1px solid rgba(255,255,255,0.25)" }}
               onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.6)"; }}
               onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.25)"; }}
             >

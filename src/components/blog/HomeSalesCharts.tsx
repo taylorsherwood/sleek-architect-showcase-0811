@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 import { austinNovemberSales, austinTrailingSales } from "@/data/homeSales2010LowCharts";
 
-const GRID = "#D6D6D6";
+const GRID = "#D7C6B0";
 const TEXT = "#404040";
-const INK = "#303030";
-const BAR = "#999999";
+const INK = "#4B2E23";
+const BAR = "#AB8E75";
 const number = new Intl.NumberFormat("en-US");
 const monthLabel = (value: string) => {
   const [year, month] = value.split("-").map(Number);

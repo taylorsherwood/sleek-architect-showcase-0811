@@ -33,7 +33,7 @@ const hasValidSeries = (d: Data | undefined | null): d is Data =>
   !!d && Array.isArray(d.series) && d.series.length > 0 &&
   d.series.every((p) => SERIES_KEYS.every((k) => typeof p[k] === "number" && !Number.isNaN(p[k])));
 
-export const InventoryTrends = ({ standfirst, interpretation, id, palette = "default" }: Props = {}) => {
+export const InventoryTrends = ({ standfirst, interpretation, id, palette = "ev-brown" }: Props = {}) => {
   const [resp, setResp] = useState<AgentIntelResponse<Data> | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);

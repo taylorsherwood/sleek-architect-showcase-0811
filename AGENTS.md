@@ -1,7 +1,7 @@
 # Project architecture
 - Generate publish-time /tour/<slug>/index.html previews for published, non-archived tours using public sharing-only data; buyer names and notes stay out of snapshots.
 - Reuse TourItinerary for buyer pages and editor previews; fetch canonical directions through tour-directions to avoid arbitrary public Mapbox queries.
-- Opt Market Intelligence into its supplied semantic E&V inventory-chart palette through its presentation prop; keep other consumers and data calculations unchanged.
+- Use solid E&V Brown data graphics within ev-approved-palette; exclude Land & Ranch and Off-Market Access and preserve calculations, gauge fallbacks and house-style surfaces.
 - Reuse the homepage SellerTestimonials section at full container width on Search, outside its SEO text column, to keep review presentation synchronized and watermark-free.
 - Scope the compact RealScout advanced-search appearance to Search through its presentation prop; reuse the shared script loader and preserve other pages and mobile portal behavior.
 - Let active CTA hover fills override static surface text guards, including labels and arrows: white ink on charcoal fills and charcoal ink on white fills prevent disappearing actions.

@@ -248,3 +248,7 @@
 # Showings-only tour map
 - [x] Remove the starting marker and starting route leg; fit the buyer and editor maps to showing properties only.
 - [x] Verify both maps and preserve external full-route directions.
+
+# Approved palette corrections
+- [x] Fix in-scope typography, errors, commercial colors, logo backgrounds, and infographic colors; preserve excluded routes and house-style grays.
+- [x] Verify 14 representative pages, phone layouts, empty-form errors, hovers, solid chart sets, Brand Black logo backgrounds and excluded-page fallbacks; 12 existing market/article tests pass.

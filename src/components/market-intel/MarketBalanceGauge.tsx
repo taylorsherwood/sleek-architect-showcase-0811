@@ -306,21 +306,21 @@ function Spectrum({ score }: { score: number }) {
       {/* Tri-zone track */}
       <div
         className="relative h-[6px] rounded-full overflow-hidden"
-        style={{ backgroundColor: `${NAVY}10` }}
+        style={{ backgroundColor: `var(--gauge-track, ${NAVY}10)` }}
         role="img"
         aria-label={`Market position: ${score} on a buyer-to-seller spectrum`}
       >
         <div
           className="absolute inset-y-0 left-0"
-          style={{ width: "40%", backgroundColor: `${NAVY}1f` }}
+          style={{ width: "40%", backgroundColor: `var(--gauge-buyer, ${NAVY}1f)` }}
         />
         <div
           className="absolute inset-y-0"
-          style={{ left: "40%", width: "20%", backgroundColor: `${GOLD}40` }}
+          style={{ left: "40%", width: "20%", backgroundColor: `var(--gauge-balanced, ${GOLD}40)` }}
         />
         <div
           className="absolute inset-y-0"
-          style={{ left: "60%", right: 0, backgroundColor: `${NAVY}33` }}
+          style={{ left: "60%", right: 0, backgroundColor: `var(--gauge-seller, ${NAVY}33)` }}
         />
       </div>
 
@@ -331,7 +331,7 @@ function Spectrum({ score }: { score: number }) {
       >
         <div
           className="gauge-dot-pulse w-[14px] h-[14px] rounded-full"
-          style={{ backgroundColor: GOLD, boxShadow: `0 0 0 3px #F4F4F4` }}
+          style={{ backgroundColor: `var(--gauge-marker, ${GOLD})`, boxShadow: `0 0 0 3px #F4F4F4` }}
         />
       </div>
 

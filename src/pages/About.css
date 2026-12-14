@@ -4,28 +4,28 @@
 @font-face { font-family: "Engel Voelkers Text"; src: url("/__l5e/assets-v1/0721bb57-bc88-4bde-b111-fc12c6d7180e/EngelVoelkersText_Bd.woff") format("woff"); font-weight: 700; font-style: normal; font-display: swap; }
 
 /* Scoped to the /about page body only. Navigation and Footer are untouched. */
-.ev-about { --ev-about-red: 0 100% 45.098%; background: #FFFFFF; color: #0D0D0D; font-family: "Engel Voelkers Text", Helvetica, Arial, sans-serif; font-weight: 300; }
-.ev-about h1, .ev-about h2, .ev-about h3, .ev-about blockquote, .ev-about .ev-num { font-family: "Engel Voelkers Head", Helvetica, Arial, sans-serif; font-weight: 400; color: #0D0D0D; margin: 0; }
+.ev-about { --ev-about-red: 0 100% 45.098%; background: #FFFFFF; color: #303030; font-family: "Engel Voelkers Text", Helvetica, Arial, sans-serif; font-weight: 300; }
+.ev-about h1, .ev-about h2, .ev-about h3, .ev-about blockquote, .ev-about .ev-num { font-family: "Engel Voelkers Head", Helvetica, Arial, sans-serif; font-weight: 400; color: #303030; margin: 0; }
 .ev-about p { margin: 0; }
 .ev-about .ev-wrap { max-width: 1200px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
 .ev-about .ev-section { padding-top: 128px; padding-bottom: 128px; }
 .ev-about .ev-kicker { font-weight: 700; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #666666; }
 .ev-about .ev-muted { color: #666666; font-size: 16px; line-height: 1.7; }
 .ev-about .ev-body { font-size: 18px; line-height: 1.7; margin-bottom: 20px; }
-.ev-about .ev-link { display: inline-block; font-weight: 400; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #0D0D0D; border-bottom: 1px solid #0D0D0D; padding-bottom: 4px; transition: color .2s ease, border-color .2s ease; }
-.ev-about a:hover { color: hsl(var(--ev-about-red)) !important; }
-.ev-about .ev-link:hover { border-color: hsl(var(--ev-about-red)); }
-.ev-about .ev-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; background: #0D0D0D; color: #FFFFFF; border: 1px solid #0D0D0D; font-weight: 400; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
-.ev-about .ev-btn:hover { background: #FFFFFF; color: #0D0D0D; }
-.ev-about .ev-btn-outline { background: #FFFFFF; color: #0D0D0D; }
-.ev-about .ev-btn-outline:hover { background: #FFFFFF; border-color: hsl(var(--ev-about-red)); }
+.ev-about .ev-link { display: inline-block; font-weight: 400; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #303030; border-bottom: 1px solid #303030; padding-bottom: 4px; transition: color .2s ease, border-color .2s ease; }
+.ev-about a:hover { color: #303030 !important; }
+.ev-about .ev-link:hover { border-color: #303030; }
+.ev-about .ev-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; background: #303030; color: #FFFFFF; border: 1px solid #303030; font-weight: 400; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
+.ev-about .ev-btn:hover { background: #FFFFFF; color: #303030; }
+.ev-about .ev-btn-outline { background: #FFFFFF; color: #303030; }
+.ev-about .ev-btn-outline:hover { background: #FFFFFF; border-color: #303030; }
 .ev-about .ev-redline { width: 40px; height: 2px; background: #E60000; margin-bottom: 24px; }
 .ev-about .ev-panel { background: #F4F4F4; }
 .ev-about h2 { font-size: 48px; line-height: 1.1; }
 
 .ev-about .ev-hero { position: relative; isolation: isolate; display: flex; align-items: center; min-height: 720px; height: min(860px, 92svh); padding-top: 150px; padding-bottom: 96px; color: #FFFFFF; }
 .ev-about .ev-hero-media { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.ev-about .ev-hero-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(13,13,13,.78) 0%, rgba(13,13,13,.60) 42%, rgba(13,13,13,.84) 100%); }
+.ev-about .ev-hero-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(48,48,48,.78) 0%, rgba(48,48,48,.60) 42%, rgba(48,48,48,.84) 100%); }
 .ev-about .ev-hero-inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 72px; align-items: end; width: 100%; }
 .ev-about .ev-hero-head { grid-column: span 7; min-width: 0; }
 .ev-about .ev-hero-head .ev-kicker { margin-bottom: 40px; color: rgba(255,255,255,.72); }
@@ -33,12 +33,12 @@
 .ev-about .ev-hero h1 em { font-style: italic; }
 .ev-about .ev-hero-side { grid-column: span 5; min-width: 0; padding-bottom: 6px; }
 .ev-about .ev-hero-side .ev-lede { padding-top: .18em; color: rgba(255,255,255,.86); }
-.ev-about .ev-btn-light { background: #FFFFFF; color: #0D0D0D; border-color: #FFFFFF; }
-.ev-about .ev-btn-light:hover { background: #FFFFFF; color: hsl(var(--ev-about-red)) !important; border-color: #FFFFFF; }
+.ev-about .ev-btn-light { background: #FFFFFF; color: #303030; border-color: #FFFFFF; }
+.ev-about .ev-btn-light:hover { background: #FFFFFF; color: #303030 !important; border-color: #FFFFFF; }
 .ev-about .ev-lede { font-size: 19px; line-height: 1.7; margin-bottom: 44px; max-width: 400px; }
 .ev-about .ev-photo-band { width: 100%; padding: 0; }
 .ev-about .ev-photo-band img { display: block; width: 100%; height: 560px; object-fit: cover; }
-.ev-about .ev-band-video { display: block; width: 100%; height: 720px; object-fit: cover; object-position: center; background: #0D0D0D; }
+.ev-about .ev-band-video { display: block; width: 100%; height: 720px; object-fit: cover; object-position: center; background: #303030; }
 
 .ev-about .ev-split-head { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; gap: 48px; margin-bottom: 56px; }
 .ev-about .ev-split-head h2 { max-width: 640px; }
@@ -66,7 +66,7 @@
 .ev-about .ev-h2-gap { max-width: 720px; margin-bottom: 64px; }
 .ev-about .ev-principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
 .ev-about .ev-principle { border-top: 1px solid #D6D6D6; padding: 32px 0 40px; display: flex; gap: 24px; }
-.ev-about .ev-num { font-size: 20px; color: hsl(var(--ev-about-red)); min-width: 32px; }
+.ev-about .ev-num { font-size: 20px; color: #303030; min-width: 32px; }
 .ev-about .ev-principle h3 { font-size: 24px; margin-bottom: 10px; }
 
 .ev-about .ev-rules { border-top: 1px solid #D6D6D6; border-bottom: 1px solid #D6D6D6; }
@@ -80,8 +80,8 @@
 .ev-about .ev-place .ev-body { font-size: 17px; margin-bottom: 40px; }
 .ev-about .ev-hoods { list-style: none; margin: 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; border-bottom: 1px solid #D6D6D6; }
 .ev-about .ev-hoods li { border-top: 1px solid #D6D6D6; padding: 14px 0; }
-.ev-about .ev-hoods a { font-size: 17px; color: #0D0D0D; }
-.ev-about .ev-hoods a:hover { color: hsl(var(--ev-about-red)); }
+.ev-about .ev-hoods a { font-size: 17px; color: #303030; }
+.ev-about .ev-hoods a:hover { color: #303030; }
 .ev-about .ev-place-photos { grid-column: 3; display: flex; flex-direction: column; gap: 16px; }
 .ev-about .ev-place-photos img:first-child { display: block; width: 100%; height: 340px; object-fit: cover; }
 .ev-about .ev-place-photos img:last-child { display: block; width: 100%; height: 240px; object-fit: cover; }
@@ -103,7 +103,7 @@
   .ev-about .ev-wrap { padding-left: 24px; padding-right: 24px; }
   .ev-about .ev-section { padding-top: 72px; padding-bottom: 72px; }
   .ev-about .ev-hero { padding-top: 172px; padding-bottom: 56px; min-height: 640px; height: auto; }
-  .ev-about .ev-hero-scrim { background: linear-gradient(180deg, rgba(13,13,13,.80) 0%, rgba(13,13,13,.66) 45%, rgba(13,13,13,.86) 100%); }
+  .ev-about .ev-hero-scrim { background: linear-gradient(180deg, rgba(48,48,48,.80) 0%, rgba(48,48,48,.66) 45%, rgba(48,48,48,.86) 100%); }
   .ev-about .ev-hero-inner { grid-template-columns: 1fr; gap: 0; }
   .ev-about .ev-hero-side { margin-top: 36px; padding-bottom: 0; }
   .ev-about .ev-hero h1 { font-size: 34px; line-height: 1.24; }

@@ -110,8 +110,9 @@ if (typeof window !== "undefined") {
 
 const AppRoutes = () => {
   const { pathname } = useLocation();
+  const paletteExcluded = pathname.startsWith("/land-ranch") || pathname === "/off-market-real-estate-austin";
   return (
-    <>
+    <div className={paletteExcluded ? undefined : "ev-approved-palette"}>
       <ScrollToTop />
       <Suspense fallback={<div className="min-h-screen bg-background" />}>
         <Routes>
@@ -228,7 +229,7 @@ const AppRoutes = () => {
         <FloatingContact />
         <ExitIntentModal />
       </Suspense>}
-    </>
+    </div>
   );
 };
 

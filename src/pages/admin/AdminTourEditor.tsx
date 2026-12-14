@@ -3,6 +3,9 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import Navigation from "@/components/Navigation";
+import TourDatePicker from "@/components/admin/TourDatePicker";
+import { SHOWING_TIMES, sortShowingStops } from "@/lib/tourSchedule";
+import { ArrowUp, ArrowDown, GripVertical, ImagePlus } from "lucide-react";
 import {
   geocodeAddress,
   routeUrl,
@@ -12,11 +15,12 @@ import {
 } from "@/lib/tours";
 
 const newStop = (tourId: string, order: number): TourStop => ({
-  id: `temp-${Math.random().toString(36).slice(2)}`,
+  id: crypto.randomUUID(),
   tour_id: tourId,
   display_order: order,
   address: "",
   arrival_time: "",
+  showing_date: null,
   list_price: null,
   beds: null,
   baths: null,
@@ -33,6 +37,7 @@ const stopPayload = (stop: TourStop) => ({
   display_order: stop.display_order,
   address: stop.address,
   arrival_time: stop.arrival_time || null,
+  showing_date: stop.showing_date,
   list_price: stop.list_price,
   beds: stop.beds,
   baths: stop.baths,
@@ -73,6 +78,10 @@ const AdminTourEditor = () => {
   const stopsRef = useRef<TourStop[]>([]);
   const removedRef = useRef<string[]>([]);
   const timerRef = useRef<number | null>(null);
+  const savingRef = useRef(false);
+  const revisionRef = useRef(0);
+  const [uploadingId, setUploadingId] = useState<string | null>(null);
+  const [saveError, setSaveError] = useState("");
 
   useEffect(() => {
     if (!id || !isAdmin) return;
@@ -114,73 +123,44 @@ const AdminTourEditor = () => {
 
   const persist = async () => {
     const current = tourRef.current;
-    if (!current) return;
-
+    if (!current || savingRef.current) return;
+    savingRef.current = true;
+    const revision = revisionRef.current;
+    const snapshot = stopsRef.current.map((stop, display_order) => ({ ...stop, display_order }));
+    const removed = [...removedRef.current];
     setSaveState("saving");
-
-    const located = await Promise.all(
-      stopsRef.current.map(async (stop) => {
-        if ((stop.lat == null || stop.lng == null) && stop.address.trim()) {
-          const coords = await geocodeAddress(stop.address);
-          if (coords) return { ...stop, ...coords };
-        }
-        return stop;
-      }),
-    );
-
-    const ordered = located.map((stop, index) => ({ ...stop, display_order: index }));
-    stopsRef.current = ordered;
-    setStops(ordered);
-
-    const { error: tourError } = await supabase
-      .from("tours")
-      .update({
-        buyer_name: current.buyer_name,
-        tour_date: current.tour_date,
-        area: current.area,
-        start_location: current.start_location,
-        start_time: current.start_time,
-        co_agent_name: current.co_agent_name,
-        intro_message: current.intro_message,
-        status: current.status,
-        archived: current.archived,
-      })
-      .eq("id", current.id);
-
-    const fresh = ordered.filter((stop) => stop.id.startsWith("temp-"));
-    const saved = ordered.filter((stop) => !stop.id.startsWith("temp-"));
-
-    for (const stop of saved) {
-      await supabase.from("tour_stops").update(stopPayload(stop)).eq("id", stop.id);
-    }
-
-    if (fresh.length) {
-      const { data: inserted } = await supabase
-        .from("tour_stops")
-        .insert(fresh.map((stop) => ({ ...stopPayload(stop), tour_id: current.id })))
-        .select("id, display_order");
-
-      if (inserted) {
-        const next = stopsRef.current.map((stop) => {
-          const match = (inserted as { id: string; display_order: number }[]).find(
-            (row) => row.display_order === stop.display_order,
-          );
-          return match ? { ...stop, id: match.id } : stop;
-        });
-        stopsRef.current = next;
-        setStops(next);
+    setSaveError("");
+    try {
+      const { error: tourError } = await supabase.from("tours").update({
+        buyer_name: current.buyer_name, tour_date: current.tour_date, area: current.area,
+        start_location: current.start_location, start_time: current.start_time,
+        co_agent_name: current.co_agent_name, intro_message: current.intro_message,
+        status: current.status, archived: current.archived,
+      }).eq("id", current.id);
+      if (tourError) throw tourError;
+      if (snapshot.length) {
+        const { error } = await supabase.from("tour_stops").upsert(snapshot.map(stop => ({
+          ...stopPayload(stop), id: stop.id, tour_id: current.id,
+        })));
+        if (error) throw error;
       }
+      if (removed.length) {
+        const { error } = await supabase.from("tour_stops").delete().in("id", removed);
+        if (error) throw error;
+        removedRef.current = removedRef.current.filter(id => !removed.includes(id));
+      }
+      setSaveState(revision === revisionRef.current ? "saved" : "saving");
+    } catch {
+      setSaveState("error");
+      setSaveError("Your latest changes could not be saved. Please try Save now again.");
+    } finally {
+      savingRef.current = false;
+      if (revision !== revisionRef.current) void persist();
     }
-
-    if (removedRef.current.length) {
-      await supabase.from("tour_stops").delete().in("id", removedRef.current);
-      removedRef.current = [];
-    }
-
-    setSaveState(tourError ? "error" : "saved");
   };
 
   const queueSave = () => {
+    revisionRef.current += 1;
     if (timerRef.current !== null) window.clearTimeout(timerRef.current);
     setSaveState("saving");
     timerRef.current = window.setTimeout(() => {
@@ -194,11 +174,20 @@ const AdminTourEditor = () => {
     const next = { ...tourRef.current, [key]: value };
     tourRef.current = next;
     setTour(next);
+    if (key === "tour_date") {
+      const ordered = sortShowingStops(stopsRef.current, next.tour_date);
+      stopsRef.current = ordered;
+      setStops(ordered);
+    }
     queueSave();
   };
 
   const setStopField = <K extends keyof TourStop>(id: string, key: K, value: TourStop[K]) => {
-    const next = stopsRef.current.map((stop) => (stop.id === id ? { ...stop, [key]: value } : stop));
+    const updated = stopsRef.current.map((stop) => (stop.id === id ? {
+      ...stop, [key]: value, ...(key === "address" ? { lat: null, lng: null } : {}),
+    } : stop));
+    const next = key === "arrival_time" || key === "showing_date"
+      ? sortShowingStops(updated, tourRef.current?.tour_date ?? null) : updated;
     stopsRef.current = next;
     setStops(next);
     queueSave();
@@ -212,7 +201,7 @@ const AdminTourEditor = () => {
   };
 
   const removeStop = (id: string) => {
-    if (!id.startsWith("temp-")) removedRef.current.push(id);
+    removedRef.current.push(id);
     const next = stopsRef.current.filter((stop) => stop.id !== id);
     stopsRef.current = next;
     setStops(next);
@@ -231,19 +220,29 @@ const AdminTourEditor = () => {
   };
 
   const uploadPhoto = async (id: string, file: File) => {
-    const extension = file.name.split(".").pop() ?? "jpg";
-    const path = `tours/${crypto.randomUUID()}.${extension}`;
-    const { error } = await supabase.storage.from("listing-media").upload(path, file, {
-      contentType: file.type,
-    });
-
-    if (error) {
-      window.alert(error.message);
+    if (!["image/jpeg", "image/png", "image/webp", "image/avif"].includes(file.type) || file.size > 10 * 1024 * 1024) {
+      setSaveError("Choose a JPG, PNG, WebP, or AVIF photo under 10 MB.");
       return;
     }
-
+    setUploadingId(id);
+    const extension = file.type.split("/")[1];
+    const path = `tours/${crypto.randomUUID()}.${extension}`;
+    const { error } = await supabase.storage.from("listing-media").upload(path, file, { contentType: file.type });
+    setUploadingId(null);
+    if (error) { setSaveError("Photo upload failed. Please try again."); return; }
     const { data } = supabase.storage.from("listing-media").getPublicUrl(path);
     setStopField(id, "photo_url", data.publicUrl);
+  };
+
+  const locateStop = async (id: string, address: string) => {
+    if (!address.trim()) return;
+    const coords = await geocodeAddress(address);
+    const current = stopsRef.current.find(stop => stop.id === id);
+    if (!coords || current?.address !== address) return;
+    const next = stopsRef.current.map(stop => stop.id === id ? { ...stop, ...coords } : stop);
+    stopsRef.current = next;
+    setStops(next);
+    queueSave();
   };
 
   const copyLink = async () => {
@@ -295,14 +294,15 @@ const AdminTourEditor = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
       <div className="pt-32 pb-24">
-        <div className="container mx-auto px-6 max-w-[900px]">
+        <div className="container mx-auto px-6 max-w-[1120px]">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-10">
             <div>
-              <p className="text-minimal text-[#666666] mb-2 tracking-[0.2em]">ECHELON ADMIN</p>
+              <p className="text-minimal text-[#666666] mb-2 tracking-[0.2em]">ECHELON PROPERTY GROUP · ADMIN</p>
               <h1 className="text-4xl font-display font-normal text-architectural">{tour.buyer_name}</h1>
               <p className="mt-2 text-xs text-muted-foreground">/tour/{tour.slug}</p>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <button onClick={() => void persist()} className="text-minimal border border-foreground px-4 py-3">SAVE NOW</button>
               <span className="text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
                 {saveState === "saving" ? "Saving…" : saveState === "saved" ? "Saved" : saveState === "error" ? "Save failed" : ""}
               </span>
@@ -329,11 +329,15 @@ const AdminTourEditor = () => {
             </div>
           </div>
 
-          <section className="border border-[#D6D6D6] bg-white p-6 mb-10">
+          <Link to="/admin/tours" className="inline-block text-xs text-muted-foreground mb-6">← All buyer tours</Link>
+          {saveError && <p role="alert" className="mb-6 border border-border p-4 text-sm">{saveError}</p>}
+          <section className="border-y border-border bg-white py-7 mb-10">
+            <h2 className="text-2xl font-display mb-5">Tour details</h2>
             <div className="grid gap-5 md:grid-cols-2">
               <div>
                 <label className={labelClass}>Buyer name</label>
                 <input
+                  aria-label="Buyer name"
                   className={fieldClass}
                   value={tour.buyer_name}
                   onChange={(event) => setTourField("buyer_name", event.target.value)}
@@ -341,16 +345,12 @@ const AdminTourEditor = () => {
               </div>
               <div>
                 <label className={labelClass}>Tour date</label>
-                <input
-                  type="date"
-                  className={fieldClass}
-                  value={tour.tour_date ?? ""}
-                  onChange={(event) => setTourField("tour_date", event.target.value || null)}
-                />
+                <TourDatePicker label="Tour date" value={tour.tour_date} onChange={(value) => setTourField("tour_date", value)} />
               </div>
               <div>
                 <label className={labelClass}>City or area</label>
                 <input
+                  aria-label="City or area"
                   className={fieldClass}
                   value={tour.area ?? ""}
                   onChange={(event) => setTourField("area", event.target.value)}
@@ -359,6 +359,7 @@ const AdminTourEditor = () => {
               <div>
                 <label className={labelClass}>Co-agent name</label>
                 <input
+                  aria-label="Co-agent name"
                   className={fieldClass}
                   value={tour.co_agent_name ?? ""}
                   onChange={(event) => setTourField("co_agent_name", event.target.value)}
@@ -367,6 +368,7 @@ const AdminTourEditor = () => {
               <div>
                 <label className={labelClass}>Start location</label>
                 <input
+                  aria-label="Start location"
                   className={fieldClass}
                   value={tour.start_location ?? ""}
                   onChange={(event) => setTourField("start_location", event.target.value)}
@@ -374,16 +376,15 @@ const AdminTourEditor = () => {
               </div>
               <div>
                 <label className={labelClass}>Start time</label>
-                <input
-                  className={fieldClass}
-                  placeholder="9:45 AM"
-                  value={tour.start_time ?? ""}
-                  onChange={(event) => setTourField("start_time", event.target.value)}
-                />
+                <select aria-label="Start time" className={fieldClass} value={SHOWING_TIMES.includes(tour.start_time ?? "") ? tour.start_time! : ""} onChange={event => setTourField("start_time", event.target.value)}>
+                  <option value="">Select time</option>
+                  {SHOWING_TIMES.map(time => <option key={time}>{time}</option>)}
+                </select>
               </div>
               <div className="md:col-span-2">
                 <label className={labelClass}>Intro message to the buyer</label>
                 <textarea
+                  aria-label="Intro message to the buyer"
                   rows={4}
                   className={fieldClass}
                   value={tour.intro_message ?? ""}
@@ -407,30 +408,33 @@ const AdminTourEditor = () => {
           <section className="mb-12">
             <div className="flex items-center justify-between mb-5">
               <h2 className="text-2xl font-display text-architectural">
-                Stops <span className="text-sm text-muted-foreground">({stops.length})</span>
+                Properties <span className="text-sm text-muted-foreground">({stops.length})</span>
               </h2>
               <button onClick={addStop} className="text-minimal border border-foreground px-5 py-3 hover:bg-foreground hover:text-background transition-colors">
-                + ADD STOP
+                + ADD PROPERTY
               </button>
             </div>
 
-            <div className="space-y-4">
+            <p className="text-sm text-muted-foreground mb-6">Showing times sort your properties automatically. Drag the handle or use the arrows to adjust the order manually.</p>
+            <div className="space-y-8">
               {stops.map((stop, index) => (
                 <div
                   key={stop.id}
                   onDragOver={(event) => event.preventDefault()}
                   onDrop={() => dragIndex !== null && reorderStops(dragIndex, index)}
-                  className="border border-[#D6D6D6] bg-white"
+                  role="group"
+                  aria-label={`Property ${index + 1}`}
+                  className="border-t border-border bg-white pt-5"
                 >
                   <div
-                    draggable
-                    onDragStart={() => setDragIndex(index)}
-                    onDragEnd={() => setDragIndex(null)}
-                    className="flex cursor-grab items-center justify-between border-b border-[#D6D6D6] bg-[#F4F4F4] px-4 py-2.5"
+                    className="flex items-center justify-between mb-5"
                   >
-                    <span className="text-[11px] uppercase tracking-[0.18em] text-[#666666]">
-                      Stop {String(index + 1).padStart(2, "0")}
-                    </span>
+                    <div className="flex items-center gap-3">
+                      <span draggable onDragStart={() => setDragIndex(index)} onDragEnd={() => setDragIndex(null)} className="cursor-grab p-2" title="Drag to reorder"><GripVertical size={18} /></span>
+                      <h3 className="text-lg font-display">Property {String(index + 1).padStart(2, "0")}</h3>
+                      <button aria-label="Move property up" disabled={index === 0} onClick={() => reorderStops(index, index - 1)} className="p-2 disabled:opacity-25"><ArrowUp size={16} /></button>
+                      <button aria-label="Move property down" disabled={index === stops.length - 1} onClick={() => reorderStops(index, index + 1)} className="p-2 disabled:opacity-25"><ArrowDown size={16} /></button>
+                    </div>
                     <button
                       onClick={() => removeStop(stop.id)}
                       className="text-[11px] uppercase tracking-[0.16em] text-[#666666] hover:text-[#303030]"
@@ -439,28 +443,33 @@ const AdminTourEditor = () => {
                     </button>
                   </div>
 
-                  <div className="p-4 grid gap-4 md:grid-cols-2">
+                  <div className="grid gap-5 md:grid-cols-2">
                     <div className="md:col-span-2">
                       <label className={labelClass}>Address</label>
                       <input
+                  aria-label="Address"
                         className={fieldClass}
                         placeholder="123 Main St, Austin, TX"
                         value={stop.address}
                         onChange={(event) => setStopField(stop.id, "address", event.target.value)}
+                        onBlur={() => void locateStop(stop.id, stop.address)}
                       />
                     </div>
                     <div>
-                      <label className={labelClass}>Arrival time or window</label>
-                      <input
-                        className={fieldClass}
-                        placeholder="10:15 AM or 10:15-10:45 AM"
-                        value={stop.arrival_time ?? ""}
-                        onChange={(event) => setStopField(stop.id, "arrival_time", event.target.value)}
-                      />
+                      <label className={labelClass}>Showing date</label>
+                      <TourDatePicker label="Showing date" value={stop.showing_date || tour.tour_date} onChange={value => setStopField(stop.id, "showing_date", value)} />
+                    </div>
+                    <div>
+                      <label className={labelClass}>Showing start time</label>
+                      <select aria-label="Showing start time" className={fieldClass} value={SHOWING_TIMES.includes(stop.arrival_time ?? "") ? stop.arrival_time! : ""} onChange={event => setStopField(stop.id, "arrival_time", event.target.value)}>
+                        <option value="">Select time</option>
+                        {SHOWING_TIMES.map(time => <option key={time}>{time}</option>)}
+                      </select>
                     </div>
                     <div>
                       <label className={labelClass}>MLS number</label>
                       <input
+                  aria-label="MLS number"
                         className={fieldClass}
                         value={stop.mls_number ?? ""}
                         onChange={(event) => setStopField(stop.id, "mls_number", event.target.value)}
@@ -469,6 +478,7 @@ const AdminTourEditor = () => {
                     <div>
                       <label className={labelClass}>List price</label>
                       <input
+                  aria-label="List price"
                         className={fieldClass}
                         inputMode="numeric"
                         value={stop.list_price ?? ""}
@@ -479,6 +489,7 @@ const AdminTourEditor = () => {
                       <div>
                         <label className={labelClass}>Beds</label>
                         <input
+                  aria-label="Beds"
                           className={fieldClass}
                           inputMode="decimal"
                           value={stop.beds ?? ""}
@@ -488,6 +499,7 @@ const AdminTourEditor = () => {
                       <div>
                         <label className={labelClass}>Baths</label>
                         <input
+                  aria-label="Baths"
                           className={fieldClass}
                           inputMode="decimal"
                           value={stop.baths ?? ""}
@@ -497,6 +509,7 @@ const AdminTourEditor = () => {
                       <div>
                         <label className={labelClass}>Sq ft</label>
                         <input
+                  aria-label="Sq ft"
                           className={fieldClass}
                           inputMode="numeric"
                           value={stop.sqft ?? ""}
@@ -506,27 +519,25 @@ const AdminTourEditor = () => {
                     </div>
 
                     <div className="md:col-span-2">
-                      <label className={labelClass}>Main photo</label>
-                      <div className="flex items-center gap-4">
-                        {stop.photo_url && (
-                          <img src={stop.photo_url} alt="" className="h-20 w-28 object-cover border border-[#D6D6D6]" />
-                        )}
-                        <input
-                          type="file"
-                          accept="image/*"
-                          onChange={(event) => {
+                      <label className={labelClass}>Property photo</label>
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-5">
+                        {stop.photo_url ? <img src={stop.photo_url} alt={stop.address || "Property photo"} className="h-36 w-full sm:w-56 object-cover" /> : <div className="h-36 w-full sm:w-56 bg-secondary flex items-center justify-center"><ImagePlus size={28} strokeWidth={1} className="text-muted-foreground" /></div>}
+                        <label className="cursor-pointer text-sm border border-border px-5 py-3 text-center">
+                          {uploadingId === stop.id ? "Uploading…" : stop.photo_url ? "Replace photo" : "Upload photo"}
+                          <input aria-label="Property photo" type="file" accept="image/jpeg,image/png,image/webp,image/avif" disabled={uploadingId === stop.id} className="sr-only" onChange={event => {
                             const file = event.target.files?.[0];
                             if (file) void uploadPhoto(stop.id, file);
                             event.target.value = "";
-                          }}
-                          className="text-[13px] text-[#404040]"
-                        />
+                          }} />
+                        </label>
+                        <span className="text-xs text-muted-foreground">JPG, PNG, WebP or AVIF · Up to 10 MB</span>
                       </div>
                     </div>
 
                     <div>
                       <label className={labelClass}>Why I included it (buyer sees this)</label>
                       <textarea
+                  aria-label="Why I included it (buyer sees this)"
                         rows={3}
                         className={fieldClass}
                         value={stop.buyer_note ?? ""}
@@ -536,6 +547,7 @@ const AdminTourEditor = () => {
                     <div>
                       <label className={labelClass}>Private agent note (buyer never sees this)</label>
                       <textarea
+                  aria-label="Private agent note (buyer never sees this)"
                         rows={3}
                         className={fieldClass}
                         value={stop.agent_note ?? ""}
@@ -547,7 +559,7 @@ const AdminTourEditor = () => {
               ))}
 
               {stops.length === 0 && (
-                <p className="text-muted-foreground">No stops yet. Add the first home.</p>
+                <p className="text-muted-foreground">Add your first property to start planning the tour.</p>
               )}
             </div>
           </section>

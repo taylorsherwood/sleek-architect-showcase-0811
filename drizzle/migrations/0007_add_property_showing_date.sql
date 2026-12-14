@@ -1,0 +1,1 @@
+ALTER TABLE public.tour_stops ADD COLUMN showing_date date;

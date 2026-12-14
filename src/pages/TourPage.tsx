@@ -182,6 +182,7 @@ const TourPage = () => {
                         <h2 className="font-display text-xl leading-snug text-[#262626]">{stop.address}</h2>
                         <p className="mt-1 text-[11px] uppercase tracking-[0.16em] text-[#666666]">
                           {[
+                            stop.showing_date ? formatTourDate(stop.showing_date) : "",
                             stop.arrival_time,
                             stop.mls_number ? `MLS ${stop.mls_number}` : "",
                           ].filter(Boolean).join("  ·  ")}

@@ -50,6 +50,13 @@
       "when": 1797273480180,
       "tag": "0006_add_tour_stop_coordinates",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797274272056,
+      "tag": "0007_add_property_showing_date",
+      "breakpoints": true
     }
   ]
 }

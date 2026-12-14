@@ -24,6 +24,7 @@ export interface TourStop {
   display_order: number;
   address: string;
   arrival_time: string | null;
+  showing_date: string | null;
   list_price: number | null;
   beds: number | null;
   baths: number | null;

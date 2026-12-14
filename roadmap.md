@@ -223,3 +223,9 @@
 - [x] Hide the tours area behind the Client Portal button for signed-in admins only; verify desktop and phone.
 
 - [x] Add a visible Buyer Tours entry on /admin; verified signed in as the owner at 1052px that it opens Buyer Tours with New Tour visible.
+
+# Buyer tour editor refinement
+- [x] Replace the New Tour browser prompt with an inline form and move it before Archived.
+- [x] Refine property editing, photo uploads, notes, date selection, quarter-hour start times and automatic chronological sorting.
+- [x] Four scheduling tests pass; signed-in creation, real photo upload, notes, dates, automatic sorting, manual movement, reload persistence and phone overflow verified. Test tour and photo removed.
+- [x] Both time dropdowns offer 8:00 AM–8:00 PM inclusive in 15-minute increments; boundary tests and signed-in controls verified.

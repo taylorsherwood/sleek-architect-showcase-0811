@@ -10,6 +10,7 @@ const stopCopy = (stop: TourStop, tourId: string, order: number) => ({
   display_order: order,
   address: stop.address,
   arrival_time: stop.arrival_time,
+  showing_date: stop.showing_date,
   list_price: stop.list_price,
   beds: stop.beds,
   baths: stop.baths,
@@ -29,6 +30,10 @@ const AdminTours = () => {
   const [showArchived, setShowArchived] = useState(false);
   const [loadingData, setLoadingData] = useState(true);
   const [copied, setCopied] = useState<string | null>(null);
+  const [creating, setCreating] = useState(false);
+  const [buyerName, setBuyerName] = useState("");
+  const [createError, setCreateError] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
   const load = () => {
     supabase
@@ -46,9 +51,12 @@ const AdminTours = () => {
   }, [isAdmin]);
 
   const createTour = async () => {
-    const buyerName = window.prompt("Buyer name");
-    if (!buyerName || !buyerName.trim()) return;
-
+    if (!buyerName.trim() || buyerName.trim().length > 200) {
+      setCreateError("Enter a buyer name of 1 to 200 characters.");
+      return;
+    }
+    setSubmitting(true);
+    setCreateError("");
     const slug = await uniqueSlug(buyerName);
     const { data, error } = await supabase
       .from("tours")
@@ -57,7 +65,8 @@ const AdminTours = () => {
       .single();
 
     if (error) {
-      window.alert(error.message);
+      setCreateError("Could not create this tour. Please try again.");
+      setSubmitting(false);
       return;
     }
     navigate(`/admin/tours/${(data as Tour).id}`);
@@ -150,21 +159,21 @@ const AdminTours = () => {
         <div className="container mx-auto px-6">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-10">
             <div>
-              <p className="text-minimal text-[#666666] mb-2 tracking-[0.2em]">ECHELON ADMIN</p>
+              <p className="text-minimal text-[#666666] mb-2 tracking-[0.2em]">ECHELON PROPERTY GROUP · ADMIN</p>
               <h1 className="text-4xl font-display font-normal text-architectural">Buyer Tours</h1>
             </div>
             <div className="flex items-center gap-3">
+              <button
+                onClick={() => setCreating(true)}
+                className="text-minimal border border-foreground bg-foreground text-background px-5 py-3 hover:bg-background hover:text-foreground transition-colors"
+              >
+                NEW TOUR
+              </button>
               <button
                 onClick={() => setShowArchived((value) => !value)}
                 className="text-minimal border border-foreground px-5 py-3 hover:bg-foreground hover:text-background transition-colors"
               >
                 {showArchived ? "ACTIVE" : "ARCHIVED"}
-              </button>
-              <button
-                onClick={() => void createTour()}
-                className="text-minimal border border-foreground px-5 py-3 hover:bg-foreground hover:text-background transition-colors"
-              >
-                NEW TOUR
               </button>
               <button
                 onClick={signOut}
@@ -174,6 +183,20 @@ const AdminTours = () => {
               </button>
             </div>
           </div>
+
+          {creating && (
+            <form className="mb-10 border-y border-border py-7" onSubmit={(event) => { event.preventDefault(); void createTour(); }}>
+              <h2 className="font-display text-2xl mb-2">New buyer tour</h2>
+              <p className="text-sm text-muted-foreground mb-5">Name your tour, then add properties, photos, showing times, and notes.</p>
+              <label htmlFor="new-tour-buyer" className="block text-xs uppercase tracking-wider mb-2">Buyer name</label>
+              <div className="flex flex-col sm:flex-row gap-3 max-w-2xl">
+                <input id="new-tour-buyer" autoFocus required maxLength={200} value={buyerName} onChange={event => setBuyerName(event.target.value)} className="flex-1 min-w-0 border border-border px-4 py-3 bg-white text-foreground" placeholder="Buyer or tour name" />
+                <button disabled={submitting} className="border border-foreground bg-foreground text-background px-5 py-3 text-minimal disabled:opacity-50">{submitting ? "CREATING…" : "CREATE TOUR"}</button>
+                <button type="button" onClick={() => setCreating(false)} className="px-3 py-3 text-minimal">CANCEL</button>
+              </div>
+              {createError && <p role="alert" className="mt-3 text-sm">{createError}</p>}
+            </form>
+          )}
 
           {loadingData ? (
             <p className="text-muted-foreground">Loading…</p>

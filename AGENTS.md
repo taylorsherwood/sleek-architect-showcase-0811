@@ -35,3 +35,7 @@
 - Render the homepage neighborhood atlas as a native horizontal rail with landscape photos and unframed captions; auto-advance only while visible, pause for interaction or reduced motion, and retain manual controls and crawlable links so motion never blocks browsing.
 - Keep featured listings on the existing home-deck classes independently of the neighborhood atlas, rotating while partially visible with bounded pointer-interaction pauses, keyboard-card focus protection, reduced-motion support and manual controls; a stationary pointer or focused playback control must not prevent autoplay.
 - Scope the About brand story to its page stylesheet and reuse existing photography and the current About portrait; this keeps shared chrome and other headshots unchanged.
+
+- Keep quarter-hour options and chronological property ordering in the pure tourSchedule helper; admin scheduling controls and rule tests share this contract.
+- Serialize tour autosaves using stable property UUIDs and revision snapshots; save completion must not replace newer edits or hide stop-write failures.
+- Use the shared TourDatePicker for admin tour and property dates; property dates inherit the tour date when unset and survive duplication and buyer display.

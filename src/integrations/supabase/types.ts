@@ -756,6 +756,7 @@ export type Database = {
           lng: number | null
           mls_number: string | null
           photo_url: string | null
+          showing_date: string | null
           sqft: number | null
           tour_id: string
         }
@@ -775,6 +776,7 @@ export type Database = {
           lng?: number | null
           mls_number?: string | null
           photo_url?: string | null
+          showing_date?: string | null
           sqft?: number | null
           tour_id: string
         }
@@ -793,6 +795,7 @@ export type Database = {
           lng?: number | null
           mls_number?: string | null
           photo_url?: string | null
+          showing_date?: string | null
           sqft?: number | null
           tour_id?: string
         }

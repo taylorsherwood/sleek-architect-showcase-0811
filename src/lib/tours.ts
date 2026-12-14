@@ -1,4 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
+import { tourCopyDetails, tourStopCopies } from "./tourDuplication";
 
 export type TourStatus = "draft" | "published";
 
@@ -76,6 +77,17 @@ export const uniqueSlug = async (base: string): Promise<string> => {
 
 export const formatPrice = (value: number | null): string =>
   value == null ? "" : `$${Math.round(value).toLocaleString("en-US")}`;
+
+export async function duplicateBuyerTour(tour: Tour, stops: TourStop[]): Promise<Tour> {
+  const slug = await uniqueSlug(`${tour.slug}-copy`);
+  const { data: copy, error } = await supabase.from("tours").insert({ ...tourCopyDetails(tour), slug }).select("*").single();
+  if (error || !copy) throw error || new Error("Could not duplicate tour");
+  if (stops.length) {
+    const { error: stopError } = await supabase.from("tour_stops").insert(tourStopCopies(stops, copy.id));
+    if (stopError) { await supabase.from("tours").delete().eq("id", copy.id); throw stopError; }
+  }
+  return copy as Tour;
+}
 
 export const formatTourDate = (value: string | null): string => {
   if (!value) return "";

@@ -1868,22 +1868,9 @@ footer, section.bg-primary { background-color: #262626 !important; }
 /* Nav links: single animated underline only */
 nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important; }
 
-/* Buyer tour map */
-.tour-map-frame {
-  border: 1px solid #d6d6d6;
-  overflow: hidden;
-}
-.tour-map-pin {
-  width: 26px;
-  height: 26px;
-  border-radius: 9999px;
-  background: #e60000;
-  color: #ffffff;
-  font-family: "Engel Voelkers Text", sans-serif;
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 24px;
-  text-align: center;
-  border: 1px solid #ffffff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-}
+/* Buyer tour map: distinct itinerary markers, never sold-map dots. */
+.tour-map-frame { position:relative;border:1px solid hsl(var(--border));border-radius:8px;overflow:hidden; }
+.tour-map-pin { width:34px;height:34px;border-radius:50%;background:hsl(var(--primary));color:hsl(var(--primary-foreground)) !important;font-family:"Engel Voelkers Text",sans-serif;font-size:13px;font-weight:500;text-align:center;border:2px solid hsl(var(--primary-foreground));box-shadow:0 2px 8px hsl(var(--foreground) / .18);cursor:pointer; }
+.tour-map-pin.is-selected { background:hsl(var(--primary-foreground));color:hsl(var(--primary)) !important;border-color:hsl(var(--primary));box-shadow:0 0 0 4px hsl(var(--primary) / .18); }
+.tour-map-start { border-radius:6px;background:hsl(var(--primary-foreground));color:hsl(var(--primary)) !important;border-color:hsl(var(--primary)); }
+.tour-map-unavailable { position:absolute;bottom:30px;left:20px;right:20px;background:hsl(var(--background));padding:12px;font-size:12px; }

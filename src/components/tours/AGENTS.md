@@ -1,0 +1,3 @@
+- Render the same TourItinerary in public tours and the editor preview; preview feedback never writes, so draft checks cannot send buyer feedback.
+- Keep tour contact and action colors scoped in tour-itinerary.css using site tokens; shared footer guards must not turn charcoal actions into charcoal text.
+- Use only routing-service durations for drive labels; missing estimates remain explicitly unavailable rather than guessed.

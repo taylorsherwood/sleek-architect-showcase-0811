@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { trackEvent } from "@/lib/analytics";
+import { isTourWorkspace } from "@/lib/tourPresentation";
 
 /**
  * Mobile-only sticky action bar.
@@ -31,7 +32,7 @@ const MobileStickyActionBar = () => {
   const firedImpressionRef = useRef(false);
 
   const suppressedRoute =
-    SUPPRESSED_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+    isTourWorkspace(pathname) || SUPPRESSED_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
 
   // Reset reveal state + impression flag on every route change.
   useEffect(() => {

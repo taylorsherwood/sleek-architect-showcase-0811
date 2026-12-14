@@ -1,15 +1,17 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { Link, Navigate, useParams, useNavigate } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import Navigation from "@/components/Navigation";
 import TourDatePicker from "@/components/admin/TourDatePicker";
 import TourSharePreview from "@/components/admin/TourSharePreview";
+import TourItinerary from "@/components/tours/TourItinerary";
 import { tourShareUrl } from "@/lib/tourSharing";
 import { SHOWING_TIMES, sortShowingStops } from "@/lib/tourSchedule";
 import { ArrowUp, ArrowDown, GripVertical, ImagePlus } from "lucide-react";
 import {
   geocodeAddress,
+  duplicateBuyerTour,
   routeUrl,
   type Tour,
   type TourFeedback,
@@ -65,6 +67,7 @@ const labelClass = "block text-[10px] uppercase tracking-[0.18em] text-[#666666]
 
 const AdminTourEditor = () => {
   const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
   const { user, isAdmin, loading, signOut } = useAuth();
 
   const [tour, setTour] = useState<Tour | null>(null);
@@ -75,6 +78,9 @@ const AdminTourEditor = () => {
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [dragIndex, setDragIndex] = useState<number | null>(null);
   const [copied, setCopied] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [duplicating, setDuplicating] = useState(false);
+  const [routingRevision, setRoutingRevision] = useState(0);
 
   const tourRef = useRef<Tour | null>(null);
   const stopsRef = useRef<TourStop[]>([]);
@@ -87,6 +93,8 @@ const AdminTourEditor = () => {
 
   useEffect(() => {
     if (!id || !isAdmin) return;
+    setReady(false);
+    setMissing(false);
 
     (async () => {
       const { data: tourRow } = await supabase.from("tours").select("*").eq("id", id).maybeSingle();
@@ -152,6 +160,7 @@ const AdminTourEditor = () => {
         removedRef.current = removedRef.current.filter(id => !removed.includes(id));
       }
       setSaveState(revision === revisionRef.current ? "saved" : "saving");
+      if (revision === revisionRef.current) setRoutingRevision(revision);
     } catch {
       setSaveState("error");
       setSaveError("Your latest changes could not be saved. Please try Save now again.");
@@ -259,6 +268,14 @@ const AdminTourEditor = () => {
     }
   };
 
+  const duplicate = async () => {
+    if (!tourRef.current || duplicating) return;
+    setDuplicating(true);
+    try { const copy = await duplicateBuyerTour(tourRef.current, stopsRef.current); navigate(`/admin/tours/${copy.id}`); }
+    catch { setSaveError("The tour could not be duplicated. Please try again."); }
+    finally { setDuplicating(false); }
+  };
+
   if (loading) return <div className="min-h-screen bg-background" />;
   if (!user) return <Navigate to="/admin/login" replace />;
   if (!isAdmin) {
@@ -296,14 +313,17 @@ const AdminTourEditor = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
       <div className="pt-32 pb-24">
-        <div className="container mx-auto px-6 max-w-[1120px]">
+        <div className="container mx-auto px-6 max-w-[1560px]">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-10">
             <div>
               <p className="text-minimal text-[#666666] mb-2 tracking-[0.2em]">ECHELON PROPERTY GROUP · ADMIN</p>
               <h1 className="text-4xl font-display font-normal text-architectural">{tour.buyer_name}</h1>
               <p className="mt-2 text-xs text-muted-foreground">/tour/{tour.slug}</p>
+              <p className="mt-3 inline-flex items-center gap-2 text-xs uppercase tracking-[0.15em]"><span className="h-2 w-2 rounded-full bg-foreground" />{tour.status === "published" ? "Live" : "Draft"}{tour.archived ? " · Archived" : ""}</p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
+              <button onClick={() => setPreviewOpen(!previewOpen)} className="text-minimal border border-foreground px-4 py-3 lg:hidden">{previewOpen ? "HIDE BUYER PREVIEW" : "SHOW BUYER PREVIEW"}</button>
+              <button onClick={() => void duplicate()} disabled={duplicating} className="text-minimal border border-foreground px-4 py-3">{duplicating ? "DUPLICATING…" : "DUPLICATE TOUR"}</button>
               <button onClick={() => void persist()} className="text-minimal border border-foreground px-4 py-3">SAVE NOW</button>
               <span className="text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
                 {saveState === "saving" ? "Saving…" : saveState === "saved" ? "Saved" : saveState === "error" ? "Save failed" : ""}
@@ -335,6 +355,8 @@ const AdminTourEditor = () => {
 
           <Link to="/admin/tours" className="inline-block text-xs text-muted-foreground mb-6">← All buyer tours</Link>
           {saveError && <p role="alert" className="mb-6 border border-border p-4 text-sm">{saveError}</p>}
+          <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px] xl:grid-cols-[minmax(0,1fr)_420px]">
+          <div className="min-w-0">
           <TourSharePreview photo={stops[0]?.photo_url || null} count={stops.length} />
           <section className="border-y border-border bg-white py-7 mb-10">
             <h2 className="text-2xl font-display mb-5">Tour details</h2>
@@ -421,10 +443,17 @@ const AdminTourEditor = () => {
             </div>
 
             <p className="text-sm text-muted-foreground mb-6">Showing times sort your properties automatically. Drag the handle or use the arrows to adjust the order manually.</p>
+            <div className="mb-7 flex gap-3 overflow-x-auto pb-3" aria-label="Property reorder overview">
+              {stops.map((stop,index) => <button key={stop.id} draggable onDragStart={() => setDragIndex(index)} onDragEnd={() => setDragIndex(null)} onDragOver={event => event.preventDefault()} onDrop={() => dragIndex !== null && reorderStops(dragIndex,index)} onClick={() => document.getElementById(`admin-property-${stop.id}`)?.scrollIntoView({ behavior:"smooth",block:"start" })} className="w-36 shrink-0 border border-border bg-background text-left" aria-label={`Go to property ${index + 1}`}>
+                {stop.photo_url ? <img src={stop.photo_url} alt="" className="h-20 w-full object-cover" /> : <div className="flex h-20 items-center justify-center bg-secondary"><ImagePlus size={22} /></div>}
+                <span className="block px-3 pt-2 text-xs">{String(index + 1).padStart(2,"0")} · {stop.arrival_time || "Unscheduled"}</span><span className="block truncate px-3 pb-3 pt-1 text-[10px] text-muted-foreground">{stop.address || "Add address"}</span>
+              </button>)}
+            </div>
             <div className="space-y-8">
               {stops.map((stop, index) => (
                 <div
                   key={stop.id}
+                  id={`admin-property-${stop.id}`}
                   onDragOver={(event) => event.preventDefault()}
                   onDrop={() => dragIndex !== null && reorderStops(dragIndex, index)}
                   role="group"
@@ -600,6 +629,11 @@ const AdminTourEditor = () => {
               {feedback.length === 0 && <p className="bg-white p-4 text-muted-foreground">No feedback yet.</p>}
             </div>
           </section>
+          </div>
+          <aside className={`${previewOpen ? "order-first block" : "hidden"} min-w-0 lg:order-last lg:block`} aria-label="Live buyer preview">
+            <div className="lg:sticky lg:top-24"><h2 className="mb-2 font-display text-2xl">Live buyer preview</h2><p className="mb-4 text-xs text-muted-foreground">Changes appear as you edit. Buyer feedback is disabled here.</p><div className="max-h-[70vh] overflow-y-auto rounded-xl border border-border bg-background"><TourItinerary key={tour.id} tour={tour} stops={stops} preview routingRevision={routingRevision} /></div></div>
+          </aside>
+          </div>
         </div>
       </div>
     </div>

@@ -1,5 +1,6 @@
 import { lazy, Suspense } from "react";
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
+import { isTourWorkspace } from "@/lib/tourPresentation";
 import AliasRedirect from "@/components/AliasRedirect";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { chunkRetry } from "@/lib/chunkRetry";
@@ -108,6 +109,7 @@ if (typeof window !== "undefined") {
 }
 
 const AppRoutes = () => {
+  const { pathname } = useLocation();
   return (
     <>
       <ScrollToTop />
@@ -222,10 +224,10 @@ const AppRoutes = () => {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
-      <Suspense fallback={null}>
+      {!isTourWorkspace(pathname) && <Suspense fallback={null}>
         <FloatingContact />
         <ExitIntentModal />
-      </Suspense>
+      </Suspense>}
     </>
   );
 };

@@ -1,0 +1,2 @@
+- Verify any supplied caller token, read tours through that caller's RLS client, and accept only a tour UUID; derive coordinates from accessible rows so public routing cannot become an arbitrary paid API proxy.
+- Cache canonical route snapshots briefly and keep provider credentials in gateway headers; never expose private notes or accept arbitrary user-supplied addresses.

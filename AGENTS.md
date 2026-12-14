@@ -1,5 +1,6 @@
 # Project architecture
-- Generate explicit static /tour/<slug>/index.html sharing pages and compact photo composites only for published, non-archived tours at postbuild; use public Cloud access and sharing-only fields so previews never snapshot buyer names or notes, while normal tour details remain live.
+- Generate publish-time /tour/<slug>/index.html previews for published, non-archived tours using public sharing-only data; buyer names and notes stay out of snapshots.
+- Reuse TourItinerary for buyer pages and editor previews; fetch canonical directions through tour-directions to avoid arbitrary public Mapbox queries.
 - Opt Market Intelligence into its supplied semantic E&V inventory-chart palette through its presentation prop; keep other consumers and data calculations unchanged.
 - Reuse the homepage SellerTestimonials section at full container width on Search, outside its SEO text column, to keep review presentation synchronized and watermark-free.
 - Scope the compact RealScout advanced-search appearance to Search through its presentation prop; reuse the shared script loader and preserve other pages and mobile portal behavior.

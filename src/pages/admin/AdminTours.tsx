@@ -3,26 +3,8 @@ import { Link, Navigate, useNavigate } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import Navigation from "@/components/Navigation";
-import { formatTourDate, uniqueSlug, type Tour, type TourStop } from "@/lib/tours";
+import { formatTourDate, uniqueSlug, duplicateBuyerTour, type Tour, type TourStop } from "@/lib/tours";
 import { tourShareUrl } from "@/lib/tourSharing";
-
-const stopCopy = (stop: TourStop, tourId: string, order: number) => ({
-  tour_id: tourId,
-  display_order: order,
-  address: stop.address,
-  arrival_time: stop.arrival_time,
-  showing_date: stop.showing_date,
-  list_price: stop.list_price,
-  beds: stop.beds,
-  baths: stop.baths,
-  sqft: stop.sqft,
-  mls_number: stop.mls_number,
-  photo_url: stop.photo_url,
-  buyer_note: stop.buyer_note,
-  agent_note: stop.agent_note,
-  lat: stop.lat,
-  lng: stop.lng,
-});
 
 const AdminTours = () => {
   const { user, isAdmin, loading, signOut } = useAuth();
@@ -74,42 +56,12 @@ const AdminTours = () => {
   };
 
   const duplicateTour = async (tour: Tour) => {
-    const slug = await uniqueSlug(`${tour.slug}-copy`);
-    const { data: copy, error } = await supabase
-      .from("tours")
-      .insert({
-        slug,
-        buyer_name: tour.buyer_name,
-        tour_date: tour.tour_date,
-        area: tour.area,
-        start_location: tour.start_location,
-        start_time: tour.start_time,
-        co_agent_name: tour.co_agent_name,
-        intro_message: tour.intro_message,
-        status: "draft",
-        archived: false,
-      })
-      .select("*")
-      .single();
-
-    if (error || !copy) {
-      window.alert(error?.message ?? "Could not duplicate this tour.");
-      return;
-    }
-
-    const { data: stops } = await supabase
-      .from("tour_stops")
-      .select("*")
-      .eq("tour_id", tour.id)
-      .order("display_order", { ascending: true });
-
-    if (stops && stops.length) {
-      await supabase
-        .from("tour_stops")
-        .insert((stops as TourStop[]).map((stop, index) => stopCopy(stop, (copy as Tour).id, index)));
-    }
-
-    load();
+    try {
+      const { data: stops, error } = await supabase.from("tour_stops").select("*").eq("tour_id", tour.id).order("display_order");
+      if (error) throw error;
+      await duplicateBuyerTour(tour, (stops || []) as TourStop[]);
+      load();
+    } catch { window.alert("Could not duplicate this tour and its properties. Please try again."); }
   };
 
   const toggleArchive = async (tour: Tour) => {

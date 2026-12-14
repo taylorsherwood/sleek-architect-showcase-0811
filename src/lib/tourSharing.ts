@@ -1,5 +1,5 @@
 export const TOUR_SITE = "https://www.echelonpropertygroup.com";
-export const TOUR_SHARE_TITLE = "Your home tour with Echelon Property Group";
+export const TOUR_SHARE_TITLE = "Your home tour with \nEchelon Property Group";
 export const tourSharePath = (slug: string) => `/tour/${encodeURIComponent(slug)}/index.html`;
 export const tourShareUrl = (slug: string) => `${TOUR_SITE}${tourSharePath(slug)}`;
 export const tourShareImageUrl = (slug: string) => `${TOUR_SITE}/tour/${encodeURIComponent(slug)}/share.jpg`;

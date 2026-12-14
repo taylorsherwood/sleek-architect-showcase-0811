@@ -42,12 +42,12 @@ Deno.serve(async req => {
       if (data.user) db = createClient(url, key, { global: { headers: { Authorization: authorization } }, auth: { persistSession: false } });
     }
     // RLS permits public published tours and admin drafts. Never accept arbitrary coordinates or addresses.
-    const { data: tour, error } = await db.from("tours").select("id,start_location,archived").eq("id", parsed.data.tourId).maybeSingle();
+    const { data: tour, error } = await db.from("tours").select("id,archived").eq("id", parsed.data.tourId).maybeSingle();
     if (error || !tour || tour.archived) return respond({ error: "Tour not available" }, 404);
     const { data: rows, error: stopsError } = await db.from("tour_stops").select("id,address,display_order,lat,lng").eq("tour_id", tour.id).order("display_order").order("id").limit(26);
     if (stopsError) return respond({ error: "Could not load tour stops" }, 500);
-    if ((rows?.length || 0) > 24) return respond({ error: "Driving estimates support up to 24 stops plus a starting location" }, 422);
-    const cacheKey = JSON.stringify([tour.id, tour.start_location, rows]);
+    if ((rows?.length || 0) > 24) return respond({ error: "Driving estimates support up to 24 showing stops" }, 422);
+    const cacheKey = JSON.stringify(["showings-only", tour.id, rows]);
     const cached = cache.get(cacheKey);
     if (cached && cached.expires > Date.now()) return respond(cached.value);
     const stops: { id: string; lat: number; lng: number }[] = [];
@@ -55,8 +55,7 @@ Deno.serve(async req => {
       const point = stop.lat != null && stop.lng != null ? { lat: stop.lat, lng: stop.lng } : await locate(stop.address);
       if (point) stops.push({ id: stop.id, ...point });
     }
-    const start = tour.start_location ? await locate(tour.start_location) : null;
-    const points = [...(start ? [{ id: "start", ...start }] : []), ...stops];
+    const points = stops;
     let geometry = null;
     const drives: { from: string; to: string; seconds: number }[] = [];
     if (points.length >= 2) {
@@ -71,7 +70,7 @@ Deno.serve(async req => {
         }
       }
     }
-    const value = { stops, start, geometry, drives, unlocated: (rows?.length || 0) - stops.length };
+    const value = { stops, geometry, drives, unlocated: (rows?.length || 0) - stops.length };
     if (cache.size >= 100) cache.delete(cache.keys().next().value!);
     cache.set(cacheKey, { expires: Date.now() + 300000, value });
     return respond(value);

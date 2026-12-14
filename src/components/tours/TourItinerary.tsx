@@ -10,7 +10,7 @@ import taylorPortrait from "@/assets/sell-taylor-portrait.webp.asset.json";
 import "./tour-itinerary.css";
 
 type Reaction = "love" | "pass";
-export interface TourRouting { stops: { id: string; lat: number; lng: number }[]; start: { lat: number; lng: number } | null; geometry: { type: "LineString"; coordinates: number[][] } | null; drives: { from: string; to: string; seconds: number }[]; unlocated?: number }
+export interface TourRouting { stops: { id: string; lat: number; lng: number }[]; geometry: { type: "LineString"; coordinates: number[][] } | null; drives: { from: string; to: string; seconds: number }[]; unlocated?: number }
 
 export default function TourItinerary({ tour, stops, preview = false, routingRevision = 0 }: { tour: Tour; stops: TourStop[]; preview?: boolean; routingRevision?: number }) {
   const [selectedId, setSelectedId] = useState(stops[0]?.id || "");
@@ -61,7 +61,7 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
       {stops.length > 0 && <section className="tour-day" aria-label="Day at a glance"><div className="tour-section-title"><h2>Day at a glance</h2><span>{tour.start_time || "Your showing itinerary"}</span></div>
         <div className="tour-timeline">{stops.map((stop,index) => <button key={stop.id} onClick={() => jump(stop.id)} aria-label={`Jump to stop ${index + 1}: ${streetName(stop.address)}`} aria-pressed={selectedId === stop.id}><span className="tour-stop-number">{index + 1}</span><span><strong>{stop.arrival_time || "Time to be confirmed"}</strong><span>{streetName(stop.address) || "Property details to come"}</span></span></button>)}</div>
       </section>}
-      {mapStops.length > 0 && <section className="tour-route-section" aria-label="Tour route"><div className="tour-section-title"><h2>Your route</h2><a href={routeUrl(stops, tour.start_location)} target="_blank" rel="noopener noreferrer">Open full route <ArrowUpRight size={14} /></a></div><TourStopsMap stops={mapStops} height={320} selectedId={selectedId} onSelect={jump} start={routeQuery.data?.start} geometry={routeQuery.data?.geometry} /><p className="tour-route-caption">{tour.start_location ? `Start: ${tour.start_location}. ` : ""}Select a numbered stop to view its details.{routeQuery.isError ? " Driving estimates are temporarily unavailable; use Maps for current directions." : ""}{routeQuery.data?.unlocated ? " Some addresses could not be located. Use each property's directions link." : ""}</p></section>}
+      {mapStops.length > 0 && <section className="tour-route-section" aria-label="Tour route"><div className="tour-section-title"><h2>Your route</h2><a href={routeUrl(stops, tour.start_location)} target="_blank" rel="noopener noreferrer">Open full route <ArrowUpRight size={14} /></a></div><TourStopsMap stops={mapStops} height={320} selectedId={selectedId} onSelect={jump} geometry={routeQuery.data?.geometry} /><p className="tour-route-caption">Select a numbered stop to view its details.{routeQuery.isError ? " Driving estimates are temporarily unavailable; use Maps for current directions." : ""}{routeQuery.data?.unlocated ? " Some addresses could not be located. Use each property's directions link." : ""}</p></section>}
       <section className="tour-stops" aria-label="Tour properties">
         {stops.map((stop,index) => {
           const duration = driveLabel(routeQuery.data?.drives.find(d => d.from === stop.id && d.to === stops[index + 1]?.id)?.seconds);

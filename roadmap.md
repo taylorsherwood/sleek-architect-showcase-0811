@@ -244,3 +244,7 @@
 - [x] Add the same buyer-page live preview beside the editor, property thumbnail overview, Duplicate Tour and explicit Draft/Live status.
 - [x] Verify itinerary, map selection, popup suppression, editor changes, feedback, and mobile layout.
 - [x] Connect Mapbox and verify real driving durations and road-following geometry, with canonical public-tour access only.
+
+# Showings-only tour map
+- [x] Remove the starting marker and starting route leg; fit the buyer and editor maps to showing properties only.
+- [x] Verify both maps and preserve external full-route directions.

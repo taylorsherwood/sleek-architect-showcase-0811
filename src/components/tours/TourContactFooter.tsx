@@ -23,7 +23,7 @@ export default function TourContactFooter() {
     </div>
     <div className="tour-contact-legal">
       <Link to="/" aria-label="Echelon Property Group home" className="tour-contact-villa"><img src={evVilla.url} alt="Engel & Völkers" title="Brokered by Engel & Völkers Austin" loading="lazy" decoding="async" /></Link>
-      <div><a href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0" target="_blank" rel="noopener noreferrer">Information About Brokerage Services (IABS)</a><a href="https://tinyurl.com/3mcfufa8" target="_blank" rel="noopener noreferrer">TREC Consumer Protection Notice</a><p>© {new Date().getFullYear()} Echelon Property Group</p></div>
+      <div><a href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0" target="_blank" rel="noopener noreferrer">Information About Brokerage Services (IABS)</a><a href="https://tinyurl.com/3mcfufa8" target="_blank" rel="noopener noreferrer">TREC Consumer Protection Notice</a><p>Each brokerage is independently owned and operated.</p></div>
     </div>
   </footer>;
 }

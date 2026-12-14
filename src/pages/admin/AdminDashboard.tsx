@@ -114,6 +114,19 @@ const AdminDashboard = () => {
             </div>
           </div>
 
+          <section aria-labelledby="buyer-tours-heading" className="mb-12 border-y border-border py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            <div>
+              <h2 id="buyer-tours-heading" className="text-2xl font-display text-architectural mb-2">Buyer Tours</h2>
+              <p className="text-sm text-muted-foreground">Create buyer tours, organize property stops, and share a private tour link.</p>
+            </div>
+            <Link
+              to="/admin/tours"
+              className="text-minimal border border-foreground px-6 py-3 hover:bg-foreground hover:text-background transition-colors text-center shrink-0"
+            >
+              MANAGE BUYER TOURS
+            </Link>
+          </section>
+
           {loadingData ? (
             <p className="text-muted-foreground">Loading…</p>
           ) : (

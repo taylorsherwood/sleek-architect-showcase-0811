@@ -221,3 +221,5 @@
 - [x] Build the admin tours list (new, duplicate, archive, delete, copy link) and the tour editor (autosave, drag reorder, photo upload, publish).
 - [x] Build the public buyer tour page at /tour/<slug> with the numbered map, stop cards, directions, buyer feedback, and noindex.
 - [x] Hide the tours area behind the Client Portal button for signed-in admins only; verify desktop and phone.
+
+- [x] Add a visible Buyer Tours entry on /admin; verified signed in as the owner at 1052px that it opens Buyer Tours with New Tour visible.

@@ -1,5 +1,5 @@
 .tour-page-header { display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1060px;margin:auto;padding:22px 28px;background:hsl(var(--background)); }
-.tour-page-header img { width:230px;height:auto; }
+.tour-page-header img { width:176px;height:auto; }
 .tour-page-header > span { font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:hsl(var(--muted-foreground)); }
 .tour-itinerary { --tour-paper: var(--background); --tour-ink: var(--foreground); --tour-surface: var(--secondary); --tour-muted: var(--muted-foreground); --tour-rule: var(--border); background: hsl(var(--tour-surface)); color: hsl(var(--tour-ink)); font-family: "Engel Voelkers Text", sans-serif; }
 .tour-itinerary h1,.tour-itinerary h2 { font-family:"Engel Voelkers Head",serif; font-weight:400; }
@@ -79,9 +79,9 @@
 .tour-itinerary .tour-contact-footer .tour-button-outline-light:hover { background:hsl(var(--primary-foreground));color:hsl(var(--primary)) !important; }
 .tour-contact-copy address { font-style:normal;font-size:12px;line-height:1.8;margin:25px 0; }
 .tour-contact-social { display:flex;flex-wrap:wrap;gap:20px; }
-.tour-contact-legal { display:flex;justify-content:space-between;gap:30px;align-items:center;max-width:900px;margin:44px auto 0;border-top:1px solid hsl(var(--primary-foreground) / .25);padding-top:25px; }
-.tour-contact-legal img { width:230px;height:auto;filter:brightness(0) invert(1); }
-.tour-contact-legal > div { display:grid;gap:10px;font-size:10px;line-height:1.6; }
+.tour-contact-legal { display:flex;flex-direction:column;justify-content:center;gap:26px;align-items:center;max-width:900px;margin:44px auto 0;border-top:1px solid hsl(var(--primary-foreground) / .25);padding-top:30px;text-align:center; }
+.tour-contact-legal img { width:150px;height:auto; }
+.tour-contact-legal > div { display:grid;gap:10px;font-size:10px;line-height:1.6;justify-items:center; }
 .tour-itinerary .tour-contact-footer :is(h2,p,address,a,span) { color:inherit; }
 .tour-mobile-actions { display:none; }
 .tour-itinerary-preview { font-size:13px; }
@@ -93,14 +93,14 @@
 .tour-itinerary-preview .tour-contact-grid { grid-template-columns:1fr;gap:25px; }
 .tour-itinerary-preview .tour-contact-portrait img { max-width:180px; }
 .tour-itinerary-preview .tour-contact-footer { padding:35px 20px; }
-.tour-itinerary-preview .tour-contact-legal { flex-direction:column;align-items:flex-start; }
+.tour-itinerary-preview .tour-contact-legal { align-items:center; }
 @media (prefers-reduced-motion:no-preference) { .tour-stop-card { animation:tour-fade .45s ease both; } @supports(animation-timeline:view()) { .tour-stop-card { animation-timeline:view();animation-range:entry 0% entry 18%; } } @keyframes tour-fade { from { opacity:0;transform:translateY(8px); } to { opacity:1;transform:translateY(0); } } }
 @media(max-width:640px) {
  .tour-hero { min-height:420px; }.tour-hero-copy { padding:65px 22px 80px !important; }.tour-hero-copy h1 { font-size:40px; }.tour-hero-details { font-size:12px; }
  .tour-content { padding:0 16px 42px; }.tour-intro { gap:15px;padding:28px 4px; }.tour-intro img { width:50px;height:50px; }.tour-intro p:not(.tour-eyebrow) { font-size:14px; }
  .tour-section-title h2 { font-size:24px; }.tour-timeline button { flex-basis:200px; }.tour-stop-photo { aspect-ratio:4/3; }.tour-stop-body { padding:24px 20px; }.tour-stop-photo-label { left:14px;right:14px;bottom:14px;gap:10px; }.tour-stop-badge { width:40px;height:40px; }.tour-stop-photo-label > span:last-child { font-size:11px;padding:8px 10px; }
  .tour-spec-row span { font-size:12px;padding:0 9px; }.tour-drive { flex-wrap:wrap;padding:23px 0; }.tour-drive small { display:none; }
- .tour-itinerary .tour-contact-footer { padding:42px 24px 115px; }.tour-contact-grid { grid-template-columns:1fr;gap:28px; }.tour-contact-portrait img { max-width:210px;aspect-ratio:4/5; }.tour-contact-copy h2 { font-size:36px; }.tour-contact-legal { flex-direction:column;align-items:flex-start; }.tour-contact-links a { font-size:12px; }
+ .tour-itinerary .tour-contact-footer { padding:42px 24px 115px; }.tour-contact-grid { grid-template-columns:1fr;gap:28px; }.tour-contact-portrait img { max-width:210px;aspect-ratio:4/5; }.tour-contact-copy h2 { font-size:36px; }.tour-contact-legal { align-items:center; }.tour-contact-links a { font-size:12px; }
  .tour-itinerary .tour-mobile-actions { display:grid;grid-template-columns:1fr 1fr 1.25fr;position:fixed;z-index:45;bottom:0;left:0;right:0;background:hsl(var(--primary));color:hsl(var(--primary-foreground));border-top:1px solid hsl(var(--primary-foreground) / .25);padding-bottom:env(safe-area-inset-bottom,0px); }
  .tour-itinerary .tour-mobile-actions a { display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;min-height:66px;font-size:10px;color:hsl(var(--primary-foreground)) !important; }
 }

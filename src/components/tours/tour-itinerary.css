@@ -80,7 +80,7 @@
 .tour-contact-copy address { font-style:normal;font-size:12px;line-height:1.8;margin:25px 0; }
 .tour-contact-social { display:flex;flex-wrap:wrap;gap:20px; }
 .tour-contact-legal { display:flex;flex-direction:column;justify-content:center;gap:26px;align-items:center;max-width:900px;margin:44px auto 0;border-top:1px solid hsl(var(--primary-foreground) / .25);padding-top:30px;text-align:center; }
-.tour-contact-legal img { width:150px;height:auto; }
+.tour-contact-legal img { width:75px;height:auto; }
 .tour-contact-legal > div { display:grid;gap:10px;font-size:10px;line-height:1.6;justify-items:center; }
 .tour-itinerary .tour-contact-footer :is(h2,p,address,a,span) { color:inherit; }
 .tour-mobile-actions { display:none; }

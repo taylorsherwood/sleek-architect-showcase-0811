@@ -36,6 +36,20 @@
       "when": 1796331020437,
       "tag": "0004_has_role_caller_only",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797273453106,
+      "tag": "0005_create_buyer_tours",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797273480180,
+      "tag": "0006_add_tour_stop_coordinates",
+      "breakpoints": true
     }
   ]
 }

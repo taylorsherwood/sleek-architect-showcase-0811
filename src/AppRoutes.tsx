@@ -75,6 +75,9 @@ const CommunityReportPage = lazy(chunkRetry(() => import("@/pages/CommunityRepor
 const AdminLogin = lazy(chunkRetry(() => import("@/pages/admin/AdminLogin")));
 const AdminDashboard = lazy(chunkRetry(() => import("@/pages/admin/AdminDashboard")));
 const AdminCommunityEditor = lazy(chunkRetry(() => import("@/pages/admin/AdminCommunityEditor")));
+const AdminTours = lazy(chunkRetry(() => import("@/pages/admin/AdminTours")));
+const AdminTourEditor = lazy(chunkRetry(() => import("@/pages/admin/AdminTourEditor")));
+const TourPage = lazy(chunkRetry(() => import("@/pages/TourPage")));
 const OAuthConsent = lazy(chunkRetry(() => import("@/pages/OAuthConsent")));
 const Reviews = lazy(chunkRetry(() => import("@/pages/Reviews")));
 const TaylorSherwood = lazy(chunkRetry(() => import("@/pages/TaylorSherwood")));
@@ -208,6 +211,9 @@ const AppRoutes = () => {
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/admin/communities/:slug" element={<AdminCommunityEditor />} />
+          <Route path="/admin/tours" element={<AdminTours />} />
+          <Route path="/admin/tours/:id" element={<AdminTourEditor />} />
+          <Route path="/tour/:slug" element={<TourPage />} />
           <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
           <Route path="/market-intelligence" element={<MarketIntelligence />} />
           <Route path="/reviews" element={<Reviews />} />

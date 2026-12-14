@@ -1867,3 +1867,23 @@ footer, section.bg-primary { background-color: #262626 !important; }
 
 /* Nav links: single animated underline only */
 nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important; }
+
+/* Buyer tour map */
+.tour-map-frame {
+  border: 1px solid #d6d6d6;
+  overflow: hidden;
+}
+.tour-map-pin {
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #e60000;
+  color: #ffffff;
+  font-family: "Engel Voelkers Text", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+  border: 1px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}

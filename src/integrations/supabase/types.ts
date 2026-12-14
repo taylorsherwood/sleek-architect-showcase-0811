@@ -697,6 +697,164 @@ export type Database = {
           },
         ]
       }
+      tour_feedback: {
+        Row: {
+          comment: string | null
+          created_at: string
+          id: string
+          reaction: string
+          stop_id: string | null
+          tour_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          comment?: string | null
+          created_at?: string
+          id?: string
+          reaction: string
+          stop_id?: string | null
+          tour_id: string
+        }
+        Update: {
+          comment?: string | null
+          created_at?: string
+          id?: string
+          reaction?: string
+          stop_id?: string | null
+          tour_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "tour_feedback_stop_id_fkey"
+            columns: ["stop_id"]
+            isOneToOne: false
+            referencedRelation: "tour_stops"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "tour_feedback_tour_id_fkey"
+            columns: ["tour_id"]
+            isOneToOne: false
+            referencedRelation: "tours"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      tour_stops: {
+        Row: {
+          address: string
+          agent_note: string | null
+          arrival_time: string | null
+          baths: number | null
+          beds: number | null
+          buyer_note: string | null
+          created_at: string
+          display_order: number
+          id: string
+          lat: number | null
+          list_price: number | null
+          lng: number | null
+          mls_number: string | null
+          photo_url: string | null
+          sqft: number | null
+          tour_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          address: string
+          agent_note?: string | null
+          arrival_time?: string | null
+          baths?: number | null
+          beds?: number | null
+          buyer_note?: string | null
+          created_at?: string
+          display_order?: number
+          id?: string
+          lat?: number | null
+          list_price?: number | null
+          lng?: number | null
+          mls_number?: string | null
+          photo_url?: string | null
+          sqft?: number | null
+          tour_id: string
+        }
+        Update: {
+          address?: string
+          agent_note?: string | null
+          arrival_time?: string | null
+          baths?: number | null
+          beds?: number | null
+          buyer_note?: string | null
+          created_at?: string
+          display_order?: number
+          id?: string
+          lat?: number | null
+          list_price?: number | null
+          lng?: number | null
+          mls_number?: string | null
+          photo_url?: string | null
+          sqft?: number | null
+          tour_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "tour_stops_tour_id_fkey"
+            columns: ["tour_id"]
+            isOneToOne: false
+            referencedRelation: "tours"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      tours: {
+        Row: {
+          archived: boolean
+          area: string | null
+          buyer_name: string
+          co_agent_name: string | null
+          created_at: string
+          id: string
+          intro_message: string | null
+          slug: string
+          start_location: string | null
+          start_time: string | null
+          status: Database["public"]["Enums"]["app_tour_status"]
+          tour_date: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          archived?: boolean
+          area?: string | null
+          buyer_name: string
+          co_agent_name?: string | null
+          created_at?: string
+          id?: string
+          intro_message?: string | null
+          slug: string
+          start_location?: string | null
+          start_time?: string | null
+          status?: Database["public"]["Enums"]["app_tour_status"]
+          tour_date?: string | null
+          updated_at?: string
+        }
+        Update: {
+          archived?: boolean
+          area?: string | null
+          buyer_name?: string
+          co_agent_name?: string | null
+          created_at?: string
+          id?: string
+          intro_message?: string | null
+          slug?: string
+          start_location?: string | null
+          start_time?: string | null
+          status?: Database["public"]["Enums"]["app_tour_status"]
+          tour_date?: string | null
+          updated_at?: string
+        }
+        Relationships: []
+      }
       user_roles: {
         Row: {
           created_at: string
@@ -867,6 +1025,7 @@ export type Database = {
     }
     Enums: {
       app_role: "admin"
+      app_tour_status: "draft" | "published"
       lead_zapier_status: "pending" | "sent" | "failed" | "blocked"
     }
     CompositeTypes: {
@@ -996,6 +1155,7 @@ export const Constants = {
   public: {
     Enums: {
       app_role: ["admin"],
+      app_tour_status: ["draft", "published"],
       lead_zapier_status: ["pending", "sent", "failed", "blocked"],
     },
   },

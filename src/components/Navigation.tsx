@@ -1,5 +1,6 @@
-import { useState, useEffect, useRef, useLayoutEffect } from "react";
+import { useState, useEffect, useRef, useLayoutEffect, type CSSProperties, type MouseEvent as ReactMouseEvent } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowUpRight, Menu, Minus, Plus, X } from "lucide-react";
@@ -51,6 +52,7 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const closeTimer = useRef<number | null>(null);
   const location = useLocation();
+  const { isAdmin } = useAuth();
 
   const cancelClose = () => {
     if (closeTimer.current !== null) {
@@ -301,6 +303,11 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
                 </ul>
                 <div className="editorial-menu-footer">
                   <span>Austin, Texas</span>
+                  {isAdmin && (
+                    <Button variant="ghost" asChild className="editorial-menu-portal">
+                      <Link to="/admin/tours" onClick={() => setIsMenuOpen(false)}>Buyer Tours<ArrowUpRight size={16} strokeWidth={1} /></Link>
+                    </Button>
+                  )}
                   <Button variant="ghost" asChild className="editorial-menu-portal">
                     <a href="https://portal.echelonpropertygroup.com/login" target="_blank" rel="noopener noreferrer nofollow">Client Portal<ArrowUpRight size={16} strokeWidth={1} /></a>
                   </Button>
@@ -532,43 +539,103 @@ const DesktopDropdown = ({
 /* --------------------------------------------------------------------------
  * Client Portal CTA
  * ------------------------------------------------------------------------ */
-const ClientPortalButton = () => (
-  <a
-    href="https://portal.echelonpropertygroup.com/login"
-    target="_blank"
-    rel="noopener noreferrer nofollow"
-    className="client-portal-btn inline-flex items-center justify-center"
-    style={{
-      height: "40px",
-      padding: "0 18px",
-      borderRadius: "8px",
-      border: `1px solid ${BRONZE}`,
-      background: IVORY,
-      color: CHARCOAL,
-      fontFamily: '"Engel Voelkers Text", sans-serif',
-      fontSize: "13px",
-      fontWeight: 500,
-      letterSpacing: "0.04em",
-      lineHeight: 1,
-      whiteSpace: "nowrap",
-      textTransform: "none",
-      transition:
-        "background 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease",
-      boxShadow: "0 1px 2px rgba(0, 0, 0,0.04)",
-    }}
-    onMouseEnter={(e) => {
-      e.currentTarget.style.background = BRONZE;
-      e.currentTarget.style.color = "#ffffff";
-      e.currentTarget.style.boxShadow = "0 6px 18px -6px rgba(48, 48, 48,0.55)";
-    }}
-    onMouseLeave={(e) => {
-      e.currentTarget.style.background = IVORY;
-      e.currentTarget.style.color = CHARCOAL;
-      e.currentTarget.style.boxShadow = "0 1px 2px rgba(0, 0, 0,0.04)";
-    }}
-  >
-    Client Portal
-  </a>
-);
+const PORTAL_URL = "https://portal.echelonpropertygroup.com/login";
+
+const portalStyle: CSSProperties = {
+  height: "40px",
+  padding: "0 18px",
+  borderRadius: "8px",
+  border: `1px solid ${BRONZE}`,
+  background: IVORY,
+  color: CHARCOAL,
+  fontFamily: '"Engel Voelkers Text", sans-serif',
+  fontSize: "13px",
+  fontWeight: 500,
+  letterSpacing: "0.04em",
+  lineHeight: 1,
+  whiteSpace: "nowrap",
+  textTransform: "none",
+  transition:
+    "background 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease",
+  boxShadow: "0 1px 2px rgba(0, 0, 0,0.04)",
+};
+
+const portalHoverIn = (event: ReactMouseEvent<HTMLElement>) => {
+  event.currentTarget.style.background = BRONZE;
+  event.currentTarget.style.color = "#ffffff";
+  event.currentTarget.style.boxShadow = "0 6px 18px -6px rgba(48, 48, 48,0.55)";
+};
+
+const portalHoverOut = (event: ReactMouseEvent<HTMLElement>) => {
+  event.currentTarget.style.background = IVORY;
+  event.currentTarget.style.color = CHARCOAL;
+  event.currentTarget.style.boxShadow = "0 1px 2px rgba(0, 0, 0,0.04)";
+};
+
+const ClientPortalButton = () => {
+  const { isAdmin } = useAuth();
+  const [open, setOpen] = useState(false);
+  const wrapRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (event: MouseEvent) => {
+      if (wrapRef.current && !wrapRef.current.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    return () => document.removeEventListener("mousedown", onPointerDown);
+  }, [open]);
+
+  if (!isAdmin) {
+    return (
+      <a
+        href={PORTAL_URL}
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        className="client-portal-btn inline-flex items-center justify-center"
+        style={portalStyle}
+        onMouseEnter={portalHoverIn}
+        onMouseLeave={portalHoverOut}
+      >
+        Client Portal
+      </a>
+    );
+  }
+
+  return (
+    <div ref={wrapRef} className="relative">
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((value) => !value)}
+        className="client-portal-btn inline-flex items-center justify-center"
+        style={portalStyle}
+        onMouseEnter={portalHoverIn}
+        onMouseLeave={portalHoverOut}
+      >
+        Client Portal
+      </button>
+      {open && (
+        <div className="absolute right-0 top-[46px] z-50 w-[220px] border border-[#D6D6D6] bg-white shadow-[0_18px_40px_-18px_rgba(0,0,0,0.35)]">
+          <a
+            href={PORTAL_URL}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
+            className="block px-5 py-3 text-[13px] text-[#303030] hover:bg-[#F4F4F4]"
+          >
+            Client Portal
+          </a>
+          <Link
+            to="/admin/tours"
+            onClick={() => setOpen(false)}
+            className="block border-t border-[#D6D6D6] px-5 py-3 text-[13px] text-[#303030] hover:bg-[#F4F4F4]"
+          >
+            Buyer Tours
+          </Link>
+        </div>
+      )}
+    </div>
+  );
+};
 
 export default Navigation;

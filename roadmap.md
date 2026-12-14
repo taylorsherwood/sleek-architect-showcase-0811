@@ -215,3 +215,9 @@
 # Texas HOA laws guide
 - [x] Publish the supplied Texas HOA guide and cover with tables, FAQs, sources, disclaimer, consultation CTA, and Greater Austin market slider.
 - [x] Add contextual backlinks from related articles and community pages, refresh the sitemap, and verify desktop and phone rendering.
+
+# Buyer tours
+- [x] Create the tours, stops, and buyer feedback tables with admin-only editing and public read of published tours only.
+- [x] Build the admin tours list (new, duplicate, archive, delete, copy link) and the tour editor (autosave, drag reorder, photo upload, publish).
+- [x] Build the public buyer tour page at /tour/<slug> with the numbered map, stop cards, directions, buyer feedback, and noindex.
+- [x] Hide the tours area behind the Client Portal button for signed-in admins only; verify desktop and phone.

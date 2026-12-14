@@ -235,3 +235,12 @@
 - [x] Update both copy-link controls and show the preview and publishing instructions in the editor.
 - [x] Verify metadata, image output for the real tour, tour alias, and signed-in preview; nine tests pass.
 - [ ] Live iMessage verification waits on website publication and sharing the link from Messages; Apple controls the final presentation and caching.
+
+# Buyer itinerary and editor polish
+- [ ] Suppress all site-wide lead popups and unrelated action bars on tour and admin pages.
+- [ ] Add cover photo, advisor intro, timeline, refined stop cards, feedback and mobile tour actions.
+- [ ] Give the tour map numbered charcoal markers, selection sync, a start marker and ordered connection line.
+- [ ] Match the tour contact/footer to the established site with complete contact, social and brokerage details and clear contrast.
+- [ ] Add the same buyer-page live preview beside the editor, property thumbnail overview, Duplicate Tour and explicit Draft/Live status.
+- [ ] Verify itinerary, map selection, popup suppression, editor changes, feedback, and mobile layout.
+- [ ] Accurate driving times and road-following route await a Mapbox directions connection.

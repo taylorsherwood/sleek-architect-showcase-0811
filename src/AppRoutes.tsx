@@ -214,6 +214,7 @@ const AppRoutes = () => {
           <Route path="/admin/tours" element={<AdminTours />} />
           <Route path="/admin/tours/:id" element={<AdminTourEditor />} />
           <Route path="/tour/:slug" element={<TourPage />} />
+          <Route path="/tour/:slug/index.html" element={<TourPage />} />
           <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
           <Route path="/market-intelligence" element={<MarketIntelligence />} />
           <Route path="/reviews" element={<Reviews />} />

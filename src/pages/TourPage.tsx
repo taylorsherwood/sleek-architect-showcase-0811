@@ -15,6 +15,7 @@ import {
 } from "@/lib/tours";
 import evCombinedAsset from "@/assets/engel-volkers-echelon-logo.png.asset.json";
 import taylorPortrait from "@/assets/sell-taylor-portrait.webp.asset.json";
+import { TOUR_SHARE_TITLE, homeCount, tourShareImageUrl, tourShareUrl } from "@/lib/tourSharing";
 
 type Reaction = "love" | "pass";
 
@@ -85,11 +86,11 @@ const TourPage = () => {
     .filter((stop) => stop.lat != null && stop.lng != null)
     .map((stop) => ({ id: stop.id, lat: stop.lat as number, lng: stop.lng as number }));
 
-  const metaTitle = tour ? `${tour.buyer_name}'s Home Tour | Echelon Property Group` : "Home Tour";
+  const metaTitle = TOUR_SHARE_TITLE;
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOHead title={metaTitle} description="Your private home tour from Echelon Property Group." noindex />
+      <SEOHead fullTitle={metaTitle} ogTitle={metaTitle} description={`${homeCount(stops.length)}, selected by Taylor Sherwood. Echelon Property Group.`} canonical={slug ? tourShareUrl(slug) : undefined} ogImage={slug && stops[0]?.photo_url ? tourShareImageUrl(slug) : undefined} omitSocialImage={!stops[0]?.photo_url} noindex />
 
       <div className="mx-auto w-full max-w-[680px] px-6">
         <header className="flex items-center justify-between border-b border-[#D6D6D6] py-5">

@@ -229,3 +229,9 @@
 - [x] Refine property editing, photo uploads, notes, date selection, quarter-hour start times and automatic chronological sorting.
 - [x] Four scheduling tests pass; signed-in creation, real photo upload, notes, dates, automatic sorting, manual movement, reload persistence and phone overflow verified. Test tour and photo removed.
 - [x] Both time dropdowns offer 8:00 AM–8:00 PM inclusive in 15-minute increments; boundary tests and signed-in controls verified.
+
+# Focused tour sharing
+- [x] Generate branded, noindex sharing HTML and first-property photo composites at website publish time without migrating the site.
+- [x] Update both copy-link controls and show the preview and publishing instructions in the editor.
+- [x] Verify metadata, image output for the real tour, tour alias, and signed-in preview; nine tests pass.
+- [ ] Live iMessage verification waits on website publication and sharing the link from Messages; Apple controls the final presentation and caching.

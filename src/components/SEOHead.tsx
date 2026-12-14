@@ -24,6 +24,8 @@ interface SEOHeadProps {
   fullTitle?: string;
   /** Override og:image with an absolute URL (e.g. Taylor headshot on Person pages). */
   ogImage?: string;
+  /** Suppress generic imagery on pages whose own sharing photo is not available. */
+  omitSocialImage?: boolean;
 }
 
 const normalizePageTitle = (rawTitle?: string | null) => {
@@ -55,7 +57,7 @@ const resolveCanonicalUrl = (pathname: string, canonical?: string) => {
   return `${SITE_URL}${path === "/" ? "/" : path}`;
 };
 
-const SEOHead = ({ title, description, canonical, ogTitle, ogDescription, ogType = "website", noindex = false, indexFollow = false, author, fullTitle, ogImage }: SEOHeadProps) => {
+const SEOHead = ({ title, description, canonical, ogTitle, ogDescription, ogType = "website", noindex = false, indexFollow = false, author, fullTitle, ogImage, omitSocialImage = false }: SEOHeadProps) => {
   const { pathname } = useLocation();
   const pageTitle = normalizePageTitle(title);
   const seoTitle = fullTitle || (pageTitle ? `${pageTitle} | ${BRAND_NAME}` : HOMEPAGE_TITLE);
@@ -82,13 +84,13 @@ const SEOHead = ({ title, description, canonical, ogTitle, ogDescription, ogType
       <meta property="og:url" content={canonicalUrl} />
       <meta property="og:type" content={ogType} />
       <meta property="og:site_name" content={BRAND_NAME} />
-      <meta property="og:image" content={socialImage} />
+      {!omitSocialImage && <meta property="og:image" content={socialImage} />}
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={openGraphTitle} />
       <meta name="twitter:description" content={openGraphDescription} />
       <meta name="twitter:url" content={canonicalUrl} />
-      <meta name="twitter:image" content={socialImage} />
+      {!omitSocialImage && <meta name="twitter:image" content={socialImage} />}
 
       <link rel="canonical" href={canonicalUrl} />
     </Helmet>

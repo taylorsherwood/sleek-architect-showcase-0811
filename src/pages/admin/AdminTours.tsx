@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import Navigation from "@/components/Navigation";
 import { formatTourDate, uniqueSlug, type Tour, type TourStop } from "@/lib/tours";
+import { tourShareUrl } from "@/lib/tourSharing";
 
 const stopCopy = (stop: TourStop, tourId: string, order: number) => ({
   tour_id: tourId,
@@ -123,7 +124,7 @@ const AdminTours = () => {
   };
 
   const copyLink = async (tour: Tour) => {
-    const url = `${window.location.origin}/tour/${tour.slug}`;
+    const url = tourShareUrl(tour.slug);
     try {
       await navigator.clipboard.writeText(url);
       setCopied(tour.id);
@@ -247,7 +248,7 @@ const AdminTours = () => {
                     <button onClick={() => void duplicateTour(tour)} className="text-[#303030] hover:underline">
                       Duplicate
                     </button>
-                    <button onClick={() => void copyLink(tour)} className="text-[#303030] hover:underline">
+                    <button disabled={tour.status !== "published" || tour.archived} title="Publish the tour and website before sharing" onClick={() => void copyLink(tour)} className="text-[#303030] hover:underline disabled:opacity-40">
                       {copied === tour.id ? "Link copied" : "Copy link"}
                     </button>
                     <button onClick={() => void toggleArchive(tour)} className="text-[#303030] hover:underline">

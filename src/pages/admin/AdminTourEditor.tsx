@@ -4,6 +4,8 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import Navigation from "@/components/Navigation";
 import TourDatePicker from "@/components/admin/TourDatePicker";
+import TourSharePreview from "@/components/admin/TourSharePreview";
+import { tourShareUrl } from "@/lib/tourSharing";
 import { SHOWING_TIMES, sortShowingStops } from "@/lib/tourSchedule";
 import { ArrowUp, ArrowDown, GripVertical, ImagePlus } from "lucide-react";
 import {
@@ -247,7 +249,7 @@ const AdminTourEditor = () => {
 
   const copyLink = async () => {
     if (!tour) return;
-    const url = `${window.location.origin}/tour/${tour.slug}`;
+    const url = tourShareUrl(tour.slug);
     try {
       await navigator.clipboard.writeText(url);
       setCopied(true);
@@ -308,6 +310,8 @@ const AdminTourEditor = () => {
               </span>
               <button
                 onClick={() => void copyLink()}
+                disabled={tour.status !== "published" || tour.archived}
+                title={tour.status !== "published" || tour.archived ? "Publish and unarchive this tour before sharing" : "Publish the website before sending this link"}
                 className="text-minimal border border-foreground px-5 py-3 hover:bg-foreground hover:text-background transition-colors"
               >
                 {copied ? "LINK COPIED" : "COPY LINK"}
@@ -331,6 +335,7 @@ const AdminTourEditor = () => {
 
           <Link to="/admin/tours" className="inline-block text-xs text-muted-foreground mb-6">← All buyer tours</Link>
           {saveError && <p role="alert" className="mb-6 border border-border p-4 text-sm">{saveError}</p>}
+          <TourSharePreview photo={stops[0]?.photo_url || null} count={stops.length} />
           <section className="border-y border-border bg-white py-7 mb-10">
             <h2 className="text-2xl font-display mb-5">Tour details</h2>
             <div className="grid gap-5 md:grid-cols-2">

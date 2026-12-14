@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "predev": "bunx tsx scripts/generate-sitemap.ts",
     "prebuild": "bunx tsx scripts/generate-sitemap.ts",
-    "postbuild": "bunx tsx scripts/verify-prerender.ts"
+    "postbuild": "bunx tsx scripts/verify-prerender.ts && bun scripts/generate-tour-sharing.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

@@ -197,13 +197,17 @@ const BuyerQuestionnaire = () => {
           <div className="bq-cover-photo"><img src={coverPhoto} alt="" /></div>
           <div className="bq-cover-copy">
             {done ? (
-              <>
+              <div className="bq-done">
                 <img src={evVilla.url} alt="Engel & Völkers" width={664} height={276} className="bq-villa" decoding="async" />
                 <p className="bq-kicker">Received</p>
                 <h1 className="bq-heading mt-5">Thank you{firstName ? `, ${firstName}` : ""}.</h1>
                 <p className="bq-intro mt-6">Your answers are with Taylor Sherwood at Echelon Property Group. They shape every home we bring to you from here.</p>
                 <div className="mt-10"><Link to="/" className="bq-button">Return to the site</Link></div>
-              </>
+                <div className="bq-done-foot">
+                  <p>Engel & Völkers Austin, 3700 Bee Caves Rd, Suite 102, Austin TX 78746</p>
+                  <p className="bq-done-note">Each Engel & Völkers brokerage is independently owned and operated.</p>
+                </div>
+              </div>
             ) : (
               <>
                 <p className="bq-kicker">Buyer Questionnaire</p>

@@ -276,3 +276,6 @@
 - [x] Build the standalone Buyer Questionnaire at /buyer-questionnaire from the uploaded intake form: nine grouped screens covering all 96 questions, with only Buyer 1 name, mobile and email required.
 - [x] Save each submission privately, show it in the admin area under Buyer Questionnaires, and send a short lead note through the site's existing lead path.
 - [x] Verified a full desktop submission, saved answers, reload-safe progress and phone layout in the preview; test rows removed. The live lead forward was stubbed in the check so no test lead reached the CRM.
+
+# Buyer Questionnaire confirmation screen
+- [x] Center the villa logo above the thank-you message and add the Engel & Völkers Austin address with the independently-owned line in the confirmation footer; verify desktop and phone.

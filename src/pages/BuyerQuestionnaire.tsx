@@ -207,7 +207,7 @@ const BuyerQuestionnaire = () => {
                 <div className="mt-10"><Link to="/" className="bq-button">Return to the site</Link></div>
                 <div className="bq-done-foot">
                   <p className="bq-done-phone"><a href="tel:+15126613843">512.661.3843</a></p>
-                  <p>Engel & Völkers Austin, 3700 Bee Caves Rd, Suite 102, Austin TX 78746</p>
+                  <p>Engel & Völkers Austin<br />3700 Bee Caves Rd, Suite 102, Austin TX 78746</p>
                   <p className="bq-done-note">Each Engel & Völkers brokerage is independently owned and operated.</p>
                 </div>
               </div>

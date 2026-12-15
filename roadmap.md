@@ -282,3 +282,6 @@
 - [x] Include every visible answer in the private owner notification email while keeping the CRM note short; a 23-answer test payload passed and the sent email was confirmed. Test records were removed.
 - [x] Place Taylor's phone number directly above the brokerage details on the confirmation screen; verified desktop and phone.
 - [x] Use the uploaded Engel & Völkers storefront photo on the confirmation screen only, shown full width above the message so the sign reads whole; the opening screen keeps its original photo; verified desktop and phone.
+
+# Questionnaire confirmation header
+- [x] On phones only, reduce the confirmation-page header logo by 50% and center it; verified desktop 37.4px at the left and phone 18.7px centered, with the photo crop lowered so no face is cut.

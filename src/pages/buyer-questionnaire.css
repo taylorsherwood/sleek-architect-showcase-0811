@@ -8,6 +8,12 @@
 .bq-bar { position: sticky; top: 0; z-index: 20; background: var(--bq-paper); }
 .bq-bar-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 24px; max-width: 1280px; margin: 0 auto; }
 .bq-bar img { height: 37.4px; width: auto; display: block; }
+
+/* Confirmation screen on phones: a half-size mark, centered above the message. */
+@media (max-width: 1023px) {
+  .bq-bar--done .bq-bar-inner { justify-content: center; }
+  .bq-bar--done img { height: 18.7px; }
+}
 .bq-count { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--bq-soft); }
 .bq-progress { height: 2px; background: #EFE8E0; }
 .bq-progress > span { display: block; height: 100%; background: var(--bq-ink); transition: width .5s ease; }
@@ -28,22 +34,18 @@
 .bq-cover { display: grid; min-height: calc(100vh - 74px); }
 .bq-cover-photo { position: relative; min-height: 38vh; }
 .bq-cover-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Confirmation photo on phones: the portrait shot is tall, so the crop sits low to
+   keep the "Welcome Home." card whole and the person out of frame. Layout is unchanged. */
+@media (max-width: 1023px) {
+  .bq-cover--done .bq-cover-photo img { object-position: center 96%; }
+}
 .bq-cover-copy { display: flex; flex-direction: column; justify-content: center; padding: 48px 24px 64px; }
 .bq-facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 28px 0 36px; padding: 0; list-style: none; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--bq-soft); }
 @media (min-width: 1024px) {
   .bq-cover { grid-template-columns: 1fr 1fr; }
   .bq-cover-photo { min-height: 0; }
   .bq-cover-copy { padding: 64px 72px; }
-}
-
-/* Confirmation screen: the storefront photo is a landscape brand shot, so it reads
-   full width above the message instead of cropped into a narrow side column. */
-.bq-cover.bq-cover--done { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-.bq-cover--done .bq-cover-photo { min-height: 34vh; }
-@media (min-width: 1024px) {
-  .bq-cover.bq-cover--done { grid-template-columns: 1fr; }
-  .bq-cover--done .bq-cover-photo { min-height: 42vh; }
-  .bq-cover--done .bq-cover-copy { padding: 56px 72px 72px; }
 }
 
 /* Working layout */

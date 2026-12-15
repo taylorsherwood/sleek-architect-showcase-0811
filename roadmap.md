@@ -287,3 +287,7 @@
 - [x] On phones only, reduce the confirmation-page header logo by 50% and center it; verified desktop 37.4px at the left and phone 18.7px centered, with the photo crop lowered so no face is cut.
 - [x] On desktop only, lock the confirmation page to one screen with no scrolling; verified 1280x800, 1280x1024 and 1440x900 cannot scroll and the message is not clipped, while phones still scroll.
 - [x] Raise the mobile confirmation logo from 18.7px to the midpoint 28px; verified 28px tall and centered at 390px, desktop unchanged at 37.4px.
+
+- [x] Confirmation photo crop on phone and iPad: show the full red bow and the full readable "Welcome Home" card (currently cropped too high).
+
+- [x] Let users scroll on the confirmation page on desktop again (remove the one-screen lock).

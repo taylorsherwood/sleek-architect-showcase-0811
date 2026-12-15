@@ -35,10 +35,10 @@
 .bq-cover-photo { position: relative; min-height: 38vh; }
 .bq-cover-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
-/* Confirmation photo on phones: the portrait shot is tall, so the crop sits low to
-   keep the "Welcome Home." card whole and the person out of frame. Layout is unchanged. */
+/* Confirmation photo on phones and tablets: the crop sits high enough in the portrait
+   shot to keep the whole red bow and the "Welcome Home." card in frame. Layout is unchanged. */
 @media (max-width: 1023px) {
-  .bq-cover--done .bq-cover-photo img { object-position: center 96%; }
+  .bq-cover--done .bq-cover-photo img { object-position: center 40%; }
 }
 .bq-cover-copy { display: flex; flex-direction: column; justify-content: center; padding: 48px 24px 64px; }
 .bq-facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 28px 0 36px; padding: 0; list-style: none; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--bq-soft); }
@@ -46,8 +46,6 @@
   .bq-cover { grid-template-columns: 1fr 1fr; }
   .bq-cover-photo { min-height: 0; }
   .bq-cover-copy { padding: 64px 72px; }
-  /* Confirmation screen on desktop: the whole message sits in one screen, no scrolling. */
-  .bq-cover--done { height: calc(100vh - 74px); min-height: 0; overflow: hidden; }
 }
 
 /* Working layout */

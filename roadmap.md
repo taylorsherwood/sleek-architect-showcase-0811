@@ -281,3 +281,4 @@
 - [x] Center the villa logo above the thank-you message and add the Engel & Völkers Austin address with the independently-owned line in the confirmation footer; verify desktop and phone.
 - [x] Include every visible answer in the private owner notification email while keeping the CRM note short; a 23-answer test payload passed and the sent email was confirmed. Test records were removed.
 - [x] Place Taylor's phone number directly above the brokerage details on the confirmation screen; verified desktop and phone.
+- [x] Use the uploaded Engel & Völkers storefront photo on the confirmation screen only, shown full width above the message so the sign reads whole; the opening screen keeps its original photo; verified desktop and phone.

@@ -36,6 +36,16 @@
   .bq-cover-copy { padding: 64px 72px; }
 }
 
+/* Confirmation screen: the storefront photo is a landscape brand shot, so it reads
+   full width above the message instead of cropped into a narrow side column. */
+.bq-cover.bq-cover--done { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+.bq-cover--done .bq-cover-photo { min-height: 34vh; }
+@media (min-width: 1024px) {
+  .bq-cover.bq-cover--done { grid-template-columns: 1fr; }
+  .bq-cover--done .bq-cover-photo { min-height: 42vh; }
+  .bq-cover--done .bq-cover-copy { padding: 56px 72px 72px; }
+}
+
 /* Working layout */
 .bq-shell { max-width: 1280px; margin: 0 auto; padding: 40px 24px 0; display: grid; gap: 48px; }
 .bq-index { display: none; }

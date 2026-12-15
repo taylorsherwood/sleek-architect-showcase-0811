@@ -6,6 +6,7 @@ import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { SECTIONS, RATING_OPTIONS, sectionErrors, firstBlockedSection, leadSummary, questionnaireEmailDetails, type Answers, type Field } from "@/lib/buyerQuestionnaire";
 import lockup from "@/assets/engel-volkers-echelon-logo.png.asset.json";
 import evVilla from "@/assets/engel-volkers-villa-logo.webp.asset.json";
+import storefront from "@/assets/engel-volkers-shopfront.webp.asset.json";
 import coverPhoto from "@/assets/about-hero-dusk-house.webp";
 import "./buyer-questionnaire.css";
 
@@ -194,8 +195,8 @@ const BuyerQuestionnaire = () => {
     return (
       <div className="bq">
         {seo}{bar}
-        <div className="bq-cover">
-          <div className="bq-cover-photo"><img src={coverPhoto} alt="" /></div>
+        <div className={done ? "bq-cover bq-cover--done" : "bq-cover"}>
+          <div className="bq-cover-photo"><img src={done ? storefront.url : coverPhoto} alt="" /></div>
           <div className="bq-cover-copy">
             {done ? (
               <div className="bq-done">

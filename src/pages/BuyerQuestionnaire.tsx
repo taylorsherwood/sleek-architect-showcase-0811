@@ -5,6 +5,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { SECTIONS, RATING_OPTIONS, sectionErrors, firstBlockedSection, leadSummary, type Answers, type Field } from "@/lib/buyerQuestionnaire";
 import lockup from "@/assets/engel-volkers-echelon-logo.png.asset.json";
+import evVilla from "@/assets/engel-volkers-villa-logo.webp.asset.json";
 import coverPhoto from "@/assets/about-hero-dusk-house.webp";
 import "./buyer-questionnaire.css";
 
@@ -197,6 +198,7 @@ const BuyerQuestionnaire = () => {
           <div className="bq-cover-copy">
             {done ? (
               <>
+                <img src={evVilla.url} alt="Engel & Völkers" width={664} height={276} className="bq-villa" decoding="async" />
                 <p className="bq-kicker">Received</p>
                 <h1 className="bq-heading mt-5">Thank you{firstName ? `, ${firstName}` : ""}.</h1>
                 <p className="bq-intro mt-6">Your answers are with Taylor Sherwood at Echelon Property Group. They shape every home we bring to you from here.</p>

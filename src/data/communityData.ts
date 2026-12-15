@@ -66,7 +66,9 @@ export const communityPages: CommunityData[] = [
     priceRange: formatNeighborhoodMedian("westlake-hills"),
     image: westlakeHillsImg,
     heroImage: westlakeHillsHeroImg,
-    overview: `West Lake Hills is one of Austin's most sought-after luxury communities. Situated on scenic bluffs west of downtown, it overlooks the Hill Country and Lake Austin.
+    overview: `For a South Florida move, our [Austin vs Miami relocation comparison](/blog/austin-vs-miami) puts West Lake Hills prices alongside Miami enclaves and explains the tax and insurance differences.
+
+West Lake Hills is one of Austin's most sought-after luxury communities. Situated on scenic bluffs west of downtown, it overlooks the Hill Country and Lake Austin.
 
 For city boundaries, lot and tree rules, Eanes ISD campuses and 2026 tax rates, read our [guide to living in West Lake Hills](/blog/living-in-westlake-hills-austin).
 
@@ -1261,7 +1263,9 @@ Long-term rental demand is steady, driven by relocating families completing home
     metaDescription: "Discover Lake Austin waterfront homes, private dock estates, and exclusive off-market opportunities. Explore one of Austin's most coveted luxury enclaves.",
     priceRange: formatNeighborhoodMedian("lake-austin"),
     image: lakeAustinImg,
-    overview: `Lake Austin is widely considered the most prestigious waterfront stretch in Central Texas. Running along the Colorado River just west of downtown, it offers a rare combination of privacy, direct water access, and proximity to the city's core.
+    overview: `Comparing lakefront with coastal living? Our [Austin vs Miami guide](/blog/austin-vs-miami) covers Lake Austin and Biscayne Bay, with dated waterfront sales, insurance and tax considerations.
+
+Lake Austin is widely considered the most prestigious waterfront stretch in Central Texas. Running along the Colorado River just west of downtown, it offers a rare combination of privacy, direct water access, and proximity to the city's core.
 
 Unlike many lake markets, Lake Austin maintains consistent water levels year-round, making it ideal for boating, wake surfing, and everyday waterfront living.
 

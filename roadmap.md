@@ -252,3 +252,8 @@
 # Approved palette corrections
 - [x] Fix in-scope typography, errors, commercial colors, logo backgrounds, and infographic colors; preserve excluded routes and house-style grays.
 - [x] Verify 14 representative pages, phone layouts, empty-form errors, hovers, solid chart sets, Brand Black logo backgrounds and excluded-page fallbacks; 12 existing market/article tests pass.
+
+# Austin vs Miami relocation guide
+- [x] Add supplied draft and optimized cover with 11 complete tables, eight FAQs, sources, disclaimer and consultation invitation.
+- [x] Add four article and two community backlinks and include the new post in the public assistant catalog.
+- [x] Verify desktop and phone article, hosted cover, 11 tables, eight FAQs and FAQ schema, canonical, consultation link, six backlinks, Insights navigation and sitemap; 12 existing article tests pass. Supplied factual claims retained, not independently reverified.

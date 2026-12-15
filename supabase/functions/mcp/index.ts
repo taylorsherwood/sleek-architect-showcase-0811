@@ -259,6 +259,12 @@ import { z as z3 } from "npm:zod@^3.23.8";
 // src/lib/mcp/data/blog-posts.json
 var blog_posts_default = [
   {
+    id: "austin-vs-miami",
+    title: "Austin vs Miami: 2026 Luxury Home and Relocation Guide",
+    date: "2026-12-15",
+    excerpt: "Compare Austin and Miami home prices, property taxes, homestead rules, insurance, waterfront living and climate, with dated sources and hypothetical ownership costs."
+  },
+  {
     id: "how-long-to-sell-house-austin",
     title: "How Long Does It Take to Sell a House in Austin? The 2026 Answer, By the Numbers",
     date: "2026-07-16",

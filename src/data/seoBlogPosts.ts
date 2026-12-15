@@ -243,7 +243,457 @@ import blogRentVsBuyHero from "@/assets/blog/rent-vs-buy-austin-hero.webp.asset.
 import blogSellingTexasHero from "@/assets/blog/selling-a-house-in-texas-hero.webp.asset.json";
 import blogTexasHoaLawsHero from "@/assets/blog/texas-hoa-laws-and-rules-hero.webp.asset.json";
 
+import blogAustinVsMiamiHero from "@/assets/blog/austin-vs-miami.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "austin-vs-miami",
+    title: "Austin vs Miami: 2026 Luxury Home and Relocation Guide",
+    metaTitle: "Austin vs Miami: 2026 Relocation Guide | Echelon Property Group",
+    excerpt: "Compare Austin and Miami home prices, property taxes, homestead rules, insurance, waterfront living and climate, with dated sources and hypothetical ownership costs.",
+    author: "Taylor Sherwood",
+    date: "2026-12-15",
+    dateModified: "2026-12-15",
+    readTime: "27 min read",
+    category: "RELOCATION",
+    keywords: "Austin vs Miami, moving from Miami to Austin, Austin Miami luxury home prices, Texas Florida property taxes, Austin Miami insurance, Lake Austin waterfront living",
+    aboutPlaces: ["Austin, Texas", "Miami, Florida", "West Lake Hills, Texas", "Miami Beach, Florida", "Key Biscayne, Florida", "Coral Gables, Florida"],
+    imageAlt: "Side-by-side Austin and Miami skylines illuminated at night above the water",
+    imageCaption: "Austin and Miami skyline comparison. Image supplied by Echelon Property Group.",
+    relatedPostIds: ["austin-vs-dallas", "austin-vs-san-antonio", "houston-vs-austin", "cost-of-living-in-austin", "austin-luxury-homeowners-insurance-guide"],
+    image: blogAustinVsMiamiHero.url,
+    heroImage: blogAustinVsMiamiHero.url,
+    content: `Austin vs Miami comes down to this: neither Texas nor Florida taxes wages, so the real differences for luxury buyers are home prices per square foot, property tax structure, insurance, and climate. Miami's overall price level ran about 15 percent above Austin's in 2025, based on [BEA Regional Price Parities](https://fred.stlouisfed.org/series/RPPALL33100).
+
+This article is general information for buyers comparing the two markets. I am a REALTOR® licensed in Texas and Tennessee. I am not licensed in Florida, and I represent clients on the Austin side of a move only. Nothing here is legal, tax, insurance, or financial advice. Confirm every decision with a licensed attorney, CPA, and insurance agent in the state involved. Every number below links to a source I opened on December 15, 2026, and every example is labeled hypothetical.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Neither state taxes personal income.** The Texas Constitution bars a tax on the net incomes of individuals (Article VIII, Section 24-a), and Florida's constitution limits income taxes on natural persons (Article VII, Section 5).
+
+- **Miami costs more per square foot at the top.** Key Biscayne's median sale was $1,015 per square foot over the past 12 months, compared with $743 in West Lake Hills (Agent Intel, pulled December 15, 2026).
+
+- **Property tax bills can land close together.** On a hypothetical $3 million homestead, my first-year estimate was about $55,700 in Austin ISD and about $55,200 in Miami Beach for a 2027 newcomer.
+
+- **Florida's assessment cap is tighter.** Save Our Homes limits homestead assessment increases to 3 percent or CPI, whichever is lower, while Texas caps homestead appraisal increases at 10 percent a year.
+
+- **Insurance runs higher in Miami.** Florida's regulator reported a Miami-Dade average homeowners premium of $5,975 with wind coverage, while Texas reported a 2025 statewide average of $3,489.
+
+- **Austin is hotter in summer, Miami is warmer all year.** NOAA normals show about 29 days a year at 100°F or more in Austin and none in Miami.
+
+:::
+
+If you are already leaning toward Austin, my [guide for relocating executives](/blog/austin-luxury-home-buying-guide-relocating-executives-2026) and my [out-of-state luxury buying guide](/blog/buying-luxury-home-from-out-of-state) cover the buying process step by step. I also compare Austin with [Houston](/blog/houston-vs-austin), [Dallas](/blog/austin-vs-dallas), and [San Antonio](/blog/austin-vs-san-antonio).
+
+## How I built this comparison
+
+**Austin home prices come from the local MLS.** Austin figures are from Agent Intel (Unlock MLS via MLS Grid), pulled December 15, 2026, for residential sales that closed December 1, 2025 through November 30, 2026. Waterfront and Barton Creek figures are my own calculations from closed MLS listings in the same window.
+
+**Miami home prices come from Redfin Data Center.** Miami figures are from Agent Intel (Redfin Data Center), pulled December 15, 2026, for the same 12 months, covering all residential sales. Fisher Island has no market in Agent Intel, so that figure comes from the Redfin Data Center page for ZIP code 33109, viewed the same day.
+
+**Taxes, insurance, and climate come from government sources.** I used the Travis County Tax Office, the Travis Central Appraisal District, the Miami-Dade Property Appraiser, both state constitutions, the Florida Office of Insurance Regulation, the Texas Department of Insurance, FEMA, NOAA, the Census Bureau, and the Bureau of Labor Statistics.
+
+**The two data sets are not identical.** MLS data and Redfin Data Center data use different methods. Treat the comparisons as directional, not as exact matches. Large private sales in both markets may never appear in either source.
+
+## How do Austin and Miami luxury home prices compare?
+
+**Miami's luxury enclaves trade at higher prices per square foot, while Austin's top areas offer more space for the money.** The tables below show the past 12 months in the neighborhoods luxury buyers ask me about most.
+
+### Austin luxury markets, past 12 months
+
+:::compare-table
+Market | Median sale price | Median $/sq ft | Sales | Median days on market | Close vs list price
+City of West Lake Hills | $2,350,000 | $743 | 43 | 50 | 6.8% below
+78746 (Westlake, Rollingwood, Lake Austin area) | $1,847,500 | $561 | 320 | 46 | 5.0% below
+Barton Creek (my calculation) | $1,918,000 | $491 | 49 | n/a | n/a
+78703 (Tarrytown, Old West Austin) | $1,362,000 | $614 | 218 | 52 | 5.0% below
+78733 (Davenport, Lake Austin west) | $1,332,000 | $431 | 86 | 27 | 3.9% below
+78732 (Steiner Ranch, Lake Travis) | $850,000 | $273 | 227 | 49 | 3.2% below
+Travis County, all residential | $495,000 | $259 | 14,087 | 50 | 3.0% below
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential sales closed December 1, 2025 through November 30, 2026, pulled December 15, 2026. Barton Creek is my calculation from closed listings with "Barton Creek" in the subdivision name in ZIP codes 78735, 78733, 78738, and 78746.
+
+### Miami luxury markets, past 12 months
+
+:::compare-table
+Market | Median sale price | Median $/sq ft | Sales | Median days on market | Close vs list price
+Fisher Island (ZIP 33109), November 2026 only | $16,991,249 | n/a | 5 | n/a | n/a
+33133 (Coconut Grove) | $1,715,278 | $894 | 640 | 95 | 6.0% below
+Key Biscayne | $1,663,512 | $1,015 | 242 | 101 | 5.4% below
+Coral Gables | $1,515,226 | $817 | 638 | 92 | 5.7% below
+Miami Beach | $593,652 | $611 | 1,917 | 139 | 6.7% below
+Miami-Dade County | $558,594 | $386 | 24,440 | 92 | 4.8% below
+:::
+
+Source: Agent Intel (Redfin Data Center), all residential sales, December 2025 through November 2026, pulled December 15, 2026. Fisher Island: [Redfin Data Center, ZIP 33109](https://www.redfin.com/zipcode/33109/housing-market), November 2026, viewed December 15, 2026.
+
+**Read the Miami Beach and Fisher Island rows with care.** Miami Beach includes a large share of condominiums, so its median says little about waterfront single homes there. Fisher Island's figure reflects only five sales in one month, so a single trade can move it sharply.
+
+**Both markets are negotiating below list.** The typical Austin luxury sale closed 4 to 7 percent under the final list price, and the typical Miami enclave sale closed 5 to 7 percent under. Miami listings also took roughly twice as long to sell. That gives buyers room in both cities, more so on homes that have sat.
+
+### What does the $3 million and up tier look like in Austin?
+
+**Austin's upper tier is deep but not huge.** In the past 12 months, Travis County recorded 217 closed MLS residential sales at $3 million or more, 47 at $5 million or more, and 5 at $10 million or more. The top MLS sale was $12,122,000 (Agent Intel (Unlock MLS via MLS Grid), pulled December 15, 2026).
+
+**Austin's averages run well above its medians.** The average 78746 sale was $2,322,330, and the average West Lake Hills sale was $3,033,526. That gap tells you the top of each market is pulling the average up.
+
+**I could not build the same tier counts for Miami.** Redfin Data Center reports medians and totals, not counts by price band, so I did not estimate a Miami $3 million or $10 million count. For Austin, many top trades also happen privately; see my notes on [off-market luxury homes in Austin](/blog/off-market-luxury-homes-austin) and the [Austin luxury market report](/austin-luxury-market-report).
+
+**Texas does not require public disclosure of sale prices.** Texas is a non-disclosure state, so Austin sale data comes mainly from the MLS. My [Texas non-disclosure explainer](/blog/texas-non-disclosure-state) covers what that means when you price an offer.
+
+## How does waterfront living compare on Lake Austin, Lake Travis, and Biscayne Bay?
+
+**Miami waterfront means ocean and bay. Austin waterfront means two very different lakes.** Lake Austin is a constant-level, river-style lake close to downtown. Lake Travis is a large reservoir whose level rises and falls with rain. My [Lake Austin vs Lake Travis comparison](/blog/lake-austin-vs-lake-travis) walks through docks, levels, and commute times.
+
+:::compare-table
+Austin lakefront segment, past 12 months | Sales | Median sale price | Notes
+Travis County lakefront single homes, all lakes | 121 | $1,478,488 | Median $423 per sq ft; 30 sales at $3M+, 13 at $5M+; top sale $8,750,000
+Lake Austin core lakefront single homes (78746, 78703, 78731, 78730) | 10 | $6,107,500 | Small sample
+:::
+
+Source: my calculation from closed listings marked "Lake Front" in Agent Intel (Unlock MLS via MLS Grid), December 1, 2025 through November 30, 2026, pulled December 15, 2026. Condos and non-single-home listings are excluded.
+
+**The Lake Austin core is a small market.** Ten sales in a year is not a trend line. Prices on Lake Austin vary widely with frontage, dock rights, and slope, so I read every comparable sale individually. See my [Lake Austin luxury real estate guide](/blog/lake-austin-luxury-real-estate-2026) and the [Lake Austin community page](/communities/lake-austin).
+
+**Lake Travis offers more inventory at more price points.** For buyers who want a boat and room to spread out, Lake Travis is often the practical choice. My [Lake Travis waterfront buying guide](/blog/buying-lake-travis-waterfront-property) and [Lake Travis community page](/communities/lake-travis) cover shoreline rules and water levels.
+
+**Miami buyers trade lake questions for coastal ones.** On Biscayne Bay or the ocean, your diligence centers on flood zone, elevation, seawalls, and wind insurance. Those topics are covered in the insurance and climate sections below, and a Florida-licensed professional should review them for any specific property.
+
+## Do Texas and Florida have a state income tax?
+
+**No. Neither state taxes individual income, and both put that rule in the constitution.** The Texas Constitution says "the legislature may not impose a tax on the net incomes of individuals," a provision voters added in November 2019 ([Texas Constitution, Article VIII, Section 24-a](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm); [86th Legislature, H.J.R. 38](https://capitol.texas.gov/tlodocs/86R/billtext/html/HJ00038F.htm)).
+
+**Florida's constitution bars state estate, inheritance, and income taxes on natural persons beyond amounts tied to federal credits** ([Florida Constitution, Article VII, Section 5](https://www.flsenate.gov/Laws/Constitution)). Federal income and estate taxes apply in both states.
+
+**For high earners, that means the income tax question is a tie.** The decision usually turns on property tax, insurance, and how you use the home. Talk with your CPA about residency rules for the state you are leaving, which can follow you for a time after you move.
+
+## Are property taxes higher in Austin or Miami?
+
+**On paper, Austin's rate is higher. In practice, the first-year bills on a luxury homestead can be close.** Texas states rates per $100 of value. Florida states millage, which is dollars per $1,000. To compare, divide Florida's millage by 10.
+
+:::compare-table
+2026 total rate | Per $100 of taxable value | Source
+City of Austin in Austin ISD (city, county, Central Health, ACC, AISD) | $2.121064 | Travis County Tax Office
+City of West Lake Hills in Eanes ISD (city, county, Central Health, Eanes ISD) | $1.519369 | Travis County Tax Office, my sum
+City of Miami | $1.99544 | Miami-Dade Property Appraiser
+Miami Beach (main millage code) | $1.86681 | Miami-Dade Property Appraiser
+Coral Gables | $1.81518 | Miami-Dade Property Appraiser
+Key Biscayne | $1.54636 | Miami-Dade Property Appraiser
+Unincorporated Miami-Dade | $1.68983 | Miami-Dade Property Appraiser
+:::
+
+Sources: [Travis County Tax Office, 2026 rates and exemptions](https://tax-office.traviscountytx.gov/pages/2026RatesExemptions.php); [Miami-Dade Property Appraiser, 2026 adopted millage rates](https://www.miamidadepa.gov/resources-pa/library/reports/millage/2026-adopted-millage-chart.pdf). The West Lake Hills row excludes any emergency services district or other special district that may apply to a specific address. Miami figures are millage divided by 10.
+
+**Rates are only half of a tax bill.** Exemptions and caps decide what value the rate applies to, and that is where Texas and Florida differ most.
+
+### Hypothetical: first-year taxes on a $3 million homestead
+
+**This is an illustration, not a quote.** Assumptions: purchase price of $3,000,000, assessed or appraised value equal to the price, a qualified homestead in the first full year, 2026 rates, and no other exemptions. Real appraisals and bills will differ.
+
+:::compare-table
+Hypothetical | Exemptions applied | Estimated annual tax | Per month
+Austin, Austin ISD | $140,000 school; 20% city, county, and Central Health; 1% ACC | About $55,721 | About $4,643
+West Lake Hills, Eanes ISD | $140,000 school; 20% county and Central Health; no city homestead exemption | About $41,311 | About $3,443
+Miami Beach, 2027 newcomer | $25,000 school; $50,000 non-school | About $55,236 | About $4,603
+Coral Gables, 2027 newcomer | $25,000 school; $50,000 non-school | About $53,713 | About $4,476
+Key Biscayne, 2027 newcomer | $25,000 school; $50,000 non-school | About $45,783 | About $3,815
+:::
+
+My calculations from the 2026 rates above, the [TCAD 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf), and the Florida exemption amounts described below. Miami rows apply the 6.623 mill school levy to value less $25,000 and the rest of the millage to value less $50,000.
+
+**The bigger difference shows up in later years.** In Texas, a homestead's appraised value can rise up to 10 percent a year after the first year you qualify ([Texas Tax Code Section 23.23](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.23.htm)). In Florida, Save Our Homes holds the increase to 3 percent or the change in CPI, whichever is lower. Over a decade of rising values, that gap can matter more than the starting rate.
+
+**You can protest an Austin appraisal every year.** My [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide) and [Austin property taxes explained](/blog/austin-property-taxes-explained) show how.
+
+### How do the Texas and Florida homestead exemptions compare?
+
+**Florida voters expanded the homestead exemption in November 2026, but newcomers wait to get the full amount.** Amendment 3 passed on November 3, 2026 with 61.98 percent of the vote and takes effect January 1, 2027 ([Florida Election Watch](https://floridaelectionwatch.gov/Amendments)).
+
+:::compare-table
+Feature | Texas (Travis County) | Florida (Miami-Dade)
+School homestead exemption | $140,000 (Constitution Art. VIII, Sec. 1-b(c)) | $25,000
+Other local homestead exemption | Local option up to 20%; Austin, Travis County, and Central Health use 20% with a $5,000 minimum | $150,000 non-school in 2027 and $250,000 in 2028, then indexed, for those who were Florida residents on December 31, 2026
+Newcomers after 2026 | Same exemptions as everyone else | $25,000 school plus $50,000 non-school, with the larger amount starting in the fifth year of the exemption
+Annual cap on homestead value increases | 10% (Tax Code 23.23) | 3% or CPI, whichever is lower (Save Our Homes)
+Cap on non-homestead increases | Not covered in this guide | 5% starting in 2027, down from 10%
+Portability of capped savings | None | Up to $500,000 of the capped difference, between Florida homesteads only, within 3 years
+:::
+
+Sources: [Texas Constitution, Article VIII](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm); [TCAD 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf); [Florida Constitution, Article VII, Sections 4 and 6](https://www.flsenate.gov/Laws/Constitution), as amended effective January 1, 2027. My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) and [Travis County homestead walkthrough](/blog/texas-homestead-exemption-travis-county) explain how to file.
+
+**Amendment 3 is new, and the details are still being implemented.** Ask the Miami-Dade Property Appraiser or a Florida tax professional how it applies to your situation before you rely on any number above.
+
+### What happens to Save Our Homes when you move from Miami to Austin?
+
+**Your Florida savings stay in Florida.** Portability lets you carry up to $500,000 of the Save Our Homes difference to a new Florida homestead within three years. It does not move to Texas or any other state ([Florida Constitution, Article VII, Section 4(d)(8)](https://www.flsenate.gov/Laws/Constitution)).
+
+**In Austin you start fresh.** Your first appraisal reflects market value, then the 10 percent cap applies from the following year. If you have owned a Miami home for many years, your Austin tax bill on a similar-value home may be noticeably higher than what you pay today.
+
+**If you keep the Miami home, it loses the homestead treatment.** Florida's homestead benefits require the home to be your permanent residence. Ask a Florida tax professional how a change in residence affects your assessment before you list or lease it.
+
+## What are the transfer taxes when you buy or sell?
+
+**Florida charges documentary stamp tax on deeds. Texas does not allow new transfer taxes on fee simple sales.** In Florida, the rate is 70 cents per $100 of consideration in every county except Miami-Dade, where it is 60 cents per $100, plus a 45-cent surtax that does not apply when the property is only a single home ([Florida Department of Revenue](https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx)).
+
+**Hypothetical: a $5,000,000 sale in Miami-Dade.** Deed stamps on a single home would be about $30,000. On property that does not qualify for the single home exception, such as a condominium, they would be about $52,500. Who pays is a matter of contract and local custom; ask your Florida closing professional.
+
+**The Texas Constitution bars any law, enacted after January 1, 2016, that imposes a transfer tax on a transaction conveying fee simple title to real property** ([Texas Constitution, Article VIII, Section 29](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm)). Your other closing costs are covered in my [Texas closing costs guide](/blog/closing-costs-in-texas).
+
+## How do homeowners and flood insurance costs compare?
+
+**Miami-Dade averages run well above the Texas statewide average, and both numbers understate what a luxury home costs to insure.** I am not an insurance agent. Use these figures to set expectations, then get quotes on the actual property.
+
+:::compare-table
+Measure | Amount | Source
+Miami-Dade average homeowners premium, including wind | $5,975 | Florida OIR, as of March 31, 2026
+Miami-Dade average homeowners premium, excluding wind | $3,779 | Florida OIR
+Miami-Dade average condo unit owners premium, including wind | $2,801 | Florida OIR
+Texas statewide average homeowners premium, 2025 preliminary | $3,489 | Texas Department of Insurance
+Texas active homeowners policies, 2025 | 8,233,096 | Texas Department of Insurance
+:::
+
+Sources: [Florida Office of Insurance Regulation, Property Insurance Stability Report, July 1, 2026](https://www.floir.gov/docs-sf/default-source/property-and-casualty/stability-unit-reports/july-2026-isu-report.pdf); [Texas Department of Insurance, Texas homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html). The Florida figure is a county average; the Texas figure is statewide, so the comparison is approximate.
+
+**Florida's market has stabilized, by its regulator's account.** The July 2026 OIR report says rate filings have trended down since 2024 and that Citizens, the state-created insurer, had 293,465 policies in force as of June 5, 2026, its lowest level in 25 years.
+
+**Florida's state-created insurer now requires flood coverage on wind policies.** Starting January 1, 2027, Citizens personal residential policies that include wind coverage must carry flood insurance regardless of value or flood zone. Condo unit owner and tenant contents policies are exempt ([Citizens, flood requirements](https://www.citizensfla.com/web/public/flood)).
+
+**Federal flood policies cap out below luxury values.** The National Flood Insurance Program limits building coverage on a single home to $250,000 and residential contents to $100,000 ([44 CFR 61.6](https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/section-61.6)). Homes worth more may need additional coverage from the private market, in either state.
+
+**In Austin, hail is the claim to plan for.** In TDI's chart of paid homeowners losses, hail was the largest category every year from 2016 through 2025 except 2021, when water and freeze losses led. In 2025, hail made up about half of paid losses ([TDI market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)). My [Austin luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) covers roof, deductible, and coverage questions.
+
+## How do climate and natural hazard risks compare?
+
+**Miami's main risks are wind and water from the sea. Austin's are heat, hail, flash flooding, and wildfire.** Neither city is risk free, so the right question is which risks you can manage on the property you choose.
+
+:::compare-table
+1991 to 2020 climate normals | Austin (Camp Mabry) | Miami (Miami International Airport)
+Annual average temperature | 70.0°F | 77.4°F
+Summer average high (June to August) | 95.9°F | 90.2°F
+Days at 90°F or above per year | 122.8 | 91.4
+Days at 100°F or above per year | 28.7 | 0.0
+Winter average low (December to February) | 43.7°F | 62.8°F
+Annual precipitation | 36.25 in | 67.41 in
+:::
+
+Source: [NOAA National Centers for Environmental Information, U.S. Climate Normals](https://www.ncei.noaa.gov/access/us-climate-normals/), stations USW00013958 (Austin Camp Mabry) and Miami International Airport.
+
+**Check the flood map for every address in both cities.** FEMA's [Flood Map Service Center](https://msc.fema.gov/portal/home) shows the official zone. In Austin, creeks and low water crossings matter, and my [Austin flood zones guide](/blog/austin-flood-zones-homebuyers) covers them. On Miami's coast and barrier islands, ask about elevation, construction standards, and storm surge.
+
+**Wildfire is a real question on Austin's west side.** Many luxury homes sit among cedar and oak on hills. My [Austin wildfire risk guide](/blog/austin-wildfire-risk-luxury-homes) covers defensible space and insurance.
+
+**Hurricane season is the Miami tradeoff.** Wind coverage, shutters, roof age, and the year the home was built all shape insurance cost there. Ask a Florida-licensed inspector and insurance agent before you commit to any property.
+
+## How does homestead asset protection compare in Texas and Florida?
+
+**Both states protect a homestead from most creditors, and both limit it by acreage rather than dollar value.** This is a general summary, not legal advice. Asset protection depends on timing, how title is held, and federal law, so work with an attorney licensed in the state involved.
+
+:::compare-table
+Rule | Texas | Florida
+Urban or municipal homestead | Up to 10 acres in one or more contiguous lots | Up to one-half acre of contiguous land within a municipality
+Rural or non-municipal homestead | Up to 200 acres for a household, or 100 acres for a single adult | Up to 160 acres of contiguous land outside a municipality
+Where it lives | Texas Property Code 41.001 and 41.002 | Florida Constitution, Article X, Section 4
+:::
+
+Sources: [Texas Property Code Chapter 41](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.41.htm); [Florida Constitution, Article X, Section 4](https://www.flsenate.gov/Laws/Constitution).
+
+**Federal bankruptcy law limits new homestead equity.** If you file bankruptcy and use state exemptions, equity acquired within 1,215 days before filing is capped at $214,000 under 11 U.S.C. 522(p), an amount adjusted April 1, 2025 ([11 U.S.C. 522](https://www.law.cornell.edu/uscode/text/11/522); [Federal Register, February 4, 2025](https://www.govinfo.gov/content/pkg/FR-2025-02-04/html/2025-02207.htm)).
+
+**Which state's exemptions apply depends on where you lived.** Under 11 U.S.C. 522(b)(3)(A), the test looks at your domicile for the 730 days before filing. A recent move does not instantly bring the new state's protection.
+
+**Ownership structure matters too.** Holding a home in an LLC or trust can change how homestead rules apply. My guide to [buying a house in an LLC or trust in Texas](/blog/buy-house-in-llc-or-trust-texas) and my [wealth preservation guide](/blog/wealth-preservation-luxury-real-estate-austin) cover the questions to bring to your attorney.
+
+## How do private schools and education options compare?
+
+**Both metros have a wide range of private and independent schools, so the best fit depends on the program, not the city.** I do not rank schools. Verify accreditation, admission calendars, and tuition directly with each school, and use the U.S. Department of Education's [NCES Private School Search](https://nces.ed.gov/surveys/pss/privateschoolsearch/) to see what is near a given address.
+
+**Public school structure differs.** Miami-Dade is served by one countywide school board that levies the school millage on every property. In the Austin area, separate districts such as Austin ISD, Eanes ISD, and Lake Travis ISD each set their own rate, as the tax table above shows. My [Austin ISD vs Eanes ISD comparison](/blog/austin-isd-vs-eanes-isd) explains boundaries and tax effects.
+
+**Plan admissions before you plan the move.** Many private schools in both cities run their main admission cycle months ahead of the school year. If timing matters to you, start that conversation before you write an offer.
+
+## How do flights and connectivity compare?
+
+**Miami is a global gateway. Austin-Bergstrom carries well under half as many passengers.** Miami International Airport handled 55,314,661 passengers in 2025, including 24,850,064 international passengers ([MIA year-end 2025 traffic report](https://www.miami-airport.com/library/pdfdoc/Traffic%20Reports/Year-End%202025%20Traffic%20Report.pdf)).
+
+**Austin-Bergstrom International Airport served 21,666,852 passengers in 2025, its third-busiest year** ([AUS 2025 year-end numbers](https://www.flyaustin.com/news/aus-december-2025-passenger-traffic-and-year-end-numbers)). Westlake, Barton Creek, and Tarrytown are all on the west side of Austin, so check drive times to the airport at the hours you usually fly.
+
+**If you fly to Latin America or Europe often, Miami's international reach is hard to match.** If most of your travel is domestic, Austin's smaller airport may be the easier daily experience.
+
+## How do the Austin and Miami economies compare?
+
+**Both metros added jobs over the past year, and Austin's job base grew faster.** Austin's nonfarm employment was 1,432,600 in October 2026, up 1.8 percent from October 2025. The Miami-Fort Lauderdale-West Palm Beach metro had 2,984,100 jobs, up 0.5 percent ([BLS State and Metro Area Employment](https://www.bls.gov/sae/), not seasonally adjusted, October 2026 preliminary).
+
+:::compare-table
+October 2026 (preliminary) | Austin metro | Miami metro
+Nonfarm jobs | 1,432,600 | 2,984,100
+Change from October 2025 | +1.8% | +0.5%
+Information sector jobs | 48,600 (about 3.4% of jobs) | 51,100 (about 1.7% of jobs)
+Unemployment rate | 3.7% | 2.9%
+:::
+
+Source: U.S. Bureau of Labor Statistics, Current Employment Statistics series SMU48124200000000001, SMU12331000000000001, SMU48124205000000001, SMU12331005000000001, and Local Area Unemployment Statistics series LAUMT481242000000003 and LAUMT123310000000003, not seasonally adjusted. Shares and changes are my arithmetic.
+
+**Austin leans more on technology.** The information sector, which includes software publishing and data processing, is about twice as large a share of jobs in Austin as in Miami. Miami's economy is larger overall, with about twice as many total jobs.
+
+**Miami's lower unemployment rate shows a tight labor market there too.** Neither economy is weak. For a business owner, the choice usually comes down to talent pools, clients, and travel.
+
+## Is Austin or Miami growing faster?
+
+**Austin's metro is still gaining residents from other states and abroad, while the Miami metro is gaining from abroad and losing to domestic moves.** Census Bureau estimates for July 1, 2024 to July 1, 2025 show the Austin-Round Rock-San Marcos metro gained a net 19,860 people from domestic migration and 17,457 from international migration.
+
+**The Miami-Fort Lauderdale-West Palm Beach metro had a net domestic loss of 113,724 and an international gain of 93,450 over the same year** ([Census Bureau metro population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html)).
+
+:::compare-table
+July 1, 2025 estimate | Austin | Miami
+City population | 1,002,632 | 489,812
+County population | 1,389,670 (Travis) | 2,802,029 (Miami-Dade)
+Metro population | 2,620,945 | 6,391,072
+:::
+
+Sources: [Census Bureau city and town estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html), [county estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html), and [metro estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html), Vintage 2025.
+
+**The City of Austin is larger than the City of Miami, but Miami's metro is more than twice the size of Austin's.** That surprises a lot of people. Miami's city limits are small, and much of the region lives in separate cities such as Miami Beach (81,594 residents) and Coral Gables.
+
+**How does the cost of living compare beyond housing?** BEA's 2025 Regional Price Parities put the Miami metro at 112.3 and the Austin metro at 97.3, with the U.S. at 100. For housing rents, Miami scored 155.6 and Austin 120.4 ([BEA via FRED, Miami](https://fred.stlouisfed.org/series/RPPALL33100); [Austin](https://fred.stlouisfed.org/series/RPPALL12420); [Miami housing](https://fred.stlouisfed.org/series/RPPSERVERENT33100); [Austin housing](https://fred.stlouisfed.org/series/RPPSERVERENT12420)).
+
+## What should you know before moving from Miami to Austin?
+
+**Most of the surprises are about taxes, insurance, and weather, not the house itself.** Here is the checklist I walk through with buyers coming from South Florida.
+
+1. **Budget for a fresh tax base.** No Save Our Homes cap or portability comes with you. Your first Austin appraisal resets to market value, then the 10 percent homestead cap applies.
+
+2. **File your Texas homestead exemption.** You apply through the Travis Central Appraisal District once the home is your principal residence. My [Travis County homestead walkthrough](/blog/texas-homestead-exemption-travis-county) covers the steps.
+
+3. **Talk with your Florida advisors before you leave.** Ask how a change of residence affects your Florida homestead, any home you keep, and your estate documents.
+
+4. **Re-shop insurance around hail.** Roof material and age, wind and hail deductibles, and water backup coverage matter more in Austin than storm surge.
+
+5. **Check the flood map anyway.** Austin's flood risk follows creeks, not coastlines. A hilltop lot and a creekside lot a mile apart can have very different risk.
+
+6. **Plan for heat.** NOAA normals show Austin averaging about 123 days a year at 90°F or more. Pools, shade, and HVAC capacity deserve a close look during inspection.
+
+7. **Price the right neighborhood, not the city.** Austin's luxury market varies more by school district, lot, and view than by ZIP code alone.
+
+8. **Expect less public price data.** Texas does not publish sale prices, so you will rely on MLS data and your agent's knowledge of private trades.
+
+**Planning a long-distance purchase is easier than it used to be.** Virtual tours, remote closings, and video inspections all help. My [Austin relocation guide](/blog/moving-to-austin-texas-complete-relocation-guide) covers the logistics, and my [capital gains guide](/blog/capital-gains-tax-home-sale-texas) explains the federal rules when you later sell in Texas.
+
+## Which Austin neighborhoods match what Miami luxury buyers want?
+
+**The right match depends on whether you want water, walkability, privacy, or acreage.** These are the areas I show most often to buyers coming from coastal markets. Browse current listings on my [Austin luxury homes for sale](/austin-luxury-homes-for-sale) page or see my [best luxury neighborhoods in Austin](/best-luxury-neighborhoods-austin).
+
+**Westlake and West Lake Hills.** Hill views, larger lots, and Eanes ISD, just west of downtown Austin. Start with my [Westlake Hills guide](/blog/living-in-westlake-hills-austin), the [Westlake Hills community page](/communities/westlake-hills), and my [78746 luxury homes guide](/blog/78746-luxury-homes-guide-for-smart-buyers).
+
+**Barton Creek.** Gated golf and greenbelt living with estate homes. My [Barton Creek guide](/blog/living-in-barton-creek-austin) and the [Barton Creek community page](/communities/barton-creek) cover the sections and club options.
+
+**Lake Austin.** The closest Austin comes to a Coral Gables or Key Biscayne waterfront lifestyle, with private docks near downtown. Waterfront inventory is thin, so start early. See also my [best waterfront homes in Austin](/blog/best-waterfront-homes-austin).
+
+**Tarrytown and Old West Austin (78703).** Older trees, walkable streets near Lake Austin Boulevard, and quick access to downtown. Buyers who like Coconut Grove's established, tree-lined streets will recognize the feel.
+
+**Lake Travis and Davenport (78732 and 78733).** More space, more view homes, and a wider range of price points. Days on market in 78733 were the shortest in my table, at a median of 27.
+
+For a broader view, my [Austin luxury real estate hub](/luxury-real-estate-austin) and [2026 luxury market trends](/blog/austin-luxury-market-trends-2026) explain where prices and inventory are moving.
+
+:::faq
+
+Q: Is Austin or Miami more expensive?
+A: Miami is more expensive overall. BEA's 2025 Regional Price Parities put the Miami metro at 112.3 and the Austin metro at 97.3, with the U.S. at 100. At the luxury level, Miami enclaves cost more per square foot: Key Biscayne's median was $1,015, compared with $743 in West Lake Hills over the past 12 months.
+
+Q: Are property taxes higher in Texas or Florida?
+A: Texas rates are usually higher, but bills can be close. The 2026 Austin and Austin ISD rate is $2.121064 per $100, while Miami Beach is 18.6681 mills, about $1.87 per $100. On my hypothetical $3 million homestead, first-year bills were within about $500. Florida's 3 percent assessment cap is tighter than Texas' 10 percent cap.
+
+Q: How does homeowners insurance compare in Texas vs Florida?
+A: Premiums run higher in Miami. Florida's regulator reported a Miami-Dade average of $5,975 a year for homeowners policies with wind coverage as of March 31, 2026. Texas reported a 2025 preliminary statewide average of $3,489. The measures differ, and luxury homes cost more to insure in both states, so get quotes on the actual property.
+
+Q: Is Austin or Miami better to live in?
+A: It depends on what you value. Miami offers the ocean, a much larger international airport, and warm winters. Austin offers lower overall price levels, faster job growth over the past year, and hill country and lake living. Visit both in summer, price insurance on a specific home, and compare property tax bills before deciding.
+
+Q: What should you know before moving from Miami to Austin?
+A: Your Florida Save Our Homes savings and portability do not transfer, so your Austin tax base starts at market value. Texas then caps homestead appraisal increases at 10 percent a year after the first year. Plan for hail rather than hurricanes, check flood maps for creek risk, and budget for Austin's hotter summers.
+
+Q: Why are people moving from Florida to Texas?
+A: Census estimates do not record why people move, but they do show direction. From July 2024 to July 2025, the Miami metro had a net loss of 113,724 residents to domestic moves, while the Austin metro had a net gain of 19,860. Each household's reasons differ, and no single factor explains the pattern.
+
+Q: Is Austin or Miami hotter?
+A: Miami is warmer on average, but Austin gets hotter in summer. NOAA's 1991 to 2020 normals show an annual average of 77.4°F in Miami and 70.0°F in Austin. Austin averages about 123 days a year at 90°F or above and 29 days at 100°F or above. Miami averages 91 and none.
+
+Q: Is Austin or Miami bigger?
+A: Austin is bigger as a city, and Miami is bigger as a metro. Census Bureau estimates for July 1, 2025 put the City of Austin at 1,002,632 residents and the City of Miami at 489,812. The Miami metro had 6,391,072 residents, compared with 2,620,945 in the Austin metro.
+
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), residential sales in 78746, 78703, 78733, 78732, the City of West Lake Hills, Travis County, Travis County lakefront listings, and Barton Creek subdivisions, closed December 1, 2025 through November 30, 2026, pulled December 15, 2026
+
+- Agent Intel (Redfin Data Center), all residential sales in Miami Beach, Coral Gables, Key Biscayne, ZIP 33133, and Miami-Dade County, December 2025 through November 2026, pulled December 15, 2026
+
+- [Redfin Data Center, ZIP 33109 housing market](https://www.redfin.com/zipcode/33109/housing-market), November 2026, viewed December 15, 2026
+
+- [Texas Constitution, Article VIII](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm) (Sections 1-b, 24-a, 29), read December 15, 2026
+
+- [86th Legislature, H.J.R. 38, enrolled text](https://capitol.texas.gov/tlodocs/86R/billtext/html/HJ00038F.htm)
+
+- [Texas Tax Code Chapter 23](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.23.htm) (Section 23.23)
+
+- [Texas Property Code Chapter 41](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.41.htm) (Sections 41.001, 41.002)
+
+- [Florida Constitution](https://www.flsenate.gov/Laws/Constitution) (Article VII, Sections 4, 5, 6; Article X, Section 4), read December 15, 2026
+
+- [Florida Election Watch, 2026 constitutional amendments](https://floridaelectionwatch.gov/Amendments)
+
+- [Travis County Tax Office, 2026 tax rates and exemptions](https://tax-office.traviscountytx.gov/pages/2026RatesExemptions.php)
+
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+
+- [Miami-Dade Property Appraiser, 2026 adopted millage rates](https://www.miamidadepa.gov/resources-pa/library/reports/millage/2026-adopted-millage-chart.pdf)
+
+- [Florida Department of Revenue, documentary stamp tax](https://floridarevenue.com/taxes/taxesfees/Pages/doc_stamp.aspx)
+
+- [Florida Office of Insurance Regulation, Property Insurance Stability Report, July 1, 2026](https://www.floir.gov/docs-sf/default-source/property-and-casualty/stability-unit-reports/july-2026-isu-report.pdf)
+
+- [Texas Department of Insurance, Texas homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)
+
+- [Citizens Property Insurance Corporation, flood requirements](https://www.citizensfla.com/web/public/flood)
+
+- [44 CFR 61.6, NFIP maximum coverage](https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/section-61.6)
+
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+
+- [NOAA NCEI, U.S. Climate Normals 1991 to 2020](https://www.ncei.noaa.gov/access/us-climate-normals/)
+
+- [11 U.S.C. 522](https://www.law.cornell.edu/uscode/text/11/522) and [Federal Register, February 4, 2025, adjustment of dollar amounts](https://www.govinfo.gov/content/pkg/FR-2025-02-04/html/2025-02207.htm)
+
+- [NCES Private School Search](https://nces.ed.gov/surveys/pss/privateschoolsearch/)
+
+- [Miami International Airport, Year-End 2025 Traffic Report](https://www.miami-airport.com/library/pdfdoc/Traffic%20Reports/Year-End%202025%20Traffic%20Report.pdf)
+
+- [Austin-Bergstrom International Airport, 2025 year-end passenger numbers](https://www.flyaustin.com/news/aus-december-2025-passenger-traffic-and-year-end-numbers)
+
+- [U.S. Bureau of Labor Statistics, State and Metro Area Employment](https://www.bls.gov/sae/), October 2026 preliminary, and Local Area Unemployment Statistics
+
+- [U.S. Census Bureau, Vintage 2025 population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html) for metros, [counties](https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html), and [cities](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html)
+
+- [U.S. Bureau of Economic Analysis, Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2025 data, via FRED: [Miami all items](https://fred.stlouisfed.org/series/RPPALL33100), [Austin all items](https://fred.stlouisfed.org/series/RPPALL12420), [Miami housing](https://fred.stlouisfed.org/series/RPPSERVERENT33100), [Austin housing](https://fred.stlouisfed.org/series/RPPSERVERENT12420)
+
+## Weighing a move from Miami to Austin?
+
+If you are comparing a Miami home with Westlake, Barton Creek, or Lake Austin, I can pull recent sales for the exact streets you are considering, estimate a Travis County tax bill on a specific home, and plan showings around a short visit. [Contact me](/contact) for a private consult. I represent buyers and sellers on the Austin side only; for anything in Florida, work with a Florida-licensed professional.
+
+This article is not legal, tax, insurance, or financial advice. Laws, tax rates, exemptions, premiums, and markets change. Confirm tax, homestead, insurance, and asset protection questions with licensed professionals in the state involved before you act.
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com, (512) 661-3843.`,
+  },
   {
     content: `:::callout
 label: The short answer
@@ -2670,7 +3120,9 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["austin-vs-dallas", "austin-vs-san-antonio", "cost-of-living-in-austin", "closing-costs-in-texas", "first-time-home-buyer-austin"],
     image: blogHoustonVsAustinHero.url,
     heroImage: blogHoustonVsAustinHero.url,
-    content: `Houston vs Austin comes down to price, taxes, and risk. The City of Houston median sale price is $342,818 versus $533,639 in the City of Austin, so Austin costs about 55.7% more (Agent Intel (Redfin Data Center), pulled December 8, 2026; my arithmetic). Yet on [BEA’s](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index, overall prices are nearly equal: 98.6 in Houston and 98.1 in Austin.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+
+Houston vs Austin comes down to price, taxes, and risk. The City of Houston median sale price is $342,818 versus $533,639 in the City of Austin, so Austin costs about 55.7% more (Agent Intel (Redfin Data Center), pulled December 8, 2026; my arithmetic). Yet on [BEA’s](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index, overall prices are nearly equal: 98.6 in Houston and 98.1 in Austin.
 
 This article is general information for people weighing Austin vs Houston as a place to buy. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
@@ -3134,7 +3586,9 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["austin-vs-dallas", "cost-of-living-in-austin", "closing-costs-in-texas", "first-time-home-buyer-austin", "best-austin-suburbs-2026"],
     image: blogAustinVsSanAntonioHero.url,
     heroImage: blogAustinVsSanAntonioHero.url,
-    content: `Austin vs San Antonio is mostly a price question. The City of San Antonio median sale price is $260,144 versus $533,639 in the City of Austin, so Austin costs about twice as much (Agent Intel (Redfin Data Center), pulled December 7, 2026). San Antonio's overall price level is lower too: 94.7 versus 98.1 on [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+
+Austin vs San Antonio is mostly a price question. The City of San Antonio median sale price is $260,144 versus $533,639 in the City of Austin, so Austin costs about twice as much (Agent Intel (Redfin Data Center), pulled December 7, 2026). San Antonio's overall price level is lower too: 94.7 versus 98.1 on [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index.
 
 This article is general information for people choosing between the Austin and San Antonio metros. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
@@ -4561,7 +5015,9 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["cost-of-living-in-austin", "living-in-austin-tx", "is-it-a-good-time-to-buy-a-house-in-austin", "austin-property-taxes-explained", "best-austin-suburbs-2026"],
     image: blogAustinVsDallasHero.url,
     heroImage: blogAustinVsDallasHero.url,
-    content: `Austin vs Dallas comes down to price, taxes, and pace. Dallas is cheaper to buy: the City of Dallas median sale price is $453,895 versus $533,639 in the City of Austin (Agent Intel (Redfin Data Center), pulled December 4, 2026). Austin has the lower overall price level on the [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index: 98.1 versus 103.1.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+
+Austin vs Dallas comes down to price, taxes, and pace. Dallas is cheaper to buy: the City of Dallas median sale price is $453,895 versus $533,639 in the City of Austin (Agent Intel (Redfin Data Center), pulled December 4, 2026). Austin has the lower overall price level on the [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index: 98.1 versus 103.1.
 
 This article is general information for people choosing between the Austin and Dallas metros. I am a REALTOR® in Austin, not a lender, financial advisor, tax professional, insurance agent, or attorney, and this is not financial, tax, insurance, or legal advice. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion. Confirm loan terms, taxes, and insurance with licensed professionals, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
@@ -5395,7 +5851,9 @@ For a line-by-line look at housing costs, see my [rent vs buy in Austin comparis
     relatedPostIds: ["living-in-austin-tx", "austin-home-prices-by-zip-code", "austin-property-taxes-explained", "texas-homestead-exemption-2026", "best-austin-suburbs-2026"],
     image: blogCostOfLivingHero.url,
     heroImage: blogCostOfLivingHero.url,
-    content: `For the decision itself, my [guide to whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) weighs December 2026 payments, prices, and negotiating room against waiting.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+
+For the decision itself, my [guide to whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) weighs December 2026 payments, prices, and negotiating room against waiting.
 
 The cost of living in Austin is near the national average overall and well above it on housing. The U.S. Bureau of Economic Analysis puts Austin's 2024 all-items price level at 98.1 (U.S. = 100) and housing rents at 120.4 ([BEA](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area)). Agent Intel shows a City of Austin median sale price of $566,778.
 

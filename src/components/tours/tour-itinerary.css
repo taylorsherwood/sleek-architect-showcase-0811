@@ -64,14 +64,17 @@
 .tour-directions { width:100%;margin:25px 0; }
 .tour-feedback { border-top:1px solid hsl(var(--tour-rule));padding-top:24px; }
 .tour-feedback .tour-eyebrow { color:hsl(var(--tour-muted)); }
-.tour-feedback-buttons { display:flex;gap:12px;margin:14px 0; }
-.tour-feedback-buttons button { display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 16px;flex:1;font-size:12px;border:1px solid hsl(var(--tour-rule));border-radius:6px; }
-.tour-feedback-buttons button[aria-pressed=true] { background:hsl(var(--primary));color:hsl(var(--primary-foreground)) !important;border-color:hsl(var(--primary)); }
+.tour-stars { display:flex;gap:4px;margin:12px 0 14px -8px; }
+.tour-stars button { display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:hsl(var(--tour-rule));transition:color .2s; }
+.tour-stars button.is-on { color:hsl(var(--tour-ink)); }
+.tour-stars button:not(:disabled):hover { color:hsl(var(--tour-muted)); }
+.tour-stars button:focus-visible { outline:1px solid hsl(var(--tour-ink));outline-offset:-4px; }
 .tour-feedback textarea { width:100%;font-size:13px;border:1px solid hsl(var(--tour-rule));border-radius:6px;padding:13px;background:hsl(var(--tour-surface));color:hsl(var(--tour-ink)); }
-.tour-send-note { padding:12px 0;font-size:10px;text-transform:uppercase;letter-spacing:.13em; }
-.tour-send-note:disabled { opacity:.4; }
-.tour-feedback-confirmation { display:flex;gap:10px;align-items:center;padding:14px 0;font-size:14px; }
-.tour-reaction-hint { font-size:12px;margin:12px 0;color:hsl(var(--tour-muted)); }
+.tour-feedback textarea:disabled { opacity:.6; }
+.tour-feedback-status { min-height:20px;margin-top:8px;font-size:12px;color:hsl(var(--tour-muted)); }
+.tour-saved { display:inline-flex;align-items:center;gap:6px;animation:tour-saved-in .4s ease-out; }
+@keyframes tour-saved-in { from { opacity:0; } to { opacity:1; } }
+@media (prefers-reduced-motion: reduce) { .tour-saved { animation:none; } }
 .tour-drive { display:flex;align-items:center;justify-content:center;gap:10px;padding:26px 12px;font-size:12px;color:hsl(var(--tour-muted)); }
 .tour-drive small { font-size:10px; }
 .tour-empty { padding:60px 0;text-align:center; }

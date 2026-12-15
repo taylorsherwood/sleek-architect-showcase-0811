@@ -8,7 +8,8 @@ import TourSharePreview from "@/components/admin/TourSharePreview";
 import TourItinerary from "@/components/tours/TourItinerary";
 import { tourShareUrl } from "@/lib/tourSharing";
 import { SHOWING_TIMES, sortShowingStops } from "@/lib/tourSchedule";
-import { ArrowUp, ArrowDown, GripVertical, ImagePlus } from "lucide-react";
+import { ArrowUp, ArrowDown, GripVertical, ImagePlus, Star } from "lucide-react";
+import { summarizeTourFeedback, formatStarAverage, feedbackTimeLabel } from "@/lib/tourFeedback";
 import {
   geocodeAddress,
   duplicateBuyerTour,
@@ -96,6 +97,10 @@ const BathsInput = ({ value, onChange }: { value: number | null; onChange: (valu
   />;
 };
 
+const Stars = ({ value }: { value: number }) => <span className="inline-flex items-center gap-0.5 align-middle" role="img" aria-label={`${formatStarAverage(value)} out of 5 stars`}>
+  {[1,2,3,4,5].map(star => <Star key={star} size={15} strokeWidth={1.25} className={Math.round(value) >= star ? "text-[#303030]" : "text-[#B3B3B3]"} fill={Math.round(value) >= star ? "currentColor" : "none"} />)}
+</span>;
+
 const fieldClass =
   "w-full border border-[#D6D6D6] bg-white px-3 py-2 text-[14px] text-[#303030] outline-none focus:border-[#303030]";
 const labelClass = "block text-[10px] uppercase tracking-[0.18em] text-[#666666] mb-1.5";
@@ -155,7 +160,8 @@ const AdminTourEditor = () => {
         .from("tour_feedback")
         .select("*")
         .eq("tour_id", id)
-        .order("created_at", { ascending: false });
+        .not("rating", "is", null)
+        .order("updated_at", { ascending: false });
 
       setFeedback((feedbackRows as TourFeedback[]) ?? []);
       setReady(true);
@@ -343,6 +349,7 @@ const AdminTourEditor = () => {
   }
 
   if (!ready || !tour) return <div className="min-h-screen bg-background" />;
+  const feedbackSummary = summarizeTourFeedback(stops, feedback);
 
   return (
     <div className="min-h-screen bg-background">
@@ -392,6 +399,23 @@ const AdminTourEditor = () => {
           {saveError && <p role="alert" className="mb-6 border border-border p-4 text-sm">{saveError}</p>}
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px] xl:grid-cols-[minmax(0,1fr)_420px]">
           <div className="min-w-0">
+          <section className="mb-10 border-t border-border pt-6" aria-label="Feedback summary">
+            <h2 className="text-2xl font-display mb-4">Feedback summary</h2>
+            {feedbackSummary.ratedStops === 0 ? <p className="text-sm text-muted-foreground">No feedback yet.</p> : <>
+              <div className="flex flex-wrap gap-x-12 gap-y-4">
+                <div><p className={labelClass}>Stops rated</p><p className="font-display text-3xl text-[#303030]">{feedbackSummary.ratedStops} <span className="text-sm text-[#666666]">of {feedbackSummary.totalStops}</span></p></div>
+                <div><p className={labelClass}>Average rating</p><p className="font-display text-3xl text-[#303030]">{formatStarAverage(feedbackSummary.average!)} <span className="text-sm text-[#666666]">of 5</span></p></div>
+              </div>
+              <p className={`${labelClass} mt-6`}>Ranked highest to lowest</p>
+              <ol className="divide-y divide-border border-y border-border">
+                {feedbackSummary.ranked.map((stop, position) => <li key={stop.id} className="flex items-center gap-4 py-3 text-sm text-[#303030]">
+                  <span className="w-5 text-[11px] text-[#666666]">{position + 1}</span>
+                  <button className="min-w-0 flex-1 truncate text-left hover:underline" onClick={() => document.getElementById(`admin-property-${stop.id}`)?.scrollIntoView({ behavior: "smooth", block: "start" })}>Stop {String(stop.number).padStart(2, "0")} · {stop.address || "Address to come"}</button>
+                  <Stars value={stop.average} /><span className="w-8 text-right">{formatStarAverage(stop.average)}</span>
+                </li>)}
+              </ol>
+            </>}
+          </section>
           <TourSharePreview photo={stops[0]?.photo_url || null} count={stops.length} />
           <section className="border-y border-border bg-white py-7 mb-10">
             <h2 className="text-2xl font-display mb-5">Tour details</h2>
@@ -618,6 +642,14 @@ const AdminTourEditor = () => {
                       />
                     </div>
                   </div>
+                  <div className="mt-6 border-t border-border pt-4" aria-label={`Buyer feedback for property ${index + 1}`} role="group">
+                    <p className={labelClass}>Buyer feedback</p>
+                    {feedback.filter(entry => entry.stop_id === stop.id).map(entry => <div key={entry.id} className="py-2">
+                      <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-[#303030]"><Stars value={entry.rating ?? 0} /><span>{entry.rating} of 5</span><span className="text-[11px] text-[#666666]">{feedbackTimeLabel(entry.created_at, entry.updated_at)}</span></p>
+                      {entry.comment && <p className="mt-2 whitespace-pre-line text-sm text-[#404040]">“{entry.comment}”</p>}
+                    </div>)}
+                    {!feedback.some(entry => entry.stop_id === stop.id) && <p className="text-sm text-muted-foreground">No feedback yet.</p>}
+                  </div>
                 </div>
               ))}
 
@@ -627,37 +659,6 @@ const AdminTourEditor = () => {
             </div>
           </section>
 
-          <section>
-            <h2 className="text-2xl font-display text-architectural mb-5">
-              Buyer feedback <span className="text-sm text-muted-foreground">({feedback.length})</span>
-            </h2>
-            <div className="space-y-px bg-border">
-              {feedback.map((entry) => {
-                const stopIndex = stops.findIndex((stop) => stop.id === entry.stop_id);
-                return (
-                  <div key={entry.id} className="bg-white p-4">
-                    <div className="flex items-start justify-between gap-4">
-                      <p className="text-sm text-[#303030]">
-                        <span className="uppercase tracking-[0.16em] text-[11px] text-[#666666]">
-                          {entry.reaction === "love" ? "Loved it" : "Not for me"}
-                        </span>
-                        {stopIndex >= 0 && (
-                          <span className="ml-3 text-[#303030]">
-                            Stop {String(stopIndex + 1).padStart(2, "0")} · {stops[stopIndex].address}
-                          </span>
-                        )}
-                      </p>
-                      <p className="text-[11px] text-muted-foreground whitespace-nowrap">
-                        {new Date(entry.created_at).toLocaleString()}
-                      </p>
-                    </div>
-                    {entry.comment && <p className="mt-2 text-sm text-[#404040]">"{entry.comment}"</p>}
-                  </div>
-                );
-              })}
-              {feedback.length === 0 && <p className="bg-white p-4 text-muted-foreground">No feedback yet.</p>}
-            </div>
-          </section>
           </div>
           <aside className={`${previewOpen ? "order-first block" : "hidden"} min-w-0 lg:order-last lg:block`} aria-label="Live buyer preview">
             <div className="lg:sticky lg:top-24"><h2 className="mb-2 font-display text-2xl">Live buyer preview</h2><p className="mb-4 text-xs text-muted-foreground">Changes appear as you edit. Buyer feedback is disabled here.</p><div className="max-h-[70vh] overflow-y-auto rounded-xl border border-border bg-background"><TourItinerary key={tour.id} tour={tour} stops={stops} preview routingRevision={routingRevision} /></div></div>

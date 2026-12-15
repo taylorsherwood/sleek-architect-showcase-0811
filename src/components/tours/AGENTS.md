@@ -2,3 +2,4 @@
 - Keep tour contact and action colors scoped in tour-itinerary.css using tour-scoped semantic tokens; shared footer guards must not turn charcoal actions into charcoal text.
 - Use only routing-service durations for drive labels; missing estimates remain explicitly unavailable rather than guessed.
 - Scope approved E&V neutral overrides to .tour-page and .tour-itinerary so buyer pages and editor previews share readable colors without changing the rest of the site.
+- Read and write buyer feedback only through the visitor-key database functions; direct public table access would expose other visitors' feedback.

@@ -42,9 +42,10 @@ export interface TourFeedback {
   id: string;
   tour_id: string;
   stop_id: string | null;
-  reaction: "love" | "pass";
+  rating: number | null;
   comment: string | null;
   created_at: string;
+  updated_at: string;
 }
 
 export const AGENT_PHONE = "+15126613843";

@@ -1,6 +1,6 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { Heart, ThumbsDown, Phone, MessageSquare, Route, ArrowUpRight, Check, Car } from "lucide-react";
+import { Star, Phone, MessageSquare, Route, ArrowUpRight, Check, Car } from "lucide-react";
 import TourStopsMap from "@/components/TourStopsMap";
 import TourContactFooter from "./TourContactFooter";
 import { supabase } from "@/integrations/supabase/client";
@@ -9,16 +9,46 @@ import { numberedMapStops, streetName, driveLabel, formatTourStopFacts } from "@
 import taylorPortrait from "@/assets/sell-taylor-portrait.webp.asset.json";
 import "./tour-itinerary.css";
 
-type Reaction = "love" | "pass";
+type SaveStatus = "saving" | "saved" | "error";
+const VISITOR_KEY = "epg-tour-visitor";
+let memoryToken = "";
+// A private per-browser key: it lets a returning buyer see and edit only their own feedback.
+const visitorToken = () => {
+  const fresh = () => `${crypto.randomUUID()}${crypto.randomUUID()}`;
+  try {
+    let token = window.localStorage.getItem(VISITOR_KEY);
+    if (!token || token.length < 32) { token = fresh(); window.localStorage.setItem(VISITOR_KEY, token); }
+    return token;
+  } catch { return memoryToken || (memoryToken = fresh()); }
+};
 export interface TourRouting { stops: { id: string; lat: number; lng: number }[]; geometry: { type: "LineString"; coordinates: number[][] } | null; drives: { from: string; to: string; seconds: number }[]; unlocated?: number }
 
 export default function TourItinerary({ tour, stops, preview = false, routingRevision = 0 }: { tour: Tour; stops: TourStop[]; preview?: boolean; routingRevision?: number }) {
   const [selectedId, setSelectedId] = useState(stops[0]?.id || "");
-  const [reactions, setReactions] = useState<Record<string, Reaction>>({});
+  const [ratings, setRatings] = useState<Record<string, number>>({});
   const [comments, setComments] = useState<Record<string, string>>({});
-  const [sent, setSent] = useState<Record<string, boolean>>({});
-  const [saving, setSaving] = useState<string | null>(null);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [status, setStatus] = useState<Record<string, SaveStatus>>({});
+  const latest = useRef<Record<string, { rating: number; comment: string }>>({});
+  const inFlight = useRef<Record<string, boolean>>({});
+  const dirty = useRef<Record<string, boolean>>({});
+  const timers = useRef<Record<string, number>>({});
+  const myFeedback = useQuery({
+    queryKey: ["tour-my-feedback", tour.id], enabled: !preview, staleTime: Infinity, retry: false,
+    queryFn: async () => {
+      const { data, error } = await supabase.rpc("get_my_tour_feedback", { _tour_id: tour.id, _visitor_token: visitorToken() });
+      if (error) throw error;
+      return data || [];
+    },
+  });
+  useEffect(() => {
+    if (!myFeedback.data) return;
+    // Keep anything the buyer already changed in this visit; fill in the rest from what was saved.
+    const saved = myFeedback.data.filter(row => row.stop_id && row.rating && !latest.current[row.stop_id]);
+    saved.forEach(row => { latest.current[row.stop_id] = { rating: row.rating, comment: row.comment || "" }; });
+    setRatings(old => ({ ...Object.fromEntries(saved.map(row => [row.stop_id, row.rating])), ...old }));
+    setComments(old => ({ ...Object.fromEntries(saved.map(row => [row.stop_id, row.comment || ""])), ...old }));
+  }, [myFeedback.data]);
+  useEffect(() => () => { Object.values(timers.current).forEach(timer => window.clearTimeout(timer)); }, []);
   const routeQuery = useQuery({
     queryKey: ["tour-directions", tour.id, preview ? routingRevision : [tour.start_location, stops.map(s => [s.id, s.address, s.lat, s.lng])]],
     enabled: stops.length > 0,
@@ -38,13 +68,36 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
     const parent = document.getElementById(`${preview ? "preview-" : ""}tour-stop-${id}`);
     parent?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   };
-  const send = async (stop: TourStop) => {
-    if (preview || !reactions[stop.id] || sent[stop.id]) return;
-    setSaving(stop.id); setErrors(old => ({ ...old, [stop.id]: "" }));
-    const { error } = await supabase.from("tour_feedback").insert({ tour_id: tour.id, stop_id: stop.id, reaction: reactions[stop.id], comment: comments[stop.id]?.trim() || null });
-    setSaving(null);
-    if (error) setErrors(old => ({ ...old, [stop.id]: "Your note could not be sent. Please try again." }));
-    else setSent(old => ({ ...old, [stop.id]: true }));
+  // One save at a time per stop; a change made mid-save is sent right after, so the latest version wins.
+  const flush = async (stopId: string): Promise<void> => {
+    const value = latest.current[stopId];
+    if (preview || !value?.rating) return;
+    if (inFlight.current[stopId]) { dirty.current[stopId] = true; return; }
+    inFlight.current[stopId] = true;
+    setStatus(old => ({ ...old, [stopId]: "saving" }));
+    const { error } = await supabase.rpc("save_tour_feedback", { _tour_id: tour.id, _stop_id: stopId, _visitor_token: visitorToken(), _rating: value.rating, _comment: value.comment.trim() });
+    inFlight.current[stopId] = false;
+    if (dirty.current[stopId]) { dirty.current[stopId] = false; return flush(stopId); }
+    setStatus(old => ({ ...old, [stopId]: error ? "error" : "saved" }));
+  };
+  const rate = (stopId: string, rating: number) => {
+    if (preview) return;
+    setRatings(old => ({ ...old, [stopId]: rating }));
+    latest.current[stopId] = { rating, comment: latest.current[stopId]?.comment ?? "" };
+    window.clearTimeout(timers.current[stopId]); delete timers.current[stopId];
+    void flush(stopId);
+  };
+  const writeComment = (stopId: string, comment: string) => {
+    if (preview) return;
+    setComments(old => ({ ...old, [stopId]: comment }));
+    latest.current[stopId] = { rating: latest.current[stopId]?.rating ?? 0, comment };
+    window.clearTimeout(timers.current[stopId]);
+    timers.current[stopId] = window.setTimeout(() => { delete timers.current[stopId]; void flush(stopId); }, 800);
+  };
+  const finishComment = (stopId: string) => {
+    if (!timers.current[stopId]) return;
+    window.clearTimeout(timers.current[stopId]); delete timers.current[stopId];
+    void flush(stopId);
   };
 
   return <div className={`tour-itinerary${preview ? " tour-itinerary-preview" : ""}`}>
@@ -77,15 +130,21 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
               {stop.mls_number && <p className="tour-mls">MLS {stop.mls_number}</p>}
               {stop.buyer_note && <div className="tour-personal-note"><p className="tour-eyebrow">Why I included it</p><p>{stop.buyer_note}</p><span>— Taylor</span></div>}
               <a href={directionsUrl(stop.address)} target="_blank" rel="noopener noreferrer" className="tour-button tour-directions">Get directions <ArrowUpRight size={16} /></a>
-              <div className="tour-feedback">{sent[stop.id] ? <p role="status" className="tour-feedback-confirmation"><Check size={18} />Thank you. Your notes are with Taylor.</p> : <>
-                <p className="tour-eyebrow">How does this home feel?</p><div className="tour-feedback-buttons">
-                  <button aria-pressed={reactions[stop.id] === "love"} onClick={() => setReactions(old => ({ ...old, [stop.id]: "love" }))}><Heart size={18} fill={reactions[stop.id] === "love" ? "currentColor" : "none"} />Loved it</button>
-                  <button aria-pressed={reactions[stop.id] === "pass"} onClick={() => setReactions(old => ({ ...old, [stop.id]: "pass" }))}><ThumbsDown size={18} />Not for me</button>
-                </div>{reactions[stop.id] && <p className="tour-reaction-hint" role="status">{reactions[stop.id] === "love" ? "A favorite. Add a thought for Taylor below." : "Noted. Tell Taylor what didn’t fit below."}</p>}
-                <textarea aria-label={`Comment on stop ${index + 1}`} placeholder="What stood out? Add a note for Taylor." maxLength={500} rows={2} value={comments[stop.id] || ""} onChange={e => setComments(old => ({ ...old, [stop.id]: e.target.value }))} />
-                {errors[stop.id] && <p role="alert">{errors[stop.id]}</p>}
-                <button className="tour-send-note" disabled={preview || !reactions[stop.id] || saving === stop.id} onClick={() => void send(stop)}>{preview ? "Feedback is disabled in preview" : saving === stop.id ? "Sending…" : "Send note"}</button>
-              </>}</div>
+              <div className="tour-feedback">
+                <p className="tour-eyebrow" id={`${preview ? "preview-" : ""}rating-label-${stop.id}`}>How would you rate this home?</p>
+                <div className="tour-stars" role="group" aria-labelledby={`${preview ? "preview-" : ""}rating-label-${stop.id}`}>
+                  {[1,2,3,4,5].map(value => <button key={value} type="button" disabled={preview} aria-pressed={ratings[stop.id] === value} aria-label={`Rate stop ${index + 1} ${value} ${value === 1 ? "star" : "stars"}`} className={(ratings[stop.id] || 0) >= value ? "is-on" : ""} onClick={event => { event.stopPropagation(); rate(stop.id, value); }}><Star size={26} strokeWidth={1.25} fill={(ratings[stop.id] || 0) >= value ? "currentColor" : "none"} /></button>)}
+                </div>
+                <textarea aria-label={`Comment on stop ${index + 1}`} placeholder="Optional: what stood out? Add a note for Taylor." maxLength={500} rows={2} disabled={preview} value={comments[stop.id] || ""} onChange={e => writeComment(stop.id, e.target.value)} onBlur={() => finishComment(stop.id)} />
+                <p className="tour-feedback-status" aria-live="polite">
+                  {preview ? "Feedback is disabled in preview"
+                    : status[stop.id] === "error" ? <span role="alert">Your feedback could not be saved. Please try again.</span>
+                    : !ratings[stop.id] && comments[stop.id]?.trim() ? "Choose a star rating to save your note."
+                    : status[stop.id] === "saving" ? "Saving…"
+                    : status[stop.id] === "saved" ? <span className="tour-saved"><Check size={14} />Saved</span>
+                    : ratings[stop.id] ? "You can change your rating or note anytime." : ""}
+                </p>
+              </div>
             </div>
           </article>{index < stops.length - 1 && <div className="tour-drive"><Car size={16} /><span>{duration || (routeQuery.isLoading ? "Checking drive time…" : "Next stop · open Maps for drive time")}</span>{duration && <small>Estimated driving time</small>}</div>}</div>;
         })}

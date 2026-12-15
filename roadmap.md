@@ -257,3 +257,7 @@
 - [x] Add supplied draft and optimized cover with 11 complete tables, eight FAQs, sources, disclaimer and consultation invitation.
 - [x] Add four article and two community backlinks and include the new post in the public assistant catalog.
 - [x] Verify desktop and phone article, hosted cover, 11 tables, eight FAQs and FAQ schema, canonical, consultation link, six backlinks, Insights navigation and sitemap; 12 existing article tests pass. Supplied factual claims retained, not independently reverified.
+
+# Tour star ratings
+- [x] Replace reactions with 1 to 5 stars and an optional auto-saving comment that returns for the same buyer; keep feedback private.
+- [x] Show per-property feedback and a ranked summary in the tour editor; verified in the preview with rule tests.

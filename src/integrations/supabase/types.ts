@@ -702,26 +702,35 @@ export type Database = {
           comment: string | null
           created_at: string
           id: string
+          rating: number | null
           reaction: string
           stop_id: string | null
           tour_id: string
+          updated_at: string
+          visitor_hash: string | null
         }
         ComputedFields: never
         Insert: {
           comment?: string | null
           created_at?: string
           id?: string
-          reaction: string
+          rating?: number | null
+          reaction?: string
           stop_id?: string | null
           tour_id: string
+          updated_at?: string
+          visitor_hash?: string | null
         }
         Update: {
           comment?: string | null
           created_at?: string
           id?: string
+          rating?: number | null
           reaction?: string
           stop_id?: string | null
           tour_id?: string
+          updated_at?: string
+          visitor_hash?: string | null
         }
         Relationships: [
           {
@@ -1018,12 +1027,31 @@ export type Database = {
       }
     }
     Functions: {
+      get_my_tour_feedback: {
+        Args: { _tour_id: string; _visitor_token: string }
+        Returns: {
+          comment: string
+          rating: number
+          stop_id: string
+          updated_at: string
+        }[]
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
           _user_id: string
         }
         Returns: boolean
+      }
+      save_tour_feedback: {
+        Args: {
+          _comment: string
+          _rating: number
+          _stop_id: string
+          _tour_id: string
+          _visitor_token: string
+        }
+        Returns: string
       }
     }
     Enums: {

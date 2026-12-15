@@ -57,6 +57,13 @@
       "when": 1797274272056,
       "tag": "0007_add_property_showing_date",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797358302592,
+      "tag": "0008_tour_star_ratings",
+      "breakpoints": true
     }
   ]
 }

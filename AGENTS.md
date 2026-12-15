@@ -41,3 +41,5 @@
 - Keep quarter-hour options and chronological property ordering in the pure tourSchedule helper; admin scheduling controls and rule tests share this contract.
 - Serialize tour autosaves using stable property UUIDs and revision snapshots; save completion must not replace newer edits or hide stop-write failures.
 - Use the shared TourDatePicker for admin tour and property dates; property dates inherit the tour date when unset and survive duplication and buyer display.
+
+- Keep Buyer Questionnaire sections, questions and required-field rules in `src/lib/buyerQuestionnaire.ts`; the public page, admin view and rule tests read it, and submissions are written only by the `submit-buyer-questionnaire` function so visitors never get table access.

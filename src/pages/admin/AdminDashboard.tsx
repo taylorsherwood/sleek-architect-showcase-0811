@@ -127,6 +127,19 @@ const AdminDashboard = () => {
             </Link>
           </section>
 
+          <section aria-labelledby="buyer-questionnaires-heading" className="-mt-12 mb-12 border-b border-border py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            <div>
+              <h2 id="buyer-questionnaires-heading" className="text-2xl font-display text-architectural mb-2">Buyer Questionnaires</h2>
+              <p className="text-sm text-muted-foreground">Read each buyer's completed questionnaire, newest first.</p>
+            </div>
+            <Link
+              to="/admin/questionnaires"
+              className="text-minimal border border-foreground px-6 py-3 hover:bg-foreground hover:text-background transition-colors text-center shrink-0"
+            >
+              VIEW QUESTIONNAIRES
+            </Link>
+          </section>
+
           {loadingData ? (
             <p className="text-muted-foreground">Loading…</p>
           ) : (

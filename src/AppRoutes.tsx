@@ -78,6 +78,8 @@ const AdminDashboard = lazy(chunkRetry(() => import("@/pages/admin/AdminDashboar
 const AdminCommunityEditor = lazy(chunkRetry(() => import("@/pages/admin/AdminCommunityEditor")));
 const AdminTours = lazy(chunkRetry(() => import("@/pages/admin/AdminTours")));
 const AdminTourEditor = lazy(chunkRetry(() => import("@/pages/admin/AdminTourEditor")));
+const AdminQuestionnaires = lazy(chunkRetry(() => import("@/pages/admin/AdminQuestionnaires")));
+const BuyerQuestionnaire = lazy(chunkRetry(() => import("@/pages/BuyerQuestionnaire")));
 const TourPage = lazy(chunkRetry(() => import("@/pages/TourPage")));
 const OAuthConsent = lazy(chunkRetry(() => import("@/pages/OAuthConsent")));
 const Reviews = lazy(chunkRetry(() => import("@/pages/Reviews")));
@@ -216,6 +218,8 @@ const AppRoutes = () => {
           <Route path="/admin/communities/:slug" element={<AdminCommunityEditor />} />
           <Route path="/admin/tours" element={<AdminTours />} />
           <Route path="/admin/tours/:id" element={<AdminTourEditor />} />
+          <Route path="/admin/questionnaires" element={<AdminQuestionnaires />} />
+          <Route path="/buyer-questionnaire" element={<BuyerQuestionnaire />} />
           <Route path="/tour/:slug" element={<TourPage />} />
           <Route path="/tour/:slug/index.html" element={<TourPage />} />
           <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
@@ -225,7 +229,7 @@ const AppRoutes = () => {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
-      {!isTourWorkspace(pathname) && <Suspense fallback={null}>
+      {!isTourWorkspace(pathname) && pathname !== "/buyer-questionnaire" && <Suspense fallback={null}>
         <FloatingContact />
         <ExitIntentModal />
       </Suspense>}

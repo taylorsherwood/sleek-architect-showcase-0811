@@ -60,6 +60,40 @@ export type Database = {
         }
         Relationships: []
       }
+      buyer_questionnaires: {
+        Row: {
+          answers: NonNullable<Json>
+          buyer_email: string
+          buyer_name: string
+          buyer_phone: string
+          created_at: string
+          id: string
+          page_url: string | null
+          user_agent: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          answers?: NonNullable<Json>
+          buyer_email: string
+          buyer_name: string
+          buyer_phone: string
+          created_at?: string
+          id?: string
+          page_url?: string | null
+          user_agent?: string | null
+        }
+        Update: {
+          answers?: NonNullable<Json>
+          buyer_email?: string
+          buyer_name?: string
+          buyer_phone?: string
+          created_at?: string
+          id?: string
+          page_url?: string | null
+          user_agent?: string | null
+        }
+        Relationships: []
+      }
       communities: {
         Row: {
           canonical_url: string | null

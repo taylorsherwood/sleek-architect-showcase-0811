@@ -64,6 +64,13 @@
       "when": 1797358302592,
       "tag": "0008_tour_star_ratings",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797371050520,
+      "tag": "0009_create_buyer_questionnaires",
+      "breakpoints": true
     }
   ]
 }

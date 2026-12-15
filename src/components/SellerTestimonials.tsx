@@ -87,8 +87,8 @@ const SellerTestimonials = () => {
                   aria-label={`${index + 1} of ${testimonials.length}`}
                 >
                   <div className="flex items-start justify-between mb-3 sm:mb-6">
-                    <span className="font-display text-5xl sm:text-7xl leading-none" style={{ color: "#303030" }} aria-hidden="true">“</span>
-                    <span className="font-display text-sm" style={{ color: "#303030" }}>{String(index + 1).padStart(2, "0")}</span>
+                    <span className="font-display text-5xl sm:text-7xl leading-none" style={{ color: "#E60000" }} aria-hidden="true">“</span>
+                    <span className="font-display text-sm" style={{ color: "#E60000" }}>{String(index + 1).padStart(2, "0")}</span>
                   </div>
                   {!front && position <= 3 && (
                     <Button variant="ghost" className="absolute inset-0 w-full h-full rounded-none p-0 hover:bg-transparent" tabIndex={-1} aria-label={`Show review by ${review.name}`} onClick={() => jump(index)} />
@@ -107,7 +107,7 @@ const SellerTestimonials = () => {
                     </Button>
                   )}
                   <figcaption className="seller-review-copy pt-5 sm:pt-10">
-                    <span className="block w-10 h-px bg-gold mb-3 sm:mb-5" aria-hidden="true" />
+                    <span className="block w-10 h-px mb-3 sm:mb-5" style={{ background: "#E60000" }} aria-hidden="true" />
                     <p className="font-display text-lg md:text-2xl text-foreground">{review.name}</p>
                     <p className="mt-2 text-xs uppercase text-gold">{review.type}</p>
                     <p className="mt-2 text-sm text-muted-foreground font-light">{review.context}</p>

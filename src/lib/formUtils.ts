@@ -85,6 +85,8 @@ export interface LeadSubmission {
   source: string;
   /** Optional extra fields appended to the payload (e.g. address, budget). */
   extra?: Record<string, string | number | boolean | null | undefined>;
+  /** Private owner-email details only; never added to the CRM payload. */
+  notificationDetails?: Array<{ label: string; value: string }>;
 }
 
 export interface SubmitResult {
@@ -233,6 +235,7 @@ export async function submitLeadToZapier(
       body: {
         payload: zapierPayload,
         webhookUrl,
+        notificationDetails: data.notificationDetails || [],
         extra: extraWithClickIds,
         utm: getUtmFromUrl(),
         referrer: typeof document !== "undefined" ? document.referrer || "" : "",

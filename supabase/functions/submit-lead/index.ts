@@ -148,6 +148,7 @@ Deno.serve(async (req) => {
     const body = await req.json().catch(() => null) as null | {
       payload?: LeadPayload;
       webhookUrl?: string;
+      notificationDetails?: unknown;
       extra?: Record<string, unknown>;
       utm?: Record<string, unknown>;
       referrer?: string;
@@ -281,10 +282,19 @@ Deno.serve(async (req) => {
 
     // Owner email notification — never blocks the lead flow.
     try {
+      const notificationDetails = payload.source === "Buyer Questionnaire" && Array.isArray(body?.notificationDetails)
+        ? body.notificationDetails.slice(0, 150).flatMap((entry): Array<{ label: string; value: string }> => {
+            if (!entry || typeof entry !== "object") return [];
+            const item = entry as Record<string, unknown>;
+            const label = clean(item.label).slice(0, 180);
+            const value = clean(item.value).slice(0, 3000);
+            return label && value ? [{ label, value }] : [];
+          })
+        : [];
       const skip = new Set(["name","email","phone","message","source","page","page_url","time","timestamp","submittedAt","fields_summary","fields_json","webhookUrl","fbp","fbc","Name","Email","Phone","Message","Source","Page","Page_URL","Time","Timestamp"]);
       const pretty = (k: string) => k.replace(/[_-]+/g, " ").replace(/([a-z])([A-Z])/g, "$1 $2").replace(/^./, (c) => c.toUpperCase());
       const seen = new Set<string>();
-      const details: Array<{ label: string; value: string }> = [];
+      const details: Array<{ label: string; value: string }> = [...notificationDetails];
       const push = (k: string, v: unknown) => {
         if (v === undefined || v === null || skip.has(k) || seen.has(k)) return;
         const str = typeof v === "object" ? JSON.stringify(v) : String(v).trim();

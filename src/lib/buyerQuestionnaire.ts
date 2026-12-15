@@ -201,7 +201,7 @@ export function sectionErrors(section: Section, answers: Answers): Record<string
 export const firstBlockedSection = (answers: Answers) =>
   SECTIONS.findIndex(section => Object.keys(sectionErrors(section, answers)).length > 0);
 
-/** Short note sent with the lead so the full answers stay in the private record. */
+/** Short CRM note; the owner notification carries the complete answer list separately. */
 export function leadSummary(answers: Answers): string {
   const parts = ["Completed the Buyer Questionnaire."];
   const timeline = text(answers, "timeline");
@@ -210,7 +210,7 @@ export function leadSummary(answers: Answers): string {
   if (timeline) parts.push(`Timeline: ${timeline}.`);
   if (low || high) parts.push(`Price range: ${[low, high].filter(Boolean).join(" to ")}.`);
   if (area1) parts.push(`First choice area: ${area1}.`);
-  parts.push("Full answers are in the admin area.");
+  parts.push("Full answers are in the notification email and admin area.");
   return parts.join(" ");
 }
 
@@ -227,3 +227,22 @@ export const formatAnswer = (field: Field, value: Answer | undefined): string =>
   }
   return value!;
 };
+
+export interface QuestionnaireEmailDetail { label: string; value: string }
+
+/** Every visible, answered question for the private owner notification. */
+export function questionnaireEmailDetails(answers: Answers): QuestionnaireEmailDetail[] {
+  const details: QuestionnaireEmailDetail[] = [];
+  for (const section of SECTIONS) {
+    for (const group of section.groups) {
+      for (const field of group.fields) {
+        if (field.showIf && !field.showIf(answers)) continue;
+        const value = formatAnswer(field, answers[field.id]);
+        if (!value) continue;
+        const context = group.title ? `${section.nav} / ${group.title}` : section.nav;
+        details.push({ label: `${context}: ${field.label}`, value });
+      }
+    }
+  }
+  return details;
+}

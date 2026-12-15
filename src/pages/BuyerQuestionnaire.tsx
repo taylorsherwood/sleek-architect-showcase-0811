@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
 import { supabase } from "@/integrations/supabase/client";
 import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
-import { SECTIONS, RATING_OPTIONS, sectionErrors, firstBlockedSection, leadSummary, type Answers, type Field } from "@/lib/buyerQuestionnaire";
+import { SECTIONS, RATING_OPTIONS, sectionErrors, firstBlockedSection, leadSummary, questionnaireEmailDetails, type Answers, type Field } from "@/lib/buyerQuestionnaire";
 import lockup from "@/assets/engel-volkers-echelon-logo.png.asset.json";
 import evVilla from "@/assets/engel-volkers-villa-logo.webp.asset.json";
 import coverPhoto from "@/assets/about-hero-dusk-house.webp";
@@ -169,6 +169,7 @@ const BuyerQuestionnaire = () => {
       await submitLeadToZapier({
         name: String(clean.b1_name), email: String(clean.b1_email), phone: String(clean.b1_phone),
         message: leadSummary(clean), source: "Buyer Questionnaire",
+        notificationDetails: questionnaireEmailDetails(clean),
       }).catch(() => undefined);
     }
     try { window.sessionStorage.removeItem(DRAFT_KEY); } catch { /* ignore */ }
@@ -204,6 +205,7 @@ const BuyerQuestionnaire = () => {
                 <p className="bq-intro mt-6">Your answers are with Taylor Sherwood at Echelon Property Group. They shape every home we bring to you from here.</p>
                 <div className="mt-10"><Link to="/" className="bq-button">Return to the site</Link></div>
                 <div className="bq-done-foot">
+                  <p className="bq-done-phone"><a href="tel:+15126613843">512.661.3843</a></p>
                   <p>Engel & Völkers Austin, 3700 Bee Caves Rd, Suite 102, Austin TX 78746</p>
                   <p className="bq-done-note">Each Engel & Völkers brokerage is independently owned and operated.</p>
                 </div>

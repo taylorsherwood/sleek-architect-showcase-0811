@@ -42,4 +42,5 @@
 - Serialize tour autosaves using stable property UUIDs and revision snapshots; save completion must not replace newer edits or hide stop-write failures.
 - Use the shared TourDatePicker for admin tour and property dates; property dates inherit the tour date when unset and survive duplication and buyer display.
 
-- Keep Buyer Questionnaire sections, questions and required-field rules in `src/lib/buyerQuestionnaire.ts`; the public page, admin view and rule tests read it, and submissions are written only by the `submit-buyer-questionnaire` function so visitors never get table access.
+- Keep Buyer Questionnaire sections, questions and required-field rules in `src/lib/buyerQuestionnaire.ts`; the public page, admin view, owner-email answer formatter and rule tests read it, and submissions are written only by the `submit-buyer-questionnaire` function so visitors never get table access.
+- Pass complete questionnaire answers only through the owner-notification details channel; keep the CRM payload to the short lead summary.

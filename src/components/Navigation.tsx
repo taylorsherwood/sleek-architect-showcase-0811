@@ -609,14 +609,14 @@ const ClientPortalButton = () => {
             rel="noopener noreferrer nofollow"
             className="block px-5 py-3 text-[13px] text-[#303030] hover:bg-[#F4F4F4]"
           >
-            Client Portal
+            CLIENT LOG IN
           </a>
           <Link
             to="/admin/tours"
             onClick={() => setOpen(false)}
             className="block border-t border-[#D6D6D6] px-5 py-3 text-[13px] text-[#303030] hover:bg-[#F4F4F4]"
           >
-            Buyer Tours
+            ADMIN LOG IN
           </Link>
         </div>
       )}

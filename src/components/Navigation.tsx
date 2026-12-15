@@ -602,19 +602,19 @@ const ClientPortalButton = () => {
         Client Portal
       </button>
       {open && (
-        <div className="absolute right-0 top-[46px] z-50 w-[220px] border border-[#D6D6D6] bg-white shadow-[0_18px_40px_-18px_rgba(0,0,0,0.35)]">
+        <div className="absolute right-0 top-[46px] z-50 w-[220px] border border-[#D6D6D6] bg-[#F4F4F4] shadow-[0_18px_40px_-18px_rgba(0,0,0,0.35)]">
           <a
             href={PORTAL_URL}
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="block px-5 py-3 text-[13px] text-[#303030] hover:bg-[#F4F4F4]"
+            className="echelon-dropdown-item block px-5 py-3 text-[13px] text-[#303030]"
           >
             CLIENT LOG IN
           </a>
           <Link
             to="/admin/tours"
             onClick={() => setOpen(false)}
-            className="block border-t border-[#D6D6D6] px-5 py-3 text-[13px] text-[#303030] hover:bg-[#F4F4F4]"
+            className="echelon-dropdown-item block border-t border-[#D6D6D6] px-5 py-3 text-[13px] text-[#303030]"
           >
             ADMIN LOG IN
           </Link>

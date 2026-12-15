@@ -1693,15 +1693,19 @@ body.hcs-immersive nav.fixed {
    every frame, then fills ivory with charcoal ink on hover. */
 .home-editorial-nav:not(.is-scrolled) .client-portal-btn {
   background: rgba(48, 48, 48, 0.5) !important;
-  color: hsl(var(--primary-foreground)) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+  filter: none !important;
   -webkit-backdrop-filter: blur(12px) saturate(115%);
   backdrop-filter: blur(12px) saturate(115%);
-  box-shadow: none !important;
 }
 .home-editorial-nav:not(.is-scrolled) .client-portal-btn:hover {
-  background: #F4F4F4 !important;
+  background: #FFFFFF !important;
+  border-color: #FFFFFF !important;
   color: #303030 !important;
 }
+.home-editorial-nav:not(.is-scrolled) .client-portal-btn * { color: inherit !important; }
 
 /* Homepage neighborhood atlas: clear landscape images and editorial captions. */
 .home-atlas-rail {
@@ -1839,23 +1843,8 @@ footer, section.bg-primary { background-color: #262626 !important; }
   border-color: #FFFFFF !important;
   color: #303030 !important;
 }
-/* Client Portal over the hero video: charcoal frost keeps the label readable
-   on every frame, then fills ivory with charcoal ink on hover. */
-.home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"] {
-  background: rgba(48, 48, 48, 0.5) !important;
-  border: 1px solid rgba(255, 255, 255, 0.6) !important;
-  color: #FFFFFF !important;
-  box-shadow: none !important;
-  filter: none !important;
-  -webkit-backdrop-filter: blur(12px) saturate(115%);
-  backdrop-filter: blur(12px) saturate(115%);
-}
-.home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"]:hover {
-  background: #FFFFFF !important;
-  border-color: #FFFFFF !important;
-  color: #303030 !important;
-}
-.home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"] * { color: inherit !important; }
+/* The charcoal frost above is scoped to .client-portal-btn so it never reaches
+   the links inside the portal dropdown. */
 
 /* ── Dark-surface legibility guard: former gold/ink accents never vanish on #262626/#303030 ── */
 :is(footer, .bg-primary, .bg-foreground, .bg-black-soft, .bg-black-card, [class*="bg-black"], [class*="bg-[#262626]"], [class*="bg-[#303030]"], [class*="bg-[hsl(var(--primary))]"], [style*="background: rgb(38, 38, 38)"], [style*="background-color: rgb(38, 38, 38)"], [style*="background: rgb(48, 48, 48)"], [style*="background-color: rgb(48, 48, 48)"], .ev-photo, .ev-marketing-motion):not(.land-ranch-theme *):not(.commercial-theme *)

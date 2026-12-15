@@ -16,6 +16,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.95.0";
 
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
 import { PUBLIC_MARKETS, PUBLIC_METRICS, publicMarketQuery, publicMetricsAllowed } from "./public-access.ts";
+import { providerCacheRead, providerCacheWrite } from "../_shared/providerCache.ts";
 
 const AGENTINTEL_BASE_URL = "https://api.agentintel.co/v0";
 
@@ -169,11 +170,21 @@ async function cachedAction(action: string, params: URLSearchParams): Promise<Ac
   if (hit) return { status: hit.status, body: { ...(hit.payload as object), cached: true, last_updated: new Date(hit.at).toISOString() }, ttlMs: hit.ttlMs };
   const inFlight = pending.get(key);
   if (inFlight) return inFlight;
-  const work = handleAction(action, canonical).then((result) => {
+  const work = (async () => {
+    // Saved copy shared by every instance: a cold start reuses it instead of
+    // calling the paid API again, so public reads cost one call per period.
+    const stored = await providerCacheRead(`agentintel:${key}`);
+    if (stored) {
+      const ttlMs = Math.max(1000, stored.expiresAt - Date.now());
+      cache.set(key, { at: stored.at, payload: stored.payload, status: stored.status, ttlMs: stored.expiresAt - stored.at });
+      return { status: stored.status, body: { ...(stored.payload as object), cached: true, last_updated: new Date(stored.at).toISOString() }, ttlMs };
+    }
+    const result = await handleAction(action, canonical);
     // Cache failures briefly too, so unavailable markets don't repeatedly hit the paid API.
     cacheSet(key, result.body, result.status, result.ttlMs || 60_000);
+    await providerCacheWrite(`agentintel:${key}`, result.body, result.status, result.ttlMs || 60_000);
     return { ...result, body: { ...(result.body as object), cached: false, last_updated: new Date().toISOString() } };
-  }).finally(() => pending.delete(key));
+  })().finally(() => pending.delete(key));
   pending.set(key, work);
   return work;
 }

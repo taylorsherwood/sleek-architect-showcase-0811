@@ -4,6 +4,10 @@ import { useEffect, useRef, useState } from "react";
 // frame itself leaves empty space. Scaling the frame keeps its composition
 // and renders the whole block smaller.
 const SCALE = 0.9;
+// Only the embedded listings frame may resize this block, within sane bounds.
+const WIDGET_ORIGINS = ["https://www.austinareahomesearch.com", "https://austinareahomesearch.com"];
+const MIN_HEIGHT = 200;
+const MAX_HEIGHT = 6000;
 
 const ChimeListingsWidget = () => {
   const ref = useRef<HTMLIFrameElement>(null);
@@ -11,11 +15,12 @@ const ChimeListingsWidget = () => {
 
   useEffect(() => {
     const onMessage = (e: MessageEvent) => {
+      if (!WIDGET_ORIGINS.includes(e.origin) || !ref.current || e.source !== ref.current.contentWindow) return;
       try {
         const data = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
         if (data?.from === "chimeSite" && data?.event === "updateBodyRect") {
           const next = Number(data?.data?.height);
-          if (Number.isFinite(next) && next > 0) setHeight(next);
+          if (Number.isFinite(next) && next > 0) setHeight(Math.min(MAX_HEIGHT, Math.max(MIN_HEIGHT, Math.round(next))));
         }
       } catch {
         /* ignore unrelated messages */

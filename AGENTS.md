@@ -44,3 +44,5 @@
 
 - Keep Buyer Questionnaire sections, questions and required-field rules in `src/lib/buyerQuestionnaire.ts`; the public page, admin view, owner-email answer formatter and rule tests read it, and submissions are written only by the `submit-buyer-questionnaire` function so visitors never get table access.
 - Pass complete questionnaire answers only through the owner-notification details channel; keep the CRM payload to the short lead summary.
+- Read and write paid provider results (Mapbox tour routes, AgentIntel figures) through `supabase/functions/_shared/providerCache.ts`, backed by the service-role-only `provider_response_cache` table; public callers then cost one provider call per tour revision or market period, and provider error text stays in server logs.
+- Accept embedded listings-feed resize messages only from the feed's own frame and origin, with clamped heights, so other sites cannot resize page sections.

@@ -1,6 +1,12 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
 import { z } from "npm:zod@3";
+import { providerCacheRead, providerCacheWrite, sha256Hex } from "../_shared/providerCache.ts";
+
+// A route is requested from Mapbox once per tour revision: the saved copy is
+// keyed by tour and reused until its stops change, so public tour pages cannot
+// be used to run up paid map requests.
+const ROUTE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 
 const schema = z.object({ tourId: z.string().uuid() }).strict();
 const cache = new Map<string, { expires: number; value: unknown }>();
@@ -50,6 +56,18 @@ Deno.serve(async req => {
     const cacheKey = JSON.stringify(["showings-only", tour.id, rows]);
     const cached = cache.get(cacheKey);
     if (cached && cached.expires > Date.now()) return respond(cached.value);
+    const remember = (value: unknown) => {
+      if (cache.size >= 100) cache.delete(cache.keys().next().value!);
+      cache.set(cacheKey, { expires: Date.now() + 300000, value });
+    };
+    const storeKey = `tour-directions:${tour.id}`;
+    const revision = await sha256Hex(cacheKey);
+    const stored = await providerCacheRead(storeKey);
+    const saved = stored?.payload as { revision?: string; value?: unknown } | undefined;
+    if (saved?.revision === revision && saved.value) {
+      remember(saved.value);
+      return respond(saved.value);
+    }
     const stops: { id: string; lat: number; lng: number }[] = [];
     for (const stop of rows || []) {
       const point = stop.lat != null && stop.lng != null ? { lat: stop.lat, lng: stop.lng } : await locate(stop.address);
@@ -71,15 +89,16 @@ Deno.serve(async req => {
       }
     }
     const value = { stops, geometry, drives, unlocated: (rows?.length || 0) - stops.length };
-    if (cache.size >= 100) cache.delete(cache.keys().next().value!);
-    cache.set(cacheKey, { expires: Date.now() + 300000, value });
+    remember(value);
+    await providerCacheWrite(storeKey, { revision, value }, 200, ROUTE_TTL_MS);
     return respond(value);
   } catch (error) {
     const failure = error as { status?: number; details?: string; message?: string };
     if (failure.status) {
       console.error(`Mapbox request failed [${failure.status}]: ${failure.details}`);
-      return respond({ error: "Mapbox could not provide driving estimates", status: failure.status, details: failure.details }, failure.status);
+      return respond({ error: "Driving estimates are temporarily unavailable" }, 502);
     }
-    return respond({ error: failure.message || "Driving estimates are temporarily unavailable" }, 503);
+    console.error("tour-directions failed", failure.message);
+    return respond({ error: "Driving estimates are temporarily unavailable" }, 503);
   }
 });

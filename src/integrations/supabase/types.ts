@@ -662,6 +662,31 @@ export type Database = {
         }
         Relationships: []
       }
+      provider_response_cache: {
+        Row: {
+          cache_key: string
+          expires_at: string
+          payload: NonNullable<Json>
+          status: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          cache_key: string
+          expires_at: string
+          payload: NonNullable<Json>
+          status?: number
+          updated_at?: string
+        }
+        Update: {
+          cache_key?: string
+          expires_at?: string
+          payload?: NonNullable<Json>
+          status?: number
+          updated_at?: string
+        }
+        Relationships: []
+      }
       story_sections: {
         Row: {
           animation_style: string | null

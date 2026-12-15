@@ -291,7 +291,7 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
                   <span>Austin, Texas</span>
                   {isAdmin && (
                     <Button variant="ghost" asChild className="editorial-menu-portal">
-                      <Link to="/admin/tours" onClick={() => setIsMenuOpen(false)}>Buyer Tours<ArrowUpRight size={16} strokeWidth={1} /></Link>
+                      <Link to="/admin/tours" onClick={() => setIsMenuOpen(false)}>ADMIN LOG IN<ArrowUpRight size={16} strokeWidth={1} /></Link>
                     </Button>
                   )}
                   <Button variant="ghost" asChild className="editorial-menu-portal">

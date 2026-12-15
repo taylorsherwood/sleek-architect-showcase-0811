@@ -46,6 +46,8 @@
   .bq-cover { grid-template-columns: 1fr 1fr; }
   .bq-cover-photo { min-height: 0; }
   .bq-cover-copy { padding: 64px 72px; }
+  /* Confirmation screen on desktop: the whole message sits in one screen, no scrolling. */
+  .bq-cover--done { height: calc(100vh - 74px); min-height: 0; overflow: hidden; }
 }
 
 /* Working layout */

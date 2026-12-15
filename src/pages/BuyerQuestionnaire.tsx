@@ -272,8 +272,8 @@ const BuyerQuestionnaire = () => {
         </div>
       </div>
       <div className="bq-foot">
-        <p>Taylor Sherwood | Founder, Echelon Property Group | Global Advisor, Engel &amp; Völkers Austin | 512.661.3843 | taylor@echelonpropertygroup.com | TREC #734520</p>
-        <p>Engel &amp; Völkers Austin, 3700 Bee Caves Rd, Suite 102, Austin TX 78746. Each Engel &amp; Völkers brokerage is independently owned and operated.</p>
+        <p>{"\n"}</p>
+        <p>{"\n"}</p>
       </div>
     </div>
   );

@@ -47,8 +47,8 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-8 lg:gap-x-6">
 
             {/* Brand block */}
-            <div className="flex flex-col items-start text-left order-1">
-              <div className="flex flex-col items-center self-start lg:-translate-x-8">
+            <div className="flex flex-col items-center text-center order-1 sm:items-start sm:text-left">
+              <div className="flex flex-col items-center w-full sm:w-auto sm:self-start lg:-translate-x-8">
                 <Link to="/" className="inline-block mb-1">
                   <img
                     src={evWordmarkWhite.url}

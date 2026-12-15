@@ -266,3 +266,7 @@
 - [x] Place the Greater Austin and Greater Miami condition sliders side by side on desktop and stacked on phone; verified in the preview.
 - [x] Set the price tier for both sliders. The owner confirmed both stay at all price points and all property types, matching the numbers the market-data service can supply.
 - [ ] Decide what to do with the three articles whose slider is labeled "$2M+" while showing all-price-point Austin Metro data.
+
+# Mobile footer and header marks
+- [x] Center the footer brokerage verbiage (IABS, TREC notice, Brokered by Engel & Völkers Austin) on phone; every line now sits on the page center at 390px.
+- [x] Show only the Engel & Völkers Echelon Property Group lockup used under the homepage headshot in the phone header; verified centered and fully visible at 390px, desktop unchanged.

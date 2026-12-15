@@ -4,12 +4,9 @@ import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowUpRight, Menu, Minus, Plus, X } from "lucide-react";
-import evWordmarkAsset from "@/assets/engel-voelkers-wordmark.png.asset.json";
 import evCombinedAsset from "@/assets/engel-volkers-echelon-logo.png.asset.json";
 import openingMark from "@/assets/echelon-opening-mark.webp";
 
-const logoMobile = "/images/echelon-property-group-header.webp";
-const evWordmark = evWordmarkAsset.url;
 const evCombined = evCombinedAsset.url;
 
 const BRONZE = "#303030";
@@ -174,26 +171,15 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
           )}
           <span className="nav-normal-brand flex min-[1280px]:hidden items-center">
             <img
-              src={evWordmark}
-              alt="Engel & Völkers"
+              src={evCombined}
+              alt="Engel & Völkers Echelon Property Group"
               title="Brokered by Engel & Völkers Austin"
-              className="h-[17px] max-[350px]:h-[15px] w-auto object-contain shrink-0 mr-6"
-              loading="eager"
-              decoding="async"
-              width={1066}
-              height={137}
-            />
-            <span aria-hidden="true" className="w-px h-16 md:h-14 bg-gold shrink-0" />
-            <img
-              src={logoMobile}
-              alt="Echelon Property Group"
-              title="Echelon Property Group, Austin Luxury Real Estate"
-              className="w-auto h-[84px] md:h-[76px] lg:h-[72px] shrink-0 object-contain ml-[22px] -translate-y-1"
+              className="w-auto h-[38px] sm:h-[44px] shrink-0 object-contain"
               loading="eager"
               decoding="async"
               fetchPriority="high"
-              width={161}
-              height={150}
+              width={1916}
+              height={398}
             />
           </span>
           <img

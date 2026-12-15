@@ -207,7 +207,7 @@ const BuyerQuestionnaire = () => {
                 <p className="bq-kicker">Buyer Questionnaire</p>
                 <h1 className="bq-heading mt-5">Your home search, starting right.</h1>
                 <p className="bq-intro mt-6">The more clearly we define what you want, the faster we find it, including homes that never reach the MLS. Answer honestly, and skip anything that does not apply.</p>
-                <ul className="bq-facts"><li>About ten minutes</li><li>{SECTIONS.length} short sections</li><li>Private to Echelon Property Group</li></ul>
+                <ul className="bq-facts"><li>ABOUT TEN MINUTES TO COMPLETE</li><li></li><li>Private to Echelon Property Group</li></ul>
                 <div><button type="button" className="bq-button" onClick={() => go(resuming ? furthest : 1)}>{resuming ? "Continue" : "Begin"}</button></div>
               </>
             )}

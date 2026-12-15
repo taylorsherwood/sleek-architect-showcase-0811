@@ -12,7 +12,7 @@ const CommunitiesSection = () => {
         <div className="flex items-center justify-center pb-8 md:pb-12" aria-hidden="true">
           <div className="flex items-center gap-4 max-w-[280px] w-full">
             <div className="flex-1 h-px bg-gradient-to-r from-transparent to-[#303030]" />
-            <div className="w-1.5 h-1.5 rotate-45 border border-[#E60000]" />
+            <div className="w-1.5 h-1.5 rotate-45 border border-[#303030]" />
             <div className="flex-1 h-px bg-gradient-to-l from-transparent to-[#303030]" />
           </div>
         </div>

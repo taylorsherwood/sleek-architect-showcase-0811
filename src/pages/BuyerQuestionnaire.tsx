@@ -202,7 +202,7 @@ const BuyerQuestionnaire = () => {
                 <img src={evVilla.url} alt="Engel & Völkers" width={664} height={276} className="bq-villa" decoding="async" />
                 <p className="bq-kicker">Received</p>
                 <h1 className="bq-heading mt-5">Thank you{firstName ? `, ${firstName}` : ""}.</h1>
-                <p className="bq-intro mt-6">Your answers are with Taylor Sherwood at Echelon Property Group. They shape every home we bring to you from here.</p>
+                <p className="bq-intro mt-6">Your answers are now with Echelon Property Group. They shape every home we bring to you from here. We look forward to working with you!</p>
                 <div className="mt-10"><Link to="/" className="bq-button">Return to the site</Link></div>
                 <div className="bq-done-foot">
                   <p className="bq-done-phone"><a href="tel:+15126613843">512.661.3843</a></p>

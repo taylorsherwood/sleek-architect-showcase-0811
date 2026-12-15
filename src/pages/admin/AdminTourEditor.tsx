@@ -61,6 +61,41 @@ const numberOr = (raw: string): number | null => {
   return Number.isFinite(parsed) ? parsed : null;
 };
 
+const formatBathsValue = (value: number | null) => value == null ? "" : String(value);
+
+const BathsInput = ({ value, onChange }: { value: number | null; onChange: (value: number | null) => void }) => {
+  const [draft, setDraft] = useState(formatBathsValue(value));
+  const [editing, setEditing] = useState(false);
+  const committedValue = useRef(value);
+
+  useEffect(() => {
+    committedValue.current = value;
+    if (!editing) setDraft(formatBathsValue(value));
+  }, [value, editing]);
+
+  return <input
+    aria-label="Baths"
+    type="number"
+    min="0"
+    step="0.5"
+    inputMode="decimal"
+    className={fieldClass}
+    value={draft}
+    onFocus={() => setEditing(true)}
+    onChange={(event) => {
+      const raw = event.target.value;
+      setDraft(raw);
+      const parsed = numberOr(raw);
+      committedValue.current = parsed;
+      onChange(parsed);
+    }}
+    onBlur={() => {
+      setEditing(false);
+      setDraft(formatBathsValue(committedValue.current));
+    }}
+  />;
+};
+
 const fieldClass =
   "w-full border border-[#D6D6D6] bg-white px-3 py-2 text-[14px] text-[#303030] outline-none focus:border-[#303030]";
 const labelClass = "block text-[10px] uppercase tracking-[0.18em] text-[#666666] mb-1.5";
@@ -532,13 +567,7 @@ const AdminTourEditor = () => {
                       </div>
                       <div>
                         <label className={labelClass}>Baths</label>
-                        <input
-                  aria-label="Baths"
-                          className={fieldClass}
-                          inputMode="decimal"
-                          value={stop.baths ?? ""}
-                          onChange={(event) => setStopField(stop.id, "baths", numberOr(event.target.value))}
-                        />
+                        <BathsInput value={stop.baths} onChange={value => setStopField(stop.id, "baths", value)} />
                       </div>
                       <div>
                         <label className={labelClass}>Sq ft</label>

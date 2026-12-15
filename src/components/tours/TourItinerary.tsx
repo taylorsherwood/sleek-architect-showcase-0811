@@ -5,7 +5,7 @@ import TourStopsMap from "@/components/TourStopsMap";
 import TourContactFooter from "./TourContactFooter";
 import { supabase } from "@/integrations/supabase/client";
 import { AGENT_PHONE, directionsUrl, formatPrice, formatTourDate, routeUrl, type Tour, type TourStop } from "@/lib/tours";
-import { numberedMapStops, streetName, driveLabel } from "@/lib/tourPresentation";
+import { numberedMapStops, streetName, driveLabel, formatTourStopFacts } from "@/lib/tourPresentation";
 import taylorPortrait from "@/assets/sell-taylor-portrait.webp.asset.json";
 import "./tour-itinerary.css";
 
@@ -65,7 +65,7 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
       <section className="tour-stops" aria-label="Tour properties">
         {stops.map((stop,index) => {
           const duration = driveLabel(routeQuery.data?.drives.find(d => d.from === stop.id && d.to === stops[index + 1]?.id)?.seconds);
-          const specs = [stop.list_price != null ? formatPrice(stop.list_price) : null, stop.beds != null ? `${stop.beds} beds` : null, stop.baths != null ? `${stop.baths} baths` : null, stop.sqft != null ? `${stop.sqft.toLocaleString()} sq ft` : null].filter(Boolean);
+          const specs = [stop.list_price != null ? formatPrice(stop.list_price) : null, formatTourStopFacts(stop)].filter(Boolean);
           return <div key={stop.id}><article id={`${preview ? "preview-" : ""}tour-stop-${stop.id}`} className={`tour-stop-card${selectedId === stop.id ? " is-selected" : ""}`} onClick={() => setSelectedId(stop.id)} aria-label={`Stop ${index + 1}: ${stop.address}`}>
             <div className={`tour-stop-photo${stop.photo_url ? "" : " is-empty"}`}>
               {stop.photo_url && <img src={stop.photo_url} alt={stop.address} loading="lazy" />}

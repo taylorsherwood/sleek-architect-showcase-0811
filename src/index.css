@@ -1689,12 +1689,13 @@ body.hcs-immersive nav.fixed {
 
 .home-editorial-nav:not(.is-scrolled) .nav-brand { visibility: hidden; }
 .home-community-tile .text-muted-foreground, .home-community-tile [class*="text-foreground"] { color: hsl(var(--primary-foreground) / 0.8) !important; }
-/* Homepage, over the hero video: frosted Client Portal that fills ivory on hover */
+/* Homepage, over the hero video: charcoal frost keeps the label readable on
+   every frame, then fills ivory with charcoal ink on hover. */
 .home-editorial-nav:not(.is-scrolled) .client-portal-btn {
-  background: hsl(var(--primary-foreground) / 0.08) !important;
+  background: rgba(48, 48, 48, 0.5) !important;
   color: hsl(var(--primary-foreground)) !important;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
   box-shadow: none !important;
 }
 .home-editorial-nav:not(.is-scrolled) .client-portal-btn:hover {
@@ -1825,8 +1826,7 @@ footer, section.bg-primary { background-color: #262626 !important; }
 .gauge-dot-pulse, .gauge-dot-pulse::after, .cmc-marker { background-color: #E60000 !important; }
 
 /* ── Hero buttons over video: neutral white glass (E&V) ── */
-.home-advisory-button, .home-private-button, .hero-cta-light, .hero-cta-gold,
-.home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"] {
+.home-advisory-button, .home-private-button, .hero-cta-light, .hero-cta-gold {
   background: rgba(255, 255, 255, 0.08) !important;
   border: 1px solid rgba(255, 255, 255, 0.6) !important;
   color: #FFFFFF !important;
@@ -1834,7 +1834,22 @@ footer, section.bg-primary { background-color: #262626 !important; }
   filter: none !important;
 }
 .home-advisory-button:hover, .home-private-button:hover, .hero-cta-light:hover, .hero-cta-gold:hover,
-.hero-cta-light:focus-visible, .hero-cta-gold:focus-visible,
+.hero-cta-light:focus-visible, .hero-cta-gold:focus-visible {
+  background: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  color: #303030 !important;
+}
+/* Client Portal over the hero video: charcoal frost keeps the label readable
+   on every frame, then fills ivory with charcoal ink on hover. */
+.home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"] {
+  background: rgba(48, 48, 48, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+  filter: none !important;
+  -webkit-backdrop-filter: blur(12px) saturate(115%);
+  backdrop-filter: blur(12px) saturate(115%);
+}
 .home-editorial-nav:not(.is-scrolled) a[href*="portal.echelonpropertygroup.com"]:hover {
   background: #FFFFFF !important;
   border-color: #FFFFFF !important;

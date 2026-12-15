@@ -272,6 +272,7 @@
 - [x] Show only the Engel & Völkers Echelon Property Group lockup used under the homepage headshot in the phone header; verified centered and fully visible at 390px, desktop unchanged.
 
 # Buyer Questionnaire
+- [x] Reduce the questionnaire header logo by 15% and add a visible entry on /buy; desktop and phone CTA navigation and logo sizing verified.
 - [x] Build the standalone Buyer Questionnaire at /buyer-questionnaire from the uploaded intake form: nine grouped screens covering all 96 questions, with only Buyer 1 name, mobile and email required.
 - [x] Save each submission privately, show it in the admin area under Buyer Questionnaires, and send a short lead note through the site's existing lead path.
 - [x] Verified a full desktop submission, saved answers, reload-safe progress and phone layout in the preview; test rows removed. The live lead forward was stubbed in the check so no test lead reached the CRM.

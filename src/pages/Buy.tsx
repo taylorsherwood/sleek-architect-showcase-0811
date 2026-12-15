@@ -175,7 +175,10 @@ const Buy = () => {
           <div className="ev-container">
             <div className="ev-meet-grid">
               <OptimizedImage src={taylorPortrait} alt="Taylor Sherwood, Founder, Echelon Property Group" width={800} height={1000} className="ev-taylor-portrait" sizes="(max-width: 767px) 100vw, 45vw" />
-              <div><p className="ev-label">FOUNDER, ECHELON PROPERTY GROUP</p><h2 id="meet-taylor-title">A founder's access.<br />A team's precision.</h2><div className="ev-body"><p>For more than eleven years, Taylor Sherwood has represented buyers across Travis, Williamson, and Hays counties. The overwhelming majority of his career has been built on private, relationship-driven, and off-market transactions.</p><p>That network is now yours. Taylor sets the search strategy, and the Echelon Property Group team handles every showing, document, and deadline so nothing is missed.</p></div><p className="mt-10"><Link to="/taylor-sherwood" className="ev-link">About Taylor →</Link></p></div>
+              <div><p className="ev-label">FOUNDER, ECHELON PROPERTY GROUP</p><h2 id="meet-taylor-title">A founder's access.<br />A team's precision.</h2><div className="ev-body"><p>For more than eleven years, Taylor Sherwood has represented buyers across Travis, Williamson, and Hays counties. The overwhelming majority of his career has been built on private, relationship-driven, and off-market transactions.</p><p>That network is now yours. Taylor sets the search strategy, and the Echelon Property Group team handles every showing, document, and deadline so nothing is missed.</p></div><p className="mt-10"><Link to="/taylor-sherwood" className="ev-link">About Taylor →</Link></p>
+                <div className="ev-actions"><Button asChild variant="outline" className="ev-button"><Link to="/buyer-questionnaire">Complete the Buyer Questionnaire</Link></Button></div>
+                <p className="ev-footnote">Share your priorities, budget and timing. Nine short sections, private to Echelon Property Group.</p>
+              </div>
             </div>
             <figure className="ev-statement-panel ev-taylor-statement"><blockquote className="ev-serif">The right home, <em>often before it is listed.</em></blockquote></figure>
           </div>

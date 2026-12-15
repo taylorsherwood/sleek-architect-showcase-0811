@@ -1893,3 +1893,9 @@ nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important
 .ev-approved-palette .commercial-theme > section:first-of-type a:hover { background: #FFFFFF !important; color: #303030 !important; }
 
 .ev-approved-palette .commercial-theme article .text-warm-cream { color: #FFFFFF !important; }
+
+/* Adjacent market-condition sliders share one row; drop their own vertical gaps. */
+.gauge-run > aside { margin-top: 0; margin-bottom: 0; }
+
+/* Side-by-side sliders: give the tracked eyebrow line room to breathe. */
+.gauge-run .gauge-eyebrow { line-height: 1.75; }

@@ -261,3 +261,8 @@
 # Tour star ratings
 - [x] Replace reactions with 1 to 5 stars and an optional auto-saving comment that returns for the same buyer; keep feedback private.
 - [x] Show per-property feedback and a ranked summary in the tour editor; verified in the preview with rule tests.
+
+# Austin vs Miami market sliders
+- [x] Place the Greater Austin and Greater Miami condition sliders side by side on desktop and stacked on phone; verified in the preview.
+- [ ] Set the price tier for both sliders. The connected market-data service has no price filter, so a true $1M+ slider is not possible; awaiting the owner's choice between all price points, single-family homes, or supplied $1M+ figures.
+- [ ] Decide what to do with the three articles whose slider is labeled "$2M+" while showing all-price-point Austin Metro data.

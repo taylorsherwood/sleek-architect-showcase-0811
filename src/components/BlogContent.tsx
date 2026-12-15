@@ -706,6 +706,41 @@ const IntelInsert = ({ children, tight = false }: { children: ReactNode; tight?:
 );
 
 
+// Adjacent market-condition sliders read as a comparison, so they share one row.
+const groupGaugeRuns = (blocks: { type: string; body: string }[], rendered: ReactNode[]) => {
+  const items: ReactNode[] = [];
+  let run: ReactNode[] = [];
+  const flush = () => {
+    if (!run.length) return;
+    if (run.length === 1) {
+      items.push(run[0]);
+    } else {
+      items.push(
+        <div
+          key={`gauge-run-${items.length}`}
+          className="gauge-run my-1 md:my-2 -mx-6 md:mx-0 grid grid-cols-1 md:grid-cols-2 gap-px"
+          style={{ backgroundColor: "#D6D6D6" }}
+        >
+          {run}
+        </div>,
+      );
+    }
+    run = [];
+  };
+  blocks.forEach((block, idx) => {
+    if (block.type.startsWith("intel-gauge")) {
+      run.push(rendered[idx]);
+      return;
+    }
+    // A blank line between two sliders must not break the shared row.
+    if (block.type === "markdown" && block.body.trim() === "") return;
+    flush();
+    items.push(rendered[idx]);
+  });
+  flush();
+  return items;
+};
+
 const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentProps) => {
   const newsArticle = ["home-sales-2010-low-austin-housing-market", "rent-vs-buy-austin", "selling-a-house-in-texas", "texas-hoa-laws-and-rules"].includes(articleId ?? "");
   const blocks = parseBlocks(content.replace(/^#{2,3}\s+Frequently asked questions\s*\n+(?=:::faq)/gim, ""));
@@ -810,10 +845,7 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
 
 
 
-  return (
-    <div className="prose prose-lg max-w-none">
-      {cityComparison?.body && cityComparison.body.length > 0 && <CityMarketComparison {...cityComparison} body={cityComparison.body} />}
-      {blocks.map((block, idx) => {
+  const renderedBlocks = blocks.map((block, idx) => {
         const rendered = (() => {
         switch (block.type) {
           case "glance": {
@@ -1194,7 +1226,12 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
             )}
           </div>
         );
-      })}
+      });
+
+  return (
+    <div className="prose prose-lg max-w-none">
+      {cityComparison?.body && cityComparison.body.length > 0 && <CityMarketComparison {...cityComparison} body={cityComparison.body} />}
+      {groupGaugeRuns(blocks, renderedBlocks)}
     </div>
   );
 };

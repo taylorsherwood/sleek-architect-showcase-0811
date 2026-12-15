@@ -204,7 +204,7 @@ const renderMarkdownBody = (body: string, newsArticle = false): string => {
 };
 
 interface Block {
-  type: "markdown" | "glance" | "compare-table" | "callout" | "best-for" | "watch-out" | "micro-cta" | "cta" | "cta-anchor" | "faq" | "stat-block" | "before-after" | "figure" | "intel-pulse" | "intel-gauge" | "intel-gauge-austin-metro" | "intel-gauge-lake-austin" | "intel-gauge-lake-travis" | "intel-gauge-austin-15m" | "intel-gauge-tarrytown" | "intel-gauge-westlake" | "intel-gauge-coa-sfr-2m" | "intel-gauge-westlake-rollingwood" | "intel-gauge-lakeway-bee-cave" | "intel-gauge-spanish-oaks" | "intel-gauge-clarksville" | "intel-gauge-cedar-park-leander" | "intel-gauge-round-rock" | "intel-gauge-dripping-springs" | "intel-gauge-kyle-buda" | "intel-gauge-pflugerville-hutto" | "intel-gauge-georgetown" | "intel-gauge-gated-austin" | "intel-rates" | "intel-luxury-snapshot" | "mortgage-calculator" | "zip-table" | "carry-calculator" | "home-sales-line-chart" | "home-sales-bar-chart";
+  type: "markdown" | "glance" | "compare-table" | "callout" | "best-for" | "watch-out" | "micro-cta" | "cta" | "cta-anchor" | "faq" | "stat-block" | "before-after" | "figure" | "intel-pulse" | "intel-gauge" | "intel-gauge-austin-metro" | "intel-gauge-miami-metro" | "intel-gauge-lake-austin" | "intel-gauge-lake-travis" | "intel-gauge-austin-15m" | "intel-gauge-tarrytown" | "intel-gauge-westlake" | "intel-gauge-coa-sfr-2m" | "intel-gauge-westlake-rollingwood" | "intel-gauge-lakeway-bee-cave" | "intel-gauge-spanish-oaks" | "intel-gauge-clarksville" | "intel-gauge-cedar-park-leander" | "intel-gauge-round-rock" | "intel-gauge-dripping-springs" | "intel-gauge-kyle-buda" | "intel-gauge-pflugerville-hutto" | "intel-gauge-georgetown" | "intel-gauge-gated-austin" | "intel-rates" | "intel-luxury-snapshot" | "mortgage-calculator" | "zip-table" | "carry-calculator" | "home-sales-line-chart" | "home-sales-bar-chart";
   body: string;
 }
 
@@ -223,7 +223,7 @@ const parseBlocks = (content: string): Block[] => {
 
   while (i < lines.length) {
     const line = lines[i];
-    const fenceMatch = line.match(/^:::(glance|compare-table|callout|best-for|watch-out|micro-cta|cta-anchor|cta|faq|stat-block|before-after|figure|intel-pulse|intel-gauge|intel-gauge-austin-metro|intel-gauge-lake-austin|intel-gauge-lake-travis|intel-gauge-austin-15m|intel-gauge-tarrytown|intel-gauge-westlake|intel-gauge-coa-sfr-2m|intel-gauge-westlake-rollingwood|intel-gauge-lakeway-bee-cave|intel-gauge-spanish-oaks|intel-gauge-clarksville|intel-gauge-cedar-park-leander|intel-gauge-round-rock|intel-gauge-dripping-springs|intel-gauge-kyle-buda|intel-gauge-pflugerville-hutto|intel-gauge-georgetown|intel-gauge-gated-austin|intel-rates|intel-luxury-snapshot|mortgage-calculator|zip-table|carry-calculator|home-sales-line-chart|home-sales-bar-chart)\s*$/);
+    const fenceMatch = line.match(/^:::(glance|compare-table|callout|best-for|watch-out|micro-cta|cta-anchor|cta|faq|stat-block|before-after|figure|intel-pulse|intel-gauge|intel-gauge-austin-metro|intel-gauge-miami-metro|intel-gauge-lake-austin|intel-gauge-lake-travis|intel-gauge-austin-15m|intel-gauge-tarrytown|intel-gauge-westlake|intel-gauge-coa-sfr-2m|intel-gauge-westlake-rollingwood|intel-gauge-lakeway-bee-cave|intel-gauge-spanish-oaks|intel-gauge-clarksville|intel-gauge-cedar-park-leander|intel-gauge-round-rock|intel-gauge-dripping-springs|intel-gauge-kyle-buda|intel-gauge-pflugerville-hutto|intel-gauge-georgetown|intel-gauge-gated-austin|intel-rates|intel-luxury-snapshot|mortgage-calculator|zip-table|carry-calculator|home-sales-line-chart|home-sales-bar-chart)\s*$/);
     if (fenceMatch) {
       flushMd();
       const type = fenceMatch[1] as Block["type"];
@@ -939,6 +939,16 @@ const BlogContent = ({ content, afterGlance, category, articleId }: BlogContentP
                   communityName={articleId === "austin-housing-market-competitive" ? "Greater Austin · Residential · All Price Points" : "Greater Austin · All Price Points · All Property Types"}
                   marketName="Austin Metro"
                   eyebrow={articleId === "austin-housing-market-competitive" ? "\n\nGREATER AUSTIN · RESIDENTIAL · ALL PRICE POINTS · BUYER / SELLER BALANCE IN REAL TIME" : "\n\nGREATER AUSTIN · ALL PRICE POINTS · ALL PROPERTY TYPES · BUYER / SELLER BALANCE IN REAL TIME"}
+                />
+              </IntelInsert>
+            );
+          case "intel-gauge-miami-metro":
+            return (
+              <IntelInsert key={idx} tight>
+                <MarketBalanceGauge
+                  communityName="Greater Miami · All Price Points · All Property Types"
+                  marketName="Miami Metro"
+                  eyebrow={"\n\nGREATER MIAMI · ALL PRICE POINTS · ALL PROPERTY TYPES · BUYER / SELLER BALANCE IN REAL TIME"}
                 />
               </IntelInsert>
             );

@@ -270,6 +270,9 @@ This article is general information for buyers comparing the two markets. I am a
 :::intel-gauge-austin-metro
 :::
 
+:::intel-gauge-miami-metro
+:::
+
 :::callout
 label: Key takeaways
 class: key-takeaways

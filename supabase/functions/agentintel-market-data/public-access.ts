@@ -8,7 +8,7 @@ export const PUBLIC_MARKETS = [
   "Exotic Wildlife Ranches", "Gillespie County", "Kerr County", "Hays County",
   "Blanco County", "Burnet County", "Llano County", "Lampasas County",
   "Central Texas Hill Country", "Texas", "Austin Metro Residential $2M+",
-  "West Austin Residential $2M+", "Austin Luxury $2M+",
+  "West Austin Residential $2M+", "Austin Luxury $2M+", "Miami Metro",
 ] as const;
 
 export const PUBLIC_METRICS = [

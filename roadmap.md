@@ -264,5 +264,5 @@
 
 # Austin vs Miami market sliders
 - [x] Place the Greater Austin and Greater Miami condition sliders side by side on desktop and stacked on phone; verified in the preview.
-- [ ] Set the price tier for both sliders. The connected market-data service has no price filter, so a true $1M+ slider is not possible; awaiting the owner's choice between all price points, single-family homes, or supplied $1M+ figures.
+- [x] Set the price tier for both sliders. The owner confirmed both stay at all price points and all property types, matching the numbers the market-data service can supply.
 - [ ] Decide what to do with the three articles whose slider is labeled "$2M+" while showing all-price-point Austin Metro data.

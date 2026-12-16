@@ -1,3 +1,4 @@
+import blogHorseshoeBayHero from "@/assets/blog/horseshoe-bay-lake-lbj-resort.webp.asset.json";
 import blogHomeInspectionHero from "@/assets/blog/austin-home-inspection-option-period.webp.asset.json";
 import blogLivingInAustinHero from "@/assets/blog/living-austin-lady-bird-lake.webp.asset.json";
 import blogAustinCompetitiveHero from "@/assets/blog/austin-housing-market-competitive.webp.asset.json";
@@ -246,6 +247,461 @@ import blogTexasHoaLawsHero from "@/assets/blog/texas-hoa-laws-and-rules-hero.we
 import blogAustinVsMiamiHero from "@/assets/blog/austin-vs-miami.webp.asset.json";
 
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "living-in-horseshoe-bay-tx",
+    title: "Living in Horseshoe Bay TX: 2026 Luxury Lake and Golf Guide",
+    metaTitle: "Living in Horseshoe Bay TX: 2026 Guide | Echelon Property Group",
+    excerpt: "Explore Horseshoe Bay home prices, Lake LBJ waterfront, golf enclaves, 2026 property taxes, POA fees and dock rules, with dated data and second-home buying guidance.",
+    author: "Taylor Sherwood",
+    date: "2026-12-16",
+    dateModified: "2026-12-16",
+    readTime: "27 min read",
+    category: "RELOCATION",
+    keywords: "living in Horseshoe Bay TX, Horseshoe Bay waterfront homes, Lake LBJ homes, Horseshoe Bay golf homes, Horseshoe Bay property taxes, Horseshoe Bay POA fees, Horseshoe Bay second homes",
+    aboutPlaces: ["Horseshoe Bay, Texas", "Lake LBJ, Texas", "Llano County, Texas", "Burnet County, Texas", "Marble Falls, Texas", "Lakeway, Texas"],
+    imageAlt: "Lake LBJ resort waterfront in Horseshoe Bay at dusk, with palm trees, illuminated buildings and a boat beside the dock",
+    imageCaption: "Lakefront resort setting in Horseshoe Bay. Photo supplied by Echelon Property Group.",
+    relatedPostIds: ["living-in-marble-falls-johnson-city-tx", "guide-to-lakeway-waterfront-golf-living", "buying-lake-travis-waterfront-property", "lake-austin-vs-lake-travis", "buying-land-texas-hill-country"],
+    citation: ["https://www.horseshoe-bay-tx.gov/161/History", "https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html", "https://www.openstreetmap.org/copyright", "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=DZB", "https://www.lcra.org/contact-us/frequently-asked-questions/", "https://www.lcra.org/water/dams-and-lakes/", "https://www.lcra.org/water/permits-contracts/docks-and-marinas/", "https://www.horseshoe-bay-tx.gov/218/Subdivision-Architectural-Standards-Guid", "https://www.horseshoe-bay-tx.gov/971/Governance-in-Horseshoe-Bay", "https://www.hsbmfund.com/", "https://www.horseshoe-bay-tx.gov/237/Tax-Rates", "https://llano.easydocs.us/minutes/LinkedDir/2026/Links%202026-08-24-Regular/Agenda%20Item%2005.pdf", "https://www.llanoisd.org/apps/pages/index.jsp?pREC_ID=205261&type=d&uREC_ID=89263", "https://burnet-cad.org/wp-content/uploads/2026/10/Tax-Rates-w-expt-2026.pdf", "https://ecode360.com/41150680", "https://www.horseshoe-bay-tx.gov/875/Short-Term-Rentals", "https://ecode360.com/39024520", "https://msc.fema.gov/portal/home"],
+    image: blogHorseshoeBayHero.url,
+    heroImage: blogHorseshoeBayHero.url,
+    content: `Living in Horseshoe Bay TX means owning on Lake LBJ, a pass-through lake that LCRA usually keeps within a narrow range. Over the past 12 months, the median Horseshoe Bay home sold for $690,000, while waterfront homes had a median of $1,895,000 (Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026).
+
+This guide is written for buyers of luxury lake and golf homes, including second homes. It is general information, not legal, tax, or financial advice. City ordinances, association rules, and tax rates change, and every property is different, so confirm details with the City of Horseshoe Bay, your appraisal district, the relevant property owners association, and a licensed Texas attorney. Every number below links to a source I opened on December 16, 2026, and every example is labeled hypothetical.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Waterfront is the luxury market.** Waterfront homes had a median of $1,895,000 and $600 per square foot, compared with $587,000 and $256 per square foot for homes off the water (Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026).
+
+- **The $2 million and up tier is mostly on the lake.** Of 30 closed sales at $2 million or more, 20 were marked waterfront, and the top MLS sale was $11,400,000.
+
+- **Lake LBJ is not technically constant level.** LCRA says none of the Highland Lakes are constant-level lakes, but Lake LBJ is a pass-through lake with a target operating range of 824.4 to 825 feet.
+
+- **Your county changes your tax bill.** The 2026 combined city, county, and school rate is about $1.30 per $100 on the Llano County side and about $1.50 on the Burnet County side, before any special districts.
+
+- **Every home is in a property owners association.** The city says all homes in Horseshoe Bay reside in a POA, and dues vary widely by subdivision.
+
+- **Short-term rentals need a city permit.** Rentals of less than 30 consecutive days require an annual permit under city code Article 4.08.
+
+:::
+
+If you are comparing Highland Lakes towns, my [Marble Falls and Johnson City guide](/blog/living-in-marble-falls-johnson-city-tx) gives the neighboring view. This page goes deeper on Horseshoe Bay itself.
+
+## How I built this guide
+
+**Market data comes from Agent Intel.** All housing figures are from Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026, for sales that closed December 1, 2025 through November 30, 2026. Waterfront splits, price tiers, subdivisions, and land sales are my own calculations from the 192 closed residential listings and 62 closed land listings in the City of Horseshoe Bay.
+
+**Rules and rates come from government and neutral sources.** I used the City of Horseshoe Bay, its code of ordinances, the Burnet Central Appraisal District, Llano County, Llano ISD, LCRA, the FAA, and the Census Bureau. For maintenance fees, I used the published fee schedule of the Horseshoe Bay Maintenance Fund and checked it against fees reported in MLS listings.
+
+**A note on MLS coverage.** My data is from Unlock MLS, the Austin-area MLS. I do not have access to the Highland Lakes MLS, which many local listings use. Sales recorded only in that MLS are not in these figures, so treat the counts as a floor and the medians as a strong but incomplete picture.
+
+## Where is Horseshoe Bay, and what is its history?
+
+**Horseshoe Bay sits on Lake LBJ in Llano and Burnet counties, in the Texas Hill Country.** The city was incorporated on September 10, 2005, and its first mayor and city council were elected that November ([City of Horseshoe Bay, History](https://www.horseshoe-bay-tx.gov/161/History)).
+
+**The city grew out of a lakeshore resort development that began in the early 1970s.** Today it is a collection of subdivisions, many with their own property owners associations, around the lake, the golf courses, and FM 2147.
+
+**The Census Bureau estimates the city's population at 5,339 as of July 1, 2025.** Of that total, 4,295 lived on the Llano County side and 1,044 on the Burnet County side ([Census Bureau, city and town estimates, Vintage 2025](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html)).
+
+**Horseshoe Bay is in ZIP code 78657.** The ZIP code extends beyond the city limits, which is one reason its median differs from the city's.
+
+## How far is Horseshoe Bay from Austin?
+
+**Horseshoe Bay is about 50 miles from downtown Austin by road.** An OpenStreetMap routing estimate from the center of Horseshoe Bay to the Texas State Capitol measured 50.5 miles and about 72 minutes without traffic, mostly on State Highway 71 east through Spicewood and Bee Cave ([OpenStreetMap](https://www.openstreetmap.org/copyright) data, routed December 16, 2026).
+
+**Drive times vary with traffic on SH 71 and MoPac.** If you plan to commute, drive the route at the hours you would actually travel, in both directions.
+
+**Marble Falls is the nearest full-service town.** The Handbook of Texas places Horseshoe Bay about six miles southwest of Marble Falls. Shopping, medical care, and services in Marble Falls are covered in my [Marble Falls and Johnson City guide](/blog/living-in-marble-falls-johnson-city-tx).
+
+## Is there an airport in Horseshoe Bay?
+
+**Yes. Horseshoe Bay Resort Airport (FAA identifier DZB) is in the city.** FAA records list it as operational, open to the public, and privately owned, with no control tower ([FAA airport data, DZB](https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=DZB), effective November 26, 2026).
+
+**The runway is 5,977 feet long and 100 feet wide, with an asphalt surface.** The FAA lists 100LL and Jet A fuel, a landing fee, and an active construction notice. There is no scheduled airline service, so commercial flights use Austin-Bergstrom International Airport.
+
+**For private aviation users, a local airport is a practical advantage.** Confirm current runway conditions and services with the airport operator before planning a trip.
+
+## Is Lake LBJ a constant-level lake?
+
+**Not in LCRA's terms, but it usually behaves like one.** LCRA states that "none of the Highland Lakes are constant-level lakes." The smaller pass-through lakes, including Lake LBJ, "are generally operated within a small range, however they can fluctuate, especially during a flood," and they have no extra capacity to hold floodwaters ([LCRA FAQ](https://www.lcra.org/contact-us/frequently-asked-questions/)).
+
+:::compare-table
+Lake LBJ fact | Value
+Formed by | Wirtz Dam, completed 1951
+Lake area | 6,432 acres
+Length | 21.15 miles
+Elevation when full | 825 feet above mean sea level
+Target operating range | 824.4 to 825 feet
+Historic high | 836.2 feet, September 11, 1952
+Historic low | 793.8 feet, November 16, 1970
+100-year flood level at the dam | 828.1 feet
+Maximum residential dock distance from shore | 50 feet
+:::
+
+Source: [LCRA, dams and lakes](https://www.lcra.org/water/dams-and-lakes/); dock distance from [LCRA, docks and marinas](https://www.lcra.org/water/permits-contracts/docks-and-marinas/).
+
+**Compare that with [Lake Travis](/communities/lake-travis).** Lake Travis is one of the two water supply reservoirs and is designed to rise and fall with rain and drought. My [Lake Travis waterfront buying guide](/blog/buying-lake-travis-waterfront-property) and [Lake Austin vs Lake Travis comparison](/blog/lake-austin-vs-lake-travis) explain what fluctuating levels mean for docks.
+
+**Recorded extremes matter for waterfront buyers.** The historic high and low are far outside the normal range, and both came during unusual events. Ask about flood history, elevation, and bulkhead condition on any lakefront home.
+
+**LCRA sometimes lowers Lake LBJ.** LCRA occasionally lowers pass-through lakes to fight nuisance aquatic vegetation and to let lakeside owners repair docks and retaining walls. Check LCRA's lake lowering schedule if you plan shoreline work.
+
+## What do homes cost in Horseshoe Bay?
+
+**The median Horseshoe Bay home sold for $690,000 over the past 12 months, but the average was $1,176,390.** That gap shows how much the top of the market pulls the average up.
+
+:::compare-table
+Market (12 months ending Nov. 30, 2026) | Median price | Median $/sq ft | Sales | Median days on market | Months of inventory
+Horseshoe Bay city | $690,000 | $292 | 192 | 120.5 | 12.6
+ZIP 78657 | $590,500 | $275 | 215 | 120 | 12.1
+Marble Falls | $340,000 | $174 | 203 | 77 | 7.32
+Lakeway | $728,250 | $280 | 288 | 48 | 5.37
+Burnet County | $354,250 | $204 | 810 | 90 | 8.57
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential, pulled December 16, 2026.
+
+**Horseshoe Bay is a buyer's market by supply.** At 12.6 months of inventory, with a 43.4 percent success rate and a median sale 5.64 percent below the final list price, buyers have negotiating room. Well-priced homes still sell, so use sales of similar homes, not the city median, to set an offer.
+
+**Single homes carry the luxury tier.** The 138 single-home sales had a median of $886,650 and $328 per square foot. Condominiums had a median of $362,500, and townhouses $398,000.
+
+### How do price tiers break down?
+
+:::compare-table
+Close price tier | Sales | Median price | Median $/sq ft | Waterfront sales in tier | Median days on market
+Under $500,000 | 64 | $360,000 | $193 | 3 | 116
+$500,000 to $749,999 | 40 | $590,250 | $274 | 7 | 112
+$750,000 to $999,999 | 24 | $886,650 | $329 | 4 | 102.5
+$1 million to $1,999,999 | 34 | $1,299,500 | $390 | 7 | 134.5
+$2 million to $2,999,999 | 11 | $2,250,000 | $680 | 8 | 120
+$3 million and up | 19 | $3,600,000 | $769 | 12 | 164.5
+:::
+
+Source: my calculation from closed residential listings in the City of Horseshoe Bay, Agent Intel (Unlock MLS via MLS Grid), December 1, 2025 through November 30, 2026, pulled December 16, 2026. Price per square foot is the close price divided by living area.
+
+**The $2 million and up tier had 30 sales, with a median of $3,195,000 and $741 per square foot.** Seven sales closed at $5 million or more. The top five MLS sales were $11,400,000, $6,500,000, $5,500,000, $5,500,000, and $5,400,000, and all five were waterfront.
+
+**Price per square foot rises steadily with price.** The median rose from $193 under $500,000 to $769 at $3 million and up. Waterfront frontage, newer construction, and larger custom homes explain much of that climb.
+
+**Newer homes lead the top tier.** The median year built among the 30 sales at $2 million or more was 2010. Older lakefront homes can still command high prices when the lot and views are exceptional, so age alone does not set value.
+
+**Negotiation varies by tier.** Sales between $2 million and $3 million closed a median of 2.4 percent below the final list price, while sales at $3 million and up closed a median of 4.8 percent below. Every home is different, so read the price history of the specific listing.
+
+**Luxury homes took longer to sell.** Sales at $3 million and up had a median of 164.5 days on market. Patience and pricing discipline matter at the top.
+
+## How much more do waterfront homes cost than off-water homes?
+
+**Waterfront homes sold for about three times the median of homes off the water.** The price per square foot was more than double.
+
+:::compare-table
+Segment, past 12 months | Sales | Median price | Median $/sq ft | $2M+ sales | Median days on market
+Waterfront, all residential | 41 | $1,895,000 | $600 | 20 | 99
+Not waterfront, all residential | 151 | $587,000 | $256 | 10 | 128
+Waterfront single homes | 25 | $2,485,000 | $703 | 19 | 99
+Not waterfront single homes | 113 | $749,000 | $280 | 10 | 132
+:::
+
+Source: my calculation from closed residential listings marked waterfront yes or no, Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026.
+
+**"Waterfront"** **includes more than single homes.** Of the 41 waterfront sales, 25 were single homes, 9 were condominiums, and 7 were townhouses. Waterfront condos and townhouses can be a lower-cost way onto the lake, with shared docks or common shoreline.
+
+**Waterfront homes sold faster than off-water homes.** The median waterfront sale took 99 days, compared with 128 days off the water. Scarcity of shoreline supports demand even in a slower overall market.
+
+**Waterfront condos and townhouses lower the entry price.** The 16 waterfront condo and townhouse sales ranged from $200,000 to $2,196,750. They can suit buyers who want lake access without maintaining a private dock and bulkhead.
+
+**Off-water luxury exists too.** Ten of the 30 sales at $2 million or more were not marked waterfront, including homes in golf enclaves with lake views. A view lot can offer much of the setting at a different price.
+
+**Not all waterfront is equal.** Open-water views, cove protection, water depth, slope to the shore, and dock rights all change value. My guides to [buying waterfront luxury homes in Austin](/blog/buying-waterfront-luxury-homes-austin) and [the best waterfront homes in Austin](/blog/best-waterfront-homes-austin) cover the questions to ask, and most apply on Lake LBJ too.
+
+## How should you read Horseshoe Bay market data?
+
+**Look past the citywide median.** The city median of $690,000 blends condos, townhouses, manufactured homes, and estate waterfront. For a luxury search, the single-home median of $886,650 and the waterfront medians are more useful starting points.
+
+**Small samples need care.** Several enclaves had fewer than five sales in a year. One unusual sale can move those medians, so I use them as context and rely on comparable sales for pricing.
+
+**Days on market show negotiating room.** A median of 120.5 days across the city, and 164.5 days at $3 million and up, means many listings sit long enough for buyers to negotiate on price, repairs, or closing terms.
+
+**Listing data can differ between MLSs.** Because I do not have Highland Lakes MLS access, ask for a full market picture that includes listings recorded only there, especially for off-market or pocket listings.
+
+## Which subdivisions and enclaves should luxury buyers know?
+
+**Horseshoe Bay is a set of subdivisions, not one neighborhood.** The city's community map names areas including Proper, West, The Hills, Bay Country, Applehead, Applehead Island, Matern Island, The Peninsula, Summit Rock, Escondido, Lago Escondido, Pecan Creek, The Trails, and Siena Creek.
+
+:::compare-table
+Subdivision (MLS name, grouped) | Sales | Median price | Median $/sq ft | Waterfront sales | $2M+ sales
+Horseshoe Bay Proper | 40 | $585,400 | $246 | 8 | 5
+Horseshoe Bay West | 35 | $785,000 | $302 | 3 | 4
+Summit Rock (including Tuscan Village) | 18 | $1,042,000 | $370 | 0 | 2
+Horseshoe Bay South | 9 | $187,000 | $167 | 0 | 0
+Applehead West | 6 | $941,250 | $320 | 0 | 0
+Blue Lake Estates | 5 | $1,318,000 | $400 | 3 | 1
+The Trails of Lake LBJ / Horseshoe Bay | 5 | $2,485,000 | $545 | 1 | 3
+The Waters at Horseshoe Bay (condos) | 5 | $575,000 | $451 | 4 | 0
+Applehead Island | 4 | $3,950,000 | $648 | 3 | 4
+Escondido (including Lago Escondido) | 4 | $3,156,125 | $734 | 0 | 4
+Matern Island | 2 | $4,210,000 | $774 | 2 | 2
+:::
+
+Source: my calculation from closed residential listings in the City of Horseshoe Bay, grouped by MLS subdivision name, Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026. Samples of fewer than 10 sales are small, so read them as examples, not trends. Blue Lake Estates is listed by the city among nearby communities outside the city limits, but these five sales carried a Horseshoe Bay city address.
+
+**Applehead Island and Matern Island are the highest-priced enclaves in the data.** All four Applehead Island sales were at $2 million or more. Both Matern Island sales were waterfront and above $3 million.
+
+**Summit Rock and Escondido are golf-centered enclaves.** Summit Rock had 18 sales with a median of $1,042,000, including the Tuscan Village and Reserve sections. Escondido had four sales, all at $3 million or more.
+
+**The Trails offers larger homesites.** Its five sales had a median of $2,485,000. Buyers who want acreage with lake access often start there.
+
+**Horseshoe Bay South is a different price point.** Its nine sales included manufactured and mobile homes, which pulls the median down to $187,000.
+
+**Gated access varies by enclave.** Some enclaves are commonly described as gated, but I could not confirm gate and security arrangements from a government source. Ask the property owners association about gates, guest access, and any security fees before you buy.
+
+### What about lots for building?
+
+**Vacant lots sold at a median of $35,750 over the past 12 months, across 62 closed land sales.** Off-water lots had a median of $32,300 across 59 sales. The three waterfront lots sold for $1,250,000, $1,550,000, and $2,025,000 (my calculation, Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026).
+
+**Building adds design review.** Each subdivision has an architectural committee, and the city notes that its permits are a separate process from committee approval ([City of Horseshoe Bay, subdivision architectural standards](https://www.horseshoe-bay-tx.gov/218/Subdivision-Architectural-Standards-Guid)). My [Hill Country land guide](/blog/buying-land-texas-hill-country) covers surveys, access, and septic.
+
+## What is golf and lake life like in Horseshoe Bay?
+
+**Golf is central to the area's layout.** Several subdivisions were planned around golf courses, and the city's map labels resort and golf areas alongside the residential enclaves.
+
+**Access is not automatic with ownership.** Some amenities are tied to membership or guest status rather than to owning a home. Before you buy, ask in writing which amenities come with the property, which require a separate membership, and what initiation fees and dues apply.
+
+**Lake access also varies.** A waterfront home may have a private dock, a shared dock, or no dock at all. Off-water owners may use a community marina or boat ramp, depending on the subdivision. Confirm the specifics in the association documents and with LCRA rules for docks.
+
+**The resort is a place in Horseshoe Bay, not an amenity that comes with every home.** I describe it here only as a location reference.
+
+## What are the POA and maintenance fee rules?
+
+**Every home in Horseshoe Bay is in a property owners association.** The city says the city "is comprised of multiple Property Owners' Associations/POAs," that "all homes reside in a POA," and that smaller HOAs within them may add restrictions ([City of Horseshoe Bay, Governance](https://www.horseshoe-bay-tx.gov/971/Governance-in-Horseshoe-Bay)).
+
+**Maintenance fees are set and collected by the Horseshoe Bay Maintenance Fund.** Its published schedule lists these annual fees:
+
+:::compare-table
+Area | 2026 fee | 2027 fee
+HSB POA Proper, North, and South | $360.99 | $373.26
+West | $866.52 | $895.98
+Applehead | $1,098.66 | $1,139.31
+Applehead Island | $5,125.00 | $5,314.63
+Siena Creek | $2,416.39 | $2,505.80
+Summit Rock | $2,334.69 | $2,421.07
+Peninsula | $5,924.56 | $7,000.00
+The Waters | $198.54 | $205.29
+:::
+
+Source: [Horseshoe Bay Maintenance Fund, fee schedule](https://www.hsbmfund.com/), viewed December 16, 2026. Other subdivisions and condo associations may have their own dues on top of or instead of these.
+
+**MLS listings line up with that schedule.** Among the 192 closed sales, the most common reported association fee was $360.99 (15 listings), followed by $866.52 (10 listings). Reported fees ranged widely, and the median reported fee was $466.
+
+**Fees can rise with inflation, and unpaid fees can lead to a lien.** The Maintenance Fund says fees may change with the Consumer Price Index and that a lien may be placed on property whose fees remain unpaid after June 30.
+
+**Request the resale certificate and governing documents early.** My [HOA and POA guide](/blog/hoa-poa-guide-austin) and my [Texas HOA laws guide](/blog/texas-hoa-laws-and-rules) list what to ask for, including restrictions on rentals, docks, and exterior changes.
+
+## What is the property tax rate in Horseshoe Bay?
+
+**The city rate is $0.26775 per $100 of taxable value for 2026, but your total rate depends on your county and school district.** The county line runs through the city, so one side pays Llano County and Llano ISD, and the other pays Burnet County and Marble Falls ISD. Confirm both on the property's appraisal district record.
+
+:::compare-table
+Taxing unit (2026) | Rate per $100 | Homestead exemption
+City of Horseshoe Bay | 0.26775 | 20% for full-time residents
+Llano County (Llano side) | 0.25953 | Check with Llano CAD
+Llano ISD (Llano side) | 0.7693 | $140,000 statewide school exemption
+Burnet County, general (Burnet side) | 0.3009 | None listed
+Burnet County, special (Burnet side) | 0.0532 | $3,000
+Marble Falls ISD (Burnet side) | 0.8805 | $140,000
+:::
+
+Sources: [City of Horseshoe Bay, Tax Rates](https://www.horseshoe-bay-tx.gov/237/Tax-Rates); [Llano County, order adopting the 2026 tax rate](https://llano.easydocs.us/minutes/LinkedDir/2026/Links%202026-08-24-Regular/Agenda%20Item%2005.pdf); [Llano ISD, tax rate](https://www.llanoisd.org/apps/pages/index.jsp?pREC_ID=205261&type=d&uREC_ID=89263); [Burnet Central Appraisal District, 2026 tax rates](https://burnet-cad.org/wp-content/uploads/2026/10/Tax-Rates-w-expt-2026.pdf).
+
+**Combined base rates.** City, county, and school add up to $1.29658 per $100 on the Llano side and $1.50235 on the Burnet side, before exemptions (my arithmetic). Special districts, such as emergency services or water control districts, can add to a bill.
+
+**Some subdivisions carry public improvement district assessments.** The city says each Summit Rock lot is subject to an assessment of $42,000, or $30,000 if the lot was sold before January 1, 2013, paid in a lump sum or in installments of $2,800 for fifteen years that appear on the tax bill. The city also lists an Escondido assessment. Ask for the payoff balance on any lot in these areas.
+
+**Second homes do not get homestead exemptions.** Homestead exemptions apply to a principal residence, so a second home is taxed on its full taxable value. My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) explains eligibility.
+
+### Hypothetical: taxes on a $2 million home
+
+**This is an illustration, not a quote.** Assumptions: taxable value of $2,000,000, 2026 rates, the base city, county, and school units only, and no special districts or PID assessments.
+
+:::compare-table
+Hypothetical $2,000,000 home | Homestead (principal residence) | Second home (no homestead)
+Llano County side, Llano ISD | About $23,784 | About $25,932
+Burnet County side, Marble Falls ISD | About $27,742 | About $30,047
+:::
+
+My calculations. Homestead assumes the $140,000 school exemption, the city's 20 percent exemption, and the Burnet County special $3,000 exemption. Actual bills depend on appraised value, exemptions, and any added districts.
+
+**The county line can mean a difference of several thousand dollars a year.** On this example, the Burnet side costs about $4,000 more per year than the Llano side for a homestead.
+
+## What are the short-term rental rules in Horseshoe Bay?
+
+**Short-term rentals need a city permit.** City code Article 4.08 defines a short-term rental as a residence rented for less than 30 consecutive days, and says no short-term rental may operate without a current permit ([Horseshoe Bay Code of Ordinances, Article 4.08](https://ecode360.com/41150680)). This is general information, not legal advice.
+
+**The city's page lists the permit fee two ways.** The top of the [city's short-term rental page](https://www.horseshoe-bay-tx.gov/875/Short-Term-Rentals) says the annual fee is $600, which matches the fee schedule in the code. A later section of the same page says the annual registration fee is $1,200. Confirm the current fee with Development Services.
+
+**Key operating rules include:**
+
+- A local contact who can respond to complaints within one hour.
+- All parking on the premises, on paved areas.
+- No advertising occupancy above two adults per bedroom plus two adults.
+- No exterior signs advertising the rental.
+- Smoke detectors and at least one inspected fire extinguisher.
+- Permits expire one year after issuance and do not transfer to a new owner.
+
+**The city does not collect a local hotel occupancy tax,** according to its [tax rates page](https://www.horseshoe-bay-tx.gov/237/Tax-Rates). State hotel occupancy tax may still apply; ask your tax advisor.
+
+**Association rules can be stricter than city rules.** The ordinance says a permit does not override deed restrictions or covenants. Read the POA documents for rental limits before you count on rental income.
+
+## What should buyers know about docks and shoreline permits?
+
+**LCRA sets dock standards on Lake LBJ.** Residential docks on Lake LBJ must meet LCRA's Safety Standards for Residential Docks, and LCRA does not require a permit, registration, or fees for residential docks of 1,500 square feet or less ([LCRA, docks and marinas](https://www.lcra.org/water/permits-contracts/docks-and-marinas/)).
+
+**A dock on Lake LBJ may extend up to 50 feet from shore,** and docks are allowed only if an additional 40 feet of lake access remains. Very shallow areas, narrow coves, and rocky shorelines may not suit a dock.
+
+**Owning lakefront does not guarantee dock rights.** LCRA says owners must verify they own the submerged land or have the submerged landowner's permission ([LCRA FAQ](https://www.lcra.org/contact-us/frequently-asked-questions/)).
+
+**Local and association rules can be stricter.** LCRA says dock owners must follow local and POA rules too. Ask for any dock approvals, surveys of submerged land, and records of shoreline work.
+
+**Septic rules apply near the lake.** LCRA regulates on-site sewage systems near Lake LBJ; my [Marble Falls and Johnson City guide](/blog/living-in-marble-falls-johnson-city-tx) explains the restricted zones. Many Horseshoe Bay homes are on city utilities, so confirm the service for each property.
+
+## What about flood risk and the dam?
+
+**Lake LBJ can flood, even though it usually stays steady.** LCRA lists the 100-year flood level at Wirtz Dam as 828.1 feet, about 3 feet above the full level of 825 feet, and the historic high reached 836.2 feet in 1952.
+
+**The city regulates floodplain development.** Horseshoe Bay's flood damage prevention ordinance adopts the FEMA flood maps for Llano County (2012) and Burnet County (2019) and requires a floodplain development permit ([Horseshoe Bay Code, Article 3.05](https://ecode360.com/39024520)). Check any address on FEMA's [Flood Map Service Center](https://msc.fema.gov/portal/home).
+
+**Wirtz Dam is being upgraded.** LCRA says it is replacing the dam's 10 floodgates and hoist bridge sections as part of a $76 million project. Ask about any planned lake lowering tied to that work.
+
+**Flood insurance is separate from homeowners insurance.** Standard homeowners policies typically exclude flood. Get a flood quote for any home near the lake or a drainageway, and see my [Austin flood zones guide](/blog/austin-flood-zones-homebuyers) for how flood zones work.
+
+## What should second-home buyers know about Horseshoe Bay?
+
+**Many Horseshoe Bay homes serve as second homes, and that changes taxes, upkeep, and rules.** Plan for each before you make an offer.
+
+**Taxes.** A second home does not qualify for homestead exemptions, so the full taxable value is taxed. In my hypothetical, a $2 million second home paid about $2,100 to $2,300 more per year than the same home as a principal residence.
+
+**Upkeep from a distance.** Lakefront homes add docks, lifts, bulkheads, and irrigation to the usual maintenance list. Ask sellers for service records, and line up local help before closing.
+
+**Insurance.** Get quotes for homeowners and, where relevant, flood and dock coverage early in the option period. Premiums depend on the home, so do not rely on averages. My [Austin luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) covers questions to ask an insurance agent.
+
+**Rentals.** If you plan to rent the home for short stays, budget time for the city permit and check the association's rental rules first.
+
+**Estate and ownership planning.** If you plan to hold the home in a trust or entity, ask your attorney how that affects homestead status, taxes, and association rules. My [wealth preservation guide](/blog/wealth-preservation-luxury-real-estate-austin) lists questions to bring to that conversation.
+
+## How does Horseshoe Bay compare with nearby markets?
+
+**Horseshoe Bay costs more than Marble Falls and about the same per square foot as Lakeway.** It also has more supply relative to sales than either.
+
+**Against Marble Falls,** the Horseshoe Bay median was about twice as high ($690,000 versus $340,000), and the median price per square foot was $292 versus $174. Marble Falls homes sold faster, at a median of 77 days versus 120.5.
+
+**Against Lakeway,** Lakeway's median was $728,250, slightly above Horseshoe Bay, but Lakeway had 5.37 months of inventory and a median of 48 days on market. For [Lakeway](/communities/lakeway), see my [Lakeway waterfront and golf guide](/blog/guide-to-lakeway-waterfront-golf-living) and [Bee Cave vs Lakeway comparison](/blog/bee-cave-vs-lakeway-luxury-buyers).
+
+**Kingsland, across Lake LBJ, is another Lake LBJ option.** Unlock MLS shows 82 closed residential sales there over the past 12 months, with a median of $827,500 (Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026). Its reported year-over-year change looked unusual, so I do not rely on it here.
+
+**Texas does not require public disclosure of sale prices,** so MLS data is the main source for pricing. See my [Texas non-disclosure explainer](/blog/texas-non-disclosure-state).
+
+## What should luxury buyers check before buying in Horseshoe Bay?
+
+1. **Confirm the county and school district** on the appraisal district record, because they set most of the tax bill.
+
+2. **Ask whether the home is a principal residence or a second home** for tax purposes, since homestead exemptions apply only to a principal residence.
+
+3. **Check for PID assessments** in Summit Rock and Escondido, and ask for any payoff balance.
+
+4. **Get every association's documents,** including dues, rental limits, dock rules, and design guidelines.
+
+5. **Verify dock rights and submerged land ownership** for any waterfront home.
+
+6. **Review flood zone, elevation, and bulkhead condition** on lakefront property.
+
+7. **Confirm amenity and golf access in writing,** including membership costs.
+
+8. **Ask about short-term rental permits** if rental income matters to you.
+
+9. **Compare across both MLSs** if possible, since some local listings may appear only in the Highland Lakes MLS.
+
+For buying from a distance, my [out-of-state luxury buying guide](/blog/buying-luxury-home-from-out-of-state) and [closing costs guide](/blog/closing-costs-in-texas) cover the process. Some top properties trade privately; see my notes on [off-market luxury homes](/blog/off-market-luxury-homes-austin).
+
+:::faq
+
+Q: Is Horseshoe Bay TX a good place to live?
+A: That depends on what you want. Horseshoe Bay offers Lake LBJ shoreline, golf, and a local airport, about 50 miles from downtown Austin. Over the past 12 months, the median home sold for $690,000, and waterfront homes had a median of $1,895,000. With 12.6 months of inventory, buyers have had room to negotiate. Visit in different seasons before deciding.
+
+Q: What is the Horseshoe Bay property tax rate?
+A: The City of Horseshoe Bay rate is $0.26775 per $100 for 2026. With county and school taxes, the combined base rate is about $1.29658 on the Llano County side with Llano ISD, and about $1.50235 on the Burnet County side with Marble Falls ISD, before exemptions. Special districts and public improvement district assessments can add to the bill.
+
+Q: How far is Horseshoe Bay from Austin?
+A: Horseshoe Bay is about 50 miles from downtown Austin by road. An OpenStreetMap routing estimate to the Texas State Capitol measured 50.5 miles and about 72 minutes without traffic, mostly on State Highway 71 through Spicewood and Bee Cave. Actual drive times depend on traffic, so test the route at the hours you would travel.
+
+Q: Is Lake LBJ a constant level lake?
+A: Not exactly. LCRA says none of the Highland Lakes are constant-level lakes. Lake LBJ is a pass-through lake, generally operated within a small range of 824.4 to 825 feet, but it can fluctuate, especially during floods. Its historic high was 836.2 feet in 1952 and its historic low was 793.8 feet in 1970, far outside the normal range.
+
+Q: How much do Horseshoe Bay waterfront homes cost?
+A: Over the 12 months ending November 30, 2026, 41 waterfront homes in Horseshoe Bay sold at a median of $1,895,000 and $600 per square foot. Waterfront single homes had a median of $2,485,000. Homes off the water had a median of $587,000. Price depends on frontage, views, water depth, and docks, so compare recent sales on similar shoreline.
+
+Q: What county is Horseshoe Bay TX in?
+A: Horseshoe Bay is in both Llano County and Burnet County. Census Bureau estimates for July 1, 2025 put 4,295 of the city's 5,339 residents on the Llano County side and 1,044 on the Burnet County side. The county decides which appraisal district values your home and which county and school tax rates apply, so check the address.
+
+Q: What are Horseshoe Bay HOA or POA fees?
+A: Every home in Horseshoe Bay is in a property owners association, and dues vary by subdivision. The Maintenance Fund lists 2026 annual fees of $360.99 for Proper, North, and South, $866.52 for West, $2,334.69 for Summit Rock, and $5,125 for Applehead Island. Some condo and subdivision associations charge additional dues, so request the resale certificate.
+
+Q: Do I need a permit for a short-term rental in Horseshoe Bay?
+A: Yes. City code Article 4.08 requires a permit for any rental of less than 30 consecutive days, and permits expire after one year and do not transfer to a new owner. The city's page lists the annual fee as both $600 and $1,200, so confirm it with the city. Association rules may restrict rentals further.
+
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), residential sales in the City of Horseshoe Bay, ZIP 78657, Marble Falls, Lakeway, Kingsland, and Burnet County, closed December 1, 2025 through November 30, 2026, pulled December 16, 2026
+
+- Agent Intel (Unlock MLS via MLS Grid), closed residential and land listings in the City of Horseshoe Bay with waterfront, subdivision, county, and association fee fields, same period, pulled December 16, 2026
+
+- [City of Horseshoe Bay, History](https://www.horseshoe-bay-tx.gov/161/History)
+
+- [City of Horseshoe Bay, Tax Rates](https://www.horseshoe-bay-tx.gov/237/Tax-Rates)
+
+- [City of Horseshoe Bay, Governance in Horseshoe Bay](https://www.horseshoe-bay-tx.gov/971/Governance-in-Horseshoe-Bay)
+
+- [City of Horseshoe Bay, Subdivision Architectural Standards Guidelines](https://www.horseshoe-bay-tx.gov/218/Subdivision-Architectural-Standards-Guid)
+
+- [City of Horseshoe Bay, Short-Term Rentals](https://www.horseshoe-bay-tx.gov/875/Short-Term-Rentals)
+
+- [Horseshoe Bay Code of Ordinances, Article 4.08, Short-Term Rentals](https://ecode360.com/41150680) and [Article 3.05, Flood Damage Prevention](https://ecode360.com/39024520)
+
+- [Burnet Central Appraisal District, 2026 tax rates and exemptions](https://burnet-cad.org/wp-content/uploads/2026/10/Tax-Rates-w-expt-2026.pdf)
+
+- [Llano County, FY 2026-2027 budget and order adopting the 2026 tax rate](https://llano.easydocs.us/minutes/LinkedDir/2026/Links%202026-08-24-Regular/Agenda%20Item%2005.pdf)
+
+- [Llano ISD, Tax Rate](https://www.llanoisd.org/apps/pages/index.jsp?pREC_ID=205261&type=d&uREC_ID=89263)
+
+- [Horseshoe Bay Maintenance Fund, fee schedule](https://www.hsbmfund.com/)
+
+- [LCRA, Frequently Asked Questions](https://www.lcra.org/contact-us/frequently-asked-questions/), [Dams and Lakes](https://www.lcra.org/water/dams-and-lakes/), and [Buoys, Docks and Marinas](https://www.lcra.org/water/permits-contracts/docks-and-marinas/)
+
+- [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+
+- [FAA Aeronautical Information Services, DZB Horseshoe Bay Resort Airport](https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=DZB)
+
+- [U.S. Census Bureau, city and town population estimates, Vintage 2025](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html)
+
+- [OpenStreetMap](https://www.openstreetmap.org/copyright) routing estimate, Horseshoe Bay to the Texas State Capitol, December 16, 2026
+
+## Looking at lake or golf homes in Horseshoe Bay?
+
+If you are weighing a waterfront estate, a golf home, or a lot to build on in Horseshoe Bay, I can pull recent sales for the shoreline or subdivision you have in mind, compare waterfront and off-water pricing, and help you line up the association, dock, and tax questions before you write an offer. [Contact me](/contact) for a private consult, or browse [Austin luxury homes for sale](/austin-luxury-homes-for-sale).
+
+This article is not legal, tax, or financial advice. Ordinances, association rules, tax rates, and market conditions change, and every property is different. Confirm details with the City of Horseshoe Bay, the appraisal district, the property owners association, and a licensed Texas attorney.
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "austin-vs-miami",
     title: "Austin vs Miami: 2026 Luxury Home and Relocation Guide",
@@ -2702,7 +3158,9 @@ Trailing 12 months | The total for December 2025 through November 2026, compared
     relatedPostIds: ["buying-land-texas-hill-country", "texas-hill-country-ranch-market-guide", "cost-of-living-in-austin", "closing-costs-in-texas", "texas-homestead-exemption-2026"],
     image: blogMarbleFallsJohnsonCityHero.url,
     heroImage: blogMarbleFallsJohnsonCityHero.url,
-    content: `Living in Marble Falls TX puts you in a Highland Lakes river town about 58 miles northwest of downtown Austin, according to the City of Marble Falls. The median sale price there was $340,000 for the 12 months ending November 30, 2026, from 203 sales (Agent Intel, Unlock MLS via MLS Grid, pulled December 8, 2026). Johnson City, about 50 miles west of Austin per the National Park Service, posted a $463,939 median from only 37 sales.
+    content: `For Lake LBJ waterfront and golf homes next door, my [Horseshoe Bay living guide](/blog/living-in-horseshoe-bay-tx) compares waterfront and off-water prices, POA fees, county tax differences and dock rights.
+
+Living in Marble Falls TX puts you in a Highland Lakes river town about 58 miles northwest of downtown Austin, according to the City of Marble Falls. The median sale price there was $340,000 for the 12 months ending November 30, 2026, from 203 sales (Agent Intel, Unlock MLS via MLS Grid, pulled December 8, 2026). Johnson City, about 50 miles west of Austin per the National Park Service, posted a $463,939 median from only 37 sales.
 
 This guide covers both towns because buyers often weigh them together: two small Hill Country cities on US 281, one on a lake and one on a ranch corridor along US 290. It is general information, not financial, tax, insurance, or legal advice. I am a REALTOR®, not a lender, tax professional, insurance agent, surveyor, or attorney. Every figure carries its source and date, any math I show is labeled illustrative, and my own views are labeled as opinion.
 
@@ -17596,7 +18054,9 @@ Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, 
     image: blogHillCountryLand,
     heroImage: blogHillCountryLand,
     imageAlt: "Caliche ranch road winding through bluebonnets toward a Texas Hill Country mesa",
-    content: `The per-acre price is the first number every land buyer asks about and the least useful number on the entire deal. I have watched buyers celebrate "winning" a tract at a great price per acre, then spend the next eighteen months discovering that the water, the wastewater, the power, and the property tax status were where the real negotiation should have happened.
+    content: `For a homesite in a planned Lake LBJ community, my [Horseshoe Bay guide](/blog/living-in-horseshoe-bay-tx) covers closed lot prices, subdivision design review and public improvement district assessments.
+
+The per-acre price is the first number every land buyer asks about and the least useful number on the entire deal. I have watched buyers celebrate "winning" a tract at a great price per acre, then spend the next eighteen months discovering that the water, the wastewater, the power, and the property tax status were where the real negotiation should have happened.
 
 I closed a nine-acre development assemblage in Southeast Austin that took nine months of due diligence: attorneys, water board meetings, city zoning and planning sessions, soil testing, multiple parcels stitched together from multiple sellers. None of the questions that made or broke that deal appeared on a listing sheet. The same is true for a 12-acre homesite outside Wimberley. The dirt is the easy part. This guide covers the hard parts, with 2026 numbers.
 
@@ -26281,7 +26741,9 @@ For a full picture of daily life west of MoPac, including parks, Casis Elementar
     metaTitle: "Lake Austin vs Lake Travis | Echelon Property Group",
     title: "Lake Austin vs Lake Travis: How the Lifestyles Compare",
     excerpt: "Compare Lake Austin vs Lake Travis real estate. Discover lifestyle differences, property types, and which waterfront fits your goals.",
-    content: `For buyers considering waterfront living in Austin, the decision often comes down to Lake Austin or Lake Travis. While both offer stunning views and luxury homes, the lifestyle experience between the two is dramatically different.
+    content: `If you are also considering Lake LBJ, my [guide to living in Horseshoe Bay](/blog/living-in-horseshoe-bay-tx) explains its pass-through lake levels, waterfront pricing, golf enclaves and second-home considerations.
+
+For buyers considering waterfront living in Austin, the decision often comes down to Lake Austin or Lake Travis. While both offer stunning views and luxury homes, the lifestyle experience between the two is dramatically different.
 
 Understanding these differences is key to choosing the right investment, and the right daily experience.
 
@@ -26708,7 +27170,9 @@ If you are also considering the neighborhood west of MoPac, see my [Tarrytown li
     title: "A Guide to Lakeway: Waterfront and Golf Course Living",
     metaTitle: "Lakeway TX Real Estate Guide | Echelon Property Group",
     excerpt: "Everything buyers need to know about Lakeway, from Lake Travis waterfront estates and championship golf to schools, pricing, and how it compares to nearby communities.",
-    content: `## Lakeway: Austin's Premier Resort Community
+    content: `For another lake-and-golf setting farther into the Hill Country, compare [living in Horseshoe Bay](/blog/living-in-horseshoe-bay-tx), including Lake LBJ waterfront, golf enclaves, membership questions and county tax differences.
+
+## Lakeway: Austin's Premier Resort Community
 
 [Lakeway](/communities/lakeway) has established itself as the most comprehensive resort community along Lake Travis, offering a depth of infrastructure that sets it apart from more rural lakefront options in the Austin, Texas area. Championship golf, full-service marinas, and a thriving commercial corridor create a lifestyle that is largely self-sufficient, many residents describe it as vacation living every day.
 

@@ -291,3 +291,8 @@
 - [x] Confirmation photo crop on phone and iPad: show the full red bow and the full readable "Welcome Home" card (currently cropped too high).
 
 - [x] Let users scroll on the confirmation page on desktop again (remove the one-screen lock).
+
+# Horseshoe Bay living guide
+- [x] Add supplied draft and cover with eight tables, eight FAQs, dated source links and the Greater Austin market slider.
+- [x] Add five article and two community backlinks and update the assistant catalog.
+- [x] Refresh the sitemap; verify desktop and phone article, hosted cover, eight tables, eight FAQ schema entries, metadata, market slider, Insights navigation and all seven backlinks. Supplied factual claims retained, not independently reverified.

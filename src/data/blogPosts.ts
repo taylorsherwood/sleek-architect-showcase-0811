@@ -10601,7 +10601,9 @@ Echelon Property Group advises on commercial land acquisition, entitlement strat
     heroImage: blogBuyingLakeTravisWaterfront.url,
     imageAlt: "Aerial view of a Lake Travis waterfront estate at golden hour, with a private dock extending into a deep protected cove, limestone cliffs, and Texas Hill Country in the distance",
     imageCaption: "A private cove on Lake Travis at golden hour, where dock rights, water depth, and shoreline orientation quietly separate a resilient waterfront acquisition from a costly one.",
-    content: `
+    content: `For an alternative on Lake LBJ, my [Horseshoe Bay waterfront and golf guide](/blog/living-in-horseshoe-bay-tx) compares waterfront premiums, dock rules and second-home costs with the Lake Travis setting.
+
+
 
 Buying luxury waterfront property on Lake Travis requires far more than a standard home-purchase approach, from navigating LCRA dock regulations and fluctuating water levels to sourcing off-market lakefront estates. This guide delivers seven disciplined strategies to help serious buyers evaluate true value and move confidently in one of Central Texas's most competitive waterfront markets.
 

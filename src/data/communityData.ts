@@ -1466,7 +1466,9 @@ Waterfront homes on Lake Travis range from casual lakefront retreats to sprawlin
 
 ### Water Level Considerations
 
-Lake Travis is a fluctuating-level reservoir managed by the LCRA, which means water levels vary seasonally. Buyers should evaluate dock permits, water depth, and shoreline characteristics carefully when considering waterfront purchases.`,
+Lake Travis is a fluctuating-level reservoir managed by the LCRA, which means water levels vary seasonally. Buyers should evaluate dock permits, water depth, and shoreline characteristics carefully when considering waterfront purchases.
+
+Comparing Lake Travis with Lake LBJ? My [guide to living in Horseshoe Bay](/blog/living-in-horseshoe-bay-tx) explains pass-through lake levels, waterfront premiums, dock rights and second-home costs.`,
     lifestyle: `### Recreation & Water Sports
 
 Lake Travis offers world-class boating, wakeboarding, sailing, fishing, and swimming in a stunning Hill Country setting. The lake's size and open water make it ideal for all types of watercraft.
@@ -2806,7 +2808,9 @@ Originally developed as a resort community in the 1960s, Lakeway has evolved int
 
 ### Strategic Location
 
-Lakeway sits along State Highway 71 and Ranch Road 620, providing direct access to the broader Austin metro while maintaining a distinct small-city identity. Residents benefit from a thriving local commercial corridor with upscale dining, boutique shopping, and essential services, reducing the need to travel into Austin for daily errands. The [Bee Cave commercial hub](/communities/bee-cave), including the Hill Country Galleria, is minutes away.`,
+Lakeway sits along State Highway 71 and Ranch Road 620, providing direct access to the broader Austin metro while maintaining a distinct small-city identity. Residents benefit from a thriving local commercial corridor with upscale dining, boutique shopping, and essential services, reducing the need to travel into Austin for daily errands. The [Bee Cave commercial hub](/communities/bee-cave), including the Hill Country Galleria, is minutes away.
+
+For a Lake LBJ alternative to Lakeway, read my [Horseshoe Bay living guide](/blog/living-in-horseshoe-bay-tx), with waterfront and golf-home pricing, county tax differences and membership questions.`,
     lifestyle: `### Resort-Caliber Lakefront Living
 
 Lakeway delivers a true resort lifestyle without the vacation price tag. Lake Travis is the community's centerpiece, residents boat, kayak, paddleboard, swim, and fish throughout the year. Sunset cruises, cliff jumping at Pace Bend Park, and waterfront dining at The Oasis or Sundancer Grill are part of the daily fabric. This waterfront lifestyle is shared with neighboring communities like [Steiner Ranch](/communities/steiner-ranch), though Lakeway offers the most comprehensive marina and recreation infrastructure on the lake.

@@ -488,8 +488,6 @@ const Invest = () => {
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
                 <p className="text-[0.82rem] text-muted-foreground leading-relaxed">
                   Repositioned through lighting, layout clarity, and material updates to create a more open and marketable environment.
-                  <br />
-                   Designed and implemented by <a href="https://www.newedgeren.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">New Edge Renovations</a>
                 </p>
               </div>
             </ScrollReveal>
@@ -505,8 +503,6 @@ const Invest = () => {
                 <div className="w-8 h-px bg-gold mt-2 mb-2" />
                 <p className="text-[0.82rem] text-muted-foreground leading-relaxed">
                   Repositioned through bold color, upgraded materials, and curated furnishings to create a sophisticated executive workspace.
-                  <br />
-                  Designed and implemented by <a href="https://www.newedgeren.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-foreground transition-colors">New Edge Renovations</a>
                 </p>
               </div>
             </ScrollReveal>

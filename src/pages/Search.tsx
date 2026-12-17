@@ -96,7 +96,6 @@ const SearchPage = () => {
           },
         });
         tl.fromTo(".search-bridge-image", { yPercent: -8, scale: 1.08 }, { yPercent: 8, scale: 1, ease: "none", force3D: true }, 0)
-          .fromTo(".search-bridge-eyebrow", { opacity: 0, y: 20 }, { opacity: 1, y: 0, ease: "power2.out", duration: 0.4, force3D: true }, 0.15)
           .fromTo(".search-bridge-headline", { opacity: 0, y: 50 }, { opacity: 1, y: 0, ease: "power2.out", duration: 0.6, force3D: true }, 0.25)
           .fromTo(".search-bridge-rule", { width: 0, opacity: 0 }, { width: 150, opacity: 1, ease: "power2.out", duration: 0.5 }, 0.5)
           .fromTo(".search-bridge-body", { opacity: 0, y: 24 }, { opacity: 1, y: 0, ease: "power2.out", duration: 0.5, force3D: true }, 0.7)
@@ -295,7 +294,7 @@ const SearchPage = () => {
       <section
         id="off-market-access"
         ref={bridgeRef}
-        className="relative flex min-h-[640px] items-center overflow-hidden bg-primary px-6 py-24 md:h-screen md:min-h-[640px] md:px-8 md:py-24 scroll-mt-24"
+        className="relative flex min-h-[640px] items-center overflow-hidden bg-primary px-6 py-24 md:h-screen md:min-h-[640px] md:px-8 md:pb-0 md:pt-[104px] scroll-mt-24"
       >
         <div
           className="search-bridge-image absolute inset-x-0 will-change-transform"
@@ -319,23 +318,11 @@ const SearchPage = () => {
         </div>
         <ScrollReveal className="relative z-10 w-full">
           <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
-            <p
-              className="search-bridge-eyebrow mb-6 font-bold"
-              style={{
-                fontFamily: '"Engel Voelkers Text", sans-serif',
-                fontSize: "0.6rem",
-                letterSpacing: "0.3em",
-                textTransform: "uppercase",
-                color: "#FFFFFF",
-              }}
-            >
-              {"\n"}
-            </p>
             <h2
               className="search-bridge-headline font-display font-light leading-[1.05] max-w-[20ch]"
               style={{ fontSize: "clamp(2.5rem, 5vw, 5rem)", color: "#FFFFFF" }}
             >
-              {"\n\nLooking for something you won't find on Zillow?"}
+              Looking for something you won't find on Zillow?
             </h2>
             <div className="search-bridge-rule mt-10 h-px w-[150px] bg-[#E60000]" aria-hidden="true" />
             <div className="search-bridge-body flex flex-col items-center">

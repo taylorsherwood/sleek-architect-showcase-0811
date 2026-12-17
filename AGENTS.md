@@ -11,7 +11,7 @@
 - Keep brokerage identity content on its own lazy-loaded, indexable page linked from the shared About menu; this separates brokerage context from team biographies and keeps both navigation formats synchronized.
 - Keep brokerage specialty descriptions linked to their official divisions and the uploaded brand film in the standard page container below Marketing Reach with muted inline autoplay; this separates specialist designations from local advisory and preserves the film's original sizing.
 - Keep the collapsible navigation in a focus-trapped Radix dialog with its own scroll area and semantic menu styles; this preserves keyboard access and prevents background interaction without changing desktop navigation.
-- Keep the homepage office feed separate from seller content; derive its top crop from reported full height and row pitch to hide widget controls, preserving full iframe height and four complete rows with a width-based phone crop.
+- Keep the homepage office feed separate from seller content and use the native RealScout office-listings element with the shared deferred script loader; do not apply legacy iframe crop calculations to the replacement feed.
 - Reuse the testimonial data on the homepage and Sell, with a seller-only single-quote presentation so review content stays synchronized without coupling page layouts.
 - Scope seller typography, palette and editorial layout to the seller content and its newsletter only; preserve shared navigation, footer marks, footer navigation and advisor styling outside that scope.
 - Load the uploaded brokerage heading and text faces in seller-scoped CSS, including its newsletter, and reuse existing font assets; this applies seller typography without changing shared navigation, footer marks, or other pages.

@@ -293,7 +293,7 @@ const LockedReportPreview = ({
                     </p>
                   )}
                   <p className="text-xs text-muted-foreground mt-3 tracking-wide">
-                    Instant access. No spam. We&apos;ll never share your email.
+                    Instant access. No spam.
                   </p>
                 </form>
               )}

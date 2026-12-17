@@ -35,9 +35,6 @@ const HomeValuationInline = () => (
         View Home Value <span aria-hidden="true">→</span>
       </a>
 
-      <p className="text-center text-[11px] tracking-wide text-muted-foreground mt-4 max-w-md mx-auto">
-        Your information is kept strictly confidential.
-      </p>
     </div>
   </section>
 );

@@ -54,6 +54,17 @@ const PrivacyPolicy = () => (
             Meta Pixel (Facebook and Instagram), to measure our ads and show our ads to people who have visited the
             site.
           </li>
+          <li>
+            Microsoft Clarity, to see how visitors interact with pages (such as clicks and scrolling) so we can improve
+            the site.
+          </li>
+          <li>
+            Reddit Pixel, to measure our ads on Reddit and show our ads to people who have visited the site.
+          </li>
+          <li>
+            Our website host, which collects basic visitor statistics and sets a cookie that is necessary for the site
+            to work.
+          </li>
         </ul>
 
         <h2>How we use your information</h2>
@@ -97,6 +108,7 @@ const PrivacyPolicy = () => (
             <a href="https://tools.google.com/dlpage/gaoptout" {...external}>tools.google.com/dlpage/gaoptout</a>
           </li>
           <li>Facebook and Instagram ad preferences: your Meta account's Ad Preferences settings</li>
+          <li>Reddit ad personalization: your Reddit account's privacy settings</li>
           <li>Most browsers let you block or delete cookies in their settings.</li>
           <li>Our site does not currently respond to browser "Do Not Track" signals.</li>
         </ul>

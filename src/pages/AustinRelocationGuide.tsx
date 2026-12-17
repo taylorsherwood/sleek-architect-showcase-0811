@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
-import { ArrowLeft, ArrowRight, LockKeyhole } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { trackLead } from "@/lib/analytics";
 import { z } from "zod";
@@ -92,7 +92,6 @@ export default function AustinRelocationGuide() {
             {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
             <Button type="submit" disabled={busy} className="w-full h-12 rounded-none hover:bg-gold hover:text-primary">{busy ? "Opening your guide…" : "Continue reading"}<ArrowRight /></Button>
             <FormConsent align="center" />
-            <p className="flex items-center justify-center gap-2 text-xs text-muted-foreground"><LockKeyhole className="h-3 w-3" />Your details are kept private.</p>
           </form>
         </DialogContent>
       </Dialog>

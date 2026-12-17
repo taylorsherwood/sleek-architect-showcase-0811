@@ -577,6 +577,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.echelonpropertygroup.com/blog/austin-vs-nashville</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.echelonpropertygroup.com/blog/living-in-horseshoe-bay-tx</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

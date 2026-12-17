@@ -246,7 +246,465 @@ import blogTexasHoaLawsHero from "@/assets/blog/texas-hoa-laws-and-rules-hero.we
 
 import blogAustinVsMiamiHero from "@/assets/blog/austin-vs-miami.webp.asset.json";
 
+import blogAustinVsNashvilleHero from "@/assets/blog/austin-vs-nashville.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "austin-vs-nashville",
+    title: "Austin vs Nashville: 2026 Luxury Home and Relocation Guide",
+    metaTitle: "Austin vs Nashville: 2026 Relocation Guide | Echelon Property Group",
+    excerpt: "Compare Austin and Nashville home prices, property taxes, homestead rules, transfer taxes, insurance and climate, with dated sources and hypothetical ownership costs.",
+    author: "Taylor Sherwood",
+    date: "2026-12-17",
+    dateModified: "2026-12-17",
+    readTime: "29 min read",
+    category: "RELOCATION",
+    keywords: "Austin vs Nashville, moving from Nashville to Austin, Austin Nashville luxury home prices, Texas Tennessee property taxes, Austin vs Nashville cost of living, Belle Meade vs West Lake Hills",
+    aboutPlaces: ["Austin, Texas", "Nashville, Tennessee", "West Lake Hills, Texas", "Belle Meade, Tennessee", "Brentwood, Tennessee", "Franklin, Tennessee"],
+    imageAlt: "Side-by-side Austin and Nashville skylines illuminated at night above the water",
+    imageCaption: "Austin and Nashville skyline comparison. Image supplied by Echelon Property Group.",
+    relatedPostIds: ["austin-vs-miami", "austin-vs-dallas", "austin-vs-san-antonio", "houston-vs-austin", "cost-of-living-in-austin"],
+    image: blogAustinVsNashvilleHero.url,
+    heroImage: blogAustinVsNashvilleHero.url,
+    content: `Austin vs Nashville comes down to this: neither Texas nor Tennessee taxes personal income, overall price levels are nearly identical, and Nashville area property tax bills run well below Austin's. Belle Meade has the highest median price in the Nashville area, and West Lake Hills has the highest in Austin, per [BEA Regional Price Parities](https://fred.stlouisfed.org/series/RPPALL34980) and the data below.
+
+This article is general information for buyers comparing the two markets. I am a REALTOR® licensed in Texas and Tennessee. Echelon Property Group is brokered by Engel & Völkers Austin, a Texas brokerage, and is the Austin side of this comparison. Nothing here is legal, tax, insurance, or financial advice. Confirm every decision with a licensed attorney, CPA, and insurance agent in the state involved. Every number below links to a source I opened on December 17, 2026, and every example is labeled hypothetical.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Neither state taxes personal income.** The Texas Constitution bars a tax on the net incomes of individuals (Article VIII, Section 24-a). The Tennessee Constitution bars a tax on payroll or earned personal income (Article II, Section 28), and Tennessee's Hall income tax on interest and dividends was fully repealed for tax years beginning January 1, 2021.
+
+- **Property tax is the biggest structural difference.** On a hypothetical $3 million homestead, my first-year estimate was about $55,721 in Austin ISD, about $23,123 in Belle Meade, and about $11,175 in Brentwood, using 2026 rates.
+
+- **Texas offers a larger homestead tax break.** Texas removes $140,000 from school taxable value on a homestead and caps homestead appraisal increases at 10 percent a year. Tennessee has no general homestead exemption; its relief and freeze programs are limited to qualifying owners.
+
+- **Tennessee charges a transfer tax. Texas does not allow new ones.** Tennessee's realty transfer tax is $0.37 per $100 of consideration or value, which is $11,100 on a hypothetical $3 million sale.
+
+- **Austin is hotter in summer, Nashville is colder in winter.** NOAA normals show about 123 days a year at 90°F or more in Austin and about 54 in Nashville, and about 66 nights at or below freezing in Nashville against about 12 in Austin.
+
+- **Overall price levels are close.** BEA's 2025 Regional Price Parity was 97.3 for the Austin metro and 97.7 for the Nashville metro, with the U.S. at 100. Housing prices were higher in Austin.
+
+:::
+
+If you are already leaning toward Austin, my [guide for relocating executives](/blog/austin-luxury-home-buying-guide-relocating-executives-2026) and my [out-of-state luxury buying guide](/blog/buying-luxury-home-from-out-of-state) cover the buying process step by step. I also compare Austin with [Miami](/blog/austin-vs-miami), [Houston](/blog/houston-vs-austin), [Dallas](/blog/austin-vs-dallas), and [San Antonio](/blog/austin-vs-san-antonio).
+
+## How I built this comparison
+
+**Austin home prices come from the local MLS.** Austin figures are from Agent Intel (Unlock MLS via MLS Grid), pulled December 17, 2026, for residential sales that closed December 1, 2025 through November 30, 2026. Barton Creek and lakefront figures are my own calculations from closed MLS listings in the same window.
+
+**Nashville area home prices come from Redfin Data Center.** Nashville figures are from Agent Intel (Redfin Data Center), pulled December 17, 2026, for the same 12 months, covering all residential sales. Leiper's Fork has no market in Agent Intel, so I do not report or estimate a Leiper's Fork figure.
+
+**Taxes, insurance, and climate come from government and neutral sources,** including county tax offices, both state constitutions, the Tennessee Comptroller and Department of Revenue, the NAIC, NOAA, the Census Bureau, BLS, and BEA. Each is linked where cited and listed under Sources.
+
+**The two data sets are not identical.** MLS data and Redfin Data Center data use different methods, and Redfin Data Center counts all residential sales, including condominiums and townhomes. Treat comparisons as directional. Large private sales may appear in neither source.
+
+## How do Austin and Nashville luxury home prices compare?
+
+**Price per square foot separates the top tiers more than median price does.** Belle Meade and West Lake Hills trade above $740 per square foot, while Brentwood, Franklin, and Green Hills trade at $330 to $400.
+
+### Austin luxury markets, past 12 months
+
+:::compare-table
+Market | Median sale price | Median $/sq ft | Sales | Median days on market | Close vs list price
+City of West Lake Hills | $2,350,000 | $743 | 43 | 50 | 6.8% below
+Barton Creek (my calculation) | $1,918,000 | $491 | 49 | n/a | n/a
+78746 (Westlake, Rollingwood, Lake Austin area) | $1,845,000 | $561 | 321 | 46 | 5.0% below
+78703 (Tarrytown, Old West Austin) | $1,362,000 | $614 | 218 | 52 | 5.0% below
+78733 (Davenport, Lake Austin west) | $1,332,000 | $431 | 86 | 27 | 3.9% below
+Lake Austin neighborhood | $1,085,500 | $438 | 52 | 33 | 3.8% below
+Travis County, all residential | $495,000 | $259 | 14,092 | 50 | 3.0% below
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential sales closed December 1, 2025 through November 30, 2026, pulled December 17, 2026. Barton Creek is my calculation from closed listings with "Barton Creek" in the subdivision name in ZIP codes 78735, 78733, 78738, and 78746. The Lake Austin neighborhood row is the Agent Intel neighborhood market, which covers homes near the lake, not only lakefront homes.
+
+### Nashville area luxury markets, past 12 months
+
+:::compare-table
+Market | Median sale price | Median $/sq ft | Sales | Median days on market | Sale to list price
+Belle Meade | $3,837,038 | $768 | 38 | 103 | 94.8%
+Forest Hills | $2,301,074 | $453 | 75 | 107 | 95.5%
+37215 (Green Hills, Oak Hill area) | $1,351,981 | $399 | 471 | 78 | 96.4%
+Brentwood | $1,348,526 | $340 | 707 | 72 | 97.0%
+Green Hills (neighborhood) | $1,154,356 | $388 | 572 | 76 | 96.3%
+Williamson County | $964,937 | $322 | 4,807 | 74 | 97.7%
+Franklin | $855,590 | $334 | 1,587 | 64 | 98.0%
+Davidson County | $471,201 | $270 | 10,238 | 75 | 97.3%
+:::
+
+Source: Agent Intel (Redfin Data Center), all residential sales, December 2025 through November 2026, pulled December 17, 2026. A sale to list price of 94.8% means the typical sale closed about 5.2% below list.
+
+**Belle Meade is the Nashville area's top tier by price and by price per square foot.** Its median sale of about $3.84 million was the highest in either table, and its $768 per square foot edged out West Lake Hills at $743. Both are small markets: 38 sales in Belle Meade and 43 in West Lake Hills over the year. A few trades can move either median.
+
+**Nashville's luxury listings took longer to sell.** Median days on market ran 103 in Belle Meade and 107 in Forest Hills, compared with 46 in 78746 and 50 in West Lake Hills.
+
+**Read the Franklin and Green Hills rows with care.** Franklin's median reflects 1,587 sales across a wide range of price points, and luxury pockets such as Leiper's Fork are not separated. Green Hills includes condominiums and townhomes.
+
+### What does the $3 million and up tier look like in Austin?
+
+**Austin's upper tier is active but not huge.** In the past 12 months, Travis County recorded 597 closed MLS residential sales at $2 million or more, 217 at $3 million or more, 47 at $5 million or more, and 5 at $10 million or more. The top MLS sale was $12,122,000. In 78746 alone, 79 sales closed at $3 million or more (Agent Intel (Unlock MLS via MLS Grid), pulled December 17, 2026).
+
+**Austin's averages run above its medians:** $2,318,419 in 78746 and $3,033,526 in West Lake Hills. In Barton Creek, 10 of 49 sales closed at $3 million or more.
+
+**I could not build the same tier counts for the Nashville area.** Redfin Data Center reports medians and totals, not counts by price band, so I did not estimate a Belle Meade, Brentwood, or Franklin count at $3 million or $10 million. Many top Austin trades also happen privately; see [off-market luxury homes in Austin](/blog/off-market-luxury-homes-austin).
+
+**Price disclosure differs.** Texas is a non-disclosure state, so Austin sale data comes mainly from the MLS; see my [Texas non-disclosure explainer](/blog/texas-non-disclosure-state). In Tennessee, state law requires the buyer to state under oath on the recorded deed the consideration or value, whichever is greater, so recorded deeds carry a sworn value ([Tennessee Department of Revenue, Recordation Tax Manual](https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/june-2026/recordation-tax.pdf)).
+
+## How does Lake Austin compare with Nashville's estate settings?
+
+**Austin's signature waterfront is Lake Austin, a constant-level lake close to downtown. The Nashville area's top tier is estate land, much of it away from water.**
+
+:::compare-table
+Austin lakefront segment, past 12 months | Sales | Median sale price | Notes
+Travis County lakefront homes, all lakes | 121 | $1,478,488 | Median $423 per sq ft; 30 sales at $3M+, 13 at $5M+; top sale $8,750,000
+Lake Austin core lakefront homes (78746, 78703, 78731, 78730) | 10 | $6,107,500 | Small sample; range $4,550,000 to $8,520,000
+:::
+
+Source: my calculation from closed listings marked "Lake Front" in Agent Intel (Unlock MLS via MLS Grid), December 1, 2025 through November 30, 2026, pulled December 17, 2026. Condominiums and other attached homes are excluded.
+
+**The Lake Austin core is a small market.** Ten sales in a year is not a trend line. Prices vary widely with frontage, dock rights, and slope. See my [Lake Austin luxury real estate guide](/blog/lake-austin-luxury-real-estate-2026) and the [Lake Austin community page](/communities/lake-austin).
+
+**Nashville area estate buyers often trade water for land.** Belle Meade and Forest Hills are known for large lots close to the city, and countryside such as Leiper's Fork draws buyers who want acreage. Price those areas from individual comparable sales with a Tennessee-licensed professional.
+
+## Do Texas and Tennessee have a state income tax?
+
+**No. Neither state taxes wages or salaries, and both put that rule in the constitution.** The Texas Constitution says "the legislature may not impose a tax on the net incomes of individuals," a provision voters added in November 2019 ([Texas Constitution, Article VIII, Section 24-a](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm)).
+
+**Tennessee's constitution bars a tax on payroll or earned personal income** ([Tennessee Constitution, Article II, Section 28](https://law.justia.com/constitution/tennessee/article-ii/section-28/)). Tennessee once taxed interest and dividends through the Hall income tax. The Tennessee Department of Revenue states that the Hall income tax "was repealed for tax periods that begin on January 1, 2021, or later" ([Tennessee Department of Revenue, Hall Income Tax](https://www.tn.gov/revenue/taxes/hall-income-tax.html)).
+
+**For high earners and investors, the income tax question is a tie.** The decision usually turns on property tax, transfer tax, insurance, and how you use the home. Ask your CPA about residency rules for the state you are leaving.
+
+## Are property taxes higher in Austin or Nashville?
+
+**Yes, Austin's property tax bills are higher for a home of the same value.** Texas applies its rate to nearly the full appraised value, less exemptions. Tennessee first assesses residential property at 25 percent of appraised value, then applies its rate to that assessed value.
+
+**Tennessee's 25 percent assessment ratio is set by state law** ([Tennessee Comptroller, How to Calculate Your Tax Bill](https://comptroller.tn.gov/office-functions/pa/property-taxes/how-to-figure-your-tax-bill.html); [Tenn. Code Ann. 67-5-801](https://law.justia.com/codes/tennessee/title-67/chapter-5/part-8/section-67-5-801/)).
+
+:::compare-table
+2026 total rate | Per $100 | Basis | Effective rate on full value, before exemptions
+City of Austin in Austin ISD (city, county, Central Health, ACC, AISD) | $2.121064 | Appraised value | About 2.12%
+City of West Lake Hills in Eanes ISD (city, county, Central Health, Eanes ISD) | $1.519369 | Appraised value | About 1.52%
+Belle Meade (Metro GSD $2.782 + city $0.3011) | $3.0831 | 25% assessed value | About 0.77%
+Metro Nashville, Urban Services District | $2.814 | 25% assessed value | About 0.70%
+Metro Nashville, General Services District | $2.782 | 25% assessed value | About 0.70%
+Franklin, inside the Franklin Special School District | $2.2433 | 25% assessed value | About 0.56%
+Franklin, outside the Franklin Special School District | $1.566 | 25% assessed value | About 0.39%
+Brentwood (city $0.19 + county $1.30) | $1.49 | 25% assessed value | About 0.37%
+Unincorporated Williamson County | $1.30 | 25% assessed value | About 0.33%
+:::
+
+Sources: [Travis County Tax Office, 2026 rates and exemptions](https://tax-office.traviscountytx.gov/pages/2026RatesExemptions.php); [Metro Council tax levy ordinance BL2026-1378, fiscal year 2026-2027](https://nashville.legistar.com/LegislationDetail.aspx?ID=8001307&GUID=971EBF64-08CD-4D9F-AF23-0C6B60634EB1&Options=ID%7CText%7C&Search=), passed June 16, 2026; [City of Belle Meade Ordinance 2026-6](https://play.champds.com/ATT/bellemeadetn/2026-06/0f65688aebbf37afa6616ea94cceae2c24b034ba.pdf); [Williamson County Trustee, 2026 property tax rates](https://www.williamsoncounty-tn.gov/2211/2026-Property-Tax-Rates-Calculator). Effective rates are my arithmetic: the Tennessee rate times 25 percent. The West Lake Hills row excludes any emergency services district or other special district that may apply to a specific address. Forest Hills and Green Hills pay the Metro rate for their district; confirm the district for a specific address with the Davidson County Assessor.
+
+**Inside Metro Nashville, the district matters.** Property inside the Urban Services District pays the combined $2.814 rate, while property outside it pays the General Services District rate of $2.782 ([Metro Nashville FY26 Revenue Overview](https://www.nashville.gov/sites/default/files/2025-10/FY26_RevenueOverview.pdf)).
+
+**Franklin's rate depends on a school district line.** Homes inside the Franklin Special School District pay an added $0.7673 per $100 of assessed value, which raises the combined rate from $1.566 to $2.2433. Check the district for any Franklin address.
+
+**Tennessee reappraises on a four, five, or six year cycle,** and appraisals generally stay constant in between except when a property changes ([Tennessee Comptroller, Assessment vs Taxation](https://comptroller.tn.gov/office-functions/pa/property-taxes/assessment-vs-taxation.html)). Davidson County's most recent reappraisal was in 2025, and the next is scheduled for 2028 (Metro Nashville FY26 Revenue Overview). In Texas, appraisal districts reappraise market value every year.
+
+### Hypothetical: first-year taxes on a $3 million homestead
+
+**This is an illustration, not a quote.** Assumptions: purchase price of $3,000,000, appraised value equal to the price, a primary residence in the first full year, 2026 rates, and no exemptions other than those listed. Texas rows assume a qualified homestead. Tennessee rows apply no relief, because Tennessee has no general homestead exemption.
+
+:::compare-table
+Hypothetical $3 million home | Exemptions applied | Estimated annual tax | Per month | Effective rate
+Austin, Austin ISD | $140,000 school; 20% city, county, and Central Health; 1% ACC | About $55,721 | About $4,643 | 1.86%
+West Lake Hills, Eanes ISD | $140,000 school; 20% county and Central Health; no city homestead exemption | About $41,311 | About $3,443 | 1.38%
+Belle Meade | None | About $23,123 | About $1,927 | 0.77%
+Metro Nashville, Urban Services District | None | About $21,105 | About $1,759 | 0.70%
+Metro Nashville, General Services District | None | About $20,865 | About $1,739 | 0.70%
+Franklin, inside the Franklin Special School District | None | About $16,825 | About $1,402 | 0.56%
+Franklin, outside the Franklin Special School District | None | About $11,745 | About $979 | 0.39%
+Brentwood | None | About $11,175 | About $931 | 0.37%
+Unincorporated Williamson County | None | About $9,750 | About $812 | 0.33%
+:::
+
+My calculations from the 2026 rates above and the [TCAD 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf). Tennessee rows equal $3,000,000 times 25 percent, divided by 100, times the rate.
+
+**Even after Texas exemptions, the Austin bill is more than double the Belle Meade bill in this example,** and the gap is larger in Brentwood and Franklin.
+
+**Future increases follow different rules.** In Texas, a homestead's appraised value for tax purposes can rise up to 10 percent a year after the first year you qualify ([Texas Tax Code Section 23.23](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.23.htm)). In Tennessee, values generally change at reappraisal, and state law requires local governments to adopt a certified tax rate designed to keep revenue level after a reappraisal, unless they vote to raise it (Metro Nashville FY26 Revenue Overview). You can protest an Austin appraisal every year; see my [Travis County property tax protest guide](/blog/travis-county-property-tax-protest-guide).
+
+### How do the Texas and Tennessee homestead protections compare?
+
+**Texas gives every qualifying homestead a tax exemption. Tennessee's property tax relief is limited to specific groups.** The later asset protection section covers creditors.
+
+:::compare-table
+Feature | Texas (Travis County) | Tennessee
+General homestead tax exemption | $140,000 off school taxable value; local option up to 20%, and Austin, Travis County, and Central Health use 20% with a $5,000 minimum | None for homeowners generally
+State property tax relief | Not applicable | Reimbursement for low income owners age 65 or older or disabled, and for qualifying disabled veterans, on part of the home's value
+Tax freeze | School tax ceiling for owners 65 or older or disabled | Local option freeze for qualifying owners 65 or older under an income limit, in participating counties
+Annual cap on homestead value increases | 10% (Tax Code 23.23) | No annual cap; values set at periodic reappraisal
+:::
+
+Sources: [TCAD 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf); [Tennessee Comptroller, Property Tax Relief](https://comptroller.tn.gov/office-functions/pa/property-taxes/property-tax-programs/tax-relief.html); [Tennessee Comptroller, Property Tax Freeze](https://comptroller.tn.gov/office-functions/pa/property-taxes/property-tax-programs/property-tax-freeze.html). My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) explains how to file in Texas.
+
+**Tennessee's relief program is narrow.** For 2025, the state relief program for low income owners age 65 or older or disabled had an income limit of $37,530 and calculated relief on up to $32,700 of market value ([Tennessee Comptroller, 2025 Property Tax Relief Program](https://www.tn.gov/content/dam/tn/veteranservices/documents/TaxReliefBrochure_2025.pdf)). That will not apply to most luxury buyers.
+
+**Davidson and Williamson counties both offer the tax freeze,** a local option for owners 65 or older under an income limit: $63,470 in Davidson County and $69,150 in Williamson County for 2026 (Tennessee Comptroller, Property Tax Freeze). Most luxury buyers will not qualify.
+
+## What are the transfer taxes when you buy or sell?
+
+**Tennessee charges a realty transfer tax. Texas does not allow new transfer taxes on fee simple sales.** Tennessee's recordation tax has two parts: a realty transfer tax of $0.37 per $100 of the purchase price, and a mortgage tax of $0.115 per $100 of debt, with the first $2,000 of debt exempt ([Tennessee Department of Revenue, Recordation Tax Rates](https://www.tn.gov/revenue/taxes/local-taxes/recordation-taxes/due-date-tax-rate.html)). The transfer tax is paid by the buyer, or grantee, under state law ([Tenn. Code Ann. 67-4-409](https://law.justia.com/codes/tennessee/title-67/chapter-4/part-4/section-67-4-409/)).
+
+**Hypothetical: a $3,000,000 purchase in Tennessee.** The transfer tax would be about $11,100. If the buyer financed 80 percent, or $2,400,000, the mortgage tax would be about $2,758. Who pays can be negotiated in the contract, so confirm with your closing professional.
+
+**The Texas Constitution bars any law, enacted after January 1, 2016, that imposes a transfer tax on a transaction conveying fee simple title to real property** ([Texas Constitution, Article VIII, Section 29](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm)). Your other closing costs are covered in my [Texas closing costs guide](/blog/closing-costs-in-texas).
+
+## How do homeowners insurance costs compare?
+
+**Tennessee's statewide average homeowners premium is lower than Texas's on a like for like basis.** I compared both states using the same NAIC report.
+
+:::compare-table
+NAIC average premium, 2023 data year | Tennessee | Texas | Countrywide
+HO-3 policy, all coverage amounts | $1,649 | $2,864 | $1,737
+All owner-occupied forms, $1,000,000 and over coverage | $5,304 | $8,512 | n/a
+HO-3 policy, $1,000,000 and over coverage | $5,009 | $7,203 | n/a
+:::
+
+Source: [NAIC, Dwelling Fire, Homeowners Owner-Occupied, and Homeowners Tenant and Condominium/Cooperative Unit Owner's Insurance Report: Data for 2023](https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf), published July 2026, Table 4.
+
+**The Texas Department of Insurance reports a higher Texas average for a later year.** TDI's preliminary 2025 statewide average homeowners premium was $3,489 ([TDI, Texas homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)). It uses a different method and year than the NAIC report, so do not mix the two.
+
+**Averages understate what a luxury home costs to insure.** Premiums rise with coverage limits and custom features. I am not an insurance agent, so get quotes on the actual property in either state.
+
+**In Texas, hail is the claim to plan for.** In TDI's chart of paid homeowners losses, hail was the largest category every year from 2016 through 2025 except 2021, when water and freeze losses led ([TDI market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)). My [Austin luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide) covers roof, deductible, and coverage questions.
+
+**Flood coverage is a separate policy in both states.** The National Flood Insurance Program limits building coverage on a single-unit home to $250,000 and residential contents to $100,000 ([44 CFR 61.6](https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/section-61.6)). Homes worth more may need additional coverage from the private market.
+
+## How do climate and natural hazard risks compare?
+
+**Austin is hotter, drier, and more exposed to hail. Nashville is cooler, wetter, and sees more tornadoes and wind events.** Neither city is risk free.
+
+:::compare-table
+1991 to 2020 climate normals | Austin (Camp Mabry) | Nashville (Nashville International Airport)
+Annual average temperature | 70.0°F | 60.8°F
+Summer average high (June to August) | 95.9°F | 89.7°F
+Days at 90°F or above per year | 122.8 | 54.1
+Days at 100°F or above per year | 28.7 | 1.1
+Winter average low (December to February) | 43.7°F | 32.1°F
+Nights at 32°F or below per year | 11.9 | 66.3
+Annual precipitation | 36.25 in | 50.51 in
+Annual snowfall | 0.2 in | 4.7 in
+:::
+
+Source: [NOAA National Centers for Environmental Information, U.S. Climate Normals](https://www.ncei.noaa.gov/access/us-climate-normals/), stations USW00013958 (Austin Camp Mabry) and USW00013897 (Nashville ASOS).
+
+**Texas leads the nation in total tornadoes.** NOAA's Storm Prediction Center database shows Texas averaging about 142 tornadoes a year from 1991 to 2020 and Tennessee averaging about 28. A safe room is worth considering in either place.
+
+:::compare-table
+NOAA Storm Events, 1991 to 2020 | Travis County, TX | Davidson County, TN | Williamson County, TN
+Hail reports | 294 (9.8 per year) | 202 (6.7 per year) | 105 (3.5 per year)
+Hail reports of 2 inches or larger | 31 | 7 | 2
+Tornado reports | 23 (0.8 per year) | 32 (1.1 per year) | 16 (0.5 per year)
+Thunderstorm wind reports | 184 (6.1 per year) | 693 (23.1 per year) | 330 (11.0 per year)
+:::
+
+Source: my count of county-level reports in the [NOAA National Centers for Environmental Information Storm Events Database](https://www.ncei.noaa.gov/stormevents/), 1991 through 2020. Reports depend on population and reporting practice, so treat these as indicators, not a complete record. State tornado averages are my calculation from the [NOAA Storm Prediction Center tornado database](https://www.spc.noaa.gov/wcm/), 1950 to 2025 file.
+
+**Hail is the Austin pattern.** Travis County logged more hail reports than Davidson County, and more than four times as many reports of hail 2 inches or larger. **Wind and tornadoes are the Nashville pattern.** Davidson County logged far more thunderstorm wind reports and somewhat more tornado reports than Travis County.
+
+**Check the flood map for every address in both cities.** FEMA's [Flood Map Service Center](https://msc.fema.gov/portal/home) shows the official zone. In Austin, creeks and low water crossings matter, and my [Austin flood zones guide](/blog/austin-flood-zones-homebuyers) covers them. In Nashville, ask about flood history on any home near rivers or creeks.
+
+**Wildfire is a real question on Austin's west side.** Many luxury homes sit among cedar and oak on hills. My [Austin wildfire risk guide](/blog/austin-wildfire-risk-luxury-homes) covers defensible space and insurance.
+
+## How does homestead asset protection compare in Texas and Tennessee?
+
+**Texas protects a homestead by acreage. Tennessee protects a fixed dollar amount.** This is a general summary, not legal advice. Asset protection depends on timing, how title is held, and federal law, so work with an attorney licensed in the state involved.
+
+:::compare-table
+Rule | Texas | Tennessee
+Urban or municipal homestead | Up to 10 acres in one or more contiguous lots | Dollar limit, not acreage
+Rural homestead | Up to 200 acres for spouses together, or 100 acres for a single adult | Dollar limit, not acreage
+Protected amount | No dollar cap within the acreage limits | $35,000 for an individual; $52,500 combined for joint owners who both claim it
+Where it lives | Texas Property Code 41.001 and 41.002 | Tenn. Code Ann. 26-2-301
+:::
+
+Sources: [Texas Property Code Chapter 41](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.41.htm); [Tenn. Code Ann. 26-2-301](https://law.justia.com/codes/tennessee/title-26/chapter-2/part-3/section-26-2-301/).
+
+**For a luxury home, the difference is large.** Tennessee's homestead exemption shields a limited dollar amount of equity from most creditors, while Texas protects the homestead itself within the acreage limits. Raise creditor protection with your attorney before you buy.
+
+**Federal bankruptcy law limits new homestead equity** acquired within 1,215 days before filing to $214,000 under 11 U.S.C. 522(p) ([11 U.S.C. 522](https://www.law.cornell.edu/uscode/text/11/522)). Which state's exemptions apply depends on your domicile over the 730 days before filing.
+
+**Ownership structure matters too.** Holding a home in an LLC or trust can change how homestead rules apply; see my [wealth preservation guide](/blog/wealth-preservation-luxury-real-estate-austin).
+
+## How do private schools and education options compare?
+
+**Both metros have a range of private and independent schools, so the best fit depends on the program, not the city.** I do not rank schools; verify details directly with each school, and use the U.S. Department of Education's [NCES Private School Search](https://nces.ed.gov/surveys/pss/privateschoolsearch/) to see what is near a given address.
+
+**Public school structure affects taxes differently.** In the Austin area, separate districts such as Austin ISD and Eanes ISD each set their own rate. In Metro Nashville, the school levy is part of the Metro rate. In Franklin, the Franklin Special School District adds its own levy inside its boundary, as the tax table shows. My [Austin ISD vs Eanes ISD comparison](/blog/austin-isd-vs-eanes-isd) explains Austin boundaries and tax effects.
+
+## How do flights and connectivity compare?
+
+**Nashville International Airport is the busier of the two.** BNA handled 25,715,851 passengers in calendar year 2025, a record, up 4.6 percent from 2024 ([Metropolitan Nashville Airport Authority board presentation, January 21, 2026](https://flynashville.com/wp-content/uploads/2026/01/Board-Meeting-January-21-2026-AS-PRESENTED.pdf)).
+
+**Austin-Bergstrom International Airport served 21,666,852 passengers in 2025** ([AUS 2025 year-end numbers](https://www.flyaustin.com/news/aus-december-2025-passenger-traffic-and-year-end-numbers)). BNA carried about 19 percent more passengers than AUS that year, by my arithmetic. Check drive times from the neighborhood you choose at the hours you usually fly.
+
+## How do the Austin and Nashville economies compare?
+
+**Both metros added jobs over the past year, and Austin's job base grew slightly faster.** Austin's nonfarm employment was 1,432,600 in October 2026, up 1.8 percent from October 2025. The Nashville metro had 1,210,200 jobs, up 1.4 percent ([BLS State and Metro Area Employment](https://www.bls.gov/sae/), not seasonally adjusted, October 2026 preliminary).
+
+:::compare-table
+October 2026 (preliminary) | Austin metro | Nashville metro
+Nonfarm jobs | 1,432,600 | 1,210,200
+Change from October 2025 | +1.8% | +1.4%
+Professional and business services | 295,500 (20.6% of jobs) | 200,500 (16.6% of jobs)
+Education and health services | 170,200 (11.9% of jobs) | 188,600 (15.6% of jobs)
+Financial activities | 93,800 (6.5% of jobs) | 79,300 (6.6% of jobs)
+Information | 48,600 (3.4% of jobs) | 32,700 (2.7% of jobs)
+Government | 212,500 (14.8% of jobs) | 132,200 (10.9% of jobs)
+Unemployment rate | 3.7% | 3.0%
+:::
+
+Source: U.S. Bureau of Labor Statistics, Current Employment Statistics and Local Area Unemployment Statistics, not seasonally adjusted. Shares and changes are my arithmetic.
+
+**Austin leans more on professional services, technology, and government.** Its information sector, which includes software publishing, is a larger share of jobs. **Nashville leans more on education and health services.** Financial activities are about the same share in both.
+
+## Is Austin or Nashville growing faster?
+
+**Both metros are growing, and both are gaining residents from other parts of the country.** Census Bureau estimates for July 1, 2024 to July 1, 2025 show the Austin-Round Rock-San Marcos metro gained a net 19,860 people from domestic migration and 17,457 from international migration. The Nashville-Davidson-Murfreesboro-Franklin metro gained a net 16,967 from domestic migration and 9,346 from international migration ([Census Bureau metro population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html)).
+
+:::compare-table
+July 1, 2025 estimate | Austin | Nashville
+City population | 1,002,632 | 721,074 (Nashville-Davidson metropolitan government, balance)
+County population | 1,389,670 (Travis) | 745,904 (Davidson); 272,061 (Williamson)
+Metro population | 2,620,945 | 2,197,416
+Metro growth from July 2024 | +2.1% | +1.6%
+:::
+
+Sources: [Census Bureau city and town estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html), [county estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html), and metro estimates, Vintage 2025. Growth rates are my arithmetic.
+
+**Austin is larger as a city and as a metro,** and its metro grew faster in the year to July 2025.
+
+**How does the cost of living compare beyond housing?** BEA's 2025 Regional Price Parities put the Austin metro at 97.3 and the Nashville metro at 97.7, with the U.S. at 100. For housing, Austin scored 120.4 and Nashville 104.4 ([BEA via FRED, Austin all items](https://fred.stlouisfed.org/series/RPPALL12420); [Nashville all items](https://fred.stlouisfed.org/series/RPPALL34980); [Austin housing](https://fred.stlouisfed.org/series/RPPSERVERENT12420); [Nashville housing](https://fred.stlouisfed.org/series/RPPSERVERENT34980)). Overall prices are nearly the same, while housing prices run higher in Austin.
+
+## How do lifestyle and culture compare?
+
+**Both cities have strong live music scenes, major sports, and outdoor options.** Austin centers on its lakes, springs, and hill country trails, with Barton Springs and the Barton Creek Greenbelt close to the west side. Nashville centers on music, dining, and rolling countryside toward Franklin and Leiper's Fork.
+
+**Weather shapes the calendar.** Austin's long, hot summers favor early and evening plans outdoors. Nashville has four seasons, cooler summers, and colder winters with occasional snow.
+
+**The right fit depends on how you spend your time and what kind of home you want.** Visit both in summer and in winter.
+
+## What should you know before moving from Nashville to Austin?
+
+**Most of the surprises are about property tax, insurance, and heat, not the house itself.**
+
+1. **Budget for a higher property tax bill.** In my hypothetical $3 million example, the Austin ISD homestead bill was about $55,721, compared with about $23,123 in Belle Meade and about $11,175 in Brentwood. File for the Texas homestead exemption after you move in.
+
+2. **Plan for yearly appraisals.** Texas appraisal districts review market value every year. After your first year as a homestead owner, appraisal increases are capped at 10 percent a year.
+
+3. **Re-shop insurance around hail.** Roof material and age, wind and hail deductibles, and impact resistant roofing matter in Austin.
+
+4. **Check the flood map anyway.** Austin's flood risk follows creeks. A hilltop lot and a creekside lot a mile apart can have very different risk.
+
+5. **Plan for heat.** NOAA normals show Austin averaging about 123 days a year at 90°F or more. Pools, shade, and HVAC capacity deserve a close look during inspection.
+
+My [Austin relocation guide](/blog/moving-to-austin-texas-complete-relocation-guide) and [moving to Austin hub](/moving-to-austin-texas) cover logistics.
+
+**If you are moving the other way, from Austin to Nashville,** the same checklist runs in reverse: lower property tax bills, a transfer tax paid at recording, periodic reappraisals, and colder winters. Work with a Tennessee-licensed professional on Tennessee property, tax, and legal questions.
+
+## Which Austin neighborhoods match what Nashville luxury buyers want?
+
+**The right match depends on whether you want estate lots, privacy, water, or walkability.** Browse current listings on my [Austin luxury homes for sale](/austin-luxury-homes-for-sale) page or see my [best luxury neighborhoods in Austin](/best-luxury-neighborhoods-austin).
+
+**Westlake and West Lake Hills.** Hill views, larger lots, and Eanes ISD, just west of downtown Austin. Buyers who like Belle Meade's estate feel often start here. See my [Westlake Hills guide](/blog/living-in-westlake-hills-austin), the [Westlake Hills community page](/communities/westlake-hills), and my [78746 luxury homes guide](/blog/78746-luxury-homes-guide-for-smart-buyers).
+
+**Rob Roy.** A gated enclave within 78746 with large homesites and views. See my [Rob Roy guide](/blog/rob-roy-austin-gated-luxury) and the [Rob Roy community page](/communities/rob-roy).
+
+**Barton Creek.** Gated golf and greenbelt living with estate homes. My [Barton Creek guide](/blog/living-in-barton-creek-austin) and the [Barton Creek community page](/communities/barton-creek) cover the sections and club options.
+
+**Lake Austin.** Private docks and waterfront living near downtown, for buyers who want the lake as part of daily life. See also my [best waterfront homes in Austin](/blog/best-waterfront-homes-austin).
+
+**Tarrytown and Old West Austin (78703).** Older trees, established streets, and quick access to downtown. Buyers who like the established feel of Forest Hills or Green Hills will recognize the setting. See my [Tarrytown guide](/blog/living-in-tarrytown-austin) and the [Tarrytown community page](/communities/tarrytown).
+
+**Davenport and Lake Austin west (78733).** More space, more view homes, and a wider range of price points. Days on market in 78733 were the shortest in my table, at a median of 27.
+
+See also my [Austin luxury real estate hub](/luxury-real-estate-austin).
+
+:::faq
+
+Q: Is Austin or Nashville more expensive?
+A: Overall price levels are nearly identical. BEA's 2025 Regional Price Parities put the Austin metro at 97.3 and the Nashville metro at 97.7, with the U.S. at 100. Housing prices were higher in Austin, at 120.4 versus 104.4. Property tax is the bigger cost gap for homeowners, and it runs higher in Austin.
+
+Q: Austin vs Nashville cost of living: how do housing costs compare?
+A: Housing prices are higher in Austin. BEA's 2025 housing price parity was 120.4 for the Austin metro and 104.4 for the Nashville metro. In luxury areas, West Lake Hills had a median of $743 per square foot and Belle Meade $768, while Brentwood was $340 and Franklin $334. Compare specific neighborhoods, not citywide averages.
+
+Q: Nashville vs Austin real estate: which has cheaper luxury homes?
+A: It depends on the neighborhood. Over the past 12 months, Belle Meade's median sale was about $3.84 million, above West Lake Hills at $2.35 million, while Brentwood ($1.35 million) and Franklin ($856,000) were lower. Price per square foot was $768 in Belle Meade, $743 in West Lake Hills, and $561 in 78746.
+
+Q: Is Austin or Nashville better to live in?
+A: It depends on what you value. Both states have no income tax, and overall price levels are close. Nashville offers lower property tax bills, cooler summers, and four seasons. Austin offers lakes and hill country, faster job and population growth over the past year, and milder winters. Visit both before deciding.
+
+Q: What should you know before moving from Nashville to Austin?
+A: Budget for higher property taxes: my hypothetical $3 million homestead estimate was about $55,721 in Austin ISD, versus about $23,123 in Belle Meade. Texas has no transfer tax, appraises yearly, and caps homestead appraisal increases at 10 percent. Plan for hail and hotter summers, and check flood maps for creek risk.
+
+Q: What should you know about moving from Austin to Nashville?
+A: Expect lower property tax bills, since Tennessee assesses homes at 25 percent of appraised value. Budget for Tennessee's realty transfer tax of $0.37 per $100, about $11,100 on a hypothetical $3 million purchase. Neither state taxes income. Winters are colder, with about 66 nights a year at or below freezing, and wind and tornado reports are more common.
+
+Q: Is Nashville or Austin hotter?
+A: Austin is hotter. NOAA's 1991 to 2020 normals show Austin averaging about 123 days a year at 90°F or above and 29 days at 100°F or above, compared with about 54 and 1 in Nashville. Nashville is colder in winter, averaging about 66 nights at or below freezing, compared with about 12 in Austin.
+
+Q: Is Austin bigger than Nashville?
+A: Yes. Census Bureau estimates for July 1, 2025 put the City of Austin at 1,002,632 residents and Nashville-Davidson at 721,074. The Austin metro had 2,620,945 residents, compared with 2,197,416 in the Nashville metro. The Austin metro also grew faster that year, about 2.1 percent compared with about 1.6 percent.
+
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), residential market statistics and closed listings for 78746, West Lake Hills, 78703, 78733, the Lake Austin neighborhood, Barton Creek, Travis County, and Travis County lakefront, December 1, 2025 through November 30, 2026, pulled December 17, 2026
+
+- Agent Intel (Redfin Data Center), all residential market statistics for Belle Meade, Forest Hills, 37215, Green Hills, Brentwood, Franklin, Williamson County, Davidson County, and the Nashville metro, December 2025 through November 2026, pulled December 17, 2026
+
+- [Travis County Tax Office, 2026 tax rates and exemptions](https://tax-office.traviscountytx.gov/pages/2026RatesExemptions.php)
+
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+
+- [Texas Constitution, Article VIII](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm); [Texas Tax Code Chapter 23](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.23.htm); [Texas Property Code Chapter 41](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.41.htm)
+
+- [Metro Nashville Council, fiscal year 2026-2027 tax levy ordinance BL2026-1378](https://nashville.legistar.com/LegislationDetail.aspx?ID=8001307&GUID=971EBF64-08CD-4D9F-AF23-0C6B60634EB1&Options=ID%7CText%7C&Search=); [Metro Nashville FY26 Revenue Overview](https://www.nashville.gov/sites/default/files/2025-10/FY26_RevenueOverview.pdf)
+
+- [City of Belle Meade, Ordinance 2026-6, fiscal year 2026-2027 tax rate](https://play.champds.com/ATT/bellemeadetn/2026-06/0f65688aebbf37afa6616ea94cceae2c24b034ba.pdf)
+
+- [Williamson County Trustee, 2026 property tax rates and calculator](https://www.williamsoncounty-tn.gov/2211/2026-Property-Tax-Rates-Calculator)
+
+- [Tennessee Comptroller, How to Calculate Your Tax Bill](https://comptroller.tn.gov/office-functions/pa/property-taxes/how-to-figure-your-tax-bill.html); [Assessment vs Taxation](https://comptroller.tn.gov/office-functions/pa/property-taxes/assessment-vs-taxation.html); [Property Tax Relief](https://comptroller.tn.gov/office-functions/pa/property-taxes/property-tax-programs/tax-relief.html); [2025 Property Tax Relief Program brochure](https://www.tn.gov/content/dam/tn/veteranservices/documents/TaxReliefBrochure_2025.pdf); [Property Tax Freeze](https://comptroller.tn.gov/office-functions/pa/property-taxes/property-tax-programs/property-tax-freeze.html)
+
+- [Tennessee Department of Revenue, Hall Income Tax](https://www.tn.gov/revenue/taxes/hall-income-tax.html); [Recordation Tax Rates](https://www.tn.gov/revenue/taxes/local-taxes/recordation-taxes/due-date-tax-rate.html); [Recordation Tax Manual, June 2026](https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/june-2026/recordation-tax.pdf)
+
+- [Tennessee Constitution, Article II, Section 28](https://law.justia.com/constitution/tennessee/article-ii/section-28/); [Tenn. Code Ann. 67-5-801](https://law.justia.com/codes/tennessee/title-67/chapter-5/part-8/section-67-5-801/); [Tenn. Code Ann. 67-4-409](https://law.justia.com/codes/tennessee/title-67/chapter-4/part-4/section-67-4-409/); [Tenn. Code Ann. 26-2-301](https://law.justia.com/codes/tennessee/title-26/chapter-2/part-3/section-26-2-301/)
+
+- [11 U.S.C. 522, Cornell Legal Information Institute](https://www.law.cornell.edu/uscode/text/11/522); [44 CFR 61.6, eCFR](https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-61/section-61.6)
+
+- [NAIC homeowners insurance report, data for 2023](https://content.naic.org/sites/default/files/publication-hmr-zu-homeowners-report.pdf); [Texas Department of Insurance, Texas homeowners insurance market overview](https://tdi.texas.gov/general/texas-homeowners-insurance-market-overview.html)
+
+- [NOAA NCEI, U.S. Climate Normals 1991 to 2020](https://www.ncei.noaa.gov/access/us-climate-normals/); [NOAA NCEI Storm Events Database](https://www.ncei.noaa.gov/stormevents/); [NOAA Storm Prediction Center severe weather database](https://www.spc.noaa.gov/wcm/); [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
+
+- [Metropolitan Nashville Airport Authority, board presentation January 21, 2026](https://flynashville.com/wp-content/uploads/2026/01/Board-Meeting-January-21-2026-AS-PRESENTED.pdf); [Austin-Bergstrom International Airport, 2025 year-end passenger numbers](https://www.flyaustin.com/news/aus-december-2025-passenger-traffic-and-year-end-numbers)
+
+- [U.S. Bureau of Labor Statistics, State and Metro Area Employment](https://www.bls.gov/sae/) and Local Area Unemployment Statistics, October 2026 preliminary
+
+- [U.S. Census Bureau, metro and micro area estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html), [city and town estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html), and [county estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-counties-total.html), Vintage 2025
+
+- [U.S. Bureau of Economic Analysis, Regional Price Parities](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area), 2025 data, via FRED: [Austin all items](https://fred.stlouisfed.org/series/RPPALL12420), [Nashville all items](https://fred.stlouisfed.org/series/RPPALL34980), [Austin housing](https://fred.stlouisfed.org/series/RPPSERVERENT12420), [Nashville housing](https://fred.stlouisfed.org/series/RPPSERVERENT34980)
+
+- [NCES Private School Search, U.S. Department of Education](https://nces.ed.gov/surveys/pss/privateschoolsearch/)
+
+## Weighing a move from Nashville to Austin?
+
+If you are comparing a Belle Meade, Brentwood, or Franklin home with Westlake, Barton Creek, or Lake Austin, I can pull recent Austin sales for the exact streets you are considering, estimate a Travis County tax bill on a specific home, and plan showings around a short visit. [Contact me](/contact) for a private consult. For property in Tennessee, work with a Tennessee-licensed professional.
+
+This article is not legal, tax, insurance, or financial advice. Laws, tax rates, exemptions, premiums, and markets change. Confirm tax, homestead, insurance, and asset protection questions with licensed professionals in the state involved before you act.
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "living-in-horseshoe-bay-tx",
     title: "Living in Horseshoe Bay TX: 2026 Luxury Lake and Golf Guide",
@@ -747,7 +1205,7 @@ class: key-takeaways
 
 :::
 
-If you are already leaning toward Austin, my [guide for relocating executives](/blog/austin-luxury-home-buying-guide-relocating-executives-2026) and my [out-of-state luxury buying guide](/blog/buying-luxury-home-from-out-of-state) cover the buying process step by step. I also compare Austin with [Houston](/blog/houston-vs-austin), [Dallas](/blog/austin-vs-dallas), and [San Antonio](/blog/austin-vs-san-antonio).
+If you are already leaning toward Austin, my [guide for relocating executives](/blog/austin-luxury-home-buying-guide-relocating-executives-2026) and my [out-of-state luxury buying guide](/blog/buying-luxury-home-from-out-of-state) cover the buying process step by step. I also compare Austin with [Houston](/blog/houston-vs-austin), [Dallas](/blog/austin-vs-dallas), [San Antonio](/blog/austin-vs-san-antonio), and [Nashville](/blog/austin-vs-nashville).
 
 ## How I built this comparison
 
@@ -3581,7 +4039,7 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["austin-vs-dallas", "austin-vs-san-antonio", "cost-of-living-in-austin", "closing-costs-in-texas", "first-time-home-buyer-austin"],
     image: blogHoustonVsAustinHero.url,
     heroImage: blogHoustonVsAustinHero.url,
-    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot. Weighing Tennessee instead? My [Austin vs Nashville relocation guide](/blog/austin-vs-nashville) compares luxury home prices, property tax bills, transfer taxes and climate using a December 17, 2026 snapshot.
 
 Houston vs Austin comes down to price, taxes, and risk. The City of Houston median sale price is $342,818 versus $533,639 in the City of Austin, so Austin costs about 55.7% more (Agent Intel (Redfin Data Center), pulled December 8, 2026; my arithmetic). Yet on [BEA’s](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index, overall prices are nearly equal: 98.6 in Houston and 98.1 in Austin.
 
@@ -4047,7 +4505,7 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["austin-vs-dallas", "cost-of-living-in-austin", "closing-costs-in-texas", "first-time-home-buyer-austin", "best-austin-suburbs-2026"],
     image: blogAustinVsSanAntonioHero.url,
     heroImage: blogAustinVsSanAntonioHero.url,
-    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot. Weighing Tennessee instead? My [Austin vs Nashville relocation guide](/blog/austin-vs-nashville) compares luxury home prices, property tax bills, transfer taxes and climate using a December 17, 2026 snapshot.
 
 Austin vs San Antonio is mostly a price question. The City of San Antonio median sale price is $260,144 versus $533,639 in the City of Austin, so Austin costs about twice as much (Agent Intel (Redfin Data Center), pulled December 7, 2026). San Antonio's overall price level is lower too: 94.7 versus 98.1 on [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index.
 
@@ -5476,7 +5934,7 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     relatedPostIds: ["cost-of-living-in-austin", "living-in-austin-tx", "is-it-a-good-time-to-buy-a-house-in-austin", "austin-property-taxes-explained", "best-austin-suburbs-2026"],
     image: blogAustinVsDallasHero.url,
     heroImage: blogAustinVsDallasHero.url,
-    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot. Weighing Tennessee instead? My [Austin vs Nashville relocation guide](/blog/austin-vs-nashville) compares luxury home prices, property tax bills, transfer taxes and climate using a December 17, 2026 snapshot.
 
 Austin vs Dallas comes down to price, taxes, and pace. Dallas is cheaper to buy: the City of Dallas median sale price is $453,895 versus $533,639 in the City of Austin (Agent Intel (Redfin Data Center), pulled December 4, 2026). Austin has the lower overall price level on the [BEA's](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area) 2024 index: 98.1 versus 103.1.
 
@@ -6312,7 +6770,7 @@ For a line-by-line look at housing costs, see my [rent vs buy in Austin comparis
     relatedPostIds: ["living-in-austin-tx", "austin-home-prices-by-zip-code", "austin-property-taxes-explained", "texas-homestead-exemption-2026", "best-austin-suburbs-2026"],
     image: blogCostOfLivingHero.url,
     heroImage: blogCostOfLivingHero.url,
-    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot.
+    content: `Comparing South Florida too? My [Austin vs Miami relocation guide](/blog/austin-vs-miami) covers waterfront home prices, Texas and Florida homestead rules, insurance and climate using a December 15, 2026 snapshot. Weighing Tennessee instead? My [Austin vs Nashville relocation guide](/blog/austin-vs-nashville) compares luxury home prices, property tax bills, transfer taxes and climate using a December 17, 2026 snapshot.
 
 For the decision itself, my [guide to whether it is a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin) weighs December 2026 payments, prices, and negotiating room against waiting.
 

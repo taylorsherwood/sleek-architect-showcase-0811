@@ -259,6 +259,12 @@ import { z as z3 } from "npm:zod@^3.23.8";
 // src/lib/mcp/data/blog-posts.json
 var blog_posts_default = [
   {
+    id: "austin-vs-nashville",
+    title: "Austin vs Nashville: 2026 Luxury Home and Relocation Guide",
+    date: "2026-12-17",
+    excerpt: "Compare Austin and Nashville home prices, property taxes, homestead rules, transfer taxes, insurance and climate, with dated sources and hypothetical ownership costs."
+  },
+  {
     id: "living-in-horseshoe-bay-tx",
     title: "Living in Horseshoe Bay TX: 2026 Luxury Lake and Golf Guide",
     date: "2026-12-16",

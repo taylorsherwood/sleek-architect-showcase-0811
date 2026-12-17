@@ -149,7 +149,9 @@ Canopy and canyon views come with upkeep. Our [Austin wildfire risk guide](/blog
     priceRange: formatNeighborhoodMedian("barton-creek"),
     image: bartonCreekCommunityImg,
     heroImage: bartonCreekHeroImg,
-    overview: `Barton Creek is Austin's premier master-planned luxury community. Spanning thousands of acres along the scenic Barton Creek corridor, this gated community rivals the most exclusive neighborhoods in the country.
+    overview: `Relocating from Tennessee? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) compares Barton Creek with Belle Meade, Brentwood and Franklin on price per square foot, taxes and insurance.
+
+Barton Creek is Austin's premier master-planned luxury community. Spanning thousands of acres along the scenic Barton Creek corridor, this gated community rivals the most exclusive neighborhoods in the country.
 
 Our [Austin housing market competitiveness guide](/blog/austin-housing-market-competitive) compares Barton Creek's November 2026 market reading with other Austin neighborhoods, including selling time, pricing and discounts.
 
@@ -267,7 +269,9 @@ The combination of country club amenities, top schools, and proximity to Austin'
     metaDescription: "Find luxury homes for sale in Tarrytown Austin. Tree-lined streets, walkable to downtown, and classic Austin charm.",
     priceRange: formatNeighborhoodMedian("tarrytown"),
     image: tarrytownImg,
-    overview: `Tarrytown is one of Austin's most beloved neighborhoods, situated on bluffs between downtown and Lake Austin. Known for tree-canopied streets and walkable charm, it has been a preferred address since the 1930s.
+    overview: `Moving from Nashville? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) sets Tarrytown beside Forest Hills and Green Hills, with dated sale prices and property tax comparisons.
+
+Tarrytown is one of Austin's most beloved neighborhoods, situated on bluffs between downtown and Lake Austin. Known for tree-canopied streets and walkable charm, it has been a preferred address since the 1930s.
 
 ### Architectural Diversity
 

@@ -69,6 +69,7 @@ const investImport = () => import("@/pages/Invest");
 const Invest = lazy(chunkRetry(investImport));
 
 const AboutAustinRealEstateAdvisory = lazy(chunkRetry(() => import("@/pages/AboutAustinRealEstateAdvisory")));
+const PrivacyPolicy = lazy(chunkRetry(() => import("@/pages/PrivacyPolicy")));
 const SellPrivate = lazy(chunkRetry(() => import("@/pages/SellPrivate")));
 const SellPrivateThankYou = lazy(chunkRetry(() => import("@/pages/SellPrivateThankYou")));
 const NotFound = lazy(chunkRetry(() => import("@/pages/NotFound")));
@@ -134,6 +135,7 @@ const AppRoutes = () => {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:id" element={<BlogPost />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/moving-to-austin-texas" element={<MovingToAustin />} />
           <Route path="/austin-relocation-guide" element={<AustinRelocationGuide />} />
           <Route path="/moving-to-austin" element={<AliasRedirect to="/moving-to-austin-texas" />} />

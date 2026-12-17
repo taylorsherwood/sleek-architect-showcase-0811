@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
@@ -201,6 +202,7 @@ const Contact = () => {
                 <button type="submit" disabled={submitting} className="text-minimal bg-primary text-primary-foreground hover:bg-gold hover:text-white px-10 py-4 transition-colors duration-300 w-full md:w-auto disabled:opacity-50 disabled:cursor-not-allowed">
                   {submitting ? "SENDING..." : "SEND MESSAGE"}
                 </button>
+                <FormConsent />
               </form>
             </div>
           </div>

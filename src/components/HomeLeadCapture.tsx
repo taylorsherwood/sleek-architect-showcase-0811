@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import React, { useState } from "react";
 import { submitLeadToZapier } from "@/lib/formUtils";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -76,6 +77,7 @@ const LeadCapture = () => {
                   onMouseLeave={(e) => { e.currentTarget.style.background = "#303030"; }}>
                   {loading ? "Sending..." : "Unlock Private Access"}
                 </button>
+                <FormConsent align="center" />
               </form>
             )}
             <div className="flex items-center justify-center pt-8 md:pt-12" aria-hidden="true">

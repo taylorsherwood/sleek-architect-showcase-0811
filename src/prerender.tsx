@@ -52,6 +52,7 @@ const staticRoutes = [
   "/developments",
   "/about-austin-real-estate-advisory",
   "/sell-private",
+  "/privacy-policy",
   "/private-opportunities",
   "/blog/find-off-market-homes-austin",
   "/blog/what-is-private-listing-in-real-estate",

@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
@@ -654,16 +655,6 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                   I agree to receive emails and text messages about off-market properties and market updates.
                 </span>
               </label>
-              <p
-                style={{
-                  fontFamily: '"Engel Voelkers Text", sans-serif',
-                  fontSize: "0.7rem",
-                  lineHeight: 1.5,
-                  color: "rgba(0, 0, 0,0.5)",
-                }}
-              >
-                We respect your privacy. No spam — ever. Message and data rates may apply. Reply STOP to opt out at any time.
-              </p>
               <button
                 type="submit"
                 disabled={submitting}
@@ -684,6 +675,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               >
                 {submitting ? "Submitting…" : "Unlock Listings"}
               </button>
+              <FormConsent />
             </form>
           </div>
         </div>,

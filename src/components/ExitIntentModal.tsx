@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { getTimestamp, submitLeadToZapier, formatPhoneNumber, getPhoneDigits } from "@/lib/formUtils";
@@ -281,6 +282,7 @@ const ExitIntentModal = () => {
               >
                 {loading ? "SENDING…" : "REQUEST ACCESS"}
               </button>
+              <FormConsent align="center" />
             </form>
 
             <button

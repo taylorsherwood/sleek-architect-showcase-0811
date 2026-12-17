@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { submitLeadToZapier } from "@/lib/formUtils";
 import { trackEvent } from "@/lib/analytics";
@@ -256,6 +257,7 @@ const CommunityListingAlert = ({ communityName, communitySlug, compact = false }
                   ? "Sending…"
                   : `Receive ${communityName} Alerts`}
               </button>
+              <FormConsent tone="dark" />
 
               {status === "error" && (
                 <p

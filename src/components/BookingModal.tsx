@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useMemo, useEffect, useCallback } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
@@ -448,6 +449,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
                   "CONFIRM CALL"
                 )}
               </button>
+              <FormConsent />
             </form>
           )}
 

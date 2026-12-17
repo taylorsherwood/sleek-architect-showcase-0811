@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
@@ -315,6 +316,7 @@ const HomeValueAustin = () => {
                   >
                     GET YOUR FREE PROPERTY VALUATION
                   </button>
+                  <FormConsent />
                 </form>
               )}
             </section>

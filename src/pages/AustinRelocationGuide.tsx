@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { lazy, Suspense, useEffect, useState, type FormEvent } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -90,6 +91,7 @@ export default function AustinRelocationGuide() {
             <div className="space-y-2"><Label htmlFor="guide-phone">Phone</Label><Input id="guide-phone" name="phone" type="tel" autoComplete="tel" required maxLength={40} /></div>
             {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
             <Button type="submit" disabled={busy} className="w-full h-12 rounded-none hover:bg-gold hover:text-primary">{busy ? "Opening your guide…" : "Continue reading"}<ArrowRight /></Button>
+            <FormConsent align="center" />
             <p className="flex items-center justify-center gap-2 text-xs text-muted-foreground"><LockKeyhole className="h-3 w-3" />Your details are kept private.</p>
           </form>
         </DialogContent>

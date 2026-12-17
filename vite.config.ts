@@ -51,6 +51,7 @@ const prerenderRoutes = [
   "/land-development",
   "/sell-private",
   "/sell-private/thank-you",
+  "/privacy-policy",
   
 ];
 
@@ -68,6 +69,7 @@ const sitemapStaticRoutes = [
   "/communities",
   "/blog",
   "/contact",
+  "/privacy-policy",
   "/land",
   "/past-transactions",
   "/invest",
@@ -155,6 +157,8 @@ const getSitemapRoutes = (): { route: string; lastmod?: string }[] => {
 
   const map = new Map<string, { route: string; lastmod?: string }>();
   for (const route of sitemapStaticRoutes) map.set(route, { route });
+  // Policy effective date: the one static page with a real change date.
+  map.set("/privacy-policy", { route: "/privacy-policy", lastmod: "2026-12-17" });
   for (const slug of communitySlugs) {
     const r = `/communities/${slug}`;
     map.set(r, { route: r });
@@ -180,7 +184,6 @@ const getSitemapRoutes = (): { route: string; lastmod?: string }[] => {
 function sitemapPlugin(): Plugin {
   function buildSitemap(): string {
     const allRoutes = getSitemapRoutes();
-    const today = new Date().toISOString().split("T")[0];
 
     const urls = allRoutes
       .map(({ route, lastmod }) => {
@@ -201,11 +204,9 @@ function sitemapPlugin(): Plugin {
             : tier1.includes(route) ? "weekly"
             : route.startsWith("/blog/") ? "monthly"
             : "weekly";
-          const effectiveLastmod = lastmod || today;
           return `  <url>
     <loc>${SITE_URL}${route}</loc>
-    <lastmod>${effectiveLastmod}</lastmod>
-    <changefreq>${changefreq}</changefreq>
+${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""}    <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`;
         }

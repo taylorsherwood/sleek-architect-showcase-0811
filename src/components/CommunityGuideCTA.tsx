@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState } from "react";
 import { submitLeadToZapier, ZAPIER_BOOKING_WEBHOOK } from "@/lib/formUtils";
 
@@ -87,6 +88,7 @@ const CommunityGuideCTA = ({ communityName, guideUrl }: CommunityGuideCTAProps) 
             {loading ? "SENDING…" : "GET THE GUIDE"}
           </button>
         </form>
+        <FormConsent align="center" />
         {errorMsg && (
           <p className="text-sm text-gold mt-3" role="alert">{errorMsg}</p>
         )}

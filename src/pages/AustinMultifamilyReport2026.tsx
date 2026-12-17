@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -424,6 +425,7 @@ const AustinMultifamilyReport2026 = () => {
                 >
                   {isSubmitting ? "Sending…" : "GET THE REPORT"}
                 </Button>
+                <FormConsent />
               </form>
             )}
           </div>

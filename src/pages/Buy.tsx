@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
@@ -268,7 +269,7 @@ const Buy = () => {
                 <div><label htmlFor="buy-phone" className="ev-label">Phone</label><input id="buy-phone" name="phone" type="tel" autoComplete="tel" placeholder="Your phone number" value={form.phone} onChange={handleChange} aria-invalid={!!errors.phone} aria-describedby={errors.phone ? "buy-phone-error" : undefined} />{errors.phone && <p id="buy-phone-error" role="alert" className="ev-form-error">{errors.phone}</p>}</div>
                 <div><label htmlFor="buy-message" className="ev-label">About your search</label><textarea id="buy-message" name="message" rows={3} maxLength={1000} placeholder="Neighborhoods, price range, timing (optional)" value={form.message} onChange={handleChange} aria-invalid={!!errors.message} />{errors.message && <p className="ev-form-error">{errors.message}</p>}</div>
                 <SmsConsent align="left" />
-                <div><Button type="submit" disabled={submitting} className="ev-button w-full">{submitting ? "Sending…" : "Request a Consultation"}</Button><p className="ev-footnote">Confidential. No obligation.</p></div>
+                <div><Button type="submit" disabled={submitting} className="ev-button w-full">{submitting ? "Sending…" : "Request a Consultation"}</Button><FormConsent /><p className="ev-footnote">Confidential. No obligation.</p></div>
               </form>
             </div>
             <p className="ev-footnote ev-disclosure">Engel &amp; Völkers Austin. Each Engel &amp; Völkers brokerage is independently owned and operated.</p>

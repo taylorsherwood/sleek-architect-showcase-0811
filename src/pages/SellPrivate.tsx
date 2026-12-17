@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useEffect, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
@@ -594,6 +595,7 @@ const SellPrivate = () => {
               >
                 {loading ? "Submitting…" : "Submit Request"}
               </button>
+              <FormConsent align="center" />
               <p
                 className="text-center text-xs tracking-wide mt-4 font-light"
                 style={{ color: "rgba(0, 0, 0,0.65)" }}

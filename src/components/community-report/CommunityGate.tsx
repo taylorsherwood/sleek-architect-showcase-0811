@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useEffect, FormEvent } from "react";
 import { formatPhoneNumber, getPhoneDigits, submitLeadToZapier } from "@/lib/formUtils";
 import SmsConsent from "@/components/SmsConsent";
@@ -171,6 +172,7 @@ const CommunityGate = ({
           >
             {submitting ? "SENDING…" : "EMAIL ME THE BRIEFING"}
           </button>
+          <FormConsent tone="dark" align="center" />
 
           <div className="flex flex-wrap justify-center items-center gap-x-6 gap-y-2 pt-4 text-[11px] tracking-[0.18em] opacity-60 uppercase">
             <span>Delivered by email</span>

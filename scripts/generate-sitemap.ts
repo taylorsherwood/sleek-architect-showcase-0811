@@ -33,6 +33,8 @@ interface SitemapEntry {
   path: string;
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: string;
+  /** Only a real, page-specific change date; never the generation date. */
+  lastmod?: string;
 }
 
 // Indexable static routes (excludes admin, auth, /search results, redirects,
@@ -52,6 +54,7 @@ const staticEntries: SitemapEntry[] = [
   { path: "/communities", changefreq: "weekly", priority: "0.8" },
   { path: "/blog", changefreq: "weekly", priority: "0.8" },
   { path: "/contact", changefreq: "monthly", priority: "0.6" },
+  { path: "/privacy-policy", changefreq: "yearly", priority: "0.3", lastmod: "2026-12-17" },
   
   { path: "/land", changefreq: "monthly", priority: "0.6" },
   { path: "/past-transactions", changefreq: "monthly", priority: "0.6" },
@@ -105,14 +108,13 @@ for (const e of [
 }
 const entries = Array.from(seen.values());
 
-const today = new Date().toISOString().slice(0, 10);
 
 function generateSitemap(entries: SitemapEntry[]) {
   const urls = entries.map((e) =>
     [
       `  <url>`,
       `    <loc>${BASE_URL}${e.path}</loc>`,
-      `    <lastmod>${today}</lastmod>`,
+      e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
       `  </url>`,

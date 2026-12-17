@@ -91,6 +91,13 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
                   >
                     Texas Real Estate Commission{"\n"}{"\u00a0"}Consumer Protection Notice
                   </a>
+                  <Link
+                    to="/privacy-policy"
+                    className="block hover:text-white transition-colors duration-300 underline decoration-[#FFFFFF]/30 underline-offset-2 hover:decoration-[#FFFFFF]"
+                    style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.03em", lineHeight: 1.7 }}
+                  >
+                    Privacy Policy
+                  </Link>
                   <a
                     href="https://www.evrealestate.com/en/shops/austin"
                     target="_blank"
@@ -251,7 +258,10 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
           <div className="w-full h-px mt-10 mb-5" style={{ background: "rgba(255, 255, 255,0.2)" }} />
 
           {/* ── Bottom bar ── */}
-          <div className="flex justify-center md:justify-end pb-6">
+          <div className="flex flex-col items-center gap-2 text-center md:flex-row md:justify-between md:text-left pb-6">
+            <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.05em" }}>
+              Each Engel & Völkers brokerage is independently owned and operated.
+            </p>
             <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "10.5px", color: "rgba(255, 255, 255, 0.7)", letterSpacing: "0.05em" }}>
               © {new Date().getFullYear()} Echelon Property Group
             </p>

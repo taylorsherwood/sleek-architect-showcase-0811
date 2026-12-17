@@ -177,6 +177,7 @@
 .ev-sell-footer > footer > section h2 { color: hsl(var(--ev-ink)) !important; font-family: "Engel Voelkers Head", "Engel Voelkers Text", sans-serif !important; font-size: 36px !important; }
 .ev-sell-footer > footer > section label, .ev-sell-footer > footer > section button { font-size: 11px !important; letter-spacing: .1em !important; }
 .ev-sell-footer > footer > section button { background: hsl(var(--ev-ink)) !important; color: hsl(var(--ev-paper)) !important; padding: 16px 24px !important; align-self: stretch !important; min-height: 52px; }
+.ev-sell-footer > footer > section .form-consent, .ev-sell-footer > footer > section .form-consent * { font-size: 12px !important; color: #404040 !important; }
 .ev-sell-footer > footer > section .max-w-2xl { max-width: 640px; }
 .ev-sell-footer > footer > section .max-w-\[1400px\] { padding-inline: 0; }
 @media (max-width: 1023px) {

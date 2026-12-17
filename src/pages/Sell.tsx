@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
@@ -267,7 +268,7 @@ const Sell = () => {
                 <div><label htmlFor="con-email" className="ev-label">Email</label><input id="con-email" name="email" type="email" autoComplete="email" maxLength={255} placeholder="Your email address" value={conForm.email} onChange={handleConChange} aria-invalid={!!conErrors.email} aria-describedby={conErrors.email ? "con-email-error" : undefined} />{conErrors.email && <p id="con-email-error" role="alert" className="ev-form-error">{conErrors.email}</p>}</div>
                 <div><label htmlFor="con-phone" className="ev-label">Phone</label><input id="con-phone" name="phone" type="tel" autoComplete="tel" placeholder="Your phone number" value={conForm.phone} onChange={handleConChange} aria-invalid={!!conErrors.phone} aria-describedby={conErrors.phone ? "con-phone-error" : undefined} />{conErrors.phone && <p id="con-phone-error" role="alert" className="ev-form-error">{conErrors.phone}</p>}</div>
                 <div><label htmlFor="con-message" className="ev-label">About your property</label><textarea id="con-message" name="message" rows={3} maxLength={1000} placeholder="Property address and timing (optional)" value={conForm.message} onChange={handleConChange} aria-invalid={!!conErrors.message} />{conErrors.message && <p className="ev-form-error">{conErrors.message}</p>}</div>
-                <div><Button type="submit" disabled={conSubmitting} className="ev-button w-full">{conSubmitting ? "Sending…" : "Request a Consultation"}</Button><p className="ev-footnote">Confidential. No obligation.</p></div>
+                <div><Button type="submit" disabled={conSubmitting} className="ev-button w-full">{conSubmitting ? "Sending…" : "Request a Consultation"}</Button><FormConsent /><p className="ev-footnote">Confidential. No obligation.</p></div>
               </form>
             </div>
             <p className="ev-footnote ev-disclosure">Engel &amp; Völkers Austin. Each Engel &amp; Völkers brokerage is independently owned and operated.</p>

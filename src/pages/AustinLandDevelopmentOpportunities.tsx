@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
@@ -167,6 +168,7 @@ const AustinLandDevelopmentOpportunities = () => {
         >
           {loading ? "Submitting…" : "Submit Acquisition Criteria"}
         </button>
+        <FormConsent tone="dark" align="center" />
         <p className="text-center text-white/70 text-xs tracking-wide">
           Confidential. Your criteria are never shared publicly.
         </p>

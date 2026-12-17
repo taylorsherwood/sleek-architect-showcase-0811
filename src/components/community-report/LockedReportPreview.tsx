@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { Lock, TrendingDown, TrendingUp } from "lucide-react";
 import { FormEvent, useEffect, useState } from "react";
 import { isUnlocked, setUnlocked, getUtmParams } from "@/lib/communityUnlock";
@@ -285,6 +286,7 @@ const LockedReportPreview = ({
                       {submitting ? "UNLOCKING…" : "GET ACCESS"}
                     </button>
                   </div>
+                  <FormConsent />
                   {error && (
                     <p className="text-sm text-gold mt-3" role="alert">
                       {error}

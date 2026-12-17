@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, useEffect, useRef } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { Home, Landmark, Building2, TrendingUp } from "lucide-react";
@@ -259,6 +260,7 @@ const PrivateOpportunities = ({ variant = "light" }: PrivateOpportunitiesProps) 
                 >
                   {submitting ? "Submitting…" : "Request Private Access"}
                 </button>
+                <FormConsent tone={isDark ? "dark" : "light"} align="center" />
                 <p
                   className={`text-xs text-center ${
                     isDark ? "text-white/70" : "text-muted-foreground"

@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useState, lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
@@ -610,6 +611,7 @@ const Invest = () => {
                 <button type="submit" disabled={propSubmitting} className="w-full py-3.5 bg-primary text-primary-foreground text-xs tracking-[0.25em] uppercase font-medium hover:bg-gold hover:text-white hover:-translate-y-px hover:shadow-md transition-all duration-300 disabled:opacity-50">
                   {propSubmitting ? "Submitting…" : "REQUEST CASH OFFER"}
                 </button>
+                <FormConsent />
               </div>
             </form>
           </ScrollReveal>
@@ -893,6 +895,7 @@ const Invest = () => {
                 {submitting ? "Submitting..." : "Submit Your Criteria"}
                 {!submitting && <ArrowRight className="w-4 h-4" />}
               </button>
+              <FormConsent tone="dark" />
             </form>
           </ScrollReveal>
         </div>

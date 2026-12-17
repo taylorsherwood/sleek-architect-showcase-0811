@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import React, { useState } from "react";
 import { submitLeadToZapier } from "@/lib/formUtils";
 import editorialImage from "@/assets/newsletter-austin-skyline.jpg.asset.json";
@@ -180,6 +181,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                 >
                   {status === "submitting" ? "Joining…" : "Join The Echelon Insider →"}
                 </button>
+                <FormConsent />
                 {status === "error" && (
                   <p role="alert" style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "0.8125rem", fontWeight: 300, color: NAVY, textAlign: "left", margin: "0.5rem 0 0" }}>
                     We couldn't process your request at this time. Please try again or contact Echelon Property Group directly.
@@ -400,6 +402,7 @@ const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
                     >
                       {status === "submitting" ? "Joining…" : "Join The Echelon Insider"}
                     </button>
+                    <FormConsent />
                     {status === "error" && (
                       <p
                         role="alert"

@@ -1,3 +1,4 @@
+import FormConsent from "@/components/FormConsent";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
@@ -264,6 +265,7 @@ const BuyerQuestionnaire = () => {
                 </div>
               </section>
             ))}
+            {isLast && <FormConsent className="!mt-10" />}
             <div className="bq-trap" aria-hidden="true">
               <label>Company<input tabIndex={-1} autoComplete="off" value={trap} onChange={e => setTrap(e.target.value)} /></label>
             </div>

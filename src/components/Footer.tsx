@@ -48,7 +48,7 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
 
             {/* Brand block */}
             <div className="flex flex-col items-center text-center order-1 sm:items-start sm:text-left">
-              <div className="flex flex-col items-center w-full sm:w-auto sm:self-start lg:-translate-x-8">
+              <div className="flex flex-col items-center w-full sm:w-auto sm:self-start lg:-translate-x-8 lg:items-start">
                 <Link to="/" className="inline-block mb-1">
                   <img
                     src={evWordmarkWhite.url}
@@ -66,13 +66,13 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
 
                 <Link
                   to="/off-market-real-estate-austin"
-                  className="transition-colors duration-300 hover:text-white text-center"
+                  className="transition-colors duration-300 hover:text-white text-center lg:text-left"
                   style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11px", letterSpacing: "0.18em", textTransform: "uppercase", color: "#FFFFFF", fontWeight: 400 }}
                 >
                   Explore Private Access →
                 </Link>
 
-                <div className="mt-5 flex flex-col items-center gap-1 text-center">
+                <div className="mt-5 flex flex-col items-center gap-1 text-center lg:items-start lg:text-left">
                   <a
                     href="https://www.dropbox.com/scl/fi/ism1gkeqt0bol9srh3b0a/IABS-1-2.pdf?rlkey=l05zn9bqqmg8e1ru4qjzsnd1o&dl=0"
                     target="_blank"

@@ -329,13 +329,13 @@ const SearchPage = () => {
                 color: "#FFFFFF",
               }}
             >
-              PRIVATE INVENTORY
+              {"\n"}
             </p>
             <h2
               className="search-bridge-headline font-display font-light leading-[1.05] max-w-[20ch]"
               style={{ fontSize: "clamp(2.5rem, 5vw, 5rem)", color: "#FFFFFF" }}
             >
-              Looking for something you won't find on Zillow?
+              {"\n\nLooking for something you won't find on Zillow?"}
             </h2>
             <div className="search-bridge-rule mt-10 h-px w-[150px] bg-[#E60000]" aria-hidden="true" />
             <div className="search-bridge-body flex flex-col items-center">

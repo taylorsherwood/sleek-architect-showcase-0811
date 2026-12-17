@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
@@ -39,26 +39,29 @@ interface Props {
 // `syncTouch`, so the pinned sections animate identically to desktop.
 const COMPACT_MAX_WIDTH = 768;
 
-const useIsCompact = () => {
-  const [isCompact, setIsCompact] = useState<boolean>(() => {
-    if (typeof window === "undefined") return false;
-    return window.innerWidth < COMPACT_MAX_WIDTH;
-  });
+// The first render always uses the full layout so it matches the prerendered
+// page; the real viewport is measured right after mount. `measured` keeps the
+// desktop-only scroll effects from starting before that measurement.
+const useBrowserLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
-  useEffect(() => {
-    if (typeof window === "undefined") return;
+const useIsCompact = () => {
+  const [isCompact, setIsCompact] = useState(false);
+  const [measured, setMeasured] = useState(false);
+
+  useBrowserLayoutEffect(() => {
     const mql = window.matchMedia(`(max-width: ${COMPACT_MAX_WIDTH - 1}px)`);
     const onChange = () => setIsCompact(window.innerWidth < COMPACT_MAX_WIDTH);
     mql.addEventListener("change", onChange);
     onChange();
+    setMeasured(true);
     return () => mql.removeEventListener("change", onChange);
   }, []);
 
-  return isCompact;
+  return { isCompact, measured };
 };
 
 const CinematicSections = ({ formNode }: Props) => {
-  const isMobile = useIsCompact();
+  const { isCompact: isMobile, measured } = useIsCompact();
   const rootRef = useRef<HTMLDivElement>(null);
   const lenisRef = useRef<Lenis | null>(null);
   const droneVideoRef = useRef<HTMLVideoElement>(null);
@@ -93,7 +96,7 @@ const CinematicSections = ({ formNode }: Props) => {
 
   // Lenis smooth scroll (desktop only)
   useEffect(() => {
-    if (isMobile) return;
+    if (!measured || isMobile) return;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduceMotion) return;
 
@@ -130,11 +133,11 @@ const CinematicSections = ({ formNode }: Props) => {
       lenisRef.current = null;
       delete (window as unknown as { __lenis?: Lenis }).__lenis;
     };
-  }, [isMobile]);
+  }, [isMobile, measured]);
 
   // GSAP scroll-linked animations (desktop only)
   useEffect(() => {
-    if (isMobile) return;
+    if (!measured || isMobile) return;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduceMotion) return;
     const root = rootRef.current;
@@ -354,7 +357,7 @@ const CinematicSections = ({ formNode }: Props) => {
       ctx.revert();
       ScrollTrigger.getAll().forEach((st) => st.kill());
     };
-  }, [isMobile]);
+  }, [isMobile, measured]);
 
   // ─────────────────────────────────────────────
   // MOBILE: stacked, no GSAP / Lenis, simple fades

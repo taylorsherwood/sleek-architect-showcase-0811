@@ -21,7 +21,7 @@ describe("verified neighborhood statistics", () => {
 
 describe("final career statistics", () => {
   test("experience is 11+ years", () => expect(taylorStats[0].value).toBe(11));
-  test("career sales are $155M+", () => expect(taylorStats[1].value).toBe(155));
+  test("career sales are $160M+", () => expect(taylorStats[1].value).toBe(160));
   test("200+ closings use Transactions Closed", () => {
     expect(taylorStats[2].value).toBe(200);
     expect(taylorStats[2].label).toBe("Transactions Closed");

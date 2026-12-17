@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState, ReactNode } from "react";
+import { createContext, startTransition, useContext, useEffect, useState, ReactNode } from "react";
 import { Session, User } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 
@@ -25,10 +25,15 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    // Sign-in state arrives while lazy pages may still be hydrating; marking
+    // these updates as transitions lets React finish hydrating the prerendered
+    // page instead of discarding it.
     // Listener first (per Supabase best practice)
     const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, newSession) => {
-      setSession(newSession);
-      setUser(newSession?.user ?? null);
+      startTransition(() => {
+        setSession(newSession);
+        setUser(newSession?.user ?? null);
+      });
 
       if (newSession?.user) {
         // Defer DB call to avoid deadlock inside the auth callback
@@ -39,17 +44,19 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
             .eq("user_id", newSession.user.id)
             .eq("role", "admin")
             .maybeSingle()
-            .then(({ data }) => setIsAdmin(!!data));
+            .then(({ data }) => startTransition(() => setIsAdmin(!!data)));
         }, 0);
       } else {
-        setIsAdmin(false);
+        startTransition(() => setIsAdmin(false));
       }
     });
 
     // Then fetch existing session
     supabase.auth.getSession().then(({ data: { session: existing } }) => {
-      setSession(existing);
-      setUser(existing?.user ?? null);
+      startTransition(() => {
+        setSession(existing);
+        setUser(existing?.user ?? null);
+      });
       if (existing?.user) {
         supabase
           .from("user_roles")
@@ -58,11 +65,13 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
           .eq("role", "admin")
           .maybeSingle()
           .then(({ data }) => {
-            setIsAdmin(!!data);
-            setLoading(false);
+            startTransition(() => {
+              setIsAdmin(!!data);
+              setLoading(false);
+            });
           });
       } else {
-        setLoading(false);
+        startTransition(() => setLoading(false));
       }
     });
 

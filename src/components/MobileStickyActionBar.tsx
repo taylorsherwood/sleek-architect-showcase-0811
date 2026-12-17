@@ -30,6 +30,10 @@ const MobileStickyActionBar = () => {
   const [revealed, setRevealed] = useState(false);
   const [footerVisible, setFooterVisible] = useState(false);
   const firedImpressionRef = useRef(false);
+  // The prerendered pages do not include this bar, so the first browser
+  // render must also omit it or React discards the prerendered page.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   const suppressedRoute =
     isTourWorkspace(pathname) || SUPPRESSED_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
@@ -86,7 +90,7 @@ const MobileStickyActionBar = () => {
     }
   }, [visible, pathname]);
 
-  if (suppressedRoute) return null;
+  if (!mounted || suppressedRoute) return null;
 
   const onClick = (key: string, href: string) => () => {
     trackEvent("mobile_sticky_click", { action: key, href, page_path: pathname });

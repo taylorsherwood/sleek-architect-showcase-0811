@@ -296,3 +296,8 @@
 - [x] Add supplied draft and cover with eight tables, eight FAQs, dated source links and the Greater Austin market slider.
 - [x] Add five article and two community backlinks and update the assistant catalog.
 - [x] Refresh the sitemap; verify desktop and phone article, hosted cover, eight tables, eight FAQ schema entries, metadata, market slider, Insights navigation and all seven backlinks. Supplied factual claims retained, not independently reverified.
+
+# Junk check follow-up
+- [x] Fix the page double-draw (hydration) error on Off-Market Access, homepage and Search.
+- [x] Remove unused sections, interface building blocks, packages and small leftovers.
+- [x] Bring the two outdated tests in line with the site.

@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Link, useSearchParams } from "react-router-dom";
 import searchHeroVideo from "@/assets/search-hero-video.mp4.asset.json";
 import searchHeroPoster from "@/assets/search-hero-poster.webp.asset.json";
+import offMarketBridge from "@/assets/off-market-bridge.avif.asset.json";
 import "./Sell.css";
 
 const LOCATION_LABELS: Record<string, string> = {
@@ -217,92 +218,92 @@ const SearchPage = () => {
 
       <div className="h-12 md:h-20 bg-background" aria-hidden="true" />
 
-      {/* ── Off-Market Access CTA ── */}
+      {/* ── Off-Market Access CTA (mirrors the Off-Market Access bridge) ── */}
       <section
         id="off-market-access"
-        className="relative overflow-hidden px-6 py-16 md:py-24 scroll-mt-24"
-        style={{
-          background:
-            "linear-gradient(180deg, hsl(0 0% 18.8%) 0%, hsl(0 0% 18.8%) 100%)",
-        }}
+        className="relative flex min-h-[640px] items-center overflow-hidden bg-primary px-6 py-24 md:min-h-[88vh] md:px-8 md:py-32 scroll-mt-24"
       >
-        <ScrollReveal>
-          <div>
-            <div>
-              <div className="text-center max-w-3xl mx-auto">
-                  <div className="flex justify-center mb-6">
-                    <div style={{ width: 40, borderTop: "1px solid hsl(var(--gold))" }} />
-                  </div>
-                  <p
-                    className="mb-5"
-                    style={{
-                      fontFamily: '"Engel Voelkers Text", sans-serif',
-                      fontSize: "0.6rem",
-                      letterSpacing: "0.35em",
-                      textTransform: "uppercase",
-                      color: "hsl(var(--gold))",
-                      fontWeight: 600,
-                    }}
-                  >
-                    PRIVATE INVENTORY
-                  </p>
-                  <h2
-                    className="font-display font-normal text-warm-cream mb-5"
-                    style={{
-                      fontSize: "clamp(1.6rem, 3vw, 2.6rem)",
-                      letterSpacing: "-0.01em",
-                      lineHeight: 1.2,
-                    }}
-                  >
-                    Looking for something you won't find on zillow?
-                  </h2>
-                  <p
-                    className="mx-auto mb-9"
-                    style={{
-                      fontFamily: "'Engel Voelkers Text', sans-serif",
-                      fontWeight: 300,
-                      fontSize: "16px",
-                      color: "rgba(244, 244, 244, 0.78)",
-                      letterSpacing: "0.02em",
-                      lineHeight: 1.8,
-                      maxWidth: "640px",
-                    }}
-                  >
-                    More than 95% of the homes we transact never appear on the
-                    MLS. Request access to our private inventory of off-market
-                    Austin properties, quietly available to qualified buyers
-                    through Echelon Property Group.
-                  </p>
-                  <div className="flex items-center justify-center">
-                    <Link
-                      to="/off-market-real-estate-austin"
-                      className="inline-block border border-gold bg-gold text-primary-foreground px-10 py-4 hover:bg-white hover:text-gold hover:border-white transition-all duration-500"
-                      style={{
-                        fontFamily: '"Engel Voelkers Text", sans-serif',
-                        fontSize: "0.6rem",
-                        letterSpacing: "0.25em",
-                        textTransform: "uppercase",
-                        fontWeight: 500,
-                      }}
-                    >
-                      Request Off-Market Access
-                    </Link>
-                  </div>
-                  <p
-                    className="mt-8 text-warm-cream/70"
-                    style={{
-                      fontFamily: "'Engel Voelkers Text', sans-serif',",
-                      fontSize: "12px",
-                      letterSpacing: "0.05em",
-                      fontWeight: 300,
-                    }}
-                  >
-                    Discreet · Vetted Buyers Only · No Obligation
-                  </p>
-                </div>
-              </div>
-            </div>
-          </ScrollReveal>
+        <div className="absolute inset-0" aria-hidden="true">
+          <img
+            src={offMarketBridge.url}
+            alt=""
+            className="h-full w-full object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, hsl(var(--primary)) 0%, rgba(0, 0, 0, 0.5) 30%, rgba(0, 0, 0, 0.45) 70%, hsl(var(--primary)) 100%)",
+            }}
+          />
+        </div>
+        <ScrollReveal className="relative z-10 w-full">
+          <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
+            <p
+              className="mb-6 font-bold"
+              style={{
+                fontFamily: '"Engel Voelkers Text", sans-serif',
+                fontSize: "0.6rem",
+                letterSpacing: "0.3em",
+                textTransform: "uppercase",
+                color: "#FFFFFF",
+              }}
+            >
+              PRIVATE INVENTORY
+            </p>
+            <h2
+              className="font-display font-light leading-[1.05] max-w-[20ch]"
+              style={{ fontSize: "clamp(2.5rem, 5vw, 5rem)", color: "#FFFFFF" }}
+            >
+              Looking for something you won't find on Zillow?
+            </h2>
+            <div className="mt-10 h-px w-[150px] bg-[#E60000]" aria-hidden="true" />
+            <p
+              className="mx-auto mt-10"
+              style={{
+                fontFamily: "'Engel Voelkers Text', sans-serif",
+                fontWeight: 300,
+                fontSize: "16px",
+                color: "rgba(255, 255, 255, 0.85)",
+                letterSpacing: "0.02em",
+                lineHeight: 1.8,
+                maxWidth: "640px",
+              }}
+            >
+              More than 95% of the homes we transact never appear on the
+              MLS. Request access to our private inventory of off-market
+              Austin properties, quietly available to qualified buyers
+              through Echelon Property Group.
+            </p>
+            <Link
+              to="/off-market-real-estate-austin"
+              className="search-private-cta mt-10 inline-block border border-white/70 px-10 py-4 transition-colors duration-500"
+              style={{
+                fontFamily: '"Engel Voelkers Text", sans-serif',
+                fontSize: "0.6rem",
+                letterSpacing: "0.25em",
+                textTransform: "uppercase",
+                fontWeight: 500,
+              }}
+            >
+              Request Off-Market Access
+            </Link>
+            <p
+              className="mt-8"
+              style={{
+                fontFamily: "'Engel Voelkers Text', sans-serif",
+                fontSize: "12px",
+                letterSpacing: "0.05em",
+                fontWeight: 300,
+                color: "rgba(255, 255, 255, 0.7)",
+              }}
+            >
+              Discreet · Vetted Buyers Only · No Obligation
+            </p>
+          </div>
+        </ScrollReveal>
       </section>
 
       {/* ── SEO Content ── */}

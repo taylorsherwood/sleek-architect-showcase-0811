@@ -1903,3 +1903,10 @@ nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important
 
 /* Side-by-side sliders: give the tracked eyebrow line room to breathe. */
 .gauge-run .gauge-eyebrow { line-height: 1.75; }
+
+/* Search: private inventory CTA over the bridge photo; white ink at rest, charcoal ink on the white hover fill. */
+#off-market-access a.search-private-cta,
+#off-market-access a.search-private-cta * { color: #FFFFFF !important; background-color: transparent; }
+#off-market-access a.search-private-cta:hover { background-color: #FFFFFF !important; border-color: #FFFFFF !important; }
+#off-market-access a.search-private-cta:hover,
+#off-market-access a.search-private-cta:hover * { color: #303030 !important; }

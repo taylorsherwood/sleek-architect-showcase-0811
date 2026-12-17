@@ -20,7 +20,7 @@ const PrivacyPolicy = () => (
       <article className="privacy-inner">
         <h1>Privacy Policy</h1>
         <span className="privacy-rule" aria-hidden="true" />
-        <p className="privacy-date">Effective December 17, 2026</p>
+        <p className="privacy-date">EFFECTIVE NOVEMBER 1, 2025</p>
 
         <h2 style={{ marginTop: 0 }}>Who we are</h2>
         <p>

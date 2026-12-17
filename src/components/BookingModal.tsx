@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/dialog";
 import { Calendar } from "@/components/ui/calendar";
 import { cn } from "@/lib/utils";
-import { submitLeadToZapier, ZAPIER_BOOKING_WEBHOOK } from "@/lib/formUtils";
+import { submitLeadToZapier } from "@/lib/formUtils";
 import SmsConsent from "@/components/SmsConsent";
 
 interface BookingModalProps {
@@ -161,7 +161,7 @@ const BookingModal = ({ open, onOpenChange }: BookingModalProps) => {
           booking_time: selectedSlot.time,
         },
       },
-      ZAPIER_BOOKING_WEBHOOK
+      "booking"
     );
 
     // 2. Create the Google Calendar event (with invite to the visitor) and

@@ -1,6 +1,6 @@
 import FormConsent from "@/components/FormConsent";
 import { useState } from "react";
-import { submitLeadToZapier, ZAPIER_BOOKING_WEBHOOK } from "@/lib/formUtils";
+import { submitLeadToZapier } from "@/lib/formUtils";
 
 interface CommunityGuideCTAProps {
   communityName: string;
@@ -31,7 +31,7 @@ const CommunityGuideCTA = ({ communityName, guideUrl }: CommunityGuideCTAProps) 
         message: `Requested the ${communityName} community guide PDF.`,
         source: `${communityName} Community Guide`,
       },
-      ZAPIER_BOOKING_WEBHOOK
+      "booking"
     );
 
     if (res.ok) {

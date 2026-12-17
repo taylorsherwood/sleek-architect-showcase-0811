@@ -147,6 +147,7 @@ Deno.serve(async (req) => {
   try {
     const body = await req.json().catch(() => null) as null | {
       payload?: LeadPayload;
+      destination?: string;
       webhookUrl?: string;
       notificationDetails?: unknown;
       extra?: Record<string, unknown>;
@@ -315,13 +316,19 @@ Deno.serve(async (req) => {
       console.error("[Lead email] notification failed", e instanceof Error ? e.message : e);
     }
 
-    const webhookUrl = clean(body?.webhookUrl);
-    const ALLOWED_WEBHOOKS = new Set([
-      "https://hooks.zapier.com/hooks/catch/26916347/upj5fa0/",
-      "https://hooks.zapier.com/hooks/catch/26916347/u7plp1z/",
-    ]);
-    if (!webhookUrl || !ALLOWED_WEBHOOKS.has(webhookUrl)) {
-      return json({ ok: false, error: "Invalid lead webhook." }, 400);
+    // Workflow addresses are private settings; callers only name a destination.
+    // `webhookUrl` is still read so pages published before this change keep working.
+    const destinations: Record<string, string> = {
+      lead: Deno.env.get("ZAPIER_LEAD_WEBHOOK_URL") || "",
+      booking: Deno.env.get("ZAPIER_BOOKING_WEBHOOK_URL") || "",
+    };
+    const requested = clean(body?.destination);
+    const legacyUrl = clean(body?.webhookUrl);
+    const webhookUrl = requested
+      ? destinations[requested] || ""
+      : Object.values(destinations).find((url) => url && url === legacyUrl) || "";
+    if (!webhookUrl) {
+      return json({ ok: false, error: "Invalid lead destination." }, 400);
     }
 
     let zapierStatus: "sent" | "failed" = "sent";

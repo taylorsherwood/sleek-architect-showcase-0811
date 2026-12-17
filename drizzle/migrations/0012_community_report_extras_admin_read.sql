@@ -1,0 +1,1 @@
+GRANT SELECT (report_extras) ON public.communities TO authenticated;

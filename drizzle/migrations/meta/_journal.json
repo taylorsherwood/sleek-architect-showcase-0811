@@ -78,6 +78,20 @@
       "when": 1797373717853,
       "tag": "0010_create_provider_response_cache",
       "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797526052772,
+      "tag": "0011_community_report_extras",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797526107414,
+      "tag": "0012_community_report_extras_admin_read",
+      "breakpoints": true
     }
   ]
 }

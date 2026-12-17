@@ -66,11 +66,9 @@ export function getTimestamp(): string {
    Centralized Zapier webhook submission
    ──────────────────────────────────────────────────────────────── */
 
-// The two Zapier webhooks the site uses
-export const ZAPIER_LEAD_WEBHOOK =
-  "https://hooks.zapier.com/hooks/catch/26916347/upj5fa0/";
-export const ZAPIER_BOOKING_WEBHOOK =
-  "https://hooks.zapier.com/hooks/catch/26916347/u7plp1z/";
+// The site forwards to two workflows. The browser only names which one;
+// their addresses are private settings read by the submit-lead function.
+export type LeadDestination = "lead" | "booking";
 
 export interface LeadSubmission {
   /** Required. Full name. */
@@ -127,7 +125,7 @@ function addZapierFieldAliases(payload: Record<string, string>): Record<string, 
  */
 export async function submitLeadToZapier(
   data: LeadSubmission,
-  webhookUrl: string = ZAPIER_LEAD_WEBHOOK
+  destination: LeadDestination = "lead"
 ): Promise<SubmitResult> {
   const name = (data.name || "").trim();
   const email = (data.email || "").trim();
@@ -234,7 +232,7 @@ export async function submitLeadToZapier(
     const { data: response, error } = await supabase.functions.invoke("submit-lead", {
       body: {
         payload: zapierPayload,
-        webhookUrl,
+        destination,
         notificationDetails: data.notificationDetails || [],
         extra: extraWithClickIds,
         utm: getUtmFromUrl(),

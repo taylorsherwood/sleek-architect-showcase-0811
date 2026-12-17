@@ -21,9 +21,9 @@ const TEASER_COLUMNS =
 
 interface InlineCommunityReportProps {
   slug: string;
-  /** Optional extra content rendered inside the unlocked report (e.g. static
-   *  marketing copy that should live behind the gate). */
-  unlockedExtras?: React.ReactNode;
+  /** Optional extra sections rendered inside the unlocked report. They receive
+   *  the server-verified record, so gated copy is never bundled in the page. */
+  unlockedExtras?: (community: CommunityRecord) => React.ReactNode;
   /** When true, hides the embedded RealScout listings widget. Used on the
    *  parent community page where listings already appear elsewhere. */
   hideListings?: boolean;
@@ -74,8 +74,9 @@ const InlineCommunityReport = ({ slug, unlockedExtras, hideListings = false }: I
 
     const onUnlock = (e: Event) => {
       const detail = (e as CustomEvent<{ slug?: string; community?: CommunityRecord }>).detail;
-      if (detail?.slug === slug) {
-        if (detail.community) setCommunity(detail.community);
+      // Only a server-verified report unlocks the view; a bare event does nothing.
+      if (detail?.slug === slug && detail.community?.slug === slug && detail.community.full_overview != null) {
+        setCommunity(detail.community);
         setUnlockedState(true);
         setJustUnlocked(true);
       }
@@ -255,7 +256,7 @@ const InlineCommunityReport = ({ slug, unlockedExtras, hideListings = false }: I
               </section>
             )}
 
-            {unlockedExtras}
+            {unlockedExtras?.(community)}
           </div>
         </div>
       )}

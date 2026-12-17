@@ -502,43 +502,49 @@ const CommunityPage = () => {
             <InlineCommunityReport
               slug={community.slug}
               hideListings
-              unlockedExtras={
+              unlockedExtras={(report) => {
+                const extras = report.report_extras;
+                if (!extras) return null;
+                const gated = (value?: string) =>
+                  (value || "").split("{{price_summary}}").join(neighborhoodPriceSummary(community.slug));
+                return (
                 <>
                   <section>
                     <h3 className="text-2xl md:text-3xl font-display font-normal text-architectural mb-6">
                       {community.name} Real Estate Market Insights
                     </h3>
-                    <ContentBlock text={community.marketInsights} currentSlug={community.slug} />
+                    <ContentBlock text={gated(extras.marketInsights)} currentSlug={community.slug} />
                   </section>
 
                   <section>
                     <h3 className="text-2xl md:text-3xl font-display font-normal text-architectural mb-6">
                       Schools and Amenities Near {community.name}
                     </h3>
-                    <ContentBlock text={community.amenitiesAndSchools} currentSlug={community.slug} />
+                    <ContentBlock text={gated(extras.amenitiesAndSchools)} currentSlug={community.slug} />
                   </section>
 
                   <section>
                     <h3 className="text-2xl md:text-3xl font-display font-normal text-architectural mb-6">
                       Investment Potential in {community.name}
                     </h3>
-                    <ContentBlock text={community.investmentPotential} currentSlug={community.slug} />
+                    <ContentBlock text={gated(extras.investmentPotential)} currentSlug={community.slug} />
                     <p className="text-muted-foreground leading-relaxed mt-4">
                       Some homes in {community.name} present strong renovation or value-add opportunities, <Link to="/invest" className="text-foreground underline hover:text-gold transition-colors">explore our investor-focused approach</Link>.
                     </p>
                   </section>
 
-                  {community.echelonPerspective && (
+                  {extras.echelonPerspective && (
                     <section>
                       <p className="text-minimal text-gold mb-3 tracking-[0.2em]">LOCAL INSIGHT</p>
                       <h3 className="text-2xl md:text-3xl font-display font-normal text-architectural mb-6">
                         Echelon Property Group Perspective on {community.name}
                       </h3>
-                      <ContentBlock text={community.echelonPerspective} currentSlug={community.slug} />
+                      <ContentBlock text={gated(extras.echelonPerspective)} currentSlug={community.slug} />
                     </section>
                   )}
                 </>
-              }
+                );
+              }}
             />
           </div>
         </div>

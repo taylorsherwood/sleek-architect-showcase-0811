@@ -48,3 +48,5 @@
 - Accept embedded listings-feed resize messages only from the feed's own frame and origin, with clamped heights, so other sites cannot resize page sections.
 - Render the contact-consent line under every email or phone form through the shared FormConsent component so its wording lives in one place; seller-scoped footer CSS restates its size and color.
 - Emit sitemap `<lastmod>` only from a page-specific change date (blog dates, the privacy policy effective date), never the generation date.
+- Name lead workflows by destination key ("lead", "booking") in browser and function callers; `submit-lead` alone resolves the address from private settings, so workflow addresses never ship in page code.
+- Keep gated community briefing copy in the `communities.report_extras` column, which signed-out visitors cannot read, and render it only from the server-verified report record; static community data must not hold gated sections.

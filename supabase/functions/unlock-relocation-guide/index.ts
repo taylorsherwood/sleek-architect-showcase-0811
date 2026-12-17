@@ -39,7 +39,7 @@ Deno.serve(async (req) => {
     const timestamp = new Date().toISOString();
     const result = await client.functions.invoke("submit-lead", { body: {
       payload: { ...lead, page: lead.page_url, source: "Austin Relocation Guide", message: "Requested access to the Austin Relocation Guide flipbook", time: timestamp, timestamp },
-      webhookUrl: "https://hooks.zapier.com/hooks/catch/26916347/upj5fa0/",
+      destination: "lead",
       userAgent: req.headers.get("user-agent") || "",
     } });
     if (result.error || !result.data?.ok) return json({ error: "Your request could not be completed. Please try again later." }, 502);

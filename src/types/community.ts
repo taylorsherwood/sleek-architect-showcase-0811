@@ -95,4 +95,11 @@ export interface CommunityRecord {
   published: boolean;
   sort_order: number;
   updated_at?: string | null;
+  /** Gated long-form sections; present only on a server-verified report. */
+  report_extras?: {
+    marketInsights?: string;
+    amenitiesAndSchools?: string;
+    investmentPotential?: string;
+    echelonPerspective?: string;
+  } | null;
 }

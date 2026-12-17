@@ -118,6 +118,7 @@ export type Database = {
           published: boolean
           realscout_reference: string | null
           related_communities: NonNullable<Json>
+          report_extras: Json | null
           schools: NonNullable<Json>
           seo_title: string | null
           slug: string
@@ -152,6 +153,7 @@ export type Database = {
           published?: boolean
           realscout_reference?: string | null
           related_communities?: NonNullable<Json>
+          report_extras?: Json | null
           schools?: NonNullable<Json>
           seo_title?: string | null
           slug: string
@@ -185,6 +187,7 @@ export type Database = {
           published?: boolean
           realscout_reference?: string | null
           related_communities?: NonNullable<Json>
+          report_extras?: Json | null
           schools?: NonNullable<Json>
           seo_title?: string | null
           slug?: string

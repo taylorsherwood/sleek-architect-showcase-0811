@@ -112,65 +112,10 @@ West Lake Hills maintains small-town charm with local events, farmers markets, a
 ### Wooded Lots and Wildfire
 
 Canopy and canyon views come with upkeep. Our [Austin wildfire risk guide](/blog/austin-wildfire-risk-luxury-homes) explains the free risk checks and what to inspect before you buy.`,
-    marketInsights: `### Pricing & Demand
-
-${neighborhoodPriceSummary("westlake-hills")}  The market is characterized by low inventory and high demand.
-
-### Appreciation Trends
-
-Over the past decade, West Lake Hills property values have outpaced many other Austin-area neighborhoods. New construction often exceeds $500 per square foot.
-
-### Buyer Profile
-
-The buyer profile includes:
-- Technology executives and entrepreneurs
-- Physicians and established professionals
-- Families seeking top-rated schools
-- Relocating buyers from California, New York, and other high-cost markets
-
-### Rental Market
-
-Luxury rentals command $8,000 to $25,000 per month, making West Lake Hills attractive for investors targeting high-net-worth tenants.`,
-    amenitiesAndSchools: `### Eanes ISD Schools
-
-Key schools include Bridge Point Elementary, Hill Country Middle School, and Westlake High School, a perennial state powerhouse that consistently earns National Blue Ribbon recognition.
-
-### Private School Options
-
-Nearby private schools include:
-- St. Andrew's Episcopal School
-- Regents School of Austin
-- The Griffin School
-
-### Shopping & Services
-
-Bee Caves Road and the Hill Country Galleria feature upscale retailers, restaurants, and entertainment. Whole Foods, Central Market, and specialty grocers serve the community.
-
-### Parks & Recreation
-
-Outdoor highlights include:
-- Barton Creek Greenbelt
-- Wild Basin Wilderness Preserve
-- Lake Austin marinas and boat ramps
-- Zilker Park and Barton Springs Pool`,
-    investmentPotential: `### Long-Term Appreciation
-
-West Lake Hills has historically outperformed the broader Austin market during growth periods and demonstrated greater resilience during downturns.
-
-### Tech Economy Driver
-
-The expansion of Apple, Google, Tesla, Oracle, and Meta continues to drive high-income relocations. West Lake Hills is a primary beneficiary of this trend.
-
-### Investment Strategies
-
-Opportunities include:
-- Luxury home renovations on remaining lots
-- New construction on premium parcels
-- High-end rental properties
-- Properties with waterfront access, panoramic views, or guest houses
-
-The area's strict development standards ensure that quality investments are protected by overall neighborhood character.`,
-    echelonPerspective: `West Lake Hills remains one of the most consistent luxury markets in Austin, Texas. Buyers are drawn to the combination of Eanes ISD schools, hilltop privacy, and a 10-minute commute to downtown. The housing stock ranges from refined mid-century estates on half-acre lots to contemporary builds exceeding $500 per square foot. Typical buyers include tech executives relocating from the Bay Area, established Austin families upgrading within the Eanes district, and investors drawn to the area's steady 7–10% annual appreciation. For those considering alternatives, [Barton Creek](/communities/barton-creek) offers country club living with gated security, while [Tarrytown](/communities/tarrytown) provides a more walkable, urban-adjacent lifestyle at a lower entry price. West Lake Hills continues to command a premium for its blend of serenity, access, and school quality.`,
+    // Gated: served only with the emailed briefing (communities.report_extras).
+    marketInsights: "",
+    amenitiesAndSchools: "",
+    investmentPotential: "",
     communityComparison: `### West Lake Hills vs Barton Creek
 
 [Barton Creek](/communities/barton-creek) shares Eanes ISD zoning and a Hill Country setting, but offers a fundamentally different experience, gated country club living with four championship golf courses, 24/7 security, and a resort-caliber amenity set. West Lake Hills, by contrast, is an independent incorporated city with more architectural diversity, no HOA gates, and a stronger sense of neighborhood autonomy.

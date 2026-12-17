@@ -44,11 +44,11 @@ const ChimeListingsWidget = lazy(() => import("@/components/ChimeListingsWidget"
 const OffMarketListings = lazy(() => import("@/components/OffMarketListings"));
 
 // Slow, eased scroll for hero CTAs (≈1.8s, easeInOutCubic)
-const slowScrollTo = (elementId: string, duration = 1800) => {
+const slowScrollTo = (elementId: string, duration = 1800, targetOverride?: number) => {
   const el = document.getElementById(elementId);
   if (!el) return;
   const startY = window.scrollY || window.pageYOffset;
-  const targetY = el.getBoundingClientRect().top + startY - 80; // offset for nav
+  const targetY = targetOverride ?? el.getBoundingClientRect().top + startY - 80; // offset for nav
   const distance = targetY - startY;
   const startTime = performance.now();
   const ease = (t: number) =>
@@ -65,6 +65,79 @@ const slowScrollTo = (elementId: string, duration = 1800) => {
 const SearchPage = () => {
   const [searchParams] = useSearchParams();
   const heroVideoRef = useRef<HTMLVideoElement>(null);
+  const bridgeRef = useRef<HTMLElement>(null);
+  // Scroll position where the pinned private-inventory reveal has finished.
+  const bridgeEndRef = useRef<number | null>(null);
+
+  // Pinned parallax reveal, mirroring the Off-Market Access bridge (desktop, motion allowed).
+  useEffect(() => {
+    const section = bridgeRef.current;
+    if (!section) return;
+    const media = window.matchMedia("(min-width: 768px) and (prefers-reduced-motion: no-preference)");
+    let cleanup: (() => void) | undefined;
+    let cancelled = false;
+
+    const start = async () => {
+      const [{ gsap }, { ScrollTrigger }] = await Promise.all([import("gsap"), import("gsap/ScrollTrigger")]);
+      if (cancelled || !media.matches) return;
+      gsap.registerPlugin(ScrollTrigger);
+      const ctx = gsap.context(() => {
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: section,
+            start: "top top",
+            end: "+=80%",
+            scrub: 0.6,
+            pin: true,
+            pinSpacing: true,
+            anticipatePin: 1,
+            fastScrollEnd: true,
+            onRefresh: (self) => { bridgeEndRef.current = self.end; },
+          },
+        });
+        tl.fromTo(".search-bridge-image", { yPercent: -8, scale: 1.08 }, { yPercent: 8, scale: 1, ease: "none", force3D: true }, 0)
+          .fromTo(".search-bridge-eyebrow", { opacity: 0, y: 20 }, { opacity: 1, y: 0, ease: "power2.out", duration: 0.4, force3D: true }, 0.15)
+          .fromTo(".search-bridge-headline", { opacity: 0, y: 50 }, { opacity: 1, y: 0, ease: "power2.out", duration: 0.6, force3D: true }, 0.25)
+          .fromTo(".search-bridge-rule", { width: 0, opacity: 0 }, { width: 150, opacity: 1, ease: "power2.out", duration: 0.5 }, 0.5)
+          .fromTo(".search-bridge-body", { opacity: 0, y: 24 }, { opacity: 1, y: 0, ease: "power2.out", duration: 0.5, force3D: true }, 0.7)
+          .to({}, { duration: 0.3 });
+      }, section);
+
+      // The listings feeds above change height after load; keep the pin position current.
+      let lastHeight = document.body.scrollHeight;
+      let timer = 0;
+      const observer = new ResizeObserver(() => {
+        window.clearTimeout(timer);
+        timer = window.setTimeout(() => {
+          const height = document.body.scrollHeight;
+          if (height === lastHeight) return;
+          ScrollTrigger.refresh();
+          lastHeight = document.body.scrollHeight;
+        }, 250);
+      });
+      observer.observe(document.body);
+
+      cleanup = () => {
+        window.clearTimeout(timer);
+        observer.disconnect();
+        ctx.revert();
+        bridgeEndRef.current = null;
+      };
+    };
+
+    const update = () => {
+      cleanup?.();
+      cleanup = undefined;
+      if (media.matches) void start();
+    };
+    update();
+    media.addEventListener("change", update);
+    return () => {
+      cancelled = true;
+      media.removeEventListener("change", update);
+      cleanup?.();
+    };
+  }, []);
   const [heroVideoPlaying, setHeroVideoPlaying] = useState(false);
   const location = searchParams.get("location") || "";
   const price = searchParams.get("price") || "";
@@ -172,7 +245,7 @@ const SearchPage = () => {
                 type="button"
                 variant="outline"
                 className="ev-button"
-                onClick={() => slowScrollTo("off-market-access")}
+                onClick={() => slowScrollTo("off-market-access", 1800, bridgeEndRef.current ?? undefined)}
               >
                 Access Off-Market Listings
               </Button>
@@ -221,9 +294,14 @@ const SearchPage = () => {
       {/* ── Off-Market Access CTA (mirrors the Off-Market Access bridge) ── */}
       <section
         id="off-market-access"
-        className="relative flex min-h-[640px] items-center overflow-hidden bg-primary px-6 py-24 md:min-h-[88vh] md:px-8 md:py-32 scroll-mt-24"
+        ref={bridgeRef}
+        className="relative flex min-h-[640px] items-center overflow-hidden bg-primary px-6 py-24 md:h-screen md:min-h-[640px] md:px-8 md:py-24 scroll-mt-24"
       >
-        <div className="absolute inset-0" aria-hidden="true">
+        <div
+          className="search-bridge-image absolute inset-x-0 will-change-transform"
+          style={{ top: "-10%", height: "120%" }}
+          aria-hidden="true"
+        >
           <img
             src={offMarketBridge.url}
             alt=""
@@ -242,7 +320,7 @@ const SearchPage = () => {
         <ScrollReveal className="relative z-10 w-full">
           <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
             <p
-              className="mb-6 font-bold"
+              className="search-bridge-eyebrow mb-6 font-bold"
               style={{
                 fontFamily: '"Engel Voelkers Text", sans-serif',
                 fontSize: "0.6rem",
@@ -254,12 +332,13 @@ const SearchPage = () => {
               PRIVATE INVENTORY
             </p>
             <h2
-              className="font-display font-light leading-[1.05] max-w-[20ch]"
+              className="search-bridge-headline font-display font-light leading-[1.05] max-w-[20ch]"
               style={{ fontSize: "clamp(2.5rem, 5vw, 5rem)", color: "#FFFFFF" }}
             >
               Looking for something you won't find on Zillow?
             </h2>
-            <div className="mt-10 h-px w-[150px] bg-[#E60000]" aria-hidden="true" />
+            <div className="search-bridge-rule mt-10 h-px w-[150px] bg-[#E60000]" aria-hidden="true" />
+            <div className="search-bridge-body flex flex-col items-center">
             <p
               className="mx-auto mt-10"
               style={{
@@ -302,6 +381,7 @@ const SearchPage = () => {
             >
               Discreet · Vetted Buyers Only · No Obligation
             </p>
+            </div>
           </div>
         </ScrollReveal>
       </section>

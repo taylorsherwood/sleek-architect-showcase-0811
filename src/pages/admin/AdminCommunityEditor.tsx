@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { CommunityRecord } from "@/types/community";
 import { toCommunityRecord } from "@/lib/communityCoerce";
+import { loadAdminCommunity } from "@/lib/adminCommunity";
 import Navigation from "@/components/Navigation";
 
 type FormData = Omit<CommunityRecord, "id">;
@@ -58,15 +59,17 @@ const AdminCommunityEditor = () => {
   const [saving, setSaving] = useState(false);
   const [savedAt, setSavedAt] = useState<string | null>(null);
   const [id, setId] = useState<string | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
 
   useEffect(() => {
     if (!slug || !isAdmin) return;
-    supabase
-      .from("communities")
-      .select("*")
-      .eq("slug", slug)
-      .maybeSingle()
-      .then(({ data }) => {
+    let cancelled = false;
+    setLoadingData(true);
+    setLoadError(null);
+    setId(null);
+    loadAdminCommunity(slug)
+      .then((data) => {
+        if (cancelled) return;
         if (data) {
           const rec = toCommunityRecord(data);
           setId(rec.id);
@@ -84,7 +87,12 @@ const AdminCommunityEditor = () => {
           });
         }
         setLoadingData(false);
+      }).catch(() => {
+        if (cancelled) return;
+        setLoadError("Could not load this community. Please reload to try again.");
+        setLoadingData(false);
       });
+    return () => { cancelled = true; };
   }, [slug, isAdmin]);
 
   if (loading) return <div className="min-h-screen bg-background" />;
@@ -119,11 +127,11 @@ const AdminCommunityEditor = () => {
     setSavedAt(new Date().toLocaleTimeString());
   };
 
-  if (loadingData) {
+  if (loadingData || loadError) {
     return (
       <div className="min-h-screen bg-background">
         <Navigation />
-        <div className="pt-40 text-center text-muted-foreground">Loading…</div>
+        <div className="pt-40 text-center text-muted-foreground" role={loadError ? "alert" : undefined}>{loadError || "Loading…"}</div>
       </div>
     );
   }

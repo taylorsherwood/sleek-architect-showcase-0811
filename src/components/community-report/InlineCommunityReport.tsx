@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { CommunityRecord } from "@/types/community";
 import { toCommunityRecord } from "@/lib/communityCoerce";
+import { loadAdminCommunity } from "@/lib/adminCommunity";
 import { getCachedUnlock } from "@/lib/communityUnlock";
 import { useAuth } from "@/hooks/useAuth";
 import CommunityGate from "@/components/community-report/CommunityGate";
@@ -40,9 +41,9 @@ const InlineCommunityReport = ({ slug, unlockedExtras, hideListings = false }: I
     let cancelled = false;
     setLoading(true);
 
-    // Admins bypass the gate entirely and load the full record (RLS allows it).
+    // The server verifies admin access before returning private fields.
     const query = isAdmin
-      ? supabase.from("communities").select("*").eq("slug", slug).maybeSingle()
+      ? loadAdminCommunity(slug).then((data) => ({ data }))
       : supabase
           .from("communities")
           .select(TEASER_COLUMNS)
@@ -50,7 +51,7 @@ const InlineCommunityReport = ({ slug, unlockedExtras, hideListings = false }: I
           .eq("published", true)
           .maybeSingle();
 
-    query.then(({ data }) => {
+    Promise.resolve(query).then(({ data }) => {
       if (cancelled) return;
       const record = data ? toCommunityRecord(data) : null;
       if (isAdmin) {
@@ -69,6 +70,11 @@ const InlineCommunityReport = ({ slug, unlockedExtras, hideListings = false }: I
         }
         return;
       }
+      setLoading(false);
+    }).catch(() => {
+      if (cancelled) return;
+      setCommunity(null);
+      setUnlockedState(false);
       setLoading(false);
     });
 

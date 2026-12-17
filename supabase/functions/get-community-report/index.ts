@@ -10,6 +10,7 @@
 // to teaser fields only. The full payload is only ever served by this
 // function, and only after a community_lead has been recorded.
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { authorizeAdminReport } from "./adminAccess.ts";
 import { sendTemplateEmail } from "../_shared/transactional-email-templates/send-email.ts";
 
 const ALLOWED_HOSTS = /^(www\.)?echelonpropertygroup\.com$/;
@@ -53,6 +54,7 @@ const SLUG_RE = /^[a-z0-9-]{1,200}$/;
 const UNLOCK_WINDOW_MS = 30 * 24 * 60 * 60 * 1000; // 30 days
 
 type Body = {
+  mode?: unknown;
   slug?: unknown;
   email?: unknown;
   first_name?: unknown;
@@ -87,6 +89,25 @@ Deno.serve(async (req) => {
 
   const slug = s(body.slug, 200).toLowerCase();
   const token = s(body.token, 200);
+
+  if (body.mode === "admin") {
+    if (!SLUG_RE.test(slug)) return json({ error: "Invalid slug" }, 400);
+    const authorization = req.headers.get("Authorization");
+    if (!authorization?.startsWith("Bearer ")) return json({ error: "Sign in required" }, 401);
+    const caller = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_ANON_KEY")!, {
+      global: { headers: { Authorization: authorization } },
+      auth: { persistSession: false },
+    });
+    const denied = await authorizeAdminReport(caller);
+    if (denied) return json({ error: "Admin access required" }, denied);
+    const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
+    const { data: community, error } = await db.from("communities").select("*").eq("slug", slug).maybeSingle();
+    if (error) {
+      console.error("Admin community lookup failed", error);
+      return json({ error: "Could not load community" }, 500);
+    }
+    return community ? json({ community }) : json({ error: "Not found" }, 404);
+  }
 
   if (token) {
     if (!SLUG_RE.test(slug) || !/^[a-f0-9]{64}$/.test(token)) return json({ error: "Invalid link" }, 400);

@@ -3,6 +3,8 @@ import { Link, useParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { CommunityRecord } from "@/types/community";
 import { toCommunityRecord } from "@/lib/communityCoerce";
+import { loadAdminCommunity } from "@/lib/adminCommunity";
+import { useAuth } from "@/hooks/useAuth";
 import { getCachedUnlock } from "@/lib/communityUnlock";
 import Navigation from "@/components/Navigation";
 import SEOHead from "@/components/SEOHead";
@@ -34,32 +36,40 @@ const TEASER_COLUMNS =
 
 const CommunityReportPage = () => {
   const { slug } = useParams<{ slug: string }>();
+  const { isAdmin, loading: authLoading } = useAuth();
   const [community, setCommunity] = useState<CommunityRecord | null>(null);
   const [loading, setLoading] = useState(true);
   const [unlocked, setUnlockedState] = useState(false);
 
   useEffect(() => {
-    if (!slug) return;
+    if (!slug || authLoading) return;
+    let cancelled = false;
     setLoading(true);
-    supabase
+    const query = isAdmin ? loadAdminCommunity(slug).then((data) => ({ data })) : supabase
       .from("communities")
       .select(TEASER_COLUMNS)
       .eq("slug", slug)
       .eq("published", true)
-      .maybeSingle()
-      .then(({ data }) => {
+      .maybeSingle();
+    Promise.resolve(query).then(({ data }) => {
+        if (cancelled) return;
         const teaser = data ? toCommunityRecord(data) : null;
         // Only trust a saved report while the community is still published.
         setCommunity(teaser);
-        setUnlockedState(false);
+        setUnlockedState(isAdmin);
         setLoading(false);
-        if (teaser) {
+        if (teaser && !isAdmin) {
           getCachedUnlock(slug).then((cached) => {
-            if (!cached) return;
+            if (cancelled || !cached) return;
             setCommunity(cached);
             setUnlockedState(true);
           });
         }
+      }).catch(() => {
+        if (cancelled) return;
+        setCommunity(null);
+        setUnlockedState(false);
+        setLoading(false);
       });
 
     const onUnlock = (e: Event) => {
@@ -70,8 +80,11 @@ const CommunityReportPage = () => {
       }
     };
     window.addEventListener("echelon:community-unlocked", onUnlock as EventListener);
-    return () => window.removeEventListener("echelon:community-unlocked", onUnlock as EventListener);
-  }, [slug]);
+    return () => {
+      cancelled = true;
+      window.removeEventListener("echelon:community-unlocked", onUnlock as EventListener);
+    };
+  }, [slug, isAdmin, authLoading]);
 
   const navItems = useMemo(() => {
     if (!community) return [];

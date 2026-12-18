@@ -19,7 +19,6 @@ import recreationalImg from "@/assets/cat-recreational-land.jpg";
 import investmentImg from "@/assets/cat-investment-acreage.jpg";
 import offMarketImg from "@/assets/land-ranch-editorial-v2.jpg";
 import lifestyleImg from "@/assets/land-ranch-editorial.jpg";
-import echelonWatermarkLogo from "@/assets/echelon-watermark-logo.png";
 
 const Footer = lazy(() => import("@/components/Footer"));
 const LandRanchMap = lazy(() => import("@/components/LandRanchMap"));
@@ -670,22 +669,6 @@ const MeetAdvisor = () => (
         </div>
 
         <div className="md:col-span-7 relative overflow-visible">
-          <img
-            src={echelonWatermarkLogo}
-            alt=""
-            aria-hidden="true"
-            loading="lazy"
-            decoding="async"
-            className="absolute pointer-events-none select-none hidden md:block"
-            style={{
-              top: '50%',
-              left: '50%',
-              transform: 'translate(-32%, -55%)',
-              height: '82%',
-              width: 'auto',
-              opacity: 0.06,
-            }}
-          />
           <div className="relative">
             <p className="text-[#8A7450] mb-5" style={label}>
               MEET YOUR LAND & RANCH ADVISOR

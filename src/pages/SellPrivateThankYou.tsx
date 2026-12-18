@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import SEOHead from "@/components/SEOHead";
-import echelonLogo from "@/assets/echelon-logo-gold.png";
+import echelonLogo from "@/assets/teamlogo-EchelonPropertyGroup-white.png.asset.json";
 
 const SellPrivateThankYou = () => {
   return (
@@ -27,9 +27,11 @@ const SellPrivateThankYou = () => {
       <main className="flex-1 flex items-center justify-center px-6 pt-14">
         <div className="max-w-xl text-center py-20">
           <img
-            src={echelonLogo}
-            alt="Echelon Property Group"
-            className="h-24 md:h-28 mx-auto mb-8"
+            src={echelonLogo.url}
+            alt="Engel & Völkers Echelon Property Group"
+            className="w-24 md:w-28 h-auto mx-auto mb-8"
+            width={2421}
+            height={430}
             loading="eager"
           />
           <p

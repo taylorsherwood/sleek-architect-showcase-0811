@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import teamLogoWhite from "@/assets/teamlogo-EchelonPropertyGroup-white.png.asset.json";
 
 interface FeaturedListingsProps {
   hideRealScout?: boolean;
@@ -40,10 +41,12 @@ const ListingCard = ({
       <Link to={listing.link} className="group block">
         <div className="relative overflow-hidden rounded-sm aspect-[4/3] bg-gradient-to-br from-primary via-primary to-primary/80 flex flex-col items-center justify-center">
           <img
-            src="/static-assets/echelon-logo-gold-square.webp"
-            alt="Echelon Property Group"
+            src={teamLogoWhite.url}
+            alt="Engel & Völkers Echelon Property Group"
             title="Echelon Property Group, View exclusive listings"
             className="w-1/2 h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+            width={2421}
+            height={430}
             loading="lazy"
             decoding="async" />
           <div className="absolute inset-0 z-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">

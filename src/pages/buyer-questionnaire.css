@@ -7,12 +7,12 @@
 }
 .bq-bar { position: sticky; top: 0; z-index: 20; background: var(--bq-paper); }
 .bq-bar-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 24px; max-width: 1280px; margin: 0 auto; }
-.bq-bar img { height: 37.4px; width: auto; display: block; }
+.bq-bar img { width: 180px; height: auto; display: block; }
 
 /* Confirmation screen on phones: a half-size mark, centered above the message. */
 @media (max-width: 1023px) {
   .bq-bar--done .bq-bar-inner { justify-content: center; }
-  .bq-bar--done img { height: 28px; }
+  .bq-bar--done img { width: 135px; height: auto; }
 }
 .bq-count { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--bq-soft); }
 .bq-progress { height: 2px; background: #EFE8E0; }

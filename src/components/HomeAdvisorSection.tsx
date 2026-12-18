@@ -1,4 +1,4 @@
-import evLogo from "@/assets/engel-volkers-echelon-logo.png.asset.json";
+import evLogo from "@/assets/teamlogo-EchelonPropertyGroup.png.asset.json";
 import taylorBoatImg from "@/assets/taylor-headshot.webp";
 import taylorSignature from "@/assets/taylor-signature.webp";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -29,7 +29,7 @@ const AdvisorSection = () => (
 
             {/* Brokerage logo */}
             <div className="flex w-full justify-center pt-8 pb-2 px-4">
-              <img src={evLogo.url} alt="Engel & Völkers Echelon Property Group logo" className="w-full max-w-[260px] h-auto" loading="lazy" decoding="async" width={1916} height={398} />
+              <img src={evLogo.url} alt="Engel & Völkers Echelon Property Group" className="w-full max-w-[260px] h-auto" loading="lazy" decoding="async" width={2421} height={430} />
             </div>
           </div>
 

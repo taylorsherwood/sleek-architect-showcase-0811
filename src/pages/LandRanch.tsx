@@ -40,7 +40,7 @@ const marketLlano = marketLlanoAsset.url;
 const marketLampasas = marketLampasasAsset.url;
 
 import taylorPortrait from "@/assets/taylor-sherwood-land-ranch.jpg";
-import echelonWatermarkLogo from "@/assets/echelon-watermark-logo.png";
+import teamLogoWhite from "@/assets/teamlogo-EchelonPropertyGroup-white.png.asset.json";
 const ExoticWildlifeGallery = lazy(() => import("@/components/land-ranch/ExoticWildlifeGallery"));
 
 
@@ -629,9 +629,11 @@ const LandRanch = () => {
                   {isOff ? (
                     <div className="absolute inset-0 bg-gradient-to-br from-architectural via-architectural to-architectural/85 flex items-center justify-center">
                       <img
-                        src="/static-assets/echelon-logo-gold-square.webp"
-                        alt="Echelon Property Group | Off-Market Land & Ranch"
+                        src={teamLogoWhite.url}
+                        alt="Engel & Völkers Echelon Property Group"
                         className="w-1/2 h-auto object-contain transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
+                        width={2421}
+                        height={430}
                         loading="lazy"
                         decoding="async"
                       />
@@ -1173,22 +1175,6 @@ const LandRanch = () => {
 
             {/* Content */}
             <div className="md:col-span-6 lg:col-span-7 relative overflow-visible">
-              <img
-                src={echelonWatermarkLogo}
-                alt=""
-                aria-hidden="true"
-                loading="lazy"
-                decoding="async"
-                className="absolute pointer-events-none select-none hidden lg:block"
-                style={{
-                  top: '50%',
-                  left: '50%',
-                  transform: 'translate(-32%, -55%)',
-                  height: '82%',
-                  width: 'auto',
-                  opacity: 0.06,
-                }}
-              />
               <div className="relative">
               <p className="text-gold mb-5" style={labelStyle}>
                 MEET YOUR LAND & RANCH ADVISOR

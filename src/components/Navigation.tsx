@@ -4,10 +4,11 @@ import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowUpRight, Menu, Minus, Plus, X } from "lucide-react";
-import evCombinedAsset from "@/assets/engel-volkers-echelon-logo.png.asset.json";
-import openingMark from "@/assets/echelon-opening-mark.webp";
+import evCombinedAsset from "@/assets/teamlogo-EchelonPropertyGroup.png.asset.json";
+import openingMarkAsset from "@/assets/teamlogo-EchelonPropertyGroup-white.png.asset.json";
 
 const evCombined = evCombinedAsset.url;
+const openingMark = openingMarkAsset.url;
 
 const BRONZE = "#303030";
 const IVORY = "#F4F4F4";
@@ -161,10 +162,10 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
           {editorialHome && (
             <img
               src={openingMark}
-              alt="Echelon Property Group"
+              alt="Engel & Völkers Echelon Property Group"
               className="home-opening-mark hidden h-auto object-contain"
-              width={1037}
-              height={1454}
+              width={2421}
+              height={430}
               loading="eager"
               decoding="async"
             />
@@ -174,24 +175,24 @@ const Navigation = ({ editorialHome = false, openingSectionSelector }: { editori
               src={evCombined}
               alt="Engel & Völkers Echelon Property Group"
               title="Brokered by Engel & Völkers Austin"
-              className="w-auto h-[38px] sm:h-[44px] shrink-0 object-contain"
+              className="w-[183px] sm:w-[212px] h-auto shrink-0 object-contain"
               loading="eager"
               decoding="async"
               fetchPriority="high"
-              width={1916}
-              height={398}
+              width={2421}
+              height={430}
             />
           </span>
           <img
             src={evCombined}
-            alt="Brokered by Engel & Völkers Austin"
+            alt="Engel & Völkers Echelon Property Group"
             title="Brokered by Engel & Völkers Austin"
             className="nav-normal-brand hidden min-[1280px]:block w-auto max-w-none shrink-0 object-contain"
-            style={{ height: "30px", maxWidth: "none", aspectRatio: "1916 / 398", transform: "translate(28px, -3px)" }}
+            style={{ width: "144px", height: "auto", maxWidth: "none", aspectRatio: "2421 / 430", transform: "translate(28px, -3px)" }}
             loading="eager"
             decoding="async"
-            width={1916}
-            height={398}
+            width={2421}
+            height={430}
           />
         </Link>
 

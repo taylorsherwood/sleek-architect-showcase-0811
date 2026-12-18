@@ -5,7 +5,7 @@ import SEOHead from "@/components/SEOHead";
 import { supabase } from "@/integrations/supabase/client";
 import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import { SECTIONS, RATING_OPTIONS, sectionErrors, firstBlockedSection, leadSummary, questionnaireEmailDetails, type Answers, type Field } from "@/lib/buyerQuestionnaire";
-import lockup from "@/assets/engel-volkers-echelon-logo.png.asset.json";
+import lockup from "@/assets/teamlogo-EchelonPropertyGroup.png.asset.json";
 import evVilla from "@/assets/engel-volkers-villa-logo.webp.asset.json";
 import welcomeHome from "@/assets/engel-volkers-welcome-home.webp.asset.json";
 import coverPhoto from "@/assets/about-hero-dusk-house.webp";
@@ -181,7 +181,7 @@ const BuyerQuestionnaire = () => {
   const bar = (
     <header className={done ? "bq-bar bq-bar--done" : "bq-bar"}>
       <div className="bq-bar-inner">
-        <Link to="/" aria-label="Echelon Property Group home"><img src={lockup.url} alt="Engel & Völkers, Echelon Property Group" width={220} height={44} /></Link>
+        <Link to="/" aria-label="Echelon Property Group home"><img src={lockup.url} alt="Engel & Völkers Echelon Property Group" width={2421} height={430} /></Link>
         {section && !done && <p className="bq-count">{two(step)} / {two(SECTIONS.length)}</p>}
       </div>
       <div className="bq-progress" role="progressbar" aria-label="Questionnaire progress" aria-valuemin={0} aria-valuemax={SECTIONS.length} aria-valuenow={done ? SECTIONS.length : Math.max(step - 1, 0)}>

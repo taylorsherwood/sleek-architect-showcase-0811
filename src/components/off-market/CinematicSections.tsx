@@ -11,8 +11,6 @@ import desktopNote from "@/assets/testimonial-westlake-living-room.webp";
 
 import clarksvilleImg from "@/assets/off-market-reveal-estate.webp";
 import taylorSignature from "@/assets/taylor-sherwood-signature.png";
-import echelonSplitLogoAsset from "@/assets/echelon-split-logo.png.asset.json";
-const echelonSplitLogo = echelonSplitLogoAsset.url;
 import testimonialSplitImgAsset from "@/assets/off-market-hero-pool.jpg.asset.json";
 const testimonialSplitImg = testimonialSplitImgAsset.url;
 import austinSkylineParallax from "@/assets/austin-skyline-parallax.webp";
@@ -578,21 +576,13 @@ const CinematicSections = ({ formNode }: Props) => {
             decoding="async"
             style={{ filter: "brightness(0.88) saturate(0.92) contrast(1.02)" }}
           />
-          {/* Subtle vignette to lift the centered logo */}
+          {/* Subtle vignette over the cover image */}
           <div
             className="absolute inset-0 pointer-events-none"
             style={{
               background:
                 "radial-gradient(ellipse at center bottom, rgba(0, 0, 0,0.35) 0%, rgba(0, 0, 0,0.12) 35%, rgba(0, 0, 0,0) 65%)",
             }}
-          />
-          {/* Centered logo (top half visible via parent clip) */}
-          <img
-            src={echelonSplitLogo}
-            alt=""
-            aria-hidden="true"
-            className="split-logo absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[200px] md:w-[280px] h-auto pointer-events-none select-none"
-            decoding="async"
           />
         </div>
         {/* Bottom half */}
@@ -614,13 +604,6 @@ const CinematicSections = ({ formNode }: Props) => {
               background:
                 "radial-gradient(ellipse at center top, rgba(0, 0, 0,0.35) 0%, rgba(0, 0, 0,0.12) 35%, rgba(0, 0, 0,0) 65%)",
             }}
-          />
-          <img
-            src={echelonSplitLogo}
-            alt=""
-            aria-hidden="true"
-            className="split-logo absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[200px] md:w-[280px] h-auto pointer-events-none select-none"
-            decoding="async"
           />
         </div>
         {/* Stat overlay, sits above bg image but BELOW the split halves so it

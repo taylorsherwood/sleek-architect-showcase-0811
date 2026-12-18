@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import shareImage from "@/assets/engel-volkers-share.jpg.asset.json";
+import teamLogo from "@/assets/teamlogo-EchelonPropertyGroup.png.asset.json";
 
 interface SchemaMarkupProps {
   schema: Record<string, unknown> | Record<string, unknown>[] | null;
@@ -62,7 +63,7 @@ const SchemaMarkup = ({ schema }: SchemaMarkupProps) => {
 export default SchemaMarkup;
 
 const SITE = "https://www.echelonpropertygroup.com";
-const LOGO = `${SITE}/lovable-uploads/echelon-logo-gold.png`;
+const LOGO = `${SITE}${teamLogo.url}`;
 const OG = `${SITE}${shareImage.url}`;
 const HEADSHOT = `${SITE}/lovable-uploads/taylor-headshot-widget.jpg`;
 

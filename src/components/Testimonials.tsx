@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { Quote } from "lucide-react";
-import echelonWatermark from "@/assets/echelon-watermark.webp";
 
 export const testimonials = [
   {
@@ -105,20 +104,6 @@ const Testimonials = () => {
 
   return (
     <section className="relative pt-16 md:pt-20 pb-20 md:pb-24 bg-background overflow-hidden">
-      {/* Watermark */}
-      <div
-        className="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden"
-        aria-hidden="true"
-      >
-        <img
-          src={echelonWatermark}
-          alt=""
-          className="w-[420px] md:w-[520px] object-contain opacity-[0.04]"
-          style={{ width: "min(520px, 90vw)", height: "auto", filter: "grayscale(20%)" }}
-          loading="lazy"
-          decoding="async"
-        />
-      </div>
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-[60rem] mx-auto">
           {/* Header */}

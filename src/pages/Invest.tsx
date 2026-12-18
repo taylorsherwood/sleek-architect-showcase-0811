@@ -50,7 +50,6 @@ import {
   CheckCircle,
 } from "lucide-react";
 
-import echelonWatermark from "@/assets/echelon-watermark.webp";
 
 /* ------------------------------------------------------------------ */
 /*  DATA                                                               */
@@ -680,17 +679,6 @@ const Invest = () => {
       </section>
 
       <section className="relative py-24 md:py-32 bg-secondary overflow-hidden">
-        {/* Watermark */}
-        <div
-          className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[50vw] max-w-[600px] aspect-square overflow-hidden opacity-[0.06]"
-          aria-hidden="true"
-        >
-          <img src={echelonWatermark} alt="" className="w-full object-contain"
-            loading="lazy" decoding="async"
-            width={800} height={800}
-            style={{ width: "100%", height: "100%" }}
-          />
-        </div>
         <div className="max-w-4xl mx-auto px-6">
           <ScrollReveal>
             <p className="text-minimal text-gold mb-4">Market Intelligence</p>

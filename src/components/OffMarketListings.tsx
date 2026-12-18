@@ -8,6 +8,7 @@ import { supabase } from "@/integrations/supabase/client";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
 import georgetownAsset from "@/assets/georgetown-104-rocky-river-road.webp.asset.json";
 import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
+import teamLogoWhite from "@/assets/teamlogo-EchelonPropertyGroup-white.png.asset.json";
 
 type OffMarketProperty = {
   image?: string;
@@ -392,10 +393,12 @@ const OffMarketListings = ({ className }: { className?: string }) => {
               >
                 <div className="absolute inset-0 flex items-center justify-center">
                   <img
-                    src="/static-assets/echelon-logo-gold-square.webp"
-                    alt="Echelon Property Group"
+                    src={teamLogoWhite.url}
+                    alt="Engel & Völkers Echelon Property Group"
                     loading="lazy"
                     decoding="async"
+                    width={2421}
+                    height={430}
                     className="w-[40%] max-w-[280px] h-auto object-contain"
                     style={{ transition: "transform 800ms cubic-bezier(0.22, 1, 0.36, 1)" }}
                   />

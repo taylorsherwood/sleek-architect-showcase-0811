@@ -4,8 +4,7 @@ import SEOHead from "@/components/SEOHead";
 import OptimizedImage from "@/components/OptimizedImage";
 import SchemaMarkup, { createBreadcrumbSchema, createFAQSchema, realEstateAgentSchema } from "@/components/SchemaMarkup";
 import heroImage from "@/assets/hero-austin-skyline-sunset.webp";
-import echelonLogo from "@/assets/echelon-logo-gold.png";
-import echelonMark from "@/assets/echelon-mark-gold.png";
+import teamLogoWhite from "@/assets/teamlogo-EchelonPropertyGroup-white.png.asset.json";
 import { formatPhoneNumber, submitLeadToZapier } from "@/lib/formUtils";
 import SmsConsent from "@/components/SmsConsent";
 import CinematicSections from "@/components/off-market/CinematicSections";
@@ -167,7 +166,7 @@ const OffMarketRealEstateAustin = () => {
 
   const formContent = submitted ? (
     <div className="text-center py-12 pt-20 flex flex-col items-center">
-      <OptimizedImage src={echelonLogo} alt="Echelon Property Group logo, Austin luxury real estate" width={336} height={168} className="h-[10.5rem] mb-4" />
+      <OptimizedImage src={teamLogoWhite.url} alt="Engel & Völkers Echelon Property Group" width={336} height={60} className="w-[336px] h-auto mb-4" />
       <h3 className="font-display text-2xl text-white mb-2">You're In</h3>
       <p className="text-white/70">We'll reach out within 24 hours with curated off-market opportunities.</p>
     </div>
@@ -324,13 +323,12 @@ const OffMarketRealEstateAustin = () => {
         <div className="relative z-10 container mx-auto px-6 sm:px-10 md:px-16 py-10 md:py-24">
           <div className="max-w-full md:max-w-[60vw] text-left">
             <OptimizedImage
-              src={echelonMark}
-              alt=""
-              aria-hidden="true"
-              width={80}
-              height={80}
+              src={teamLogoWhite.url}
+              alt="Engel & Völkers Echelon Property Group"
+              width={2421}
+              height={430}
               loading="eager"
-              className="md:hidden mx-auto -mt-10 mb-6 w-20 h-auto opacity-95"
+              className="md:hidden mx-auto -mt-10 mb-6 w-20 h-auto"
             />
             <p className="text-[hsl(var(--gold))] mb-5 md:mb-6 font-bold whitespace-pre-line" style={labelStyle}>
               {"\n\n\nPRIVATE INVENTORY"}

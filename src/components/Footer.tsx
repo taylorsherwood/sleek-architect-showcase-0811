@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { Instagram } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import BrokerageLogoBand from "@/components/BrokerageLogoBand";
-import evWordmarkWhite from "@/assets/engel-voelkers-wordmark-white.svg.asset.json";
+import footerTeamLogoWhite from "@/assets/teamlogo-EchelonPropertyGroup-white-2.png.asset.json";
 
 const headingStyle: React.CSSProperties = {
   fontFamily: '"Engel Voelkers Text", sans-serif',
@@ -51,12 +51,12 @@ const Footer = ({ showNewsletter = true, afterLogoBand }: FooterProps) => {
               <div className="flex flex-col items-center w-full sm:w-auto sm:self-start lg:-translate-x-8 lg:items-start">
                 <Link to="/" className="inline-block mb-1">
                   <img
-                    src={evWordmarkWhite.url}
-                    alt="Engel & Völkers"
+                    src={footerTeamLogoWhite.url}
+                    alt="Engel & Völkers Echelon Property Group"
                     title="Brokered by Engel & Völkers Austin"
-                    className="h-[16px] sm:h-[18px] md:h-[20px] w-auto max-w-none object-contain"
+                    className="w-[151px] sm:w-[170px] md:w-[189px] h-auto max-w-none object-contain"
                     loading="lazy" decoding="async"
-                    width={473} height={50}
+                    width={1920} height={341}
                   />
                 </Link>
                 <p style={{ fontFamily: '"Engel Voelkers Text", sans-serif', fontSize: "11.5px", color: "rgba(255, 255, 255, 0.7)", lineHeight: 1.6, fontWeight: 300, maxWidth: "240px" }}

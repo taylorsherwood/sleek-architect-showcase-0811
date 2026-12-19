@@ -259,6 +259,12 @@ import { z as z3 } from "npm:zod@^3.23.8";
 // src/lib/mcp/data/blog-posts.json
 var blog_posts_default = [
   {
+    id: "best-luxury-neighborhoods-in-austin",
+    title: "Best Luxury Neighborhoods in Austin: 2026 Buyer's Guide",
+    date: "2026-12-19",
+    excerpt: "Compare Austin's top enclaves with dated MLS prices, waterfront and golf settings, school districts, parcel-specific property taxes, association rules and off-market considerations."
+  },
+  {
     id: "austin-vs-nashville",
     title: "Austin vs Nashville: 2026 Luxury Home and Relocation Guide",
     date: "2026-12-17",

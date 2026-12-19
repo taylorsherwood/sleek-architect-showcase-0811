@@ -301,3 +301,8 @@
 - [x] Fix the page double-draw (hydration) error on Off-Market Access, homepage and Search.
 - [x] Remove unused sections, interface building blocks, packages and small leftovers.
 - [x] Bring the two outdated tests in line with the site.
+
+# Best luxury neighborhoods buyer guide
+- [x] Add supplied article, optimized kitchen cover, four tables, eight FAQs and market slider.
+- [x] Add four article and three community backlinks and assistant catalog entry.
+- [x] Refresh sitemap and verify desktop/phone rendering, cover, four tables, eight FAQ answers and schema, metadata, Insights entry and seven backlinks.

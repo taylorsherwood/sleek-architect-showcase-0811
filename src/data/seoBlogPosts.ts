@@ -248,7 +248,393 @@ import blogAustinVsMiamiHero from "@/assets/blog/austin-vs-miami.webp.asset.json
 
 import blogAustinVsNashvilleHero from "@/assets/blog/austin-vs-nashville.webp.asset.json";
 
+import blogBestLuxuryNeighborhoods2026 from "@/assets/blog/best-luxury-neighborhoods-in-austin.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "best-luxury-neighborhoods-in-austin",
+    title: "Best Luxury Neighborhoods in Austin: 2026 Buyer's Guide",
+    metaTitle: "Best Luxury Neighborhoods in Austin: 2026 Guide | Echelon Property Group",
+    excerpt: "Compare Austin's top enclaves with dated MLS prices, waterfront and golf settings, school districts, parcel-specific property taxes, association rules and off-market considerations.",
+    author: "Taylor Sherwood",
+    date: "2026-12-19",
+    dateModified: "2026-12-19",
+    readTime: "28 min read",
+    category: "NEIGHBORHOODS",
+    keywords: "best luxury neighborhoods in Austin, Austin luxury neighborhoods, West Lake Hills, Spanish Oaks, Barton Creek, Lake Austin waterfront, Austin property taxes",
+    aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Rollingwood, Texas", "Spanish Oaks, Texas", "Lake Austin, Texas", "Lakeway, Texas"],
+    imageAlt: "White kitchen with a marble island, brass pendant lights, wood floors and a glass-front wine display",
+    imageCaption: "Image supplied by Echelon Property Group.",
+    relatedPostIds: ["living-in-westlake-hills-austin", "living-in-tarrytown-austin", "living-in-spanish-oaks-austin", "living-in-barton-creek-austin", "living-on-lake-austin"],
+    image: blogBestLuxuryNeighborhoods2026.url,
+    heroImage: blogBestLuxuryNeighborhoods2026.url,
+    content: `The best luxury neighborhoods in Austin depend on what you value most: Lake Austin water frontage, hill country privacy, golf, or an urban setting. Over the 12 months ending November 30, 2026, Lake Austin waterfront detached homes led on price, followed by Spanish Oaks, Rob Roy, and West Lake Hills, per Agent Intel (Unlock MLS via MLS Grid).
+
+This guide is written for affluent and high-net-worth buyers comparing Austin's top enclaves. It puts fresh MLS figures side by side, explains the tax, jurisdiction, waterfront, and association questions that change the true cost of ownership, and links to my deeper guide for each neighborhood. It is general information, not legal, tax, or financial advice. Confirm parcel-level facts with the Travis Central Appraisal District and a licensed professional before you buy.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Waterfront is the top of the market.** Lake Austin properties with lake or river frontage sold at a $4,732,500 median, and detached homes on the water at $5,425,000, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026.
+
+- **Spanish Oaks has the highest median among named golf and hill country communities.** Its 14 sales had a $3,600,000 median, with 10 at $3 million or more.
+
+- **West Lake Hills had the highest city median in Travis County.** The City of West Lake Hills recorded a $2,350,000 median across 43 sales, and ZIP 78746 as a whole recorded 145 sales at $2 million or more.
+
+- **Tax bills vary by jurisdiction, not just by district.** In my hypothetical $5 million homestead example, estimated first-year tax ranged from about $64,772 in unincorporated Eanes ISD to about $93,725 in the City of Austin and Austin ISD.
+
+- **MLS data is incomplete at the top.** Private, off-market sales are not in these figures, and several enclaves had fewer than 25 recorded sales, so read small samples as price levels, not trends.
+
+:::
+
+## How did I build this guide to Austin's luxury neighborhoods?
+
+**Every price figure comes from the local MLS, and every tax rate comes from an official Travis County source.** I pulled market statistics and closed listings from Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026, for residential sales that closed December 1, 2025 through November 30, 2026.
+
+**Definitions matter in this part of Austin.** Agent Intel publishes statistics for cities, ZIP codes, and MLS-defined neighborhoods. Some enclaves, such as Pemberton Heights, Spanish Oaks, Rob Roy, and Davenport Ranch, are not separate Agent Intel markets, so I calculated their figures myself from closed listings filtered by subdivision name, ZIP code, and school district. Where I did that, the table says so.
+
+**One boundary issue is worth knowing.** The MLS neighborhood named "Barton Creek" sits entirely in 78746 and covers Treemont, Bee Cave Woods, Spyglass, and similar subdivisions. It is not the Barton Creek community in 78735 built around the golf courses. I use subdivision-based figures for Barton Creek and explain the difference below.
+
+**Days on market** are cumulative days on market, the figure Agent Intel uses in its market statistics. **Price per square foot** is the median of each sale's close price divided by living area. **Top-tier counts** count closed sales at or above $2 million, $3 million, $5 million, and $10 million.
+
+**For context, the wider market is far less expensive.** Travis County recorded 14,098 residential sales at a $495,000 median, and the City of Austin recorded 10,618 at a $565,000 median, over the same 12 months. Travis County recorded 597 residential sales at $2 million or more, 217 at $3 million or more, 47 at $5 million or more, and 5 at $10 million or more.
+
+## Which are the best luxury neighborhoods in Austin in 2026?
+
+**There is no single best neighborhood, but a short list of enclaves holds most of Austin's luxury inventory: West Lake Hills and Rollingwood, Tarrytown and the rest of 78703, Barton Creek, Spanish Oaks, Rob Roy, Davenport Ranch, the Lake Austin waterfront, Lakeway and The Hills, and downtown.** Here is how they compare.
+
+:::compare-table
+Enclave | Median price | Median $/sq ft | Closed sales | Median days on market | $2M+ | $3M+ | $5M+ | $10M+
+Lake Austin frontage, all property types | $4,732,500 | $1,145 | 20 | 145 | 15 | 14 | 9 | 0
+Lake Austin frontage, detached homes | $5,425,000 | $1,184 | 16 | 145 | 13 | 13 | 9 | 0
+Spanish Oaks (78738) | $3,600,000 | $706 | 14 | 55 | 14 | 10 | 1 | 1
+Rob Roy (Eanes ISD) | $2,625,000 | $536 | 21 | 32 | 17 | 8 | 1 | 1
+Pemberton Heights (78703) | $2,624,000 | $671 | 6 | 130 | 4 | 3 | 0 | 0
+Barton Creek (78735 subdivisions) | $2,462,600 | $580 | 31 | 70 | 21 | 10 | 3 | 1
+City of West Lake Hills | $2,350,000 | $743 | 43 | 50 | 29 | 13 | 5 | 1
+Davenport Ranch, detached homes | $2,265,000 | $529 | 23 | 131 | 14 | 7 | 0 | 0
+ZIP 78746 (all) | $1,845,000 | $561 | 321 | 46 | 145 | 79 | 21 | 3
+Tarrytown (MLS neighborhood) | $1,765,000 | $595 | 91 | 57.5 | 34 | 9 | 5 | 0
+ZIP 78703 (all) | $1,362,000 | $614 | 218 | 52 | 62 | 20 | 7 | 0
+Lake Austin neighborhood (78733, broader area) | $1,085,500 | $438 | 52 | 33 | 15 | 6 | 3 | 0
+Clarksville (MLS neighborhood) | $1,000,415 | $593 | 48 | 34 | 6 | 2 | 0 | 0
+The Hills (village) | $900,000 | $286 | 59 | 36 | 1 | 0 | 0 | 0
+Rough Hollow | $887,500 | $291 | 100 | 54 | 9 | 1 | 1 | 0
+Lakeway (city) | $728,250 | $280 | 288 | 48 | 12 | 4 | 1 | 0
+Downtown 78701 (condos) | $647,000 | $691 | 224 | 86 | 23 | 6 | 0 | 0
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential sales closed December 1, 2025 through November 30, 2026, pulled December 19, 2026. City, ZIP, and MLS neighborhood rows are Agent Intel market statistics. Subdivision rows (Lake Austin frontage, Spanish Oaks, Rob Roy, Pemberton Heights, Barton Creek, Davenport Ranch, Rough Hollow) and all top-tier counts are my calculations from closed MLS listings. The Lakeway top-tier counts come from its 50 highest-priced sales, which include every Lakeway sale at $2 million or more. Rollingwood is discussed separately because only 3 sales were recorded under the City of Rollingwood.
+
+**Read the table as a set of price levels.** A median from 6 sales, as in Pemberton Heights, can move sharply with one or two transactions. A median from 321 sales, as in 78746, is far more stable.
+
+## How do Austin's luxury enclaves compare side by side?
+
+**The biggest differences are setting, school district, and which taxing units apply to the parcel.** This table pairs each enclave's price level with its typical setting, public school district, and a 2026 combined tax rate for a common jurisdiction in that enclave.
+
+:::compare-table
+Enclave | Median price | Median $/sq ft | Typical setting | Public school district | 2026 combined tax rate (jurisdiction shown)
+Lake Austin waterfront | $4,732,500 (frontage) | $1,145 | Waterfront | Varies by parcel: Eanes ISD, Austin ISD, Lake Travis ISD, Leander ISD | Varies by parcel
+Spanish Oaks | $3,600,000 | $706 | Golf, hill country | Lake Travis ISD | $1.790612 per $100 (unincorporated, West Travis County MUD No. 6, ESD No. 6)
+Rob Roy | $2,625,000 | $536 | Hill country, gated core | Eanes ISD | Varies by parcel
+Barton Creek | $2,462,600 | $580 | Golf, hill country | Mostly Austin ISD in 78735; Barton Creek West in 78733 is Eanes ISD | Varies by parcel
+West Lake Hills | $2,350,000 | $743 | Hill country | Eanes ISD | $1.597269 per $100 (City of West Lake Hills, ESD No. 9)
+Rollingwood | Small sample | Small sample | Close-in residential | Eanes ISD | $1.618700 per $100 (City of Rollingwood, ESD No. 9)
+Davenport Ranch | $2,265,000 | $529 | Hill country | Eanes ISD | Varies by parcel
+Tarrytown | $1,765,000 | $595 | Close-in, lake edge | Austin ISD | $2.121064 per $100 (City of Austin, Austin ISD, ACC)
+Pemberton Heights | $2,624,000 | $671 | Close-in | Austin ISD | $2.121064 per $100 (City of Austin, Austin ISD, ACC)
+Clarksville | $1,000,415 | $593 | Urban, close-in | Austin ISD | $2.121064 per $100 (City of Austin, Austin ISD, ACC)
+The Hills | $900,000 | $286 | Golf, gated | Lake Travis ISD | $1.957922 per $100 (Village of The Hills, Hurst Creek MUD, ESD No. 6)
+Lakeway | $728,250 | $280 | Golf, lake | Lake Travis ISD | $1.815688 per $100 (City of Lakeway, ESD No. 6, no MUD)
+Rough Hollow | $887,500 | $291 | Lake, hill country | Lake Travis ISD | About $2.03 to $2.25 per $100 on MLS records; confirm by parcel
+Downtown 78701 | $647,000 | $691 | Urban | Austin ISD | $2.121064 per $100 (City of Austin, Austin ISD, ACC)
+:::
+
+Sources: prices from Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Rates per $100 of taxable value, before exemptions, from the [Travis County Tax Office 2026 rate table](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls); combined rates are my sums of the units listed. School districts are the High School District values on the MLS records for each enclave's sales. I left out drive times because I could not find a neutral, published source for drive times from each enclave to downtown or the airport.
+
+**Tax rates are parcel-specific.** A single neighborhood can cross city limits, ETJ lines, and special districts. Where the table says "varies by parcel," look up the property on the [Travis Central Appraisal District](https://traviscad.org/) site and confirm every taxing unit.
+
+## What is West Lake Hills like for luxury buyers?
+
+**West Lake Hills is the highest-priced city in Travis County by median sale price.** The city recorded 43 residential sales at a $2,350,000 median and $743 per square foot, with 29 sales at $2 million or more, 13 at $3 million or more, 5 at $5 million or more, and 1 at $10 million or more, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Median cumulative days on market was 50.
+
+**The city is much smaller than the ZIP.** ZIP 78746 recorded 321 sales at a $1,845,000 median and $561 per square foot. Of those, 275 were recorded with City "Austin," 43 with "West Lake Hills," and 3 with "Rollingwood." Nearly all 78746 sales, 314 of 321, listed Eanes ISD.
+
+**West Lake Hills is an incorporated city with its own tax rate.** Its 2026 rate was $0.174896 per $100, compared with $0.579948 for the City of Austin, per the Travis County Tax Office. Combined with Eanes ISD, Travis County, Central Health, and ESD No. 9, my sum is $1.597269 per $100 before exemptions.
+
+For more detail, see my [guide to living in Westlake Hills](/blog/living-in-westlake-hills-austin), my [78746 luxury homes guide](/blog/78746-luxury-homes-guide-for-smart-buyers), and the [Westlake Hills community page](/communities/westlake-hills).
+
+## How does Rollingwood compare with West Lake Hills?
+
+**Rollingwood is a small, separate city next to West Lake Hills, and its recorded MLS sample is too small to support a reliable median.** Only 3 closed residential sales listed City "Rollingwood" in the 12 months, at $3,762,296, $3,340,035, and $1,821,000, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026.
+
+**Some Rollingwood-area sales appear under other city names.** Sales in subdivisions with "Rollingwood" in the name were recorded under "Austin" or "West Lake Hills," so the city field alone undercounts the area. I do not publish a Rollingwood median from 3 sales.
+
+**Taxes differ slightly.** The City of Rollingwood's 2026 rate was $0.196327 per $100, so my combined sum with Eanes ISD, Travis County, Central Health, and ESD No. 9 is $1.618700 per $100, per the Travis County Tax Office.
+
+Compare the two cities in my [Rollingwood vs West Lake Hills comparison](/blog/rollingwood-vs-westlake-hills), or start with the [Rollingwood community page](/communities/rollingwood).
+
+## What should buyers know about Tarrytown, Pemberton Heights, Old Enfield, and Clarksville?
+
+**The 78703 ZIP west of downtown holds several close-in luxury pockets with Austin ISD schools and City of Austin taxes.** ZIP 78703 recorded 218 residential sales at a $1,362,000 median and $614 per square foot, with 62 sales at $2 million or more and 7 at $5 million or more, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026.
+
+**Tarrytown had the most sales and a higher median than the ZIP.** The MLS Tarrytown neighborhood recorded 91 sales at a $1,765,000 median and $595 per square foot, with 34 sales at $2 million or more and 5 at $5 million or more. Detached homes alone had a $1,900,000 median across 77 sales.
+
+**Pemberton Heights is a small, high-priced pocket.** Six detached homes in Pemberton Heights subdivisions closed, at a $2,624,000 median and $671 per square foot, with prices from $1,225,000 to $4,175,000. Six sales is a very small sample.
+
+**Old Enfield had too few recorded sales to measure.** Only 2 sales listed an Old Enfield subdivision, one detached home at $3,180,700 and one condominium, so I do not report an Old Enfield median.
+
+**Clarksville is the most urban of the group and has a mixed housing stock.** The MLS Clarksville neighborhood recorded 48 sales at a $1,000,415 median and $593 per square foot. About half were condominiums or townhomes; the 25 detached homes had a $1,375,000 median.
+
+All 218 sales in 78703 listed Austin ISD. The City of Austin, Austin ISD, Travis County, Central Health, and Austin Community College combine to $2.121064 per $100 for 2026, before exemptions, per the Travis County Tax Office.
+
+Go deeper with my guides to [living in Tarrytown](/blog/living-in-tarrytown-austin), [living in Clarksville](/blog/living-in-clarksville-austin), and [what makes Pemberton Heights desirable](/blog/what-makes-pemberton-heights-desirable), the comparisons of [Tarrytown vs Westlake](/blog/tarrytown-vs-westlake-austin) and [Tarrytown vs Bryker Woods](/blog/tarrytown-vs-bryker-woods), and the community pages for [Tarrytown](/communities/tarrytown), [Pemberton Heights](/communities/pemberton-heights), [Old Enfield](/communities/old-enfield), and [Clarksville](/communities/clarksville).
+
+## Is Barton Creek one of Austin's top luxury neighborhoods?
+
+**Yes, on a subdivision basis, Barton Creek in 78735 is among Austin's higher-priced enclaves.** I counted 31 closed sales in Barton Creek subdivisions in 78735 and 78738, at a $2,462,600 median and $580 per square foot, with 21 sales at $2 million or more, 10 at $3 million or more, and 1 at $10 million or more, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. The 26 detached homes had a $2,765,000 median.
+
+**Barton Creek West, in 78733, is a different price tier.** Its 13 detached homes sold at a $1,455,000 median and $420 per square foot, and all 13 listed Eanes ISD. By contrast, 25 of the 26 detached homes in the 78735 and 78738 Barton Creek set listed Austin ISD.
+
+**Watch the MLS neighborhood name.** The MLS neighborhood called "Barton Creek" recorded 66 sales at a $1,325,000 median, all in 78746, in subdivisions such as Treemont, Bee Cave Woods, and Spyglass. If a published Barton Creek figure looks lower than expected, check which boundary it uses.
+
+**Barton Creek is not one association.** A property owner information site for the community lists four large property owners associations, with separate sub-associations for many neighborhoods, and notes that many properties also carry mandatory social memberships to the country club ([Barton Creek Living, HOA information](http://www.bartoncreekliving.com/community_hoa/)). Review which associations apply to a specific home.
+
+See my [guide to living in Barton Creek](/blog/living-in-barton-creek-austin) and the [Barton Creek community page](/communities/barton-creek).
+
+## Why do luxury buyers look at Spanish Oaks?
+
+**Spanish Oaks has one of the highest medians in the Austin area.** Its 14 closed sales in 78738 had a $3,600,000 median and $706 per square foot, and every one sold at $2 million or more, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Ten sold at $3 million or more, and one sold at $10,425,000. I excluded sales in unrelated "Spanish Oaks" subdivisions in Lockhart, Kempner, Dale, and central Austin.
+
+**Spanish Oaks is outside Bee Cave city limits.** The [City of Bee Cave](https://www.beecavetexas.gov/government/departments/planning_development/building/neighborhoods.php) lists Spanish Oaks under neighborhoods outside its city limits. All 14 sales listed Lake Travis ISD.
+
+**Its tax stack reflects that location.** For an unincorporated Lake Travis ISD parcel in West Travis County MUD No. 6 and ESD No. 6, my sum of the 2026 rates is $1.790612 per $100 before exemptions. The MLS tax rate field on the Spanish Oaks sales clustered around 1.80, which is consistent with that stack, but confirm the units for any parcel.
+
+**Spanish Oaks is widely described as a guard-gated golf community.** I could not confirm gate operations from a government source, so ask for the current access arrangements in writing.
+
+Read my full [guide to living in Spanish Oaks](/blog/living-in-spanish-oaks-austin), the [Spanish Oaks community page](/communities/spanish-oaks), and my guide to the [best neighborhoods near Bee Cave](/blog/best-neighborhoods-near-bee-cave).
+
+## What makes Rob Roy and Davenport Ranch different?
+
+**Both are hill country enclaves in Eanes ISD near Loop 360, and both trade at medians above $2 million.** They differ in price level, lot setting, and access.
+
+**Rob Roy recorded 21 sales at a $2,625,000 median and $536 per square foot,** with 17 at $2 million or more and 1 at $12,000,000, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Fifteen were in 78746 and 6 in 78733, all listing Eanes ISD. I excluded 3 unrelated "Rob Roy Estates" sales in Taylor, Texas. The 15 sales in the core Rob Roy and Rob Roy on the Creek subdivisions had a $2,850,000 median.
+
+**Rob Roy's core streets became private and gated in 2005.** Travis County Commissioners Court records from June 14, 2005 describe the homeowners association's request to convert named Rob Roy streets from public to private and to gate the community to exclude cut-through traffic, with the association taking on road and gate maintenance ([Travis County Commissioners Court, June 14, 2005, Item 4](https://www2.traviscountytx.gov/commissioners_court/agendas/2005/06/text/vs050614_04.asp)).
+
+**Davenport Ranch detached homes recorded 23 sales at a $2,265,000 median and $529 per square foot,** with 14 at $2 million or more and 7 at $3 million or more. Including condominiums and Davenport West lowers the median to $1,895,000 across 29 sales.
+
+See my guide to [Rob Roy's gated luxury](/blog/rob-roy-austin-gated-luxury) and the community pages for [Rob Roy](/communities/rob-roy) and [Davenport Ranch](/communities/davenport-ranch).
+
+## How much does Lake Austin waterfront cost compared with the broader lake area?
+
+**Lake Austin frontage is the most expensive segment in this guide.** Travis County properties flagged as waterfront on Lake Austin, with lake front or river front features, recorded 20 sales at a $4,732,500 median and $1,145 per square foot, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Nine sold at $5 million or more, and the highest was $8,750,000.
+
+**Detached homes on the water cost more.** The 16 detached frontage homes had a $5,425,000 median and $1,184 per square foot. Four frontage condominiums sold between $945,000 and $3,275,000.
+
+**The broader Lake Austin area is much less expensive.** The MLS neighborhood named "Lake Austin," all in 78733, recorded 52 sales at a $1,085,500 median and $438 per square foot. It includes many homes that are not on the water, so it is a useful contrast, not a waterfront price.
+
+**Frontage sales took longer.** Median cumulative days on market was 145 for Lake Austin frontage, compared with 33 for the broader Lake Austin neighborhood. Small samples and unique properties make waterfront marketing times uneven.
+
+**Dock rules depend on the lake.** The City of Austin manages Lake Austin docks. New dock construction or shoreline changes generally require a site plan and building permit, and docks must be registered and addressed ([City of Austin, Boat Docks](https://www.austintexas.gov/development-services/boat-docks)). On Lake Travis, [LCRA](https://www.lcra.org/water/permits-contracts/docks-and-marinas/) sets safety standards, requires no permit for residential docks of 1,500 square feet or less, and limits docks to 100 feet from shore. LCRA notes that local rules and property owner association rules also apply.
+
+For more, see my guides to [living on Lake Austin](/blog/living-on-lake-austin), [Lake Austin luxury real estate in 2026](/blog/lake-austin-luxury-real-estate-2026), [what drives Lake Austin waterfront value](/blog/lake-austin-waterfront-homes-what-drives-value), and [Lake Austin vs Lake Travis](/blog/lake-austin-vs-lake-travis), plus the [Lake Austin community page](/communities/lake-austin).
+
+## Are Lakeway, The Hills, and Rough Hollow luxury neighborhoods?
+
+**They are luxury markets at the top of their price ranges, but their medians are lower because they include a wide mix of homes.** All three are in Lake Travis ISD.
+
+**Lakeway recorded 288 sales at a $728,250 median and $280 per square foot,** with 12 sales at $2 million or more and 1 at $5 million or more, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026.
+
+**The Hills recorded 59 sales at a $900,000 median and $286 per square foot,** with 1 sale at $2 million or more. The Hills is its own incorporated village. Its [official contact page](https://www.villageofthehills.org/2199/Who-Do-I-Contact) says the property owners association handles security, RFID tags, and entrance gates, and the [village history](https://www.villageofthehills.org/2168/Village-of-The-Hills-History) explains that the association continued after incorporation because cities may not own private roads or gate security.
+
+**Rough Hollow recorded 100 sales at an $887,500 median and $291 per square foot,** with 9 at $2 million or more, including one at $6,150,000. The 90 detached homes had a $970,000 median. Rough Hollow sales were recorded under both Lakeway and Austin as the city.
+
+Explore my guides to [living in The Hills near Lakeway](/blog/living-in-the-hills-lakeway), [Lakeway waterfront and golf living](/blog/guide-to-lakeway-waterfront-golf-living), and [Bee Cave vs Lakeway for luxury buyers](/blog/bee-cave-vs-lakeway-luxury-buyers), plus the [Lakeway](/communities/lakeway) and [Lake Travis](/communities/lake-travis) community pages.
+
+## Is downtown Austin a luxury neighborhood for condo buyers?
+
+**Downtown is Austin's luxury condo market, with high prices per square foot but a lower overall median.** ZIP 78701 recorded 224 residential sales, all condominiums, at a $647,000 median and $691 per square foot, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Twenty-three sold at $2 million or more and 6 at $3 million or more, with a top sale of $4,600,000.
+
+**The luxury tier of downtown trades differently.** The 67 downtown sales at $1 million or more had a $1,700,000 median and $991 per square foot.
+
+**Downtown condos have been slower to sell.** Median cumulative days on market was 86, and Agent Intel reported about 13.0 months of inventory for 78701, compared with about 5.3 for Travis County.
+
+**Condo ownership adds association dues and rules.** Review the association's budget, reserves, insurance, and any rental or renovation rules before you commit. My [HOA and POA guide for Austin](/blog/hoa-poa-guide-austin) covers what to request.
+
+See my [downtown Austin condos guide for 2026](/blog/downtown-austin-condos-2026) and the [downtown community page](/communities/downtown).
+
+## How do property taxes compare across Eanes ISD, Austin ISD, and Lake Travis ISD?
+
+**The school district is the largest single line on most Travis County tax bills, but the city and special districts can change the total as much as the district does.** Here are the 2026 rates.
+
+:::compare-table
+Taxing unit | 2026 rate per $100
+Austin ISD | $0.9184
+Eanes ISD | $0.8254
+Lake Travis ISD | $1.0329
+City of Austin | $0.579948
+City of West Lake Hills | $0.174896
+City of Rollingwood | $0.196327
+City of Lakeway | $0.170076
+Village of The Hills | $0.09181
+City of Bee Cave | $0.02
+Travis County | $0.38621
+Central Health | $0.132863
+Austin Community College | $0.103643
+Travis County ESD No. 6 | $0.093639
+Travis County ESD No. 9 | $0.0779
+Hurst Creek MUD | $0.2205
+West Travis County MUD No. 6 | $0.145
+Travis County MUD No. 11 | $0.26
+:::
+
+Source: [Travis County Tax Office 2026 rate table](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls), retrieved December 19, 2026.
+
+**Lake Travis ISD has the highest school rate of the three, but it also grants a local homestead exemption.** The [TCAD 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf) shows Lake Travis ISD granting both the $140,000 state homestead exemption and a 20 percent local option homestead exemption with a $5,000 minimum. Austin ISD and Eanes ISD show the $140,000 state exemption only.
+
+### Hypothetical: first-year taxes on a $5 million homestead
+
+**This is an illustration, not a quote or tax advice.** Assumptions: a $5,000,000 purchase price, appraised value equal to the price, a primary residence that qualifies for homestead exemptions in its first full tax year, 2026 rates, and only the exemptions listed. Actual bills depend on appraisal, exemptions, and the exact taxing units for the parcel.
+
+:::compare-table
+Hypothetical $5 million homestead | Combined rate before exemptions | Estimated annual tax | Effective rate
+City of Austin, Austin ISD | $2.121064 | About $93,725 | 1.87%
+City of Austin, Eanes ISD, with ACC | $2.028064 | About $89,206 | 1.78%
+Lakeway, Lake Travis ISD, Travis County MUD No. 11 | $2.075688 | About $86,819 | 1.74%
+The Hills, Lake Travis ISD, Hurst Creek MUD | $1.957922 | About $77,807 | 1.56%
+Rollingwood, Eanes ISD | $1.618700 | About $74,589 | 1.49%
+Lakeway, Lake Travis ISD, no MUD | $1.815688 | About $73,819 | 1.48%
+West Lake Hills, Eanes ISD | $1.597269 | About $73,517 | 1.47%
+Unincorporated, Lake Travis ISD, West Travis County MUD No. 6 | $1.790612 | About $72,565 | 1.45%
+Bee Cave city, Lake Travis ISD | $1.665612 | About $66,115 | 1.32%
+Unincorporated, Eanes ISD, ESD No. 9 | $1.422373 | About $64,772 | 1.30%
+:::
+
+My calculations from the 2026 rates above and the TCAD exemption listing. Exemptions applied: $140,000 off school value; 20 percent off City of Austin, Travis County, Central Health, Village of The Hills, Hurst Creek MUD, and Bee Cave value; 1 percent off ACC; and Lake Travis ISD's extra 20 percent local option. West Lake Hills, Rollingwood, and Lakeway show no homestead exemption in the TCAD listing.
+
+**At $3 million, the same hypothetical gives about $55,721 in the City of Austin and Austin ISD, about $43,648 in West Lake Hills, and about $46,106 in The Hills.** A second home or investment property would not receive homestead exemptions, which would raise each estimate.
+
+**The lesson for buyers is to compare addresses, not districts alone.** A home in the City of Austin zoned to Eanes ISD can carry a higher combined rate than a Lake Travis ISD home, because the City of Austin rate is much higher than the suburban city rates. For more, see my guides to [Austin property taxes](/blog/austin-property-taxes-explained), [MUD and PID taxes](/blog/mud-pid-taxes-austin), [Austin ISD vs Eanes ISD](/blog/austin-isd-vs-eanes-isd), and the [Eanes ISD premium](/blog/eanes-isd-premium).
+
+## How do city limits, ETJ, and MUDs affect a luxury purchase?
+
+**Where a parcel sits relative to city limits affects taxes, services, and rules.** Land inside a city pays that city's rate. Land outside city limits may fall in a city's extraterritorial jurisdiction, or ETJ, where the city can apply some subdivision rules but does not levy a city property tax.
+
+**The MLS records show how mixed these areas are.** Of the 21 Rob Roy sales, 9 were marked not in an ETJ, 8 were marked in an ETJ, and 4 were marked "See Remarks." Of the 31 Barton Creek sales in 78735 and 78738, 12 were marked in an ETJ. Confirm the jurisdiction for each property.
+
+**MUDs add a separate tax line.** A municipal utility district is a special district that often financed water, wastewater, or drainage infrastructure, repaid through its own property tax. In the Lake Travis ISD area, 2026 MUD rates ranged from $0.0531 for Lakeway MUD to $0.2600 for Travis County MUD No. 11, per the Travis County Tax Office. My [MUD and PID taxes guide](/blog/mud-pid-taxes-austin) explains how to spot them.
+
+## Are Austin's luxury neighborhoods gated?
+
+**Some are, some have gated sections, and some are open, so verify access for the specific street.** I rely on official or public records where I can.
+
+- **The Hills:** gated, with entrance gates and security handled by the property owners association, per the [Village of The Hills](https://www.villageofthehills.org/2199/Who-Do-I-Contact).
+
+- **Rob Roy:** the core streets were converted to private, gated roads in 2005, per [Travis County Commissioners Court](https://www2.traviscountytx.gov/commissioners_court/agendas/2005/06/text/vs050614_04.asp).
+
+- **Barton Creek:** organized as several associations and sub-associations, per [Barton Creek Living](http://www.bartoncreekliving.com/community_hoa/); gate arrangements vary by section.
+
+- **West Lake Hills, Rollingwood, Tarrytown, Pemberton Heights, and Clarksville:** generally open neighborhoods, though individual estates may have private gates.
+
+See my [guide to gated communities in Austin](/blog/gated-communities-austin) for more.
+
+## What should buyers know about HOA, POA, and club structures?
+
+**Association structures vary, and buying a home does not automatically include club membership.** In master-planned communities, a home may belong to a master association plus a sub-association, each with its own dues and rules. In golf communities, club membership is typically sold separately from association membership.
+
+**Request the documents early.** Ask for the association's governing documents, budget, reserve information, assessment history, and any club membership terms tied to the lot. Texas law gives buyers rights to association information; my guide to [Texas HOA laws and rules](/blog/texas-hoa-laws-and-rules) explains the basics. This is general information, not legal advice.
+
+## How do off-market sales affect these numbers?
+
+**MLS figures miss private sales, which are a meaningful part of Austin's ultra-luxury tier.** A sale that never enters the MLS does not appear in any median, count, or days on market figure in this guide. At the very top of the market, that can make published medians understate activity.
+
+**Buyers at this level often need to look beyond active listings.** My guides to [off-market luxury homes in Austin](/blog/off-market-luxury-homes-austin) and [off-market real estate in Austin](/off-market-real-estate-austin) explain how private opportunities are typically found.
+
+## How should affluent buyers choose among Austin's luxury neighborhoods?
+
+**Start with the setting and the total cost of ownership, then narrow by specific streets.** A practical sequence:
+
+1. **Decide on setting.** Waterfront, golf, hill country privacy, close-in central neighborhoods, or urban condos each carry different price levels, as the tables above show.
+
+2. **Check the parcel.** Confirm city limits or ETJ, school district, and every taxing unit on the appraisal district record.
+
+3. **Estimate the tax bill.** Use current rates and your expected exemptions, and ask a tax professional about homestead timing.
+
+4. **Review associations and access.** Identify every association, dues, rules, and any gate or club arrangements.
+
+5. **Look at waterfront rules.** For lake properties, confirm dock permits, shoreline rules, and any association requirements.
+
+6. **Compare recent sales.** Ask for a comp set that matches the property type, because condos and detached homes can pull a neighborhood median in different directions.
+
+For current listings across these areas, see my [Austin luxury real estate overview](/luxury-real-estate-austin), [Austin luxury homes for sale](/austin-luxury-homes-for-sale), and the [Austin luxury market report](/austin-luxury-market-report). You can also browse all [Austin communities](/communities).
+
+:::faq
+
+Q: What are the best luxury neighborhoods in Austin?
+A: It depends on setting and priorities. By median price over the 12 months ending November 30, 2026, Lake Austin waterfront led, followed by Spanish Oaks, Rob Roy, Pemberton Heights, Barton Creek, and West Lake Hills, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Tarrytown, Davenport Ranch, Lakeway, and downtown condos also belong on the list.
+
+Q: What is the richest part of Austin?
+A: By home prices, west Austin holds the highest prices. West Lake Hills had the highest city median in Travis County at $2,350,000, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Lake Austin waterfront sold higher still, at a $4,732,500 median for frontage sales. Home prices are one measure, not a measure of household income.
+
+Q: What is the most expensive neighborhood in Austin?
+A: Lake Austin waterfront is the most expensive segment in this guide. Detached homes with lake or river frontage on Lake Austin sold at a $5,425,000 median across 16 sales, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Among named communities, Spanish Oaks led at a $3,600,000 median across 14 sales. Private off-market sales are not included.
+
+Q: What are the most expensive neighborhoods in Austin?
+A: By median price, the most expensive include Lake Austin waterfront, Spanish Oaks, Rob Roy, Pemberton Heights, Barton Creek, West Lake Hills, and Davenport Ranch, each above $2.2 million for the 12 months ending November 30, 2026, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Tarrytown followed at $1,765,000. Small samples can shift rankings yearly.
+
+Q: What are the richest neighborhoods in Austin, Texas?
+A: By home values, the list includes West Lake Hills, Rollingwood, Rob Roy, Spanish Oaks, Barton Creek, Pemberton Heights, Tarrytown, and the Lake Austin waterfront, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026. Rollingwood had only 3 sales recorded under its city name, so I report no Rollingwood median. Income-based rankings use different data.
+
+Q: What are the nicest neighborhoods in Austin?
+A: "Nicest" is subjective, so I compare measurable factors: price level, setting, school district, tax jurisdiction, and access. Buyers focused on water may prefer Lake Austin, those seeking golf and hill country may look at Barton Creek or Spanish Oaks, and those wanting close-in streets may prefer Tarrytown or West Lake Hills. Compare recent sales on the specific streets you like.
+
+Q: What are the best areas in Austin to buy a luxury home?
+A: The main areas are 78746, including West Lake Hills, Rollingwood, Rob Roy, and Davenport Ranch; 78703, including Tarrytown and Pemberton Heights; Barton Creek in 78735; Spanish Oaks in 78738; Lake Austin's shoreline; Lakeway; and downtown 78701 condos. ZIP 78746 recorded 145 sales at $2 million or more, per Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026.
+
+Q: What are the luxury neighborhoods in Austin, TX?
+A: Austin's luxury neighborhoods include West Lake Hills, Rollingwood, Tarrytown, Pemberton Heights, Old Enfield, Clarksville, Barton Creek, Spanish Oaks, Rob Roy, Davenport Ranch, the Lake Austin waterfront, Lakeway, The Hills, Rough Hollow, and downtown condo towers. Each has its own price level, setting, school district, and tax stack. This guide links to a detailed page for most of them.
+
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), pulled December 19, 2026: market statistics and closed residential listings for December 1, 2025 through November 30, 2026
+
+- [Travis County Tax Office, 2026 tax rates by jurisdiction](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+
+- [Travis Central Appraisal District, 2026 Exemption Listing Report](https://traviscad.org/wp-content/uploads/2026_ExemptionListingTravis-07192026.pdf)
+
+- [City of Bee Cave, Neighborhoods and HOA list](https://www.beecavetexas.gov/government/departments/planning_development/building/neighborhoods.php)
+
+- [Village of The Hills, Who Do I Contact?](https://www.villageofthehills.org/2199/Who-Do-I-Contact)
+
+- [Village of The Hills, Village History](https://www.villageofthehills.org/2168/Village-of-The-Hills-History)
+
+- [Travis County Commissioners Court, June 14, 2005, Item 4 (Rob Roy road conversion)](https://www2.traviscountytx.gov/commissioners_court/agendas/2005/06/text/vs050614_04.asp)
+
+- [Barton Creek Living, Homeowners Association Information](http://www.bartoncreekliving.com/community_hoa/)
+
+- [City of Austin Development Services, Boat Docks](https://www.austintexas.gov/development-services/boat-docks)
+
+- [LCRA, Buoys, Docks and Marinas](https://www.lcra.org/water/permits-contracts/docks-and-marinas/)
+
+## Comparing Austin's luxury neighborhoods?
+
+If you are weighing Westlake, Tarrytown, Barton Creek, Spanish Oaks, or Lake Austin, I can pull recent sales for the exact streets you are considering, check the taxing units on a specific parcel, and arrange private showings. [Contact me](/contact) for a private consult.
+
+This article is not legal, tax, or financial advice. Tax rates, exemptions, association rules, and market conditions change. Confirm parcel details with the Travis Central Appraisal District and consult licensed professionals before you act.
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
   {
     id: "austin-vs-nashville",
     title: "Austin vs Nashville: 2026 Luxury Home and Relocation Guide",
@@ -9564,7 +9950,9 @@ href: /contact
     relatedPostIds: ["tarrytown-vs-bryker-woods", "tarrytown-vs-westlake-austin", "living-in-clarksville-austin", "what-makes-pemberton-heights-desirable"],
     image: blogTarrytownHero.url,
     heroImage: blogTarrytownHero.url,
-    content: `**Short answer:** Living in Tarrytown means owning in a central West Austin neighborhood in ZIP 78703, set between MoPac and Lake Austin, with tree-lined streets, Austin ISD schools and city parks along the water. Tarrytown homes sold at a median of $1,677,500 over the 12 months ending October 31, 2026, per Agent Intel (Unlock MLS via MLS Grid), pulled November 24, 2026.
+    content: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+**Short answer:** Living in Tarrytown means owning in a central West Austin neighborhood in ZIP 78703, set between MoPac and Lake Austin, with tree-lined streets, Austin ISD schools and city parks along the water. Tarrytown homes sold at a median of $1,677,500 over the 12 months ending October 31, 2026, per Agent Intel (Unlock MLS via MLS Grid), pulled November 24, 2026.
 
 For the citywide picture on taxes, weather and commutes, see my guide to [living in Austin, TX](/blog/living-in-austin-tx).
 
@@ -9815,7 +10203,9 @@ href: /contact
     relatedPostIds: ["rollingwood-vs-westlake-hills", "78746-luxury-homes-guide-for-smart-buyers", "eanes-isd-premium", "rob-roy-austin-gated-luxury"],
     image: blogWestlakeHillsHero.url,
     heroImage: blogWestlakeHillsHero.url,
-    content: `**Short answer:** Living in West Lake Hills means owning in a [small, separately incorporated city](https://www.westlakehills.gov/117/History-of-West-Lake-Hills) in the Hill Country about six miles west of downtown Austin, in ZIP 78746 and Eanes ISD. Homes there sold at a median of about $2.40 million over the 12 months ending October 31, 2026, per Unlock MLS data.
+    content: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+**Short answer:** Living in West Lake Hills means owning in a [small, separately incorporated city](https://www.westlakehills.gov/117/History-of-West-Lake-Hills) in the Hill Country about six miles west of downtown Austin, in ZIP 78746 and Eanes ISD. Homes there sold at a median of about $2.40 million over the 12 months ending October 31, 2026, per Unlock MLS data.
 
 New to the area? My guide to [living in Austin, TX](/blog/living-in-austin-tx) covers citywide taxes, climate, commutes and schools.
 
@@ -10239,7 +10629,9 @@ href: /contact
     relatedPostIds: ["gated-communities-austin", "living-in-barton-creek-austin", "bee-cave-vs-lakeway-luxury-buyers", "best-neighborhoods-near-bee-cave"],
     image: blogSpanishOaksHero.url,
     heroImage: blogSpanishOaksHero.url,
-    content: `**Short answer:** Living in Spanish Oaks means a 24/7 armed guard-gated Hill Country golf community off Highway 71 in western Travis County, ZIP 78738, next to Bee Cave. Homes are zoned to [Lake Travis ISD](https://www.spanishoaks.com/location), the private club is built around a Bobby Weed course, and the median single-family sale was [$3,590,000 over the 12 months ending October 2026](https://alex-companies.com/market-data/tx-travis-austin-spanish-oaks-2026-11-14).
+    content: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+**Short answer:** Living in Spanish Oaks means a 24/7 armed guard-gated Hill Country golf community off Highway 71 in western Travis County, ZIP 78738, next to Bee Cave. Homes are zoned to [Lake Travis ISD](https://www.spanishoaks.com/location), the private club is built around a Bobby Weed course, and the median single-family sale was [$3,590,000 over the 12 months ending October 2026](https://alex-companies.com/market-data/tx-travis-austin-spanish-oaks-2026-11-14).
 
 
 
@@ -27326,7 +27718,9 @@ Water level fluctuations can impact property values, particularly for homes that
     title: "Living in Barton Creek: What Luxury Buyers Should Know",
     metaTitle: "Living in Barton Creek Austin | Echelon Property Group",
     excerpt: "An insider's guide to Barton Creek, from country club lifestyle and Eanes ISD schools to pricing trends and what makes this gated Austin community a perennial luxury favorite.",
-    content: `## Why Barton Creek Remains Austin's Premier Gated Community
+    content: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+## Why Barton Creek Remains Austin's Premier Gated Community
 
 Barton Creek has long occupied a singular position in Austin's luxury real estate landscape. As a gated, master-planned community with four championship golf courses, 24/7 security, and Eanes Independent School District schools, it offers a lifestyle that few communities in the country can match. For buyers considering [Austin's luxury neighborhoods](/best-luxury-neighborhoods-austin), Barton Creek consistently ranks among the most sought-after addresses.
 

@@ -66,7 +66,9 @@ export const communityPages: CommunityData[] = [
     priceRange: formatNeighborhoodMedian("westlake-hills"),
     image: westlakeHillsImg,
     heroImage: westlakeHillsHeroImg,
-    overview: `For a South Florida move, our [Austin vs Miami relocation comparison](/blog/austin-vs-miami) puts West Lake Hills prices alongside Miami enclaves and explains the tax and insurance differences.
+    overview: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+For a South Florida move, our [Austin vs Miami relocation comparison](/blog/austin-vs-miami) puts West Lake Hills prices alongside Miami enclaves and explains the tax and insurance differences.
 
 West Lake Hills is one of Austin's most sought-after luxury communities. Situated on scenic bluffs west of downtown, it overlooks the Hill Country and Lake Austin.
 
@@ -149,7 +151,9 @@ Canopy and canyon views come with upkeep. Our [Austin wildfire risk guide](/blog
     priceRange: formatNeighborhoodMedian("barton-creek"),
     image: bartonCreekCommunityImg,
     heroImage: bartonCreekHeroImg,
-    overview: `Relocating from Tennessee? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) compares Barton Creek with Belle Meade, Brentwood and Franklin on price per square foot, taxes and insurance.
+    overview: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+Relocating from Tennessee? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) compares Barton Creek with Belle Meade, Brentwood and Franklin on price per square foot, taxes and insurance.
 
 Barton Creek is Austin's premier master-planned luxury community. Spanning thousands of acres along the scenic Barton Creek corridor, this gated community rivals the most exclusive neighborhoods in the country.
 
@@ -269,7 +273,9 @@ The combination of country club amenities, top schools, and proximity to Austin'
     metaDescription: "Find luxury homes for sale in Tarrytown Austin. Tree-lined streets, walkable to downtown, and classic Austin charm.",
     priceRange: formatNeighborhoodMedian("tarrytown"),
     image: tarrytownImg,
-    overview: `Moving from Nashville? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) sets Tarrytown beside Forest Hills and Green Hills, with dated sale prices and property tax comparisons.
+    overview: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+
+Moving from Nashville? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) sets Tarrytown beside Forest Hills and Green Hills, with dated sale prices and property tax comparisons.
 
 Tarrytown is one of Austin's most beloved neighborhoods, situated on bluffs between downtown and Lake Austin. Known for tree-canopied streets and walkable charm, it has been a preferred address since the 1930s.
 

@@ -296,7 +296,7 @@ const Connect = () => {
                 color: "#404040",
               }}
             >
-              Brokered by Engel & Völkers Austin · 3700 Bee Caves Rd, Ste 102, Austin, TX 78746
+              ENGEL & VÖLKERS AUSTIN{"\n"}3700 BEE CAVES ROAD
             </p>
           </div>
         </div>

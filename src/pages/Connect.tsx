@@ -304,7 +304,7 @@ const Connect = () => {
                 color: "#404040",
               }}
             >
-              ENGEL & VÖLKERS AUSTIN 3700 BEE CAVES ROAD{"\n"}AUSTIN, TEXAS 78746
+              ENGEL & VÖLKERS AUSTIN 3700 BEE CAVES ROAD{"\n"}{"\n"}
             </p>
           </div>
         </div>

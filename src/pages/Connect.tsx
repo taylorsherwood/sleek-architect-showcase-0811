@@ -2,7 +2,7 @@ import { lazy, Suspense, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import taylorHeadshot from "@/assets/taylor-headshot.webp";
 import teamLogo from "@/assets/teamlogo-EchelonPropertyGroup-black.png.asset.json";
-import { Instagram, Mail, Phone, Home, Search, Mountain } from "lucide-react";
+import { Instagram, Mail, Phone, Home, Search, Trees } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 
 const BookingModal = lazy(() => import("@/components/BookingModal"));
@@ -22,7 +22,7 @@ const socials = [
 const ctaCards = [
   { title: "EXPLORE ECHELON LISTINGS", href: "https://www.echelonpropertygroup.com/listings", icon: Home },
   { title: "SEARCH ALL AUSTIN OPPORTUNITIES", href: "https://taylorsherwood.realscout.com/", icon: Search },
-  { title: "Land & Investment Property", href: "/land", icon: Mountain },
+  { title: "Land & Investment Property", href: "/land", icon: Trees },
 ];
 
 const Connect = () => {

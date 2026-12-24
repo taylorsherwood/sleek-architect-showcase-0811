@@ -2,6 +2,7 @@ import { lazy, Suspense, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import taylorHeadshot from "@/assets/taylor-headshot.webp";
 import teamLogo from "@/assets/teamlogo-EchelonPropertyGroup.png.asset.json";
+import villaLogo from "@/assets/engel-volkers-villa-logo.webp.asset.json";
 import { Instagram, Mail, Phone, Home, Search, Trees } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 
@@ -283,6 +284,11 @@ const Connect = () => {
           </div>
 
           <div className="flex flex-col items-center gap-2 mt-8 mb-4 px-4">
+            <img
+              src={villaLogo.url}
+              alt="Engel & Völkers villa"
+              className="w-[90px] h-auto object-contain mb-2"
+            />
             <div
               className="w-10 h-px"
               style={{

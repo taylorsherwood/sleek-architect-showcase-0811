@@ -296,12 +296,14 @@ const Connect = () => {
               }}
             />
             <p
-              className="font-sans"
+              className="font-sans text-center"
               style={{
                 fontSize: "8px",
                 letterSpacing: "0.25em",
                 textTransform: "uppercase",
                 color: "#404040",
+                whiteSpace: "pre-line",
+                textAlign: "center",
               }}
             >
               ENGEL & VÖLKERS AUSTIN 3700 BEE CAVES ROAD STE 102{"\n"}AUSTIN, TX 78746

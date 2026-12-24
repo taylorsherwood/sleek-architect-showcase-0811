@@ -44,7 +44,7 @@ var communities_default = [
   {
     slug: "dripping-springs",
     name: "Dripping Springs",
-    overview: 'Dripping Springs, the "Gateway to the Hill Country", is one of the fastest-growing luxury communities near Austin. Located about 25 miles west along Highway 290, it blends small-town authenticity with modern luxury.\n\n### Property Types\n\nThe market encompasses:\n- Custom estates on multi-acre lots\n- Working ranches and horse properties\n- Master-planned community homes\n- Contemporary spec builds\n\n### Natural Beauty\n\nRolling terrain, ancient live oaks, natural springs, and dramatic limestone formations create an extraordinary setting for residential properties.\n\n### Remote Work Advantage\n\nImproved roads and hybrid work arrangements have made Dripping Springs increasingly viable for Austin tech professionals seeking space and nature.'
+    overview: 'For dated acreage and subdivision pricing, school districts, wells, septic systems and 2026 property tax stacks, read my [guide to living in Dripping Springs](/blog/living-in-dripping-springs-tx).\n\nDripping Springs, the "Gateway to the Hill Country", is one of the fastest-growing luxury communities near Austin. Located about 25 miles west along Highway 290, it blends small-town authenticity with modern luxury.\n\n### Property Types\n\nThe market encompasses:\n- Custom estates on multi-acre lots\n- Working ranches and horse properties\n- Master-planned community homes\n- Contemporary spec builds\n\n### Natural Beauty\n\nRolling terrain, ancient live oaks, natural springs, and dramatic limestone formations create an extraordinary setting for residential properties.\n\n### Remote Work Advantage\n\nImproved roads and hybrid work arrangements have made Dripping Springs increasingly viable for Austin tech professionals seeking space and nature.'
   },
   {
     slug: "texas-hill-country-estates",
@@ -258,6 +258,12 @@ import { z as z3 } from "npm:zod@^3.23.8";
 
 // src/lib/mcp/data/blog-posts.json
 var blog_posts_default = [
+  {
+    id: "living-in-dripping-springs-tx",
+    title: "Living in Dripping Springs TX: 2026 Luxury Homes Guide",
+    date: "2026-12-24",
+    excerpt: "Compare Dripping Springs acreage estates and subdivision homes with dated MLS prices, 2026 property tax stacks, school districts, wells, septic systems and buyer due diligence."
+  },
   {
     id: "best-luxury-neighborhoods-in-austin",
     title: "Best Luxury Neighborhoods in Austin: 2026 Buyer's Guide",

@@ -250,7 +250,380 @@ import blogAustinVsNashvilleHero from "@/assets/blog/austin-vs-nashville.webp.as
 
 import blogBestLuxuryNeighborhoods2026 from "@/assets/blog/best-luxury-neighborhoods-in-austin.webp.asset.json";
 
+import blogDrippingSprings2026 from "@/assets/blog/living-in-dripping-springs-tx.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "living-in-dripping-springs-tx",
+    title: "Living in Dripping Springs TX: 2026 Luxury Homes Guide",
+    metaTitle: "Living in Dripping Springs TX: 2026 Guide | Echelon Property Group",
+    excerpt: "Compare Dripping Springs acreage estates and subdivision homes with dated MLS prices, 2026 property tax stacks, school districts, wells, septic systems and buyer due diligence.",
+    author: "Taylor Sherwood",
+    date: "2026-12-24",
+    dateModified: "2026-12-24",
+    readTime: "26 min read",
+    category: "NEIGHBORHOODS",
+    keywords: "living in Dripping Springs TX, Dripping Springs luxury homes, Dripping Springs acreage estates, Dripping Springs property taxes, Headwaters, Caliterra, Hays County",
+    aboutPlaces: ["Dripping Springs, Texas", "Hays County, Texas", "Travis County, Texas", "Blanco County, Texas"],
+    imageAlt: "Olive grove and a stone building with a terracotta roof in the Texas Hill Country at sunset",
+    imageCaption: "Texas Hill Country Olive Company. Image supplied by Echelon Property Group.",
+    relatedPostIds: ["buying-land-texas-hill-country", "mud-pid-taxes-austin", "best-neighborhoods-near-bee-cave", "texas-hill-country-ranch-market-guide", "best-austin-suburbs-2026"],
+    image: blogDrippingSprings2026.url,
+    heroImage: blogDrippingSprings2026.url,
+    content: `Living in Dripping Springs TX offers Hill Country acreage, estate homes, and master-planned neighborhoods across Hays, Travis, and Blanco counties. Over the past 12 months, the median home in ZIP 78620 sold for $592,995, while homes on 2 or more acres had a median of $1,064,500 ([Agent Intel (Unlock MLS via MLS Grid)](https://app.agentintel.co/), pulled December 24, 2026).
+
+This guide is written for buyers of luxury homes and Hill Country estates in and around Dripping Springs. It is general information, not legal, tax, or financial advice. Tax rates, district boundaries, well rules, and city ordinances change, and every property is different, so confirm details with the Hays Central Appraisal District, the Hays County Tax Office, the City of Dripping Springs, the Hays Trinity Groundwater Conservation District, and a licensed Texas attorney or tax professional. Every number below links to a source I opened on December 24, 2026, and every example is labeled hypothetical.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Acreage is where the luxury market is.** Homes on 2 or more acres had a median of $1,064,500, compared with $532,000 for homes on lots under 2 acres (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026).
+
+- **Every $2 million and up sale was on acreage.** All 14 sales at $2 million or more in ZIP 78620 were homes on 2 or more acres, and the top MLS sale was $8,000,000 on 29.73 acres.
+
+- **Your tax bill depends on the district stack.** For 2026, the combined rate is $1.642481 per $100 in unincorporated Hays County in Dripping Springs ISD, $1.861698 inside the Dripping Springs city limits, and $2.542481 in Caliterra and Headwaters, where a special district adds $0.90 (Hays Central Appraisal District and Hays County Tax Office).
+
+- **Most acreage homes use a well and septic.** Of 114 closed sales on 2 or more acres, 79 listed a well as a water source, and 111 listed a septic system.
+
+- **Much of the area sits outside the city limits.** Only properties inside the city limits pay the city tax, and the city's extraterritorial jurisdiction (ETJ) extends beyond those limits.
+
+:::
+
+If you are comparing Dripping Springs with other Hill Country markets, my [Dripping Springs ranches and land page](/land-ranch/dripping-springs) covers vacant land and ranch tracts. This page focuses on living here and on the luxury homes market.
+
+## How I built this guide
+
+**Market data comes from Agent Intel.** All housing figures are from Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026, for sales that closed December 1, 2025 through November 30, 2026. Price tiers, acreage splits, price per acre, county splits, and subdivision figures are my own calculations from the 620 closed residential listings in ZIP 78620 and the 57 closed land listings in the same ZIP.
+
+**Tax stacks come from county records.** I used the Hays Central Appraisal District's 2026 Tax Rates and Exemption Amounts report, the Hays County Tax Office's public account records for sample addresses in each subdivision, the City of Dripping Springs, and Dripping Springs ISD.
+
+**Rules come from government sources.** For wells, septic, wastewater, and designations, I used the Hays Trinity Groundwater Conservation District, Hays County, the City of Dripping Springs, and the Texas Legislature.
+
+**A note on MLS coverage.** MLS data leaves out off-market and private sales, which can be a meaningful share of the top of the luxury market. Treat the counts as a floor, not a full census of every transaction.
+
+## Where is Dripping Springs, and what is it known for?
+
+**Dripping Springs is a Hill Country city in Hays County, west of Austin along US 290.** The ZIP code 78620 covers the city and a much larger surrounding area. In the past 12 months of closed sales, 579 of the 620 residential sales in ZIP 78620 were in Hays County, 37 were in Travis County, and 4 were in Blanco County (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026).
+
+**Dripping Springs is the official Wedding Capital of Texas.** The 89th Texas Legislature redesignated Dripping Springs as the official Wedding Capital of Texas in House Concurrent Resolution 58, adopted by the House on May 1, 2025, and by the Senate on May 9, 2025 ([Texas Legislature, H.C.R. 58](https://capitol.texas.gov/tlodocs/89R/billtext/html/HC00058F.htm)).
+
+**Dripping Springs is an International Dark Sky Community.** The city says that in 2014, Dripping Springs was the first city in Texas to be designated an International Dark Sky Community, and the sixth in the world, and that it first adopted an outdoor lighting ordinance in 2000 ([City of Dripping Springs, Lighting](https://drippingspringstx.gov/325/Lighting)).
+
+**I left out drive times on purpose.** I did not find a neutral government source for the drive from Dripping Springs to downtown Austin or the airport, so this guide does not quote one. Test the drive yourself at the times you would actually travel.
+
+## What do homes cost in Dripping Springs?
+
+**The median home in ZIP 78620 sold for $592,995 over the past 12 months, and the average was $742,870.** Agent Intel reports a median of $243 per square foot, 620 sales, and 5.01 months of inventory for ZIP 78620, with a median sale price 7.34 percent lower than the prior 12 months (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). The City of Dripping Springs market shows nearly the same figures, with a median of $595,000 and $243 per square foot.
+
+:::compare-table
+Market (12 months ending Nov. 30, 2026) | Sales | Median price | Median $/sq ft | Median days on market
+ZIP 78620, all residential | 620 | $592,995 | $243 | 42.5
+Homes on 2 or more acres | 114 | $1,064,500 | $343 | 46
+Homes on lots under 2 acres | 501 | $532,000 | $233 | 42
+Sales at $1 million or more | 107 | $1,245,000 | $354 | 39
+Sales at $2 million or more | 14 | $2,850,000 | $703 | 89
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026, and my calculation from the 620 closed residential listings in ZIP 78620. Five sales had no lot size recorded. Days on market is the median of the MLS days on market field for each listing.
+
+**The acreage split is the most useful way to read this market.** Homes on 2 or more acres sold for about twice the median of homes on smaller lots, and at $343 per square foot compared with $233.
+
+### How do price tiers break down?
+
+:::compare-table
+Close price tier | Sales | Median price | Median $/sq ft | Sales on 2+ acres | Median days on market
+Under $500,000 | 233 | $430,000 | $214 | 3 | 53
+$500,000 to $749,999 | 185 | $606,500 | $240 | 31 | 35
+$750,000 to $999,999 | 95 | $830,000 | $270 | 21 | 34.5
+$1 million to $1,999,999 | 93 | $1,220,000 | $344 | 45 | 35.5
+$2 million to $2,999,999 | 8 | $2,375,000 | $637 | 8 | 89
+$3 million and up | 6 | $4,004,924 | $859 | 6 | 69
+:::
+
+Source: my calculation from closed residential listings in ZIP 78620, Agent Intel (Unlock MLS via MLS Grid), December 1, 2025 through November 30, 2026, pulled December 24, 2026.
+
+**By threshold, 107 sales closed at $1 million or more, 14 at $2 million or more, 6 at $3 million or more, and 1 at $5 million or more.** The $1 million and up tier had a median of $1,245,000. The top sale was $8,000,000 for a home on 29.73 acres on Bell Springs Drive.
+
+**Price per square foot climbs sharply above $2 million.** The median rose from $344 in the $1 million to $2 million tier to $637 at $2 million to $3 million, and $859 at $3 million and up. Acreage, views, and custom construction drive much of that premium.
+
+## How much more do acreage estates cost than subdivision homes?
+
+**Homes on 2 or more acres had a median of $1,064,500, about double the $532,000 median for homes on lots under 2 acres.** The price per acre falls as tracts get larger, which is typical for estate and ranch land.
+
+:::compare-table
+Lot size | Sales | Median price | Median $/sq ft | Median price per acre | Median days on market
+Under 2 acres | 501 | $532,000 | $233 | Not meaningful | 42
+2 to 4.99 acres | 62 | $800,000 | See note | $305,375 | See note
+2 or more acres | 114 | $1,064,500 | $343 | $222,659 | 46
+5 or more acres | 52 | $1,324,600 | $413 | $144,227 | 50
+10 or more acres | 25 | $1,855,000 | See note | $115,216 | See note
+20 or more acres | 6 | $2,537,271 | See note | $74,735 | See note
+:::
+
+Source: my calculation from closed residential listings in ZIP 78620, Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026. Price per acre is the close price divided by lot acres, so it includes the value of the home and improvements. Size bands overlap with the "or more" rows.
+
+**Every sale at $2 million or more was on 2 or more acres.** Of the 107 sales at $1 million or more, 59 were on 2 or more acres, with a median of $1,458,000 and a median of 5.5 acres. The 48 sales at $1 million or more on lots under 2 acres had a median of $1,172,500, and none reached $2 million.
+
+**Acreage homes take longer to sell at the top.** Sales at $2 million or more had a median of 89 days on market, compared with 42.5 days for all sales. Pricing an estate against recent acreage sales, not the ZIP median, matters.
+
+**Vacant land is a separate market.** The 57 closed land sales in ZIP 78620 had a median of $305,500, and the 18 land sales on 5 or more acres had a median of $939,150 and about $69,847 per acre (my calculation, Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). My [Dripping Springs land page](/land-ranch/dripping-springs) and [Hill Country land buying guide](/blog/buying-land-texas-hill-country) go deeper on vacant acreage.
+
+## Which subdivisions should luxury buyers know in Dripping Springs?
+
+**Dripping Springs luxury homes fall into three groups: acreage estates, larger-lot subdivisions, and master-planned neighborhoods with special districts.** The table groups closed sales by public MLS subdivision name.
+
+:::compare-table
+Subdivision (MLS name, grouped) | Sales | Median price | Median $/sq ft | Median acres | $1M+ sales | Median days on market
+Ranches at Dripping Springs | 4 | $4,004,924 | $859 | 15.17 | 4 | 109
+Bunker Ranch | 14 | $1,181,250 | $336 | 0.87 | 13 | 35.5
+Oak Springs | 6 | $939,950 | $310 | 2.02 | 3 | 41
+Caliterra | 48 | $842,500 | $252 | 0.28 | 13 | 40
+Saddletree Ranch | 12 | $791,000 | $301 | 1.60 | 3 | 12
+Sunset Canyon | 31 | $750,000 | $302 | 1.61 | 7 | 20
+Headwaters | 71 | $697,475 | $242 | 0.17 | 6 | 54
+Arrowhead Ranch | 20 | $637,000 | $225 | 0.23 | 0 | 42.5
+Founders Ridge | 11 | $527,000 | $245 | 0.22 | 0 | 24
+Big Sky Ranch | 82 | $454,235 | $197 | 0.12 | 0 | 38.5
+Heritage | 102 | $446,930 | $208 | 0.13 | 0 | 76.5
+Cannon Ranch | 33 | $445,000 | $212 | 0.12 | 0 | 23
+:::
+
+Source: my calculation from closed residential listings in ZIP 78620, grouped by MLS subdivision name, Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026. Samples under 10 sales are small, so read them as examples, not trends.
+
+**Ranches at Dripping Springs is the highest-priced enclave in the data, with a small sample.** All four sales were at $2 million or more, on a median of about 15 acres. These four sales were in Blanco County and Johnson City ISD, not Hays County.
+
+**Bunker Ranch, Sunset Canyon, and Caliterra produced the most $1 million sales among named subdivisions.** Bunker Ranch had 13 sales at $1 million or more out of 14, with a median of $1,181,250 on lots of about 0.87 acres. Sunset Canyon had 7 sales at $1 million or more, including 2 at $2 million or more, on a median of about 1.6 acres. Caliterra had 13 sales at $1 million or more and a top sale of $1,830,000.
+
+**Headwaters had 71 sales with a median of $697,475.** Six Headwaters sales closed at $1 million or more, with a top sale of $1,175,000.
+
+**Heritage, Big Sky Ranch, and Cannon Ranch are the volume neighborhoods.** Together they accounted for 217 of the 620 sales, with medians between $445,000 and $455,000 and no sales at $1 million or more.
+
+**Belterra is in Dripping Springs ISD but not in ZIP 78620.** All 94 closed Belterra sales in the past 12 months were in ZIP 78737 with an Austin city address, with a median of $672,450 and a top sale of $1,285,000. I did not find closed sales under the MLS names Driftwood, Rim Rock, Highpointe, Mirasol, or Ladera in ZIP 78620 for this period.
+
+**Creek Road Ranch had three sales, two of them at $2.4 million.** With only three sales, that is a small sample.
+
+**Acreage enclaves outside named master plans make up much of the top tier.** Many of the $1 million and up acreage sales carried MLS subdivision names such as Oak Springs, Stagecoach Ranch, Kirby Springs Ranch, Bell Springs Ranches, The Preserve, Hidden Creek, and The Ranches at Hamilton Pool, or no subdivision name at all. Several of these names had only two to six sales, so I treat them as examples of the acreage market rather than as separate markets.
+
+**The Travis County part of ZIP 78620 is a different school district.** The 37 Travis County sales had a median of $475,000, and 36 of them were in Lake Travis ISD. They include subdivisions such as Twin Lake Hills, Valley Lake Hills, Vistancia, and The Ranches at Hamilton Pool, which had a $2,900,000 sale on 15.21 acres.
+
+**The Hays County part holds most of the market.** The 579 Hays County sales had a median of $595,000 and $240 per square foot, with 9 sales at $2 million or more.
+
+## How should you read Dripping Springs market data?
+
+**Start with the property type, not the ZIP median.** The ZIP 78620 median of $592,995 blends subdivision homes with acreage estates. For a luxury acreage purchase, the medians for homes on 2 or more acres, 5 or more acres, and the $1 million and up tier are better anchors.
+
+**Check the county and school district.** A Dripping Springs address can be in Hays, Travis, or Blanco County, and in Dripping Springs ISD, Lake Travis ISD, or Johnson City ISD. Of the 620 sales, 571 were in Dripping Springs ISD, 36 in Lake Travis ISD, 12 in Johnson City ISD, and 1 in Hays CISD.
+
+**Expect some private sales to be missing.** MLS data leaves out off-market sales. Some estate transactions never appear in MLS, so ask your agent about private activity before setting a price. My guide to [off-market luxury homes in Austin](/blog/off-market-luxury-homes-austin) explains how private sales work.
+
+**Days on market depends on the field.** This guide uses the MLS days on market field. Cumulative days on market, which counts relistings, was a median of 48 days for all ZIP 78620 sales and 56 days for homes on 2 or more acres.
+
+## What is the property tax rate in Dripping Springs?
+
+**The 2026 combined rate in unincorporated Hays County in Dripping Springs ISD is $1.642481 per $100 of taxable value, and $1.861698 inside the Dripping Springs city limits.** Special districts such as a MUD, a development district, or a PID can add more.
+
+:::compare-table
+Taxing unit (2026) | Rate per $100 | Homestead exemption
+Hays County | 0.3721 | 1% or $5,000, whichever is greater
+Hays County Special Road | 0.0376 | $3,000 plus 1% or $5,000
+Dripping Springs ISD | 1.0985 | $140,000 statewide school homestead
+Hays County ESD No. 6 (fire) | 0.081855 | None listed
+North Hays County ESD No. 1 (EMS) | 0.052426 | None listed
+City of Dripping Springs (city limits only) | 0.219217 | 1% or $10,000, whichever is greater
+Hays County Development District No. 1 (Caliterra) | 0.9000 | None listed
+Headwaters Municipal Utility District | 0.9000 | None listed
+:::
+
+Sources: [Hays Central Appraisal District, 2026 mass appraisal report with 2026 Tax Rates and Exemption Amounts](https://hayscad.com/wp-content/uploads/2026/11/2026-HAYSCAD-MASS-APPRSL-REPORT_FINAL.pdf); [Dripping Springs ISD, 2026 tax rate](https://www.dsisdtx.us/article/3159915/); [City of Dripping Springs, Truth-in-Taxation](https://drippingspringstx.gov/741/Truth-in-Taxation). The ESD, development district, and MUD lines for each subdivision were confirmed on [Hays County Tax Office account records](https://actweb.acttax.com/hays/hays/index.jsp) for sample addresses.
+
+:::compare-table
+Area (sample addresses checked) | 2026 combined rate per $100
+Unincorporated Hays County, Dripping Springs ISD (Sunset Canyon, Creek Road Ranch, Kirby Springs Ranch, Bell Springs Ranches, and several acreage tracts) | 1.642481
+City of Dripping Springs (Big Sky Ranch, Bunker Ranch, Arrowhead Ranch, Founders Ridge, Harrison Hills) | 1.861698
+Heritage (city limits, plus Heritage PID assessment) | 1.861698 plus PID assessment
+Caliterra (Hays County Development District No. 1) | 2.542481
+Headwaters (Headwaters MUD) | 2.542481
+:::
+
+Source: my arithmetic from the 2026 rates above, checked against Hays County Tax Office account records for sample addresses on December 24, 2026.
+
+**Dripping Springs ISD lowered its 2026 rate.** The district approved a 2026 rate of $1.0985 per $100, down from $1.1052 the year before ([Dripping Springs ISD](https://www.dsisdtx.us/article/3159915/)).
+
+**The city rate also fell for 2026.** The city's 2026 rate is $0.219217 per $100, down from $0.2267 ([City of Dripping Springs](https://drippingspringstx.gov/741/Truth-in-Taxation); Hays CAD).
+
+**Caliterra and Headwaters carry a $0.90 district rate.** Hays County Development District No. 1, which includes the Caliterra subdivision, and Headwaters MUD each levied $0.90 per $100 for 2026. That brings their combined rate to about $2.54. My guide to [MUD and PID taxes in Austin](/blog/mud-pid-taxes-austin) explains how these districts work and how to read a district notice.
+
+**Heritage carries a PID assessment instead of a district tax rate.** On the two Heritage accounts I checked, the Heritage PID line showed a rate of 0.0 and a levy of $3,746.56 and $3,446.83. A PID assessment is set by the district's assessment plan, not by multiplying a rate by value, so ask for the assessment amount and any payoff balance on a specific lot.
+
+**MLS tax rates can be out of date.** Many listings in this data carried a tax rate from an earlier year. Always confirm the current stack on the Hays County Tax Office or Hays CAD record for the exact address.
+
+**County lines change the stack.** In Travis County, 37 sales in ZIP 78620 were recorded, 36 of them in Lake Travis ISD. Their MLS tax rates clustered around $1.6056 per $100. The four Blanco County sales, all in Ranches at Dripping Springs, carried MLS tax rates of about $1.34 to $1.35. I did not verify Travis or Blanco stacks against county records for this guide, so confirm them on the county record.
+
+### Hypothetical: taxes on a $2 million homestead
+
+**This is an illustration, not a quote.** Assumptions: a market value of $2,000,000 used as the principal residence, 2026 rates, the exemptions listed in the table above, no appraisal caps, and no PID assessments. A second home or investment property would not receive homestead exemptions.
+
+:::compare-table
+Hypothetical $2,000,000 homestead | Combined rate | Tax with homestead exemptions | Tax without exemptions
+Unincorporated Hays County, Dripping Springs ISD | 1.642481 | About $31,229 | About $32,850
+City of Dripping Springs | 1.861698 | About $35,569 | About $37,234
+Caliterra | 2.542481 | About $49,229 | About $50,850
+Headwaters | 2.542481 | About $49,229 | About $50,850
+:::
+
+My calculations. Homestead assumes the $140,000 school exemption, 1 percent of value ($20,000) from Hays County, $23,000 from the Special Road district, and 1 percent ($20,000) from the city where it applies. The ESDs and the two special districts list no homestead exemption.
+
+**On this example, a Caliterra or Headwaters homestead pays about $18,000 more per year than an unincorporated Hays County homestead outside a special district.** Acreage with agricultural or wildlife valuation can change the picture, which I cover below.
+
+**Homestead exemptions apply only to a principal residence.** My [Texas homestead exemption guide](/blog/texas-homestead-exemption-2026) explains who qualifies.
+
+**Special districts are why two homes at the same price can have very different tax bills.** A buyer choosing between a Caliterra or Headwaters home and an acreage estate outside any district should compare the full stack, not just the purchase price. District rates can change each year as bonds are issued or paid down, and my [MUD and PID guide](/blog/mud-pid-taxes-austin) explains the maturity curve and your disclosure rights.
+
+## What is the difference between the Dripping Springs city limits and the ETJ?
+
+**Only property inside the city limits pays the City of Dripping Springs tax.** In the past 12 months, sample addresses in Big Sky Ranch, Bunker Ranch, Arrowhead Ranch, Founders Ridge, Harrison Hills, and Heritage showed the city on their tax records, while Sunset Canyon, Creek Road Ranch, Caliterra, and Headwaters did not (Hays County Tax Office account records, December 24, 2026).
+
+**The extraterritorial jurisdiction, or ETJ, is the unincorporated area next to the city where the city has limited authority.** The city offers an ETJ determination letter to verify whether a property is in its ETJ. The MLS ETJ field is not reliable for this: 74 of the 620 sales were marked "Yes," 522 "No," and 24 "See Remarks."
+
+**City limits and ETJ status affect services and rules.** Water, wastewater, and permitting can differ between the city, its ETJ, and the rest of the county. Ask the city and county which rules apply before you plan improvements. This is general information, not legal advice.
+
+## What should buyers know about wells and groundwater?
+
+**Most acreage homes in Dripping Springs rely on a well.** Of the 114 closed sales on 2 or more acres, 79 listed a well as a water source and 26 listed public water. Among homes on lots under 2 acres, 379 listed public water and 31 listed a well (my calculation, Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026).
+
+**The Hays Trinity Groundwater Conservation District regulates wells in its territory.** Under the district's rules amended August 6, 2026, a well drilled and operated solely for domestic use that cannot produce more than 25,000 gallons a day is exempt from a drilling permit, but its owner must still give the district a well construction notification. All well owners must submit a well registration form ([Hays Trinity GCD rules, August 6, 2026](https://haysgroundwater.com/wp-content/uploads/4969121-District-Rules-amended-August-6-2026.pdf)).
+
+**Well due diligence matters on acreage.** Ask for well records, pump tests, water quality tests, and any shared well agreements. My [Hill Country land guide](/blog/buying-land-texas-hill-country) covers well depth and costs, including the Dripping Springs corridor.
+
+**Some Dripping Springs listings show cisterns alongside wells.** Eight closed sales in ZIP 78620 listed a cistern as a water source, six of them on 2 or more acres, including the top sale (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). Ask what share of household water comes from the well, from rainwater, or from a public supplier, and have each source tested.
+
+## What should buyers know about septic systems?
+
+**Most acreage homes use an on-site sewage facility, commonly called septic.** Of the 114 closed sales on 2 or more acres, 111 listed a septic system, including aerobic systems.
+
+**Hays County permits septic systems.** Hays County says on-site sewage facilities in unincorporated areas require a permit, regardless of lot size, and that ongoing maintenance is required for all aerobic or advanced treatment systems ([Hays County, Septic Permits](https://www.hayscountytx.gov/496/Septic-Permits)). Ask for the septic permit, inspection records, and maintenance contract before closing.
+
+## What is happening with wastewater and growth in Dripping Springs?
+
+**The City of Dripping Springs is expanding its wastewater system to serve growth.** The city says it filed for a discharge permit allowing expansion of its wastewater treatment system to a permitted future capacity of 822,500 gallons per day, and that it irrigates several city parks with treated effluent ([City of Dripping Springs, South Regional Wastewater Reclamation Facility](https://drippingspringstx.gov/420/South-Regional-Wastewater-Reclamation-Fa)).
+
+**The city links wastewater capacity to growth.** The city notes that Hays County and the Dripping Springs area have seen significant growth, with numerous developments underway, and that subdivisions can either build their own treatment systems or connect to a regional system (City of Dripping Springs). For buyers, that means sewer availability varies by subdivision, so confirm whether a property is on city sewer, a district system, or septic.
+
+**Larger tracts often carry agricultural or wildlife valuation, which lowers taxable value on the qualifying land.** Ask the seller for the current valuation status, the history of qualifying use, and whether any change of use is planned. A buyer who changes the use of the land can face rollback taxes, so build that question into the option period.
+
+## How do agricultural and wildlife valuation affect acreage taxes?
+
+**Qualifying acreage can be taxed on its agricultural or wildlife use value instead of market value.** The top sale in this data, on 29.73 acres, showed exemption amounts of about $4.3 million against a market value of about $6.17 million on its Hays County Tax Office record, which points to special valuation.
+
+**Changing the use can trigger rollback taxes.** My guides to [wildlife valuation vs agricultural valuation in Texas](/blog/wildlife-exemption-vs-ag-exemption-texas) and [buying land in the Texas Hill Country](/blog/buying-land-texas-hill-country) explain eligibility, the seven wildlife practices, and rollback taxes. Confirm details with Hays CAD. This is not tax advice.
+
+## What should buyers know about wildfire risk?
+
+**Wildfire is part of Hill Country due diligence.** Acreage estates with dense vegetation, long driveways, and well water deserve a look at defensible space, access for emergency vehicles, and insurance availability. My guide to [wildfire risk for Austin luxury homes](/blog/austin-wildfire-risk-luxury-homes) covers what to check. Insurance availability and cost vary by property, so get quotes early.
+
+## How does Dripping Springs compare with nearby markets?
+
+**Dripping Springs is the acreage option west of Austin.** My guide to the [best Austin suburbs in 2026](/blog/best-austin-suburbs-2026) compares Dripping Springs with Westlake Hills, Lakeway and Bee Cave, and other suburbs. My guide to the [best neighborhoods near Bee Cave](/blog/best-neighborhoods-near-bee-cave) describes Dripping Springs as a trade of land and privacy for a longer drive and less day-to-day convenience.
+
+**For larger ranch tracts, look at the regional land guides.** My [Texas Hill Country ranch market guide](/blog/texas-hill-country-ranch-market-guide) covers how ranch transactions work across the region. For gated communities elsewhere in the Austin area, see my [gated communities guide](/blog/gated-communities-austin).
+
+## What should luxury buyers check before buying in Dripping Springs?
+
+- **Confirm the county, school district, and city limits status** on the appraisal district record.
+
+- **Pull the full tax stack,** including any MUD, development district, PID, or ESD lines, and any PID payoff balance.
+
+- **Check water source.** For wells, request well records, a pump test, and a water quality test, and check registration with the groundwater district.
+
+- **Check septic.** Request the permit, inspection, and aerobic maintenance contract.
+
+- **Ask about agricultural or wildlife valuation** and any rollback exposure if the use changes.
+
+- **Review wildfire exposure, access, and insurance.**
+
+- **Compare against recent acreage sales,** not the ZIP median, and ask about off-market activity.
+
+**Buying from out of state adds steps.** If you are relocating, my guide to [buying a luxury home from out of state](/blog/buying-luxury-home-from-out-of-state) covers remote tours, inspections, and closing logistics.
+
+**Plan for closing costs and insurance.** My guides to [closing costs in Texas](/blog/closing-costs-in-texas) and [luxury homeowners insurance](/blog/austin-luxury-homeowners-insurance-guide) explain what to budget.
+
+**Association rules vary by subdivision.** Master-planned neighborhoods and acreage subdivisions can have homeowners associations with architectural review. My [HOA and POA guide](/blog/hoa-poa-guide-austin) and [Texas HOA laws guide](/blog/texas-hoa-laws-and-rules) explain what to request, including resale certificates and restrictions.
+
+**Private showings and off-market estates.** Some acreage estates trade privately. If a property you like is not publicly listed, my page on [private opportunities](/private-opportunities) explains how I help buyers look beyond public listings.
+
+:::faq
+Q: Is Dripping Springs TX a good place to live?
+A: Dripping Springs offers Hill Country acreage, estate homes, and master-planned neighborhoods, and is an International Dark Sky Community. Over the past 12 months, the median home in ZIP 78620 sold for $592,995, and homes on 2 or more acres had a median of $1,064,500 (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026).
+
+Q: What is the Dripping Springs property tax rate?
+A: For 2026, the combined rate is $1.642481 per $100 in unincorporated Hays County in Dripping Springs ISD, which includes the county, special road, fire and EMS districts, and the school district. Inside the Dripping Springs city limits, the combined rate is $1.861698. Caliterra and Headwaters add a $0.90 district rate, for $2.542481 (Hays Central Appraisal District, 2026 rates).
+
+Q: What is the average home price in Dripping Springs TX?
+A: The median home in ZIP 78620 sold for $592,995 over the past 12 months, and the average was $742,870. Homes on 2 or more acres had a median of $1,064,500, compared with $532,000 for homes on lots under 2 acres (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026).
+
+Q: How much do luxury homes in Dripping Springs cost?
+A: ZIP 78620 had 107 sales at $1 million or more in the past 12 months, median $1,245,000. Fourteen sales closed at $2 million or more, median $2,850,000, all on 2 or more acres. The top MLS sale was $8,000,000 (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). Off-market sales are not included.
+
+Q: What county is Dripping Springs TX in?
+A: Dripping Springs is in Hays County, but ZIP 78620 reaches other counties. Of 620 closed sales in ZIP 78620 over the past 12 months, 579 were in Hays County, 37 in Travis County, and 4 in Blanco County (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). Your county affects your tax stack, so confirm it per property.
+
+Q: What school district is Dripping Springs in?
+A: Most Dripping Springs addresses are in Dripping Springs ISD. Of 620 closed sales in ZIP 78620 over the past 12 months, 571 were in Dripping Springs ISD, 36 in Lake Travis ISD, 12 in Johnson City ISD, and 1 in Hays CISD (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). Its 2026 rate is $1.0985 per $100.
+
+Q: Is Dripping Springs or Bee Cave better for luxury buyers?
+A: Dripping Springs is known for acreage: homes on 2 or more acres had a median of $1,064,500 over the past 12 months (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). My neighborhoods near Bee Cave guide describes Dripping Springs as trading land and privacy for a longer drive. Compare lot size, water, and taxes.
+
+Q: Do homes in Dripping Springs use wells and septic systems?
+A: Many acreage homes do. Of 114 closed sales on 2 or more acres in ZIP 78620 over the past 12 months, 79 listed a well and 111 listed a septic system (Agent Intel (Unlock MLS via MLS Grid), pulled December 24, 2026). The Hays Trinity Groundwater Conservation District requires well registration, and Hays County requires septic permits in unincorporated areas.
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), closed residential sales in ZIP 78620, December 1, 2025 through November 30, 2026, pulled December 24, 2026
+
+- Agent Intel (Unlock MLS via MLS Grid), closed land sales in ZIP 78620 and closed Belterra residential sales, same period, pulled December 24, 2026
+
+- Agent Intel (Unlock MLS via MLS Grid), 12-month market statistics for ZIP 78620 and the City of Dripping Springs, pulled December 24, 2026
+
+- [Hays Central Appraisal District, 2026 mass appraisal report, 2026 Tax Rates and Exemption Amounts](https://hayscad.com/wp-content/uploads/2026/11/2026-HAYSCAD-MASS-APPRSL-REPORT_FINAL.pdf)
+
+- [Hays County Tax Office, account and jurisdiction records](https://actweb.acttax.com/hays/hays/index.jsp)
+
+- [Hays County, Truth in Taxation](https://www.hayscountytx.gov/305/Truth-in-Taxation)
+
+- [City of Dripping Springs, Truth-in-Taxation](https://drippingspringstx.gov/741/Truth-in-Taxation)
+
+- [Dripping Springs ISD, Board of Trustees Unanimously Approve 2026 Tax Rate](https://www.dsisdtx.us/article/3159915/)
+
+- [Travis County Tax Office, 2026 jurisdiction tax rates](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls)
+
+- [City of Dripping Springs, Lighting](https://drippingspringstx.gov/325/Lighting)
+
+- [City of Dripping Springs, South Regional Wastewater Reclamation Facility](https://drippingspringstx.gov/420/South-Regional-Wastewater-Reclamation-Fa)
+
+- [Texas Legislature, 89(R) H.C.R. 58](https://capitol.texas.gov/tlodocs/89R/billtext/html/HC00058F.htm)
+
+- [Hays Trinity Groundwater Conservation District, District Rules amended August 6, 2026](https://haysgroundwater.com/wp-content/uploads/4969121-District-Rules-amended-August-6-2026.pdf)
+
+- [Hays County, Septic Permits](https://www.hayscountytx.gov/496/Septic-Permits)
+
+## Looking at luxury homes or acreage in Dripping Springs?
+
+If you are weighing an acreage estate, a larger-lot home, or a home in a master-planned neighborhood in Dripping Springs, I can pull recent sales for the area you have in mind, compare acreage and subdivision pricing, and help you line up the tax stack, well, septic, and valuation questions before you write an offer. [Contact me](/contact) for a private consult, or browse [Austin luxury homes for sale](/austin-luxury-homes-for-sale).
+
+This article is not legal, tax, or financial advice. Tax rates, district boundaries, well and septic rules, and market conditions change, and every property is different. Confirm details with the appraisal district, the county tax office, the City of Dripping Springs, the groundwater district, and a licensed Texas attorney or tax professional.
+
+## About the author
+
+Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin. Taylor is licensed in Texas and Tennessee (TREC #734520-SA) and works with buyers and sellers across Austin and the surrounding market. [More about Taylor](/about).
+
+Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
+
   {
     id: "best-luxury-neighborhoods-in-austin",
     title: "Best Luxury Neighborhoods in Austin: 2026 Buyer's Guide",
@@ -17155,7 +17528,9 @@ Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, 
     image: blogMudPidTaxesAustin,
     heroImage: blogMudPidTaxesAustin,
     imageAlt: "Aerial view of a master planned community meeting open Texas Hill Country land",
-    content: `Two houses, both $700,000, both in the Austin metro, both twenty something minutes from downtown. The first sits inside Austin city limits and carries a property tax bill of about $14,300 a year. The second sits in a master planned community in Buda and carries a bill of about $19,100. Same state, same metro, no income tax either way. The difference is one line on the tax statement, and most buyers read that line for the first time at the closing table.
+    content: `For a dated local example, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) compares 2026 Caliterra and Headwaters district rates with unincorporated acreage and Heritage PID assessments.
+
+Two houses, both $700,000, both in the Austin metro, both twenty something minutes from downtown. The first sits inside Austin city limits and carries a property tax bill of about $14,300 a year. The second sits in a master planned community in Buda and carries a bill of about $19,100. Same state, same metro, no income tax either way. The difference is one line on the tax statement, and most buyers read that line for the first time at the closing table.
 
 That line is a district. In Central Texas it is usually a MUD, sometimes a PID, occasionally both. Districts are not scams and they are not fine print. They are the financing mechanism that built almost every master planned community you have toured in Leander, Liberty Hill, Buda, Kyle, Manor, and southeast Austin. But they behave very differently from ordinary property taxes, they follow different rules on exemptions and deductions, and they can move your effective cost of ownership by hundreds of dollars a month on identical list prices.
 
@@ -18904,7 +19279,9 @@ Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, 
     image: blogHillCountryLand,
     heroImage: blogHillCountryLand,
     imageAlt: "Caliche ranch road winding through bluebonnets toward a Texas Hill Country mesa",
-    content: `For a homesite in a planned Lake LBJ community, my [Horseshoe Bay guide](/blog/living-in-horseshoe-bay-tx) covers closed lot prices, subdivision design review and public improvement district assessments.
+    content: `For an improved acreage estate rather than vacant land, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) compares home prices, wells, septic systems and parcel-specific tax stacks.
+
+For a homesite in a planned Lake LBJ community, my [Horseshoe Bay guide](/blog/living-in-horseshoe-bay-tx) covers closed lot prices, subdivision design review and public improvement district assessments.
 
 The per-acre price is the first number every land buyer asks about and the least useful number on the entire deal. I have watched buyers celebrate "winning" a tract at a great price per acre, then spend the next eighteen months discovering that the water, the wastewater, the power, and the property tax status were where the real negotiation should have happened.
 
@@ -20281,7 +20658,9 @@ Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and i
     heroImage: blogHillCountryRanchMarket,
     imageAlt: "Texas Hill Country ranch valley at golden hour with a spring-fed river, live oaks, and a ranch fence line",
     imageCaption: "The Texas Hill Country ranch market runs by its own rules: submarket pricing, water rights, and relationship-driven off-market deals.",
-    content: `The Texas Hill Country ranch market attracts Austin professionals, out-of-state investors, and family offices seeking hard asset diversification, but it operates under distinct rules that differ significantly from residential real estate. This practical guide breaks down submarket pricing logic, water and flood due diligence in a post-2025 landscape, and key considerations across the region's major counties, from Dripping Springs and Marble Falls to Fredericksburg, Kerrville, and beyond.
+    content: `For the improved residential side of this corridor, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) separates acreage estate pricing from subdivision homes and covers water, septic and tax due diligence.
+
+The Texas Hill Country ranch market attracts Austin professionals, out-of-state investors, and family offices seeking hard asset diversification, but it operates under distinct rules that differ significantly from residential real estate. This practical guide breaks down submarket pricing logic, water and flood due diligence in a post-2025 landscape, and key considerations across the region's major counties, from Dripping Springs and Marble Falls to Fredericksburg, Kerrville, and beyond.
 
 The geographic scope here is broad: a corridor that stretches from Dripping Springs and Marble Falls in the east to Fredericksburg, Kerrville, and Llano in the heart of the region, and north through Burnet, Lampasas, and Johnson City. Each submarket has its own pricing logic, buyer profile, and land characteristics. What drives value in Gillespie County is not the same as what drives value in Kerr or Llano County.
 
@@ -27833,7 +28212,9 @@ Both communities have shown strong appreciation. Lakeway waterfront properties t
     title: "Best Neighborhoods Near Bee Cave",
     metaTitle: "Best Neighborhoods Near Bee Cave | Echelon Property Group",
     excerpt: "An insider's guide to the neighborhoods surrounding Bee Cave, from Lakeway and Spanish Oaks to Steiner Ranch and Lake Travis, and how to choose the right fit.",
-    content: `## Best Neighborhoods Near Bee Cave for Buyers Who Want Space, Privacy, and Access
+    content: `If acreage is your priority, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) compares estate and subdivision sales, school districts, wells, septic systems and 2026 property taxes.
+
+## Best Neighborhoods Near Bee Cave for Buyers Who Want Space, Privacy, and Access
 
 Most people start their search in [Bee Cave](/communities/bee-cave) and assume that's the move. Sometimes, it takes a little more than that.
 

@@ -659,7 +659,9 @@ Units with efficient layouts, desirable views, and premium building amenities ge
     metaDescription: "Explore homes and estates for sale in Dripping Springs TX. Hill Country charm, wineries, and ranch properties.",
     priceRange: formatNeighborhoodMedian("dripping-springs"),
     image: drippingSpringsImg,
-    overview: `Dripping Springs, the "Gateway to the Hill Country", is one of the fastest-growing luxury communities near Austin. Located about 25 miles west along Highway 290, it blends small-town authenticity with modern luxury.
+    overview: `For dated acreage and subdivision pricing, school districts, wells, septic systems and 2026 property tax stacks, read my [guide to living in Dripping Springs](/blog/living-in-dripping-springs-tx).
+
+Dripping Springs, the "Gateway to the Hill Country", is one of the fastest-growing luxury communities near Austin. Located about 25 miles west along Highway 290, it blends small-town authenticity with modern luxury.
 
 ### Property Types
 

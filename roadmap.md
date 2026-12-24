@@ -306,3 +306,8 @@
 - [x] Add supplied article, optimized kitchen cover, four tables, eight FAQs and market slider.
 - [x] Add four article and three community backlinks and assistant catalog entry.
 - [x] Refresh sitemap and verify desktop/phone rendering, cover, four tables, eight FAQ answers and schema, metadata, Insights entry and seven backlinks.
+
+# Dripping Springs living guide
+- [x] Add supplied article and olive-grove cover with seven tables, eight FAQs, source links and the Greater Austin market slider.
+- [x] Add four related article backlinks, a Dripping Springs community backlink, assistant catalog entry and sitemap entry.
+- [x] Verify desktop and phone article, hosted cover, all seven complete tables, eight visible FAQ answers and schema, metadata, Insights navigation and all five backlinks. Supplied figures and sources retained, not independently reverified.

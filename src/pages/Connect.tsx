@@ -76,6 +76,21 @@ const Connect = () => {
                   Taylor Sherwood
                 </h1>
 
+                <a
+                  href="https://www.echelonpropertygroup.com"
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="mt-4"
+                >
+                  <img
+                    src={teamLogo.url}
+                    alt="Engel & Völkers Echelon Property Group"
+                    width={2421}
+                    height={430}
+                    className="w-[220px] h-auto"
+                  />
+                </a>
+
                 <div
                   className="mt-4 mb-3"
                   style={{
@@ -274,19 +289,6 @@ const Connect = () => {
                 background: "#303030",
               }}
             />
-            <a
-              href="https://www.echelonpropertygroup.com"
-              target="_blank"
-              rel="noopener noreferrer nofollow"
-            >
-              <img
-                src={teamLogo.url}
-                alt="Engel & Völkers Echelon Property Group"
-                width={2421}
-                height={430}
-                className="w-[220px] h-auto"
-              />
-            </a>
             <p
               className="font-sans"
               style={{

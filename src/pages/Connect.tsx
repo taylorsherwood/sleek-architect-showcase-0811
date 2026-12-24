@@ -1,6 +1,7 @@
 import { lazy, Suspense, useState } from "react";
 import SEOHead from "@/components/SEOHead";
 import taylorHeadshot from "@/assets/taylor-headshot.webp";
+import teamLogo from "@/assets/teamlogo-EchelonPropertyGroup-black.png.asset.json";
 import { Instagram, Mail, Phone, Home, Search, Mountain } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 
@@ -277,15 +278,14 @@ const Connect = () => {
               href="https://www.echelonpropertygroup.com"
               target="_blank"
               rel="noopener noreferrer nofollow"
-              className="font-sans transition-opacity duration-300 hover:opacity-80"
-              style={{
-                fontSize: "9px",
-                letterSpacing: "0.3em",
-                textTransform: "uppercase",
-                color: "#303030",
-              }}
             >
-              Echelon Property Group
+              <img
+                src={teamLogo.url}
+                alt="Engel & Völkers Echelon Property Group"
+                width={2421}
+                height={430}
+                className="w-[220px] h-auto"
+              />
             </a>
             <p
               className="font-sans"

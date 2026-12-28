@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import w33rdAsset from "@/assets/1902-w-33rd.webp.asset.json";
-import templeAsset from "@/assets/temple-717-s-11th.webp.asset.json";
+import templeAsset from "@/assets/temple-717-s-11th-street.webp.asset.json";
 import georgetownAsset from "@/assets/georgetown-104-rocky-river-road.webp.asset.json";
 
 const properties: {
@@ -51,7 +51,7 @@ const properties: {
     beds: 0,
     baths: 0,
     sqft: "",
-    link: "/contact",
+    link: "https://717s11th.com",
     badge: "Private Offering · Temple",
     subtitle: "717 S 11th Street, Temple. A six-unit multifamily property.",
     cta: "Inquire",

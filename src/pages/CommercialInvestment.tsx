@@ -6,7 +6,7 @@ import SchemaMarkup, { createFAQSchema, createBreadcrumbSchema, realEstateAgentS
 import heroArchitecture from "@/assets/hero-architecture.jpg";
 
 import killeenPortfolio from "@/assets/commercial-killeen-portfolio.jpg";
-import s11thStreet from "@/assets/commercial-s-11th-street.webp";
+import templeAsset from "@/assets/temple-717-s-11th-street.webp.asset.json";
 import evCommercialLogo from "@/assets/ev-commercial-logo.png.asset.json";
 
 const Footer = lazy(() => import("@/components/Footer"));
@@ -251,7 +251,7 @@ const CommercialInvestment = () => {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
               <CommercialListingCard
-                image={s11thStreet}
+                image={templeAsset.url}
                 alt="717 S. 11th St, Temple TX, 6-unit multifamily"
                 title="717 S. 11th St, multifamily investment, Temple TX"
                 badge="MULTIFAMILY"
@@ -263,7 +263,7 @@ const CommercialInvestment = () => {
                   { label: "CONDITION", value: "Recently Renovated" },
                 ]}
                 description="Recently renovated 6-unit multifamily property in Temple, TX. Contact for pricing and additional details."
-                cta={{ type: "internal", to: "/contact", label: "Request Information" }}
+                cta={{ type: "external", href: "https://717s11th.com", label: "Request Information" }}
               />
 
               <CommercialListingCard

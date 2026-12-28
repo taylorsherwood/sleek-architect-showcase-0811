@@ -11,7 +11,7 @@ import listing1 from "@/assets/listing-1.jpg";
 import listing2 from "@/assets/listing-2.jpg";
 import listing3 from "@/assets/listing-3.webp";
 import killeenPortfolio from "@/assets/commercial-killeen-portfolio.jpg";
-import s11thStreet from "@/assets/commercial-s-11th-street.webp";
+import templeAsset from "@/assets/temple-717-s-11th-street.webp.asset.json";
 
 const listings: {
   image: string;
@@ -43,7 +43,7 @@ const commercialCtaStyle = {
 
 const commercialListings: Array<{ image: string; alt: string; title: string; badge: string; name: string; location: string; price: string; assetType: string; units: string; description: string; externalUrl?: string }> = [
   {
-    image: s11thStreet,
+    image: templeAsset.url,
     alt: "717 S. 11th St, Temple TX, 6-unit multifamily",
     title: "717 S. 11th St, multifamily investment, Temple TX",
     badge: "MULTIFAMILY",
@@ -53,6 +53,7 @@ const commercialListings: Array<{ image: string; alt: string; title: string; bad
     assetType: "6-Unit Multifamily",
     units: "Recently Renovated",
     description: "Recently renovated 6-unit multifamily property in Temple, TX. Contact for pricing and additional details.",
+    externalUrl: "https://717s11th.com",
   },
   {
     image: killeenPortfolio,

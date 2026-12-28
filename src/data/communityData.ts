@@ -757,7 +757,9 @@ Investors should monitor local regulations regarding short-term rentals, as the 
     metaDescription: "Explore luxury ranch estates and homes in the Texas Hill Country near Austin. Sprawling acreage, vineyard properties, and views.",
     priceRange: formatNeighborhoodMedian("texas-hill-country-estates"),
     image: hillCountryImg,
-    overview: `The Texas Hill Country west of Austin is one of the most extraordinary luxury markets in the American Southwest. Rolling limestone hills, spring-fed creeks, ancient live oaks, and wildflower meadows define the landscape.
+    overview: `For wine-country second homes and acreage estates, read my [Fredericksburg living guide](/blog/living-in-fredericksburg-tx), covering dated home prices, 2026 tax stacks, city rental rules and rural utilities.
+
+The Texas Hill Country west of Austin is one of the most extraordinary luxury markets in the American Southwest. Rolling limestone hills, spring-fed creeks, ancient live oaks, and wildflower meadows define the landscape.
 
 ### Property Types
 

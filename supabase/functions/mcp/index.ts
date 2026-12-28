@@ -49,7 +49,7 @@ var communities_default = [
   {
     slug: "texas-hill-country-estates",
     name: "Texas Hill Country",
-    overview: "The Texas Hill Country west of Austin is one of the most extraordinary luxury markets in the American Southwest. Rolling limestone hills, spring-fed creeks, ancient live oaks, and wildflower meadows define the landscape.\n\n### Property Types\n\nHill Country estates encompass:\n- Working cattle and horse ranches\n- Contemporary architectural showcases\n- Vineyard and agritourism estates\n- Luxury hunting retreats\n- Properties from 10 acres to thousands of acres\n\n### Key Areas\n\nThe market extends through Hays, Blanco, Gillespie, Llano, Kendall, and Comal counties. Popular corridors include Highway 290 toward Fredericksburg, Highway 281 toward Johnson City, and the Pedernales and Blanco River valleys."
+    overview: "For wine-country second homes and acreage estates, read my [Fredericksburg living guide](/blog/living-in-fredericksburg-tx), covering dated home prices, 2026 tax stacks, city rental rules and rural utilities.\n\nThe Texas Hill Country west of Austin is one of the most extraordinary luxury markets in the American Southwest. Rolling limestone hills, spring-fed creeks, ancient live oaks, and wildflower meadows define the landscape.\n\n### Property Types\n\nHill Country estates encompass:\n- Working cattle and horse ranches\n- Contemporary architectural showcases\n- Vineyard and agritourism estates\n- Luxury hunting retreats\n- Properties from 10 acres to thousands of acres\n\n### Key Areas\n\nThe market extends through Hays, Blanco, Gillespie, Llano, Kendall, and Comal counties. Popular corridors include Highway 290 toward Fredericksburg, Highway 281 toward Johnson City, and the Pedernales and Blanco River valleys."
   },
   {
     slug: "zilker-austin",
@@ -258,6 +258,12 @@ import { z as z3 } from "npm:zod@^3.23.8";
 
 // src/lib/mcp/data/blog-posts.json
 var blog_posts_default = [
+  {
+    id: "living-in-fredericksburg-tx",
+    title: "Living in Fredericksburg TX: 2026 Luxury Second-Home Guide",
+    date: "2026-12-28",
+    excerpt: "Compare Fredericksburg second homes and acreage estates with dated MLS prices, city short-term rental rules, 2026 property taxes, rural utilities and private aviation access."
+  },
   {
     id: "living-in-dripping-springs-tx",
     title: "Living in Dripping Springs TX: 2026 Luxury Homes Guide",

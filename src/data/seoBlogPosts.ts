@@ -252,7 +252,350 @@ import blogBestLuxuryNeighborhoods2026 from "@/assets/blog/best-luxury-neighborh
 
 import blogDrippingSprings2026 from "@/assets/blog/living-in-dripping-springs-tx.webp.asset.json";
 
+import blogFredericksburg2026 from "@/assets/blog/living-in-fredericksburg-tx.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "living-in-fredericksburg-tx",
+    title: "Living in Fredericksburg TX: 2026 Luxury Second-Home Guide",
+    metaTitle: "Living in Fredericksburg TX: 2026 Guide | Echelon Property Group",
+    excerpt: "Compare Fredericksburg second homes and acreage estates with dated MLS prices, city short-term rental rules, 2026 property taxes, rural utilities and private aviation access.",
+    author: "Taylor Sherwood",
+    date: "2026-12-28",
+    dateModified: "2026-12-28",
+    readTime: "26 min read",
+    category: "NEIGHBORHOODS",
+    keywords: "living in Fredericksburg TX, Fredericksburg luxury homes, Fredericksburg second homes, Gillespie County property taxes, Boot Ranch, Fredericksburg short-term rentals",
+    aboutPlaces: ["Fredericksburg, Texas", "Gillespie County, Texas", "Stonewall, Texas", "Kendall County, Texas"],
+    imageAlt: "Rocky Texas Hill Country landscape beneath a pink and orange sunset sky",
+    imageCaption: "Texas Hill Country at sunset. Photo supplied by Echelon Property Group.",
+    relatedPostIds: ["living-in-dripping-springs-tx", "living-in-horseshoe-bay-tx", "living-in-marble-falls-johnson-city-tx", "buying-land-texas-hill-country", "texas-hill-country-ranch-market-guide"],
+    image: blogFredericksburg2026.url,
+    heroImage: blogFredericksburg2026.url,
+    content: `Living in Fredericksburg TX offers Hill Country privacy, German heritage architecture, and Texas wine country access with lower Gillespie County property tax rates than metro Austin. In 2026, ZIP 78624 Unlock MLS sales show a $641,600 median and $1,448,000 for acreage homes, alongside Redfin's $496,640 city median, strict city short-term rental rules, and a 5,002-foot county airport runway.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Two market lenses, clear luxury pricing:** Over the 12 months ending November 30, 2026, Unlock MLS (partial local coverage) logged 63 ZIP 78624 residential sales at a $641,600 median, with 21 at $1,000,000+ and 8 at $2,000,000+, peaking at $3,882,500. Redfin's three-month window ending November 2026 reported a $496,640 city median and $560,123 in Gillespie County.
+
+- **Acreage drives the upper tier:** In Unlock MLS for ZIP 78624, homes under 2 acres closed at a $534,750 median ($257/sq ft), while verified 2+ acre estates closed at a $1,448,000 median ($458/sq ft).
+
+- **City short-term rental rules are strict:** Under the City of Fredericksburg's 2024 STR Ordinance, new unoccupied STRs are banned in R1 and R2 zones, all STRs are prohibited in R3, annual permits and inspections are required, and city stays carry a 7% municipal Hotel Occupancy Tax plus the 6% Texas state tax.
+
+- **Low 2026 tax rates, with one major outlier:** Official 2026 Gillespie CAD combined rates are $1.055694 per $100 in unincorporated Fredericksburg ISD and $1.300036 inside city limits, versus $2.300036 in Friendship Oaks (Gillespie County MUD #1). Second homes receive no homestead exemption and no 10% appraisal cap.
+
+- **Private aviation bridges the distance:** Gillespie County Airport (T82) sits 3 miles southwest of town with a 5,002-by-75-foot asphalt runway and Jet A fuel. Commercial flights run 66.9 miles to San Antonio International Airport (SAT) or 84.0 miles to Austin-Bergstrom International Airport (AUS).
+
+:::
+
+I work with buyers from Austin, Houston, Dallas, and out of state who want a Hill Country retreat that holds long-term value without feeling suburban. Fredericksburg sits in its own category: a working agricultural county seat of roughly 11,893 city residents and 28,500 countywide (U.S. Census Bureau Vintage 2025 estimates) that anchors the Texas Hill Country wine corridor.
+
+If you are shopping strictly for raw acreage, working ranches, or large vineyard tracts, start with our [Fredericksburg ranches and luxury land page](/land-ranch/fredericksburg). This guide focuses on residential living, luxury enclaves, second-home ownership, STR regulations, 2026 property tax math, rural infrastructure, and day-to-day life in Fredericksburg.
+
+## Is Fredericksburg TX a good place to live for luxury and second-home buyers?
+
+For buyers seeking a slower weekday pace, native limestone architecture, vineyard views, and a walkable historic core, Fredericksburg is one of the strongest lifestyle markets in the Texas Hill Country. Founded in 1846 by German settlers, the town preserves that heritage through wide Main Street blocks, limestone Sunday Houses, and strict historic review standards downtown.
+
+Living here full-time feels very different from visiting on an October Saturday. From Friday midday through Sunday afternoon, especially during spring wildflower season, fall harvest, and December holidays, US Highway 290 and Main Street draw heavy regional visitor traffic. From Monday through Thursday, however, Fredericksburg returns to a quiet Hill Country town with easy parking, unhurried errands, and peaceful back-road drives.
+
+Matching property format to intended use matters more here than in metro Austin. A restored historic cottage three blocks off Main Street provides walkability and lock-and-leave convenience, while a 10-acre gated estate north toward Enchanted Rock State Natural Area or south along Bear Creek delivers acoustic privacy, dark night skies, and room for guest casitas, barns, or a hobby vineyard.
+
+:::compare-table
+Factor | Advantages for luxury and second-home buyers | Tradeoffs to plan around
+Setting and character | Authentic 1846 German Hill Country architecture, rolling limestone terrain, and Enchanted Rock State Natural Area 17 miles north | Heavy weekend tourist traffic on Main Street and US 290 during spring, fall, and holiday peaks
+Property tax burden | 2026 combined rates of $1.055694 (unincorporated FISD) to $1.300036 (city limits) per $100 undercut most metro Austin districts | Second homes get no homestead exemption and no 10% appraisal cap; Friendship Oaks MUD #1 adds $1.00 per $100
+Aviation and access | Gillespie County Airport (T82) offers a 5,002-foot asphalt runway and Jet A fuel 3 miles from town | Commercial airports sit 66.9 miles (SAT) and 84.0 miles (AUS) away with no interstate highway in town
+Short-term rentals | Strong regional tourism demand for grandfathered city permits or compliant unincorporated estates | City 2024 STR ordinance prohibits new unoccupied STRs in R1/R2 zones and enforces annual inspections
+Infrastructure | City water, sewer, and fiber broadband are widely available inside city limits | Rural acreage requires private wells (HCUWCD rules), county-permitted septic, and address-level broadband checks
+Healthcare | Methodist Hospital Hill Country provides an 84-bed full-service hospital with a 24/7 ER in town | Complex tertiary trauma and subspecialty care requires a 70-to-80-mile trip to San Antonio or Austin
+:::
+
+## What does the Fredericksburg TX real estate market look like in 2026?
+
+Evaluating Fredericksburg real estate requires one essential disclosure upfront: Gillespie County sits outside the primary Austin MLS footprint. While many luxury homes and acreage estates are cross-listed in Unlock MLS, a large share of local inventory trades exclusively on Central Texas MLS or Highland Lakes MLS, and high-end estates regularly change hands off-market.
+
+To avoid single-feed blind spots, I pair residential closings from Agent Intel (Unlock MLS via MLS Grid), pulled December 28, 2026 for the 12 months ending November 30, 2026, with Redfin's broader city and county housing market reports for the three months ending November 2026.
+
+:::compare-table
+Market area and source | Period covered | Closed sales | Median sale price | Median $/sq ft | Median DOM | Sale-to-list
+ZIP 78624 (Agent Intel, Unlock MLS via MLS Grid) | Dec 1, 2025 to Nov 30, 2026 | 63 | $641,600 | $349 | 94 days | -4.50% (95.5%)
+City of Fredericksburg (Agent Intel, Unlock MLS via MLS Grid) | Dec 1, 2025 to Nov 30, 2026 | 64 | $649,550 | $352 | 97 days | -4.49% (95.5%)
+Gillespie County (Agent Intel, Unlock MLS via MLS Grid) | Dec 1, 2025 to Nov 30, 2026 | 69 | $657,500 | $312 | 105.5 days | Not separately reported
+City of Fredericksburg (Redfin Housing Market) | 3 months ending Nov 2026 | 41 (Nov 2026) | $496,640 | $513 | 103 days | 98.5%
+Gillespie County (Redfin Housing Market) | 3 months ending Nov 2026 | 21 (Nov 2026) | $560,123 | $513 | 133 days | 97.2%
+:::
+
+Unlock MLS skews higher ($641,600 in ZIP 78624 vs. Redfin's $496,640 citywide median) because listing agents cross-list upper-tier homes and acreage estates into the Austin MLS to reach metro buyers. Both sources agree on market pace: Fredericksburg is a deliberate buyer's market. Unlock MLS reports 14.2 months of inventory in ZIP 78624, a 42.3% listing success rate, and 94 median days on market; Redfin shows 103 days in town, 133 days countywide, and 0.0% of homes selling above list price in November 2026. Well-capitalized buyers have real negotiating leverage on overpriced listings, while turnkey estates with verified utilities still command strong per-square-foot pricing.
+
+### How do Fredericksburg home prices break down by tier?
+
+Across the 63 ZIP 78624 Unlock MLS residential closings over the 12 months ending November 30, 2026, one-third (21 sales) reached $1,000,000 or higher and 8 topped $2,000,000, led by a $3,882,500 Boot Ranch estate on 2.54 acres (5,765 square feet).
+
+:::compare-table
+Price tier (ZIP 78624, Unlock MLS) | Closed sales | Median sale price | Median $/sq ft | Sales on 2+ acres | Median DOM
+Under $500,000 | 20 | $370,342 | $226 | 2 | 66.5 days
+$500,000 to $749,999 | 15 | $595,000 | $331 | 2 | 59.0 days
+$750,000 to $999,999 | 7 | $900,000 | $367 | 4 | 144.0 days
+$1,000,000 to $1,999,999 | 13 | $1,500,000 | $445 | 8 | 81.5 days
+$2,000,000 to $2,999,999 | 6 | $2,153,500 | $519 | 5 | 63.0 days
+$3,000,000 and above | 2 | $3,521,250 | $628 | 2 | 156.5 days
+**Summary: $1,000,000 and above** | **21** | **$1,746,000** | **$458** | **15** | **94.0 days**
+**Summary: $2,000,000 and above** | **8** | **$2,225,000** | **$592** | **7** | **99.5 days**
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), ZIP 78624 residential closings from December 1, 2025 to November 30, 2026, pulled December 28, 2026. Partial local MLS coverage.
+
+### How much more do acreage homes cost than in-town homes in Fredericksburg?
+
+Lot size splits Fredericksburg into two distinct markets. Among the 63 Unlock MLS residential closings in ZIP 78624, 38 homes on lots under 2 acres closed at a $534,750 median ($257/sq ft, 67 median DOM), though private club inventory pushed that tier as high as $2,250,000 on a 1.07-acre Boot Ranch lot.
+
+For acreage homes (2+ acres), I audited every record and excluded one clear MLS entry error (362 Kruse Hill Dr, closed at $2,000,000 with 4,762 square feet of living area and an erroneous 4,762-acre lot entry) so acreage medians stay accurate. Across the 22 verified 2+ acre closings:
+
+- **2 or more acres (22 sales):** $1,448,000 median price, $458/sq ft, 6.73 median acres, $202,580 median improved price per acre.
+
+- **5 or more acres (15 sales):** $1,608,700 median price, 10.25 median acres, $158,451 median improved price per acre.
+
+- **10 or more acres (10 sales):** $1,723,000 median price, 10.49 median acres, $128,070 median improved price per acre.
+
+Improved price per acre includes residences, guest structures, pools, wells, and fencing. For raw vacant land in ZIP 78624 over the same 12 months, Unlock MLS recorded 17 closings at a $172,000 median on 2.91 median acres ($65,337/acre median), topping out at $840,000 on 42 acres. Larger tracts trade at lower per-acre rates depending on frontage and water; see our [Fredericksburg land and ranch guide](/land-ranch/fredericksburg), [Hill Country land buying guide](/blog/buying-land-texas-hill-country), and [Texas Hill Country ranch market guide](/blog/texas-hill-country-ranch-market-guide).
+
+## Which Fredericksburg neighborhoods and enclaves fit luxury and second-home buyers?
+
+Affluent buyers in Fredericksburg choose among four property formats based on privacy, maintenance, walkability, and governance. Because Unlock MLS subdivision sample sizes are small, treat the examples below as verified benchmarks and pull multi-MLS comparables before offering.
+
+### Downtown Fredericksburg and the Historic District
+
+Buyers prioritizing walkability to Main Street galleries, dining, and markets focus on the Historic District and nearby streets such as College, Austin, Creek, and Schubert. Inventory spans 19th-century limestone Sunday Houses, renovated cottages, and custom infill estates behind stone walls.
+
+The tradeoffs are lot size and design review. Exterior alterations, additions, and new builds inside the Historic District require a Certificate of Appropriateness from the [City of Fredericksburg Historic Review Board](https://www.fbgtx.org/176/Historic-Review-Board). Most lots sit under half an acre on city water and sewer, carrying the city's $0.244342 tax rate. Verify zoning and any transferable STR permit before contracting, as R1 and R2 historic blocks face the tightest rental restrictions.
+
+For out-of-market buyers unfamiliar with local terminology, a traditional Fredericksburg Sunday House is a compact, one-and-a-half-story limestone or half-timbered town cottage originally built in the late 1800s so surrounding ranchers had a place to stay overnight during weekend market trips and church services. Today, renovated Sunday Houses often serve as architectural guest quarters behind a larger main residence or as intimate lock-and-leave town retreats. If you plan to remodel or expand inside the Historic District, factor Historic Review Board timelines, window and stonework guidelines, lot-coverage limits, and off-street parking requirements into your construction budget before closing.
+
+### Gated club and planned luxury communities
+
+Buyers wanting architectural consistency, security, and lock-and-leave convenience concentrate in Fredericksburg's planned enclaves:
+
+- **Boot Ranch:** Roughly 5 miles north of town, Boot Ranch is Fredericksburg's premier private golf and club community, logging the top Unlock MLS ZIP 78624 closing at $3,882,500 (5,765 sq ft on 2.54 acres) plus a $2,250,000 sale on 1.07 acres. Review club membership rules and POA dues early.
+
+- **Frieden:** A newer custom-home enclave north of town with modern Hill Country architecture and controlled design standards (two Unlock MLS closings near $1,190,000).
+
+- **Vineyard Ridge, Heritage Hill Country, and Stone Ridge:** Established residential enclaves near town offering Hill Country views, custom detached homes, and quick Main Street access.
+
+- **Friendship Oaks (MUD #1 alert):** An active newer in-town subdivision (6 Unlock MLS closings), but the only Gillespie County subdivision inside **Gillespie County MUD #1**, which adds $1.0000 per $100 and pushes the combined 2026 tax rate to $2.300036 per $100.
+
+Always review resale certificates, architectural guidelines, and rental covenants during the option period; see our [HOA and POA guide](/blog/hoa-poa-guide-austin) and [Texas HOA laws overview](/blog/texas-hoa-laws-and-rules).
+
+### US Highway 290 Wine Corridor and Stonewall
+
+Running east from Fredericksburg toward Stonewall and Johnson City, the US 290 corridor anchors Texas wine country with 5-to-100-acre vineyard estates and Pedernales River valley views. Test weekend highway noise before buying (tracts set back down paved ranch roads stay far quieter than highway frontage) and check whether a Stonewall parcel sits inside **Stonewall WCID**, which adds $0.2500 per $100 to the 2026 tax rate ($1.305694 combined).
+
+### Unincorporated Gillespie County and Kendall County edge acreage estates
+
+Buyers seeking maximum privacy, lower taxes, space for guest casitas or barns, and freedom from city STR zoning focus on unincorporated 5-to-25+ acre estates. Notable Unlock MLS closings in ZIP 78624 included Bear Creek Ranchette ($3,160,000 on 25.85 acres), Settlers Ridge Estate ($2,250,000), Heritage Park ($2,107,000), Eagles Crest ($1,890,000), Admiral Heights ($1,746,000), and Dietrich Oaks Ranch ($1,700,000).
+
+On the southern edge of ZIP 78624, **Hidden Springs** carries a Fredericksburg mailing address but sits in Kendall County inside Comfort ISD (a 10.01-acre estate closed at $2,000,000 in January 2026 and resold at $2,200,000 in July 2026). Always verify county and school district lines on the appraisal district map rather than relying on the ZIP code.
+
+:::compare-table
+Enclave or area | Setting and typical lot | Utilities | 2026 tax rate (per $100) | Governance and STR notes
+Downtown and Historic District | Walkable core, mostly under 0.5 acre | City water, sewer, fiber | $1.300036 | Historic Review Board; strict city STR ban on new unoccupied R1/R2 rentals
+Boot Ranch | Private gated golf/club, 1 to 5+ acres | Community water/septic (verify by lot) | $1.055694 (unincorporated FISD) | Private POA and club governance; verify resale certificate
+Frieden, Vineyard Ridge, Heritage Hill Country | Custom luxury subdivisions near town | Mix of city/community water and septic | $1.055694 to $1.300036 | HOA covenants; verify city-limit line for STR rules
+Friendship Oaks | Newer in-town subdivision | City utilities and MUD infrastructure | $2.300036 (includes $1.00 MUD #1) | Highest Gillespie County tax rate; city STR rules apply
+US 290 Wine Corridor and Stonewall | 5 to 50+ acre estates and vineyards | Private well and septic | $1.055694 (or $1.305694 Stonewall WCID) | Outside city STR zoning; state 6% HOT and deed restrictions apply
+Unincorporated Gillespie County acreage | 5 to 25+ acre private retreats | Private well and county-permitted septic | $1.055694 (FISD) or $0.949494 (Harper/Doss) | Outside city STR zoning; verify HOA covenants and HCUWCD well rules
+:::
+
+Many premier Fredericksburg estates and private compounds trade quietly off-market. Explore our [Texas Hill Country estates overview](/communities/texas-hill-country-estates), read our [off-market luxury homes guide](/blog/off-market-luxury-homes-austin), or request [private opportunities](/private-opportunities).
+
+## How does the City of Fredericksburg short-term rental ordinance affect second-home owners?
+
+Note: This summary is for informational purposes only and is not legal advice. Verify parcel-specific STR eligibility with the City of Fredericksburg Development Services Department and a Texas real estate attorney before buying.
+
+Under the City of Fredericksburg's **2024 Short-Term Rental Ordinance** (effective January 1, 2024), whether a home sits inside or outside city limits is a decisive underwriting factor. Per the [City of Fredericksburg Short-Term Rentals portal](https://www.fbgtx.org/845/Short-Term-Rentals) and [2024 STR Ordinance summary](https://www.fbgtx.org/DocumentCenter/View/6544), any in-city residential rental under 30 consecutive days requires an annual permit and annual inspection:
+
+- **Zoning bans:** New unoccupied STRs and new STR facilities are prohibited in **R1** and **R2** zones. No new STR-Condominium permits are issued, and all STRs are prohibited in **R3** zones.
+
+- **Special Exceptions:** Qualifying "stranded properties" surrounded by existing commercial or STR uses may petition the Zoning Board of Adjustment, subject to strict adjacency rules with no guarantee of approval.
+
+- **90-day permit transfer rule:** Compliant existing or grandfathered permits can transfer to a buyer if the transfer application is completed within **90 days of closing**. Missing that deadline can permanently forfeit STR rights.
+
+- **Parking, occupancy, and enforcement:** Operators must provide **1 off-street parking space per bedroom** (tandem allowed; no on-street credit) and cap occupancy at **12 guests**. Three minor violations equal one major violation; three major violations in 12 months trigger City Council review and up to a 90-day suspension, as does non-remittance of Hotel Occupancy Taxes.
+
+### Hotel Occupancy Tax (HOT) inside vs. outside city limits
+
+Inside city limits, operators must collect a **7% city Hotel Occupancy Tax** on gross taxable receipts, cleaning fees, and pet fees ([City of Fredericksburg HOT FAQ](https://www.fbgtx.org/1115/Hotel-Occupancy-Tax---Frequently-Asked-Q)) plus the **6% Texas state HOT** (Texas Tax Code Chapter 156), totaling 13%. In unincorporated Gillespie County, city STR zoning and the 7% city HOT do not apply, though Texas's 6% state HOT still applies and private HOA or subdivision deed restrictions frequently prohibit STRs. Compare Central Texas rules in our [2026 Austin short-term rental rules guide](/blog/austin-short-term-rental-rules-2026).
+
+## What are property taxes in Fredericksburg and Gillespie County in 2026?
+
+Note: Tax rates and exemption mechanics below are for general education and are not tax or legal advice. Confirm parcel-specific rates and values with the Gillespie Central Appraisal District and your CPA.
+
+Gillespie County's modest property tax stack is a major advantage over Travis, Williamson, and Hays counties. All rates below come from the official [Gillespie CAD 2026 Tax Rates schedule](https://gillespiecad.org/wp-content/uploads/2026/09/Tax-Rates-2026.pdf) (September 28, 2026).
+
+:::compare-table
+Taxing entity (Gillespie County) | 2026 M&O rate | 2026 I&S rate | 2026 total rate (per $100) | General homestead exemption
+Gillespie County (G086) | $0.267300 | $0.009700 | $0.277000 | None (Over 65 / Disabled freeze only)
+City of Fredericksburg (CFB) | $0.223138 | $0.021204 | $0.244342 | None (Over 65 / Disabled freeze only)
+Fredericksburg ISD (SFB) | $0.666900 | $0.106200 | $0.773100 | $140,000 (+$60,000 and freeze Over 65 / Disabled)
+Harper ISD (SHP) | $0.666900 | $0.000000 | $0.666900 | $140,000 (+$60,000 and freeze Over 65 / Disabled)
+Doss CCSD (SD) | $0.666900 | $0.000000 | $0.666900 | $140,000 (+$60,000 and freeze Over 65 / Disabled)
+Hill Country UWCD (HUW) | $0.005400 | $0.000000 | $0.005400 | None
+Gillespie WCID (WCD) | $0.000194 | $0.000000 | $0.000194 | None
+Stonewall WCID (WDS) | $0.250000 | $0.000000 | $0.250000 | None
+Gillespie County MUD #1 (Friendship Oaks only) | $0.620000 | $0.380000 | $1.000000 | None
+:::
+
+### Primary residence vs. second-home tax math on $2,000,000 and $3,000,000 homes
+
+Per the [Gillespie CAD 2026 Entity Exemptions schedule](https://gillespiecad.org/exemptions/), only the school districts offer a general homestead exemption ($140,000). Neither Gillespie County nor the City of Fredericksburg offers a general residence homestead exemption. In Fredericksburg ISD, primary homestead status saves **$1,082.34 per year** and locks in Texas's **10% annual homestead appraisal cap**. A **second home** gets neither the $140,000 exemption nor the 10% homestead cap.
+
+:::compare-table
+Location and 2026 combined rate (per $100) | $2,000,000 primary homestead | $2,000,000 second home | $3,000,000 primary homestead | $3,000,000 second home
+Unincorporated Gillespie County, FISD ($1.055694) | $20,032 | $21,114 | $30,588 | $31,671
+Inside City of Fredericksburg, no MUD ($1.300036) | $24,918 | $26,001 | $37,919 | $39,001
+Stonewall WCID, FISD ($1.305694) | $25,032 | $26,114 | $38,088 | $39,171
+City of Fredericksburg + Friendship Oaks MUD #1 ($2.300036) | $44,918 | $46,001 | $67,919 | $69,001
+:::
+
+Hypothetical 2026 illustrations assuming no ag/wildlife valuation and no Over 65/Disabled exemptions. Unincorporated Harper ISD and Doss CCSD parcels carry a $0.949494 combined rate.
+
+On a $3,000,000 second home, buying unincorporated in FISD ($31,671/year) instead of inside city limits ($39,001/year) saves $7,330 annually, and saves over $37,300 annually compared to Friendship Oaks MUD #1 ($69,001/year).
+
+### Agricultural and wildlife valuation on acreage estates
+
+Acreage estates outside city limits often carry **1-d-1 agricultural** or **wildlife management valuation** under Texas Tax Code Chapter 23. Two rules matter most: the **residence and 1-acre home site** remain taxed at full market value, and establishing new ag valuation requires qualifying use in **5 of the prior 7 years** (wildlife management requires prior 1-d-1 ag qualification), with rollback tax risk if use changes. Review our [wildlife vs. ag exemption guide](/blog/wildlife-exemption-vs-ag-exemption-texas), [2026 Texas homestead exemption guide](/blog/texas-homestead-exemption-2026), [Texas closing costs breakdown](/blog/closing-costs-in-texas), and [LLC or trust ownership guide](/blog/buy-house-in-llc-or-trust-texas).
+
+## What should buyers check on water wells, septic systems, broadband, and insurance?
+
+Inside city limits, municipal water and sewer keep maintenance predictable. Outside town, **18 of 23 acreage homes** in our Unlock MLS ZIP 78624 audit relied on private wells and **21 of 23** used private septic systems.
+
+### Private water wells and Hill Country UWCD rules
+
+Groundwater in Gillespie County falls under the [Hill Country Underground Water Conservation District (HCUWCD)](https://www.hcuwcd.org/). **All wells must be registered or permitted.** Domestic and livestock wells are permit-exempt (still requiring registration), EXCEPT domestic wells irrigating **more than 0.5 acre of landscaping** or pumping **more than 50,000 gallons into a surface tank impoundment** require a formal permit. During your option period, verify HCUWCD registration, pull the driller's log, run a multi-hour sustained flow test, inspect storage tanks, and order lab water testing. Many estates pair wells with 10,000-to-30,000-gallon rainwater collection systems.
+
+### Septic systems and Gillespie County OSSF permits
+
+Unincorporated estates use On-Site Sewage Facilities (OSSFs) regulated by the Gillespie County Sanitation Department under local rules that can exceed TCEQ statewide minimums (30 TAC Chapter 285). Gillespie County requires an approved wastewater permit regardless of acreage. Pull the OSSF permit file to confirm that permitted bedroom capacity matches the main house plus any guest casitas.
+
+### Broadband and insurance hazards
+
+Per FCC Broadband Data Collection figures and the [Texas Broadband Development Office map](https://comptroller.texas.gov/programs/broadband/outreach/maps/), roughly **71.9% of Gillespie County homes** have fiber access (below Texas's 82.8%), making address-level checks essential on rural acreage where fixed wireless or satellite may be required.
+
+For insurance, First Street Foundation hazard models published on [Redfin's Fredericksburg](https://www.redfin.com/city/6986/TX/Fredericksburg/housing-market) and [Gillespie County](https://www.redfin.com/county/2725/TX/Gillespie-County/housing-market) pages flag **major wildfire risk** (99% countywide, 100% in town) and **major wind/hail exposure** (99%), with localized **5% severe flood risk** near creeks and low-water crossings. Quote high-value carriers in week one of your option period and verify defensible brush clearing, metal or Class 4 roofing, and fire-station distance; see our [luxury homeowners insurance guide](/blog/austin-luxury-homeowners-insurance-guide).
+
+## How far is Fredericksburg from Austin, San Antonio, and private aviation?
+
+Road distances below were measured from the Gillespie County Courthouse via OpenStreetMap routing on December 28, 2026.
+
+:::compare-table
+Destination | Road distance | Typical off-peak drive | Primary route
+Gillespie County Airport (T82) | 3.0 miles | 6 to 8 minutes | US 87 South / Airport Rd
+Enchanted Rock State Natural Area | 17.5 miles | 22 to 25 minutes | Ranch Rd 965 North
+San Antonio International Airport (SAT) | 66.9 miles | 85 to 95 minutes | US 87 South to I-10 East
+Downtown San Antonio | 70.0 miles | 80 to 90 minutes | US 87 South to I-10 East
+Texas State Capitol (Downtown Austin) | 78.5 miles | 95 to 110 minutes | US 290 East
+Austin-Bergstrom International Airport (AUS) | 84.0 miles | 105 to 120 minutes | US 290 East to TX-71 East
+:::
+
+For commercial flights, **SAT** is both closer (66.9 vs. 84.0 miles) and less exposed to weekend US 290 winery traffic than **AUS**. For private flyers, **Gillespie County Airport (T82)** sits 3 miles southwest of town. Per FAA records via [AirNav (effective December 24, 2026)](https://www.airnav.com/airport/T82), T82 is a publicly owned, non-towered field at **1,694.9 feet MSL** with a **5,002-by-75-foot asphalt runway (Runway 14/32)**, **100LL and Jet A fuel**, and 104 based aircraft. It handles turboprops, light jets, and many midsize jets, though summer density altitude at 1,695 feet requires flight-department payload checks for heavier aircraft.
+
+## What are healthcare, schools, and day-to-day services like in Fredericksburg?
+
+Fredericksburg functions as a self-contained regional hub. [Methodist Hospital Hill Country](https://www.sahealth.com/locations/methodist-hospital-hill-country/about-us) (1020 S State Hwy 16) is an **84-bed full-service hospital** with a 24/7 emergency room, cardiology, general surgery, orthopedics (Restore Total Joint Replacement Center), obstetrics, and outpatient rehabilitation, named a **2025 Top 100 Rural & Community Hospital** by The Chartis Center for Rural Health. Major Level I trauma and complex subspecialty care routes to San Antonio or Austin.
+
+Public school boundaries cover **Fredericksburg ISD** (Fredericksburg and Stonewall), **Harper ISD** and **Doss CCSD** on rural outer tracts, and **Comfort ISD** along the Kendall County line. Always confirm both county jurisdiction and school district assignment on the appraisal parcel record and review official campus data directly on the Texas Education Agency (TEA) site. Properties along the southern edge of ZIP 78624 in Kendall County, for example, record deeds, septic permits, and property tax valuations through Kendall County offices rather than Gillespie County. Daily errands, full-service groceries, hardware and ranch supplies, Lady Bird Johnson Municipal Park, and **Enchanted Rock State Natural Area** sit within easy reach, and buyers eyeing larger recreational or wildlife-managed tracts can also review our [Hill Country exotic ranch buyer guide](/blog/exotic-ranch-hill-country-buyer-guide).
+
+## How does Fredericksburg compare to Dripping Springs, Horseshoe Bay, Johnson City, and Kerrville?
+
+:::compare-table
+Hill Country market | Data source (12 months ending Nov 30, 2026) | Closed sales | Median sale price | Median $/sq ft | Median DOM | Months of inventory | Primary lifestyle draw
+Fredericksburg (ZIP 78624) | Agent Intel (Unlock MLS, partial coverage) | 63 | $641,600 | $349 | 94.0 days | 14.2 | Historic Main Street, wine country, T82 airport, estate acreage
+Johnson City | Agent Intel (Unlock MLS) | 37 | $463,939 | $258 | 87.5 days | 15.3 | Quieter US 290 wine corridor, closer to Austin
+Marble Falls | Agent Intel (Unlock MLS) | 203 | $340,000 | $174 | 77.0 days | 7.3 | Lake LBJ and Lake Marble Falls access, regional retail
+Kerrville Metro | Agent Intel (Redfin Data Center) | 501 | $359,708 | $206 | 95.0 days | 7.8 | Guadalupe River valley, lower $/sq ft, I-10 access
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid; Redfin Data Center for Kerrville Metro), 12 months ending November 30, 2026, pulled December 28, 2026.
+
+If you need a regular weekday Austin commute, compare our [Living in Dripping Springs TX guide](/blog/living-in-dripping-springs-tx). For constant-level Lake LBJ waterfront and private resort golf, see our [Living in Horseshoe Bay TX guide](/blog/living-in-horseshoe-bay-tx). For US 290 and Highland Lakes alternatives closer to Austin, read our [Living in Marble Falls and Johnson City TX guide](/blog/living-in-marble-falls-johnson-city-tx).
+
+## What is the best way to buy a luxury home or second home in Fredericksburg?
+
+- **Pull multi-MLS and off-market inventory:** Because Gillespie County splits across Unlock MLS, Central Texas MLS, Highland Lakes MLS, and quiet private listings, never rely on a single portal.
+
+- **Verify jurisdiction and STR rules upfront:** Confirm city limits vs. unincorporated county, zoning, HOA covenants, and any existing permit's 90-day transfer eligibility before submitting an offer.
+
+- **Model 2026 second-home taxes accurately:** Exclude homestead exemptions, flag Friendship Oaks MUD #1 or Stonewall WCID overlays, and audit 1-d-1 ag/wildlife valuation history.
+
+- **Complete rural utility and insurance checks in week one:** Order well flow and water quality tests, HCUWCD and OSSF septic permit audits, survey/easement reviews, address-level broadband verification, and wildfire/wind insurance quotes.
+
+- **Align entity structure early:** Coordinate trust or LLC title holding with your lender, title company, and estate counsel; see our [out-of-state luxury home buying guide](/blog/buying-luxury-home-from-out-of-state) and [LLC or trust ownership guide](/blog/buy-house-in-llc-or-trust-texas).
+
+Finally, build an ongoing stewardship plan before closing if you will use the property as a part-time second home. Unoccupied Hill Country estates require routine attention that suburban residences do not: aerobic septic maintenance contracts (required by Texas rules on most aerobic systems), well-pump and pressure-tank checks, freeze protection for exposed outdoor plumbing during winter cold snaps, cedar and brush clearing to preserve wildfire defensible space, and seasonal landscape and pool care. Buyers who prefer minimal hands-on oversight gravitate toward in-town historic homes or gated club enclaves like Boot Ranch, while buyers who want 10 to 25 acres typically retain a local estate manager or ranch caretaker.
+
+:::faq
+
+Q: Is Fredericksburg TX a good place to live?
+A: Fredericksburg suits buyers seeking Hill Country scenery, German-heritage architecture, wine country access, and lower Gillespie County property tax rates than metro Austin. Residents enjoy quiet weekdays and an 84-bed local hospital, though buyers should plan around heavy weekend tourist traffic on Main Street and US 290 and 85-to-110-minute drives to major commercial airports.
+
+Q: How much do luxury homes cost in Fredericksburg TX?
+A: In Agent Intel Unlock MLS data for ZIP 78624 over the 12 months ending November 30, 2026, overall sales posted a $641,600 median while 2+ acre estates reached $1,448,000. Twenty-one sales topped $1,000,000, eight topped $2,000,000, and the highest closing hit $3,882,500 in Boot Ranch, alongside Redfin's $496,640 citywide median.
+
+Q: What is the property tax rate in Fredericksburg TX?
+A: Per official 2026 Gillespie Central Appraisal District schedules, combined tax rates are $1.055694 per $100 in unincorporated Fredericksburg ISD and $1.300036 inside city limits without a MUD. Friendship Oaks carries a $2.300036 rate due to Gillespie County MUD #1, and Stonewall WCID adds $0.2500. Second homes receive no homestead exemption.
+
+Q: What are the short-term rental rules in Fredericksburg TX?
+A: Under the City of Fredericksburg's 2024 STR Ordinance, city stays under 30 days require an annual permit and inspection. New unoccupied STRs are banned in R1 and R2 zones, all STRs are prohibited in R3, and city stays incur 7% municipal plus 6% state Hotel Occupancy Tax. Unincorporated tracts avoid city zoning.
+
+Q: How far is Fredericksburg TX from Austin and San Antonio airports?
+A: Measured by road from the Gillespie County Courthouse on Main Street, San Antonio International Airport (SAT) is 66.9 miles away, typically 85 to 95 minutes via US 87 and I-10. Austin-Bergstrom International Airport (AUS) is 84.0 miles away, generally 105 to 120 minutes via US 290 East, depending on weekend traffic.
+
+Q: Can you fly a private jet into Fredericksburg TX?
+A: Yes. Gillespie County Airport (T82) sits 3 miles southwest of downtown with a 5,002-by-75-foot asphalt runway (Runway 14/32) at 1,694.9 feet elevation, plus 100LL and Jet A fuel. It accommodates turboprops, light jets, and many midsize jets, though operators should confirm summer density-altitude performance and weight limits with their flight department.
+
+Q: What should acreage buyers know about wells and septic in Fredericksburg?
+A: Most unincorporated Fredericksburg estates use private wells and county-permitted septic systems. All Gillespie County wells must register with the Hill Country Underground Water Conservation District, and domestic wells irrigating over 0.5 acre need a permit. Gillespie County also requires OSSF septic permits regardless of acreage, so verify flow tests and bedroom capacity.
+
+Q: What hospital serves Fredericksburg TX?
+A: Methodist Hospital Hill Country at 1020 S State Hwy 16 serves Fredericksburg with 84 beds, a 24/7 emergency room, cardiology, general surgery, orthopedics, obstetrics, and outpatient rehabilitation. Named a 2025 Top 100 Rural & Community Hospital by The Chartis Center for Rural Health, it handles local acute care while major trauma routes to San Antonio or Austin.
+
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), residential and vacant land statistics and closed listings for Fredericksburg, ZIP 78624, Gillespie County, Johnson City, and Marble Falls (12 months ending November 30, 2026), pulled December 28, 2026.
+
+- Agent Intel (Redfin Data Center), Kerrville Metro housing statistics (12 months ending November 30, 2026), pulled December 28, 2026.
+
+- Redfin, [Fredericksburg, TX Housing Market](https://www.redfin.com/city/6986/TX/Fredericksburg/housing-market) and [Gillespie County, TX Housing Market](https://www.redfin.com/county/2725/TX/Gillespie-County/housing-market) (three months ending November 2026 and First Street Foundation climate hazard data), accessed December 28, 2026.
+
+- Gillespie Central Appraisal District, [2026 Tax Rates for Taxing Entities in Gillespie County](https://gillespiecad.org/wp-content/uploads/2026/09/Tax-Rates-2026.pdf) (September 28, 2026) and [2026 Entity Exemptions Offered](https://gillespiecad.org/exemptions/).
+
+- City of Fredericksburg, [Short-Term Rentals](https://www.fbgtx.org/845/Short-Term-Rentals), [2024 STR Ordinance Summary](https://www.fbgtx.org/DocumentCenter/View/6544), [Hotel Occupancy Tax FAQ](https://www.fbgtx.org/1115/Hotel-Occupancy-Tax---Frequently-Asked-Q), and [Historic Review Board](https://www.fbgtx.org/176/Historic-Review-Board).
+
+- Hill Country Underground Water Conservation District, [District Rules and Well Registration](https://www.hcuwcd.org/).
+
+- FAA Airport Master Record via AirNav, [Gillespie County Airport (T82)](https://www.airnav.com/airport/T82), effective December 24, 2026.
+
+- Methodist Healthcare, [Methodist Hospital Hill Country About Us](https://www.sahealth.com/locations/methodist-hospital-hill-country/about-us), accessed December 28, 2026.
+
+- Texas Comptroller of Public Accounts, [Texas Broadband Development Office Map](https://comptroller.texas.gov/programs/broadband/outreach/maps/) (FCC Broadband Data Collection), and U.S. Census Bureau Vintage 2025 Population Estimates.
+
+- OpenStreetMap / OSRM road routing from the Gillespie County Courthouse, Fredericksburg, TX, measured December 28, 2026.
+
+## Next step
+
+If you are evaluating a luxury primary home, wine country second home, or private Hill Country estate in Fredericksburg, [schedule a private consultation](/contact) or request access to our [private opportunities](/private-opportunities). I will walk you through multi-MLS comparables, enclave-by-enclave 2026 tax math, STR permit status, and off-market Hill Country inventory tailored to how you plan to use the property.
+
+**About the author:** Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI (TREC #734520-SA), is the founder of Echelon Property Group, advising luxury home, second-home, and Hill Country estate buyers across Austin and Central Texas.
+
+**Brokerage:** Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746. Broker: Turnquist Partners Realtors, Inc. dba Engel & Völkers Austin, TREC #440298-BB. taylor@echelonpropertygroup.com | (512) 661-3843.`,
+  },
+
   {
     id: "living-in-dripping-springs-tx",
     title: "Living in Dripping Springs TX: 2026 Luxury Homes Guide",
@@ -270,7 +613,9 @@ export const seoBlogPosts: BlogPost[] = [
     relatedPostIds: ["buying-land-texas-hill-country", "mud-pid-taxes-austin", "best-neighborhoods-near-bee-cave", "texas-hill-country-ranch-market-guide", "best-austin-suburbs-2026"],
     image: blogDrippingSprings2026.url,
     heroImage: blogDrippingSprings2026.url,
-    content: `Living in Dripping Springs TX offers Hill Country acreage, estate homes, and master-planned neighborhoods across Hays, Travis, and Blanco counties. Over the past 12 months, the median home in ZIP 78620 sold for $592,995, while homes on 2 or more acres had a median of $1,064,500 ([Agent Intel (Unlock MLS via MLS Grid)](https://app.agentintel.co/), pulled December 24, 2026).
+    content: `For a wine-country second home farther west, my [Fredericksburg living guide](/blog/living-in-fredericksburg-tx) compares acreage estates, city rental restrictions, taxes and private aviation access.
+
+Living in Dripping Springs TX offers Hill Country acreage, estate homes, and master-planned neighborhoods across Hays, Travis, and Blanco counties. Over the past 12 months, the median home in ZIP 78620 sold for $592,995, while homes on 2 or more acres had a median of $1,064,500 ([Agent Intel (Unlock MLS via MLS Grid)](https://app.agentintel.co/), pulled December 24, 2026).
 
 This guide is written for buyers of luxury homes and Hill Country estates in and around Dripping Springs. It is general information, not legal, tax, or financial advice. Tax rates, district boundaries, well rules, and city ordinances change, and every property is different, so confirm details with the Hays Central Appraisal District, the Hays County Tax Office, the City of Dripping Springs, the Hays Trinity Groundwater Conservation District, and a licensed Texas attorney or tax professional. Every number below links to a source I opened on December 24, 2026, and every example is labeled hypothetical.
 
@@ -1482,7 +1827,9 @@ Echelon Property Group, brokered by Engel & Völkers Austin, 3700 Bee Caves Rd S
     citation: ["https://www.horseshoe-bay-tx.gov/161/History", "https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html", "https://www.openstreetmap.org/copyright", "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=DZB", "https://www.lcra.org/contact-us/frequently-asked-questions/", "https://www.lcra.org/water/dams-and-lakes/", "https://www.lcra.org/water/permits-contracts/docks-and-marinas/", "https://www.horseshoe-bay-tx.gov/218/Subdivision-Architectural-Standards-Guid", "https://www.horseshoe-bay-tx.gov/971/Governance-in-Horseshoe-Bay", "https://www.hsbmfund.com/", "https://www.horseshoe-bay-tx.gov/237/Tax-Rates", "https://llano.easydocs.us/minutes/LinkedDir/2026/Links%202026-08-24-Regular/Agenda%20Item%2005.pdf", "https://www.llanoisd.org/apps/pages/index.jsp?pREC_ID=205261&type=d&uREC_ID=89263", "https://burnet-cad.org/wp-content/uploads/2026/10/Tax-Rates-w-expt-2026.pdf", "https://ecode360.com/41150680", "https://www.horseshoe-bay-tx.gov/875/Short-Term-Rentals", "https://ecode360.com/39024520", "https://msc.fema.gov/portal/home"],
     image: blogHorseshoeBayHero.url,
     heroImage: blogHorseshoeBayHero.url,
-    content: `Living in Horseshoe Bay TX means owning on Lake LBJ, a pass-through lake that LCRA usually keeps within a narrow range. Over the past 12 months, the median Horseshoe Bay home sold for $690,000, while waterfront homes had a median of $1,895,000 (Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026).
+    content: `If you prefer wine country and acreage to lakefront living, my [Fredericksburg second-home guide](/blog/living-in-fredericksburg-tx) covers pricing, tax stacks and city rental rules.
+
+Living in Horseshoe Bay TX means owning on Lake LBJ, a pass-through lake that LCRA usually keeps within a narrow range. Over the past 12 months, the median Horseshoe Bay home sold for $690,000, while waterfront homes had a median of $1,895,000 (Agent Intel (Unlock MLS via MLS Grid), pulled December 16, 2026).
 
 This guide is written for buyers of luxury lake and golf homes, including second homes. It is general information, not legal, tax, or financial advice. City ordinances, association rules, and tax rates change, and every property is different, so confirm details with the City of Horseshoe Bay, your appraisal district, the relevant property owners association, and a licensed Texas attorney. Every number below links to a source I opened on December 16, 2026, and every example is labeled hypothetical.
 
@@ -4375,7 +4722,9 @@ Trailing 12 months | The total for December 2025 through November 2026, compared
     relatedPostIds: ["buying-land-texas-hill-country", "texas-hill-country-ranch-market-guide", "cost-of-living-in-austin", "closing-costs-in-texas", "texas-homestead-exemption-2026"],
     image: blogMarbleFallsJohnsonCityHero.url,
     heroImage: blogMarbleFallsJohnsonCityHero.url,
-    content: `For Lake LBJ waterfront and golf homes next door, my [Horseshoe Bay living guide](/blog/living-in-horseshoe-bay-tx) compares waterfront and off-water prices, POA fees, county tax differences and dock rights.
+    content: `Farther west on US 290, my [Fredericksburg living guide](/blog/living-in-fredericksburg-tx) compares historic homes, private club enclaves and acreage estates with dated prices and taxes.
+
+For Lake LBJ waterfront and golf homes next door, my [Horseshoe Bay living guide](/blog/living-in-horseshoe-bay-tx) compares waterfront and off-water prices, POA fees, county tax differences and dock rights.
 
 Living in Marble Falls TX puts you in a Highland Lakes river town about 58 miles northwest of downtown Austin, according to the City of Marble Falls. The median sale price there was $340,000 for the 12 months ending November 30, 2026, from 203 sales (Agent Intel, Unlock MLS via MLS Grid, pulled December 8, 2026). Johnson City, about 50 miles west of Austin per the National Park Service, posted a $463,939 median from only 37 sales.
 
@@ -19279,7 +19628,9 @@ Taylor Sherwood is the founder and principal REALTOR at Echelon Property Group, 
     image: blogHillCountryLand,
     heroImage: blogHillCountryLand,
     imageAlt: "Caliche ranch road winding through bluebonnets toward a Texas Hill Country mesa",
-    content: `For an improved acreage estate rather than vacant land, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) compares home prices, wells, septic systems and parcel-specific tax stacks.
+    content: `For an improved estate in Gillespie County, my [Fredericksburg second-home guide](/blog/living-in-fredericksburg-tx) separates acreage pricing from in-town homes and explains well, septic and rental checks.
+
+For an improved acreage estate rather than vacant land, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) compares home prices, wells, septic systems and parcel-specific tax stacks.
 
 For a homesite in a planned Lake LBJ community, my [Horseshoe Bay guide](/blog/living-in-horseshoe-bay-tx) covers closed lot prices, subdivision design review and public improvement district assessments.
 
@@ -20658,7 +21009,9 @@ Taylor Sherwood is the founder of Echelon Property Group, an Austin luxury and i
     heroImage: blogHillCountryRanchMarket,
     imageAlt: "Texas Hill Country ranch valley at golden hour with a spring-fed river, live oaks, and a ranch fence line",
     imageCaption: "The Texas Hill Country ranch market runs by its own rules: submarket pricing, water rights, and relationship-driven off-market deals.",
-    content: `For the improved residential side of this corridor, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) separates acreage estate pricing from subdivision homes and covers water, septic and tax due diligence.
+    content: `For residential estates in the wine corridor, my [Fredericksburg living guide](/blog/living-in-fredericksburg-tx) covers second-home costs, acreage comparables, city STR rules and private aviation.
+
+For the improved residential side of this corridor, my [Dripping Springs living guide](/blog/living-in-dripping-springs-tx) separates acreage estate pricing from subdivision homes and covers water, septic and tax due diligence.
 
 The Texas Hill Country ranch market attracts Austin professionals, out-of-state investors, and family offices seeking hard asset diversification, but it operates under distinct rules that differ significantly from residential real estate. This practical guide breaks down submarket pricing logic, water and flood due diligence in a post-2025 landscape, and key considerations across the region's major counties, from Dripping Springs and Marble Falls to Fredericksburg, Kerrville, and beyond.
 

@@ -268,7 +268,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                         fontWeight: 500,
                         letterSpacing: "0.25em",
                         textTransform: "uppercase",
-                        color: "#303030",
+                        color: "#FFFFFF",
                         marginBottom: "0.875rem",
                       }}
                     >
@@ -309,7 +309,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                         fontWeight: 500,
                         letterSpacing: "0.2em",
                         textTransform: "uppercase",
-                        color: "#303030",
+                        color: "#FFFFFF",
                         position: "relative",
                         paddingBottom: "8px",
                         alignSelf: "flex-start",
@@ -328,7 +328,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                             bottom: "-6px",
                             height: "1px",
                             width: "24px",
-                            background: "#303030",
+                            background: "#FFFFFF",
                             transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
                           }}
                         />
@@ -427,7 +427,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       fontWeight: 500,
                       letterSpacing: "0.25em",
                       textTransform: "uppercase",
-                      color: "#303030",
+                      color: "#FFFFFF",
                       marginBottom: "0.875rem",
                     }}
                   >
@@ -468,7 +468,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                       fontWeight: 500,
                       letterSpacing: "0.2em",
                       textTransform: "uppercase",
-                      color: "#303030",
+                      color: "#FFFFFF",
                       position: "relative",
                       paddingBottom: "8px",
                       alignSelf: "flex-start",
@@ -485,7 +485,7 @@ const OffMarketListings = ({ className }: { className?: string }) => {
                           bottom: "-6px",
                           height: "1px",
                           width: "24px",
-                          background: "#303030",
+                          background: "#FFFFFF",
                           transition: "width 600ms cubic-bezier(0.22, 1, 0.36, 1)",
                         }}
                       />

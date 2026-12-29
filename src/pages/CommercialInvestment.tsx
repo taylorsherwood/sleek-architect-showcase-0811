@@ -383,7 +383,7 @@ const CommercialInvestment = () => {
                   <div className="pt-6 border-t border-border">
                     <Link
                       to="/contact"
-                      className="text-gold hover:text-gold transition-colors text-xs tracking-[0.22em] uppercase inline-flex items-center gap-2 group/link"
+                      className="ink-on-light transition-colors text-xs tracking-[0.22em] uppercase inline-flex items-center gap-2 group/link"
                     >
                       Request Offering Memorandum
                       <span className="transition-transform duration-300 group-hover/link:translate-x-1">→</span>
@@ -535,12 +535,12 @@ const CommercialInvestment = () => {
       {/* ── FINAL CTA ── */}
       <section className="cm-surface-charcoal py-24 md:py-32">
         <div className="container mx-auto px-6 max-w-2xl text-center">
-          <p className="cm-kicker mb-6" style={{ color: "#666666" }}>Engage Echelon</p>
+          <p className="cm-kicker mb-6 ink-on-dark-soft">Engage Echelon</p>
           <h2 className="font-display uppercase leading-[1.1] mb-6" style={{ fontSize: "clamp(1.75rem, 3.4vw, 2.75rem)", letterSpacing: "0.03em", fontWeight: 500 }}>
             Looking for a Commercial Acquisition?
           </h2>
           <div className="cm-brass-rule w-12 mx-auto mb-8" />
-          <p className="text-foreground/75 leading-relaxed mb-10">
+          <p className="ink-on-dark-soft leading-relaxed mb-10">
             Share your criteria for multifamily, retail, office, land, or value-add investments
             in Austin and surrounding markets.
           </p>

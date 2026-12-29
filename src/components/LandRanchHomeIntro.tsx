@@ -167,7 +167,7 @@ const LandRanchHomeIntro = () => {
 
               <Link
                 to="/land-ranch/hill-country-ranches"
-                className="relative inline-flex items-center text-muted-foreground/50 hover:text-gold transition-colors duration-[450ms] group/link"
+                className="relative inline-flex items-center text-muted-foreground hover:text-gold transition-colors duration-[450ms] group/link"
                 style={{
                   fontFamily: '"Engel Voelkers Text", sans-serif',
                   fontSize: "11px",

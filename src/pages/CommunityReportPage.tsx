@@ -188,7 +188,7 @@ const CommunityReportPage = () => {
             >
               ← ALL COMMUNITIES
             </Link>
-            <p className={`text-minimal text-gold mb-4 tracking-[0.2em]`}>
+            <p className={`text-minimal mb-4 tracking-[0.2em] ${community.hero_image_url ? "ink-on-dark-soft" : "text-gold"}`}>
               COMMUNITY GUIDE • {community.city.toUpperCase()}
               {community.county ? ` • ${community.county.toUpperCase()}` : ""}
             </p>

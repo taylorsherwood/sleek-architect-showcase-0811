@@ -580,7 +580,7 @@ const SellPrivate = () => {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-[1.05rem] tracking-[0.22em] uppercase font-sans font-medium transition-colors duration-300 ease-out disabled:opacity-50"
+                className="w-full py-[1.05rem] tracking-[0.22em] uppercase font-sans font-medium transition-colors duration-300 ease-out disabled:opacity-50 ink-on-dark"
                 style={{
                   fontSize: "0.72rem",
                   backgroundColor: NAVY,

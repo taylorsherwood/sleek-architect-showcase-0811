@@ -279,7 +279,7 @@ export default function MarketBalanceGauge({
                 {!hideLastUpdated && (
                   <p
                     className="mt-6 text-[11px] tracking-[0.22em] uppercase font-sans whitespace-pre-line"
-                    style={{ color: `${NAVY}66` }}
+                    style={{ color: `${NAVY}B3` }}
                   >
                     LAST UPDATED {loadedAt.toLocaleString("en-US", {
                       month: "short",

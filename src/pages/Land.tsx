@@ -114,17 +114,17 @@ const LandPage = () => {
       >
         <div className="container mx-auto px-6">
           <div className="max-w-3xl">
-            <p className="text-minimal mb-6" style={{ color: "hsl(var(--gold-light))" }}>
+            <p className="text-minimal mb-6 ink-on-dark-soft">
               AUSTIN LAND &amp; INVESTMENT
             </p>
-            <h1 className="text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-display font-normal text-architectural mb-6 text-warm-cream">
+            <h1 className="text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-display font-normal text-architectural mb-6 ink-on-dark">
               Austin Land &amp; Investment{" "}
               <span className="italic">Property</span>
             </h1>
-            <p className="text-lg text-warm-cream/70 mb-4 font-medium" style={{ letterSpacing: "0.02em" }}>
+            <p className="text-lg ink-on-dark-soft mb-4 font-medium" style={{ letterSpacing: "0.02em" }}>
               Strategic land, ranch, and investment opportunities across Austin and the Texas Hill Country.
             </p>
-            <p className="text-base md:text-lg text-warm-cream/70 max-w-2xl font-light leading-relaxed mb-10">
+            <p className="text-base md:text-lg ink-on-dark-soft max-w-2xl font-light leading-relaxed mb-10">
               From Hill Country acreage and ranch land to development parcels and income-producing investment assets, Echelon Property Group helps buyers and investors identify high-potential real estate opportunities across greater Austin.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -282,7 +282,7 @@ const LandPage = () => {
                 <div key={step.step} className="flex gap-6">
                   <span
                     className="text-3xl font-display font-normal flex-shrink-0"
-                    style={{ color: "hsl(var(--gold) / 0.4)" }}
+                    style={{ color: "hsl(var(--gold) / 0.7)" }}
                   >
                     {step.step}
                   </span>
@@ -334,11 +334,11 @@ const LandPage = () => {
         }}
       >
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-3xl md:text-5xl font-display font-normal text-warm-cream text-architectural mb-6">
+          <h2 className="text-3xl md:text-5xl font-display font-normal ink-on-dark text-architectural mb-6">
             Looking for Austin Land or{" "}
             <span className="italic">Investment Property?</span>
           </h2>
-          <p className="text-warm-cream/70 max-w-2xl mx-auto mb-10 text-lg">
+          <p className="ink-on-dark-soft max-w-2xl mx-auto mb-10 text-lg">
             Whether you are searching for acreage, development land, or an income-producing investment asset, we can help you identify the right opportunity.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">

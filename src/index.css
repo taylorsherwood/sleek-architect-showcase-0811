@@ -1912,3 +1912,8 @@ nav a:hover, nav button:hover, footer a:hover { text-decoration: none !important
 #off-market-access a.search-private-cta:hover { background-color: #FFFFFF !important; border-color: #FFFFFF !important; }
 #off-market-access a.search-private-cta:hover,
 #off-market-access a.search-private-cta:hover * { color: #303030 !important; }
+
+/* ── Explicit legibility overrides: outrank the surface-ink guards for text placed on a known surface ── */
+.ink-on-dark:not(#_):not(#_) { color: #FFFFFF !important; }
+.ink-on-dark-soft:not(#_):not(#_) { color: rgba(255, 255, 255, 0.8) !important; }
+.ink-on-light:not(#_):not(#_) { color: #303030 !important; }

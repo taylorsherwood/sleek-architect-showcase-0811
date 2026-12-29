@@ -316,3 +316,8 @@
 - [x] Add supplied article and cover with eight complete tables, eight FAQs, source links and the Greater Austin market slider.
 - [x] Add five article and one community backlinks and update the assistant catalog.
 - [x] Refresh the sitemap and verify desktop and phone article, hosted cover, eight complete tables, eight FAQ answers and schema, metadata, Austin market slider, Insights navigation and all six backlinks. Supplied figures and sources retained, not independently reverified.
+
+# Global text readability follow-up
+- [x] Complete desktop and phone contrast scans of the public route sample and resolve Search dark-label conflicts.
+- [x] Strengthen photo text protection and faint shared market labels identified by the phone scan.
+- [x] Verify final desktop/phone presentation and typecheck; 22 focused contrast checks pass, with the phone Insights opening label kept below the header.

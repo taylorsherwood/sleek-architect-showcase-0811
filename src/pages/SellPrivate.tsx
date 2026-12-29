@@ -261,7 +261,7 @@ const SellPrivate = () => {
                 >
                   <span
                     className="font-sans tracking-[0.18em] shrink-0 tabular-nums"
-                    style={{ fontSize: "0.62rem", color: "rgba(0, 0, 0,0.4)" }}
+                    style={{ fontSize: "0.62rem", color: "rgba(0, 0, 0,0.65)" }}
                   >
                     0{i + 1}
                   </span>
@@ -604,7 +604,7 @@ const SellPrivate = () => {
               </p>
               <p
                 className="text-center text-xs tracking-wide mt-1.5 font-light"
-                style={{ color: "rgba(0, 0, 0,0.5)" }}
+                style={{ color: "rgba(0, 0, 0,0.65)" }}
               >
                 No pressure. No obligation.
               </p>
@@ -647,7 +647,7 @@ const SellPrivate = () => {
           </Link>
           <p
             className="text-[0.65rem] tracking-[0.2em] uppercase mt-3.5"
-            style={{ color: "rgba(244, 244, 244,0.4)" }}
+            style={{ color: "rgba(244, 244, 244,0.8)" }}
           >
             Discreet · Confidential · By Inquiry
           </p>

@@ -260,7 +260,7 @@ export default function MarketBalanceGauge({
                       >
                         <dt
                           className="text-[11px] tracking-[0.18em] uppercase font-sans"
-                          style={{ color: `${NAVY}80` }}
+                          style={{ color: `${NAVY}B3` }}
                         >
                           {s.label}
                         </dt>
@@ -339,7 +339,7 @@ function Spectrum({ score }: { score: number }) {
       {/* Endpoint labels */}
       <div
         className="mt-4 flex justify-between text-[10px] tracking-[0.22em] uppercase font-sans"
-        style={{ color: `${NAVY}80` }}
+        style={{ color: `${NAVY}B3` }}
       >
         <span>Buyer Advantage</span>
         <span>Balanced</span>

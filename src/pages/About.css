@@ -28,7 +28,7 @@
 .ev-about .ev-hero-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(48,48,48,.78) 0%, rgba(48,48,48,.60) 42%, rgba(48,48,48,.84) 100%); }
 .ev-about .ev-hero-inner { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 72px; align-items: end; width: 100%; }
 .ev-about .ev-hero-head { grid-column: span 7; min-width: 0; }
-.ev-about .ev-hero-head .ev-kicker { margin-bottom: 40px; color: rgba(255,255,255,.72); }
+.ev-about .ev-hero-head .ev-kicker { margin-bottom: 40px; color: rgba(255,255,255,.9); }
 .ev-about .ev-hero h1 { font-size: 66px; line-height: 1.18; letter-spacing: -.01em; text-wrap: balance; color: #FFFFFF; }
 .ev-about .ev-hero h1 em { font-style: italic; }
 .ev-about .ev-hero-side { grid-column: span 5; min-width: 0; padding-bottom: 6px; }

@@ -113,12 +113,12 @@ const Blog = () => {
           decoding="async"
         />
         {/* Soft warm cinematic grade, no muddy blue overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/20 to-[#303030]/55" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/60 to-[#303030]/70" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#303030]/40 via-transparent to-transparent" />
         <div className="absolute inset-0 bg-[#262626]/20" />
 
-        <div className="relative container mx-auto px-6 pt-12 md:pt-16 lg:pt-20 flex items-center min-h-[640px] md:min-h-[720px] lg:min-h-[820px] xl:min-h-[860px] 2xl:min-h-[880px]">
-          <div className="max-w-xl reveal -translate-y-6 md:-translate-y-10 lg:-translate-y-12">
+        <div className="relative container mx-auto px-6 pt-32 md:pt-16 lg:pt-20 flex items-center min-h-[640px] md:min-h-[720px] lg:min-h-[820px] xl:min-h-[860px] 2xl:min-h-[880px]">
+          <div className="max-w-xl reveal md:-translate-y-10 lg:-translate-y-12">
             <p className="text-minimal text-primary-foreground mb-4">CURATED ECHELON INSIGHTS</p>
             <h1 className="text-3xl sm:text-2xl sm:text-4xl md:text-6xl font-display font-normal text-primary-foreground leading-[1.1] mb-6">
               Austin

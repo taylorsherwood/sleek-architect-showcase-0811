@@ -66,7 +66,7 @@ const PastTransactions = () => {
             decoding="async"
             fetchPriority="high"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#262626]/60 via-[#262626]/30 to-transparent" style={{ width: '60%' }} />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#262626]/85 via-[#262626]/75 to-[#262626]/60" />
         </div>
         <div className="relative container mx-auto px-6 pt-12 md:pt-16 lg:pt-20">
           <div className="max-w-xl">
@@ -74,7 +74,7 @@ const PastTransactions = () => {
             <h1 className="text-[1.75rem] sm:text-[2.25rem] md:text-[2.85rem] lg:text-[3.25rem] font-display font-normal text-primary-foreground leading-[1.1] mb-5">
               Proven Results Across Austin's<br className="hidden lg:block" /> Most Competitive Markets
             </h1>
-            <p className="text-primary-foreground/70 text-lg max-w-lg mb-8">
+            <p className="text-primary-foreground/90 text-lg max-w-lg mb-8">
               Representing buyers and sellers across Austin's most desirable communities, including private and off-market opportunities.
             </p>
             <div className="flex flex-wrap gap-4">

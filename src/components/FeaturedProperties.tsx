@@ -52,7 +52,7 @@ const properties: {
     baths: 0,
     sqft: "",
     link: "https://717s11th.com",
-    badge: "Private Offering · Temple",
+    badge: "JUST LISTED - TEMPLE",
     subtitle: "717 S 11th Street, Temple. A six-unit multifamily property.",
     cta: "Inquire",
   },

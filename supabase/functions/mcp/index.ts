@@ -14,7 +14,7 @@ var communities_default = [
   {
     slug: "westlake-hills",
     name: "West Lake Hills",
-    overview: "West Lake Hills is one of Austin's most sought-after luxury communities. Situated on scenic bluffs west of downtown, it overlooks the Hill Country and Lake Austin.\n\n### Location & Setting\n\nThis incorporated city offers rolling terrain, mature live oaks, and panoramic hilltop views. The retreat-like atmosphere is just minutes from downtown Austin's energy and culture.\n\n### Architecture & Homes\n\nHomes range from elegant mid-century estates on generous lots to contemporary masterpieces featuring walls of glass, infinity-edge pools, and seamless indoor-outdoor living.\n\n### Schools & Exclusivity\n\nThe community is anchored by the acclaimed Eanes Independent School District, consistently ranked among Texas's top districts. Limited land availability and strict zoning maintain the exclusivity and low density that residents treasure."
+    overview: "For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).\n\nWest Lake Hills is one of Austin's most sought-after luxury communities. Situated on scenic bluffs west of downtown, it overlooks the Hill Country and Lake Austin.\n\n### Location & Setting\n\nThis incorporated city offers rolling terrain, mature live oaks, and panoramic hilltop views. The retreat-like atmosphere is just minutes from downtown Austin's energy and culture.\n\n### Architecture & Homes\n\nHomes range from elegant mid-century estates on generous lots to contemporary masterpieces featuring walls of glass, infinity-edge pools, and seamless indoor-outdoor living.\n\n### Schools & Exclusivity\n\nThe community is anchored by the acclaimed Eanes Independent School District, consistently ranked among Texas's top districts. Limited land availability and strict zoning maintain the exclusivity and low density that residents treasure."
   },
   {
     slug: "barton-creek",
@@ -24,7 +24,7 @@ var communities_default = [
   {
     slug: "tarrytown",
     name: "Tarrytown",
-    overview: "Tarrytown is one of Austin's most beloved neighborhoods, situated on bluffs between downtown and Lake Austin. Known for tree-canopied streets and walkable charm, it has been a preferred address since the 1930s.\n\n### Architectural Diversity\n\nThe housing stock ranges from charming 1930s bungalows and mid-century ranches to contemporary new-construction estates. This mix creates authentic neighborhood character.\n\n### Sub-Neighborhoods\n\nTarrytown encompasses several distinct areas:\n- Deep Eddy, prized for park and pool access\n- Casis Village, walkable to shops and schools\n- Lakeside streets, closest to Lake Austin waterfront\n\n### Boundaries\n\nThe neighborhood spans from MoPac to the east, Lake Austin to the west, Enfield Road to the south, and 35th Street to the north."
+    overview: "For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).\n\nTarrytown is one of Austin's most beloved neighborhoods, situated on bluffs between downtown and Lake Austin. Known for tree-canopied streets and walkable charm, it has been a preferred address since the 1930s.\n\n### Architectural Diversity\n\nThe housing stock ranges from charming 1930s bungalows and mid-century ranches to contemporary new-construction estates. This mix creates authentic neighborhood character.\n\n### Sub-Neighborhoods\n\nTarrytown encompasses several distinct areas:\n- Deep Eddy, prized for park and pool access\n- Casis Village, walkable to shops and schools\n- Lakeside streets, closest to Lake Austin waterfront\n\n### Boundaries\n\nThe neighborhood spans from MoPac to the east, Lake Austin to the west, Enfield Road to the south, and 35th Street to the north."
   },
   {
     slug: "rollingwood",
@@ -258,6 +258,12 @@ import { z as z3 } from "npm:zod@^3.23.8";
 
 // src/lib/mcp/data/blog-posts.json
 var blog_posts_default = [
+  {
+    id: "are-austin-home-prices-dropping",
+    title: "Are Austin Home Prices Dropping? Luxury vs the Rest of the Market",
+    date: "2026-12-30",
+    excerpt: "Austin's metro median fell 3.4% year over year to $420,000, while the $1 million-plus median rose 1.5%. See 2022 comparisons, ZIP data, cash share and negotiation."
+  },
   {
     id: "living-in-fredericksburg-tx",
     title: "Living in Fredericksburg TX: 2026 Luxury Second-Home Guide",

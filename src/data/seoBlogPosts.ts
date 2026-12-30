@@ -254,7 +254,357 @@ import blogDrippingSprings2026 from "@/assets/blog/living-in-dripping-springs-tx
 
 import blogFredericksburg2026 from "@/assets/blog/living-in-fredericksburg-tx.webp.asset.json";
 
+import blogAustinPricesDropping from "@/assets/blog/are-austin-home-prices-dropping.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "are-austin-home-prices-dropping",
+    title: "Are Austin Home Prices Dropping? Luxury vs the Rest of the Market",
+    metaTitle: "Are Austin Home Prices Dropping? 2026 Data | Echelon Property Group",
+    excerpt: "Austin's metro median fell 3.4% year over year to $420,000, while the $1 million-plus median rose 1.5%. See 2022 comparisons, ZIP data, cash share and negotiation.",
+    author: "Taylor Sherwood",
+    date: "2026-12-30",
+    dateModified: "2026-12-30",
+    readTime: "27 min read",
+    category: "MARKET INTELLIGENCE",
+    keywords: "are Austin home prices dropping, Austin home prices 2026, Austin luxury home prices, Austin housing market crash, Austin median home price",
+    aboutPlaces: ["Austin, Texas", "Travis County, Texas", "West Lake Hills, Texas", "Tarrytown, Austin, Texas", "Barton Creek, Austin, Texas"],
+    imageAlt: "Austin skyline with a real estate sign showing a downward price arrow",
+    imageCaption: "Austin skyline and a downward market sign. Image supplied by Echelon Property Group.",
+    relatedPostIds: ["austin-housing-market-forecast-2027", "austin-home-prices-by-zip-code", "is-it-a-good-time-to-buy-a-house-in-austin", "austin-housing-market-competitive", "austin-real-estate-down-top-zip-code-up-3-5-percent"],
+    image: blogAustinPricesDropping.url,
+    heroImage: blogAustinPricesDropping.url,
+    content: `Are Austin home prices dropping? For the overall market, yes, modestly. The Austin metro median sale price was $420,000 over the 12 months ending November 30, 2026, down 3.4% from a year earlier and 16.5% below 2022. Austin luxury prices have mostly held: the $1 million-plus median rose 1.5% year over year, to $1,370,000.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **The broad market is lower, not collapsing.** The Austin metro median fell from $503,000 in 2022 to $420,000 over the 12 months ending November 30, 2026, a 16.5% decline, and it was down 3.4% from the prior 12 months. Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026.
+
+- **Luxury medians are near their 2022 levels.** Over the same span, the $1 million-plus median went from $1,350,000 to $1,370,000 (+1.5%), the $2 million-plus median went from $2,500,000 to $2,650,000 (+6.0%), and the $3 million-plus median went from $3,700,000 to $3,750,000 (+1.4%).
+
+- **Price per square foot tells a softer luxury story.** Median price per square foot fell 3.8% for $1 million-plus sales, 7.4% for $2 million-plus sales, and 9.1% for $3 million-plus sales since 2022, compared with 20.5% for the metro overall. Luxury homes that sold recently were also larger.
+
+- **Cash is far more common at the top.** In the 12 months ending November 30, 2026, 48.8% of $2 million-plus closings and 56.2% of $3 million-plus closings were cash purchases, compared with 19.3% of closings under $1 million.
+
+- **Negotiation is still part of luxury deals.** $2 million-plus sales closed a median 5.06% below final list price, and 87.3% of them closed below final list price.
+
+:::
+
+## Are Austin home prices dropping?
+
+Yes, Austin home prices are dropping at the metro level, but the decline is gradual and it is not spread evenly across price tiers. Over the 12 months ending November 30, 2026, the Austin metro median sale price was $420,000, down 3.4% from $435,000 in the prior 12 months. Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026.
+
+The Austin metro in this data covers Travis, Williamson, Hays, Bastrop, and Caldwell counties, and it includes residential resale and new construction, including condominiums. I use 12-month figures throughout this post because a single month's median moves with the mix of homes that happened to close.
+
+The City of Austin median was $565,000 over the same 12 months, down 1.7% year over year. The Travis County median was $495,000, down 2.9%. Both are lower than a year ago, and both are lower than in 2022.
+
+Luxury is the exception, and the answer to "are Austin home prices falling" depends on which Austin you mean. The Austin metro median for homes that sold at $1 million or more was $1,370,000, up 1.5% year over year. Sales at $2 million or more had a median of $2,650,000, down 0.9% year over year, and sales at $3 million or more held at $3,750,000.
+
+## How far below the 2022 peak are Austin home prices?
+
+Austin home prices are well below their 2022 peak in the broad market and close to 2022 levels in the luxury tiers. The table below compares calendar-year 2022, the year the metro's annual median peaked, with the 12 months ending November 30, 2026.
+
+:::compare-table
+Market | Median, 2022 | Median, 12 months to Nov. 2026 | Change | Year-over-year change
+Austin metro (five counties) | $503,000 | $420,000 | -16.5% | -3.4%
+Travis County | $570,000 | $495,000 | -13.2% | -2.9%
+City of Austin | $610,000 | $565,000 | -7.4% | -1.7%
+Sales under $1 million | about $480,000 | about $399,000 | about -16.9% | about -3.9%
+Sales of $1 million to $2 million | about $1,268,000 | about $1,250,000 | about -1.4% | about 0.0%
+Sales of $1 million and up | $1,350,000 | $1,370,000 | +1.5% | +1.5%
+Sales of $2 million and up | $2,500,000 | $2,650,000 | +6.0% | -0.9%
+Sales of $3 million and up | $3,700,000 | $3,750,000 | +1.4% | 0.0%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. The under-$1 million and $1 million to $2 million medians are my estimates from closed-sale counts by price, accurate to within about $100.
+
+One correction on the peak itself. The highest monthly metro median was $550,000, in April and May 2022. Comparing a spring month with a single recent month exaggerates the drop, because spring medians run higher than late-fall medians. The metro median in November 2026 was $380,000, which is 30.9% below that May 2022 monthly peak. The 12-month comparison, down 16.5%, is the fairer measure of how far Austin home prices have fallen.
+
+The City of Austin has held up better than the metro. Its 12-month median is 7.4% below 2022, compared with 16.5% for the five-county metro. Suburban counties with more new construction pull the metro median down, which is one reason the city and the metro tell different stories.
+
+Austin prices are also still well above where they were before the pandemic run-up. The metro median was $315,000 in 2019 and $454,000 in 2021. At $420,000, the latest 12-month metro median is 33.3% above 2019 and 7.5% below 2021.
+
+## Are Austin luxury home prices dropping?
+
+No, Austin luxury home prices are not dropping in the way the metro median is, at least not when measured by median sale price. Measured by price per square foot, luxury prices are modestly lower than in 2022. Both measures matter, and they answer different questions.
+
+:::compare-table
+Tier, Austin metro | Median sale price, 2022 | Median sale price, 12 months to Nov. 2026 | Median price per sq. ft., 2022 | Median price per sq. ft., 12 months to Nov. 2026 | Closed sales, 2022 | Closed sales, 12 months to Nov. 2026
+All residential | $503,000 | $420,000 (-16.5%) | $261 | $207 (-20.5%) | 33,633 | 31,237 (-7.1%)
+Under $1 million | about $480,000 | about $399,000 (about -16.9%) | n/a | n/a | 30,285 | 28,319 (-6.5%)
+$1 million and up | $1,350,000 | $1,370,000 (+1.5%) | $457 | $440 (-3.8%) | 3,348 | 2,918 (-12.8%)
+$2 million to $3 million | $2,307,413 | $2,350,000 (+1.8%) | $641 | $595 (-7.2%) | 436 | 411 (-5.7%)
+$2 million and up | $2,500,000 | $2,650,000 (+6.0%) | $704 | $652 (-7.4%) | 623 | 646 (+3.7%)
+$3 million and up | $3,700,000 | $3,750,000 (+1.4%) | $844 | $767 (-9.1%) | 187 | 235 (+25.7%)
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. Tier figures for $2 million and up are calculated from closed residential listings in the five-county metro. Price per square foot was not calculated for the under-$1 million group.
+
+The median sale price at $2 million and up rose 6.0% from 2022, while the median price per square foot fell 7.4%. The reason is size. The median $2 million-plus home that sold in 2022 had 3,905 square feet of living area. In the latest 12 months, the median was 4,336.5 square feet, 11.0% larger. At $3 million and up, median living area rose from 4,635 to 5,130 square feet, 10.7%.
+
+A higher median price on a larger home does not mean the same home is worth more. Price per square foot controls for size better than the median price does, though it still reflects location, lot, view, condition, and finish. My read is that luxury values have eased from 2022, by less than the broad market, while the typical luxury sale price has held because the homes selling are larger.
+
+Sales volume at the top has grown. Closings at $2 million and up rose from 623 in 2022 to 646 in the latest 12 months, and from 545 in the prior 12 months, an 18.5% year-over-year increase. Closings at $3 million and up rose from 187 in 2022 to 235, up 25.7%, and up 18.1% year over year. Dollar volume at $2 million and up was $2.01 billion in the latest 12 months, compared with $1.81 billion in 2022.
+
+The $1 million-plus segment as a whole sold fewer homes than in 2022, 2,918 compared with 3,348, but more than a year earlier, when it sold 2,697. Luxury demand has been recovering in count even while the broad market's median kept easing.
+
+## How have Austin's luxury ZIP codes performed since 2022?
+
+Austin's luxury ZIP codes have mostly held their median sale prices closer to 2022 than the metro has, but they are not uniform, and several are lower on price per square foot. ZIP medians include every residential sale in the ZIP, not only luxury sales, so a ZIP with a wide price range can move because of mix.
+
+:::compare-table
+ZIP code | Area | Median, 2022 | Median, 12 months to Nov. 2026 | Change since 2022 | Year-over-year change | Median price per sq. ft. change since 2022
+78746 | West Lake Hills and west Austin | $1,854,500 | $1,845,000 | -0.5% | +2.8% | -13.3% ($647 to $561)
+78703 | Tarrytown, Clarksville, Pemberton Heights | $1,435,000 | $1,362,000 | -5.1% | +5.5% | -16.2% ($733 to $614)
+78733 | Barton Creek and west Austin | $1,450,000 | $1,332,000 | -8.1% | +11.7% | -9.2% ($474 to $431)
+78730 | Northwest Hills and River Place area | $1,040,000 | $1,135,000 | +9.1% | -7.9% | -18.3% ($411 to $336)
+78738 | Lakeway, Bee Cave, and Spanish Oaks area | $965,734 | $880,000 | -8.9% | +3.5% | -13.3% ($326 to $283)
+78732 | Steiner Ranch and Lake Travis area | $940,000 | $850,000 | -9.6% | +1.2% | -16.9% ($329 to $273)
+78735 | Barton Creek, Lost Creek, and southwest Austin | $925,000 | $827,500 | -10.5% | -8.9% | -9.8% ($396 to $357)
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. Area labels are general descriptions of each ZIP code.
+
+ZIP 78746 is the clearest example of luxury resilience. Its 12-month median was $1,845,000, 0.5% below 2022 and 2.8% above the prior 12 months. Closed sales there rose from 206 in 2022 to 321, and months of inventory fell from 7.86 a year earlier to 4.86. Its median price per square foot is still 13.3% below 2022, so even West Lake Hills is not back to peak pricing on a per-foot basis.
+
+ZIP 78703, which includes Tarrytown, is 5.1% below its 2022 median and up 5.5% year over year. ZIP 78733 is 8.1% below 2022 but up 11.7% year over year, the largest annual gain among these seven ZIP codes. Small ZIP codes can swing when a handful of large sales land in one year, so I treat a double-digit ZIP move as a signal to check, not a conclusion.
+
+Two ZIP codes moved the other way over the past year. ZIP 78730 fell 7.9% year over year, to $1,135,000, though it remains 9.1% above 2022. ZIP 78735 fell 8.9% year over year, to $827,500, and is 10.5% below 2022. Both still sit far above the metro median.
+
+For a deeper look at one of these markets, see my [78746 luxury homes guide](/blog/78746-luxury-homes-guide-for-smart-buyers), [living in Westlake Hills](/blog/living-in-westlake-hills-austin), and [living in Tarrytown](/blog/living-in-tarrytown-austin). For medians across more ZIP codes, see [Austin home prices by ZIP code](/blog/austin-home-prices-by-zip-code).
+
+## Why have Austin luxury home prices held up better than the rest of the market?
+
+Austin luxury home prices have held up better mainly because luxury buyers are less dependent on mortgage rates, luxury supply is limited in the most established locations, and the mix of luxury homes sold has shifted toward larger properties. None of these factors makes luxury immune to price pressure. They change how much pressure reaches the closing price.
+
+### Are luxury buyers less sensitive to mortgage rates?
+
+Yes, a larger share of luxury buyers pay cash, which reduces their exposure to mortgage rates. In the 12 months ending November 30, 2026, 20.8% of all Austin metro closings were cash purchases. The cash share was 19.3% under $1 million, 34.9% at $1 million and up, 48.8% at $2 million and up, and 56.2% at $3 million and up. Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026, based on the buyer financing reported on closed listings.
+
+:::compare-table
+Segment | Cash share, 2022 | Cash share, 12 months to Nov. 2026
+All residential | 21.8% | 20.8%
+Under $1 million | 20.6% | 19.3%
+$1 million and up | 33.4% | 34.9%
+$2 million and up | 47.4% | 48.8%
+$3 million and up | 52.9% | 56.2%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026.
+
+Mortgage rates are higher than they were at the 2022 peak and higher than a year ago. The average 30-year fixed mortgage rate was 7.21% as of December 24, 2026, compared with 6.18% a year earlier, according to [Freddie Mac's Primary Mortgage Market Survey](https://www.freddiemac.com/pmms). In May 2022, when the monthly metro median peaked, the same survey showed rates of about 5.1% to 5.3%.
+
+A buyer financing most of a purchase feels that change directly in the monthly payment. A buyer paying cash, or borrowing a small share of the price against other assets, feels it much less. That is a structural reason the under-$1 million median fell about 16.9% from 2022 while the $2 million-plus median rose. For more on how rates move Austin demand, see [Austin mortgage rate impact](/blog/austin-mortgage-rate-impact).
+
+### Does land scarcity protect luxury prices?
+
+Land scarcity supports luxury prices in built-out central and west Austin locations, where new supply is limited. It does not protect every luxury ZIP code equally. ZIP codes with more room for new construction, or with a wider mix of home sizes and ages, have seen larger median declines since 2022.
+
+The sales counts show where luxury activity is concentrated. Of the 646 sales at $2 million and up in the latest 12 months, 597 were in Travis County. ZIP 78746 accounted for 145 of them, up from 91 in 2022. ZIP 78703 accounted for 62, and ZIP 78738 accounted for 69.
+
+When a location cannot easily add comparable homes, sellers there face less direct competition from new construction. In suburban corridors, new homes compete with resales on price and incentives, which puts more pressure on the median. That difference helps explain why 78746 is essentially flat against 2022 while the metro is down 16.5%.
+
+### How much does the mix of homes sold affect luxury medians?
+
+The mix of homes sold affects luxury medians a great deal. As noted above, the median $2 million-plus sale was 11.0% larger by living area than in 2022. A median can rise because buyers paid more for similar homes, because larger or better homes made up more of the sales, or both.
+
+This is why I put price per square foot next to median price. Since 2022, median price per square foot is down 20.5% for the metro, 3.8% for $1 million and up, 7.4% for $2 million and up, and 9.1% for $3 million and up. On that measure, luxury prices did decline, just far less than the overall market.
+
+Year over year, luxury price per square foot was roughly stable at the $1 million and $2 million levels: up 0.7% for $1 million and up, and up 0.2% for $2 million and up. At $3 million and up, it fell 6.8%, from $822 to $767. The very top of the market is thin, with 235 sales, so a shift in which estates sold can move that figure.
+
+## Are Austin home prices still falling year over year?
+
+Yes, Austin home prices are still falling year over year at the metro, county, and city level, but the luxury tiers are flat to slightly higher. The table below compares the 12 months ending November 30, 2025, with the 12 months ending November 30, 2026.
+
+:::compare-table
+Market or tier | Median, prior 12 months | Median, latest 12 months | Change | Median price per sq. ft., prior | Median price per sq. ft., latest | Change
+Austin metro | $435,000 | $420,000 | -3.4% | $218 | $207 | -4.7%
+Travis County | $510,000 | $495,000 | -2.9% | $268 | $259 | -3.5%
+City of Austin | $575,000 | $565,000 | -1.7% | $300 | $294 | -1.9%
+$1 million and up | $1,350,000 | $1,370,000 | +1.5% | $437 | $440 | +0.7%
+$2 million and up | $2,675,000 | $2,650,000 | -0.9% | $650 | $652 | +0.2%
+$3 million and up | $3,750,000 | $3,750,000 | 0.0% | $822 | $767 | -6.8%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. Prior price per square foot for the metro is $217.51, shown rounded to $218.
+
+Sales counts are rising even as the metro median falls. Metro closed sales rose 4.7% year over year, from 29,837 to 31,237. City of Austin sales rose 4.8%, and Travis County sales rose 6.4%. More transactions at lower prices means buyers are active, and sellers who price to current demand are finding them.
+
+For the monthly picture behind these trends, including November 2026, see [home sales hit a 2010 low: what it means for Austin](/blog/home-sales-2010-low-austin-housing-market).
+
+## What do Austin home prices over time show?
+
+Austin home prices over time show a sharp rise from 2019 through 2022, a step down in 2023, and then a slow drift lower in the broad market while luxury medians stayed in a narrow range. The annual medians below show that path.
+
+:::compare-table
+Year | Austin metro median | City of Austin median | $1 million and up median | $2 million and up median | $3 million and up median
+2019 | $315,000 | $390,450 | $1,391,250 | n/a | n/a
+2020 | $345,000 | $436,500 | $1,395,000 | n/a | n/a
+2021 | $454,000 | $560,000 | $1,365,000 | $2,600,000 | $3,750,000
+2022 | $503,000 | $610,000 | $1,350,000 | $2,500,000 | $3,700,000
+2023 | $450,000 | $572,000 | $1,370,000 | $2,650,000 | $3,600,000
+2024 | $441,000 | $571,071 | $1,362,675 | $2,600,000 | $3,800,000
+2025 | $433,000 | $573,500 | $1,350,000 | $2,700,000 | $3,750,000
+12 months to Nov. 2026 | $420,000 | $565,000 | $1,370,000 | $2,650,000 | $3,750,000
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. Years are calendar years. The $2 million-plus and $3 million-plus medians for 2019 and 2020 were not calculated.
+
+The metro median rose from $315,000 in 2019 to $503,000 in 2022, a 59.7% increase in three years. Since then it has declined each year: $450,000 in 2023, $441,000 in 2024, $433,000 in 2025, and $420,000 over the latest 12 months.
+
+The $1 million-plus median barely moved across the same years. It was $1,391,250 in 2019, $1,350,000 in 2022, and $1,370,000 in the latest 12 months. The luxury median did not rise as steeply into 2022 as the metro median did, and it has not given back as much since.
+
+## How long does it take to sell, and how much are buyers negotiating?
+
+Homes are taking much longer to sell than in 2022, and buyers are closing below list price in every tier, with the widest gaps at the luxury level. Days on market, months of inventory, and the sale-to-list ratio show how the negotiating balance changed.
+
+:::compare-table
+Market or tier | Median days on market, 2022 | Median days on market, 12 months to Nov. 2026 | Months of inventory, 2022 | Months of inventory, latest | Sale price vs. list price, 2022 | Sale price vs. list price, latest
+Austin metro | 10 | 56 | 2.50 | 5.12 | +1.4% | -2.7%
+City of Austin | 8 | 42 | 2.26 | 4.97 | +2.2% | -3.1%
+Travis County | 9 | 50 | 2.45 | 5.31 | +1.9% | -3.0%
+$1 million and up | 9 | 39 | 3.27 | 6.59 | +1.9% | -4.1%
+$2 million and up | 18 | 46 | n/a | n/a | -1.7% | -5.1%
+$3 million and up | 20 | 63 | n/a | n/a | -2.4% | -5.8%
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. For $2 million and up and $3 million and up, days on market and sale-to-list are medians calculated from closed listings, compared with the final list price. Months of inventory was not calculated for those tiers.
+
+The direction of travel over the past year favors well-prepared luxury sellers more than the 2022 comparison does. Median days on market for $1 million-plus sales fell from 55 to 39 year over year. For $2 million-plus sales, it fell from 70 to 46. For $3 million-plus sales, it fell from 69 to 63.
+
+Months of inventory at $1 million and up was 6.59, down from 7.33 a year earlier, but still above the metro's 5.12. A higher supply of luxury listings relative to the pace of sales gives luxury buyers room to negotiate, even when the median price is stable.
+
+Discounting from the original asking price is larger than discounting from the final list price. In the latest 12 months, $2 million-plus sales closed a median 7.18% below original list price, and $3 million-plus sales closed a median 8.10% below original list price. In 2022, those figures were 3.00% and 4.01%.
+
+Also, 87.3% of $2 million-plus sales and 91.1% of $3 million-plus sales closed below final list price in the latest 12 months. In 2022, the shares were 55.5% and 63.1%. Luxury prices have held up better than the metro, but luxury sellers are conceding more from their asking prices than they did at the peak.
+
+## Is the Austin housing market crashing?
+
+No, the Austin housing market is not crashing based on the sales data through November 2026. A crash would involve a rapid price drop alongside forced selling and falling transaction counts. The latest 12 months show a 3.4% metro median decline, a 4.7% increase in metro sales, and luxury sales counts that rose 8.2% at $1 million and up and 18.5% at $2 million and up.
+
+Prices have corrected from an unusual peak. The 2021 and 2022 market had median days on market in the single digits and sale prices above list. Returning from that extreme to a negotiated market is a reset, and the data shows the reset has been larger below $1 million than above $2 million.
+
+I cover the crash question from the buyer's timing angle in [is it a good time to buy a house in Austin](/blog/is-it-a-good-time-to-buy-a-house-in-austin).
+
+## What does the price split mean for luxury sellers in Austin?
+
+For luxury sellers in Austin, the price split means the headline decline in the metro median is not the right benchmark for a $2 million or $3 million home, but it also does not justify peak-era asking prices. Luxury medians are close to 2022, luxury price per square foot is lower, and most luxury sales close below list.
+
+### How should a luxury seller price against today's market?
+
+A luxury seller should price against recent sales in the same tier, ZIP code, and property type, using both price and price per square foot. The metro median of $420,000 says little about a West Lake Hills estate. A 2022 sale of a smaller home says little about a larger home today.
+
+Because the median $2 million-plus home sold is larger than in 2022, comparing sale prices without adjusting for size can overstate value. I look at price per square foot, lot, view, condition, and finish together. For a full pricing framework, see [how to price a luxury home in Austin](/blog/how-to-price-a-luxury-home-in-austin).
+
+The cost of starting too high shows up in the gap between original list price and sale price. At $2 million and up, the median sale closed 7.18% below original list price in the latest 12 months. Some of that gap comes from price reductions before a contract. Pricing close to the market from the start reduces the time a listing spends chasing the market down.
+
+### Is now a bad time to sell a luxury home?
+
+No, the latest data does not show a bad time to sell a luxury home in Austin, but it does show a selective market. Sales at $2 million and up rose 18.5% year over year, and median days on market fell from 70 to 46. Buyers are purchasing, and they are moving faster on homes that fit what they want.
+
+At the same time, 87.3% of $2 million-plus sales closed below final list price. Sellers should expect negotiation and plan for it in the asking price and in the terms they will accept. If a luxury listing is sitting, see [luxury home not selling in Austin](/blog/luxury-home-not-selling-austin) and [high-end home valuation problems](/blog/high-end-home-valuation-problems).
+
+Timing also depends on the seller's plans, tax situation, and next purchase. I discuss that decision in [should I sell my house now or wait](/blog/should-i-sell-my-house-now-or-wait-austin). This post is market information, not tax or legal advice.
+
+### Should luxury sellers consider a private sale?
+
+A private sale can make sense for a luxury seller who values discretion, but it should be weighed against the exposure of a full market launch. Private and off-market transactions are part of the Austin luxury market, and they are not captured in every public comparison. See [off-market luxury homes in Austin](/blog/off-market-luxury-homes-austin) and [why Austin luxury sellers are going quiet](/blog/why-austin-luxury-sellers-are-going-quiet).
+
+The figures in this post come from MLS-recorded closed sales. If a meaningful share of luxury deals happens outside the MLS, the recorded medians may not describe every transaction at the top of the market. I treat that as a limitation of the data, not as a reason to ignore it.
+
+## What does the price split mean for luxury buyers in Austin?
+
+For luxury buyers in Austin, the price split means waiting for luxury prices to fall as far as the metro median has fallen has not been supported by the data so far, while negotiating leverage remains real. Luxury medians are near 2022 levels, but sale prices are typically below list, and supply at $1 million and up is higher than the metro overall.
+
+### Where is buyer leverage in the Austin luxury market?
+
+Buyer leverage in the Austin luxury market shows up in the discount from list price and in days on market, more than in falling median prices. In the latest 12 months, $2 million-plus sales closed a median 5.06% below final list price and 7.18% below original list price. At $3 million and up, the median discounts were 5.80% and 8.10%.
+
+Months of inventory at $1 million and up was 6.59, compared with 5.12 for the metro. More months of supply generally means more choices and more room to negotiate. Leverage is property-specific: a distinctive home priced correctly can still sell quickly, while an overpriced listing can sit.
+
+Negotiation is not only about price. Depending on the property and the seller, buyers may discuss repairs, closing costs, timing, or other terms. For tactics that fit the current market, see [how to buy a home in Austin's buyer's market](/blog/how-to-buy-home-austin-buyers-market-2026) and [how to buy a luxury home in Austin](/blog/how-to-buy-luxury-home-austin).
+
+### Which luxury areas have softened more?
+
+Among the seven luxury ZIP codes in this post, 78735 and 78730 had the largest year-over-year median declines, at 8.9% and 7.9%. ZIP 78735 is also 10.5% below its 2022 median, and ZIP 78732 is 9.6% below its 2022 median. ZIP 78746 is nearly flat against 2022.
+
+Those ZIP-level figures include all residential sales, so they are a starting point for a search, not a valuation of any one home. A buyer comparing areas should look at recent comparable sales within the specific neighborhood and price band. See [Austin luxury market trends 2026](/blog/austin-luxury-market-trends-2026) for the submarkets shaping luxury demand.
+
+### Should luxury buyers wait for prices to drop further?
+
+Whether to wait is a personal decision, and the historical data cannot answer it alone. What the data does show is that from 2022 through the latest 12 months, the $2 million-plus median rose 6.0% and the $3 million-plus median rose 1.4%, while price per square foot in those tiers fell 7.4% and 9.1%. Buyers who waited for a luxury decline matching the metro's 16.5% drop have not seen that decline in the median sale price.
+
+Buyers who need a mortgage should also weigh rates. The average 30-year fixed rate was 7.21% as of December 24, 2026, according to [Freddie Mac](https://www.freddiemac.com/pmms). Because nearly half of $2 million-plus buyers paid cash, financed luxury buyers may be negotiating against a pool that is less sensitive to rates.
+
+## Will Austin home prices continue to drop, or go back up?
+
+I am not forecasting prices in this post. The record through November 2026 shows the metro median still easing year over year, by 3.4%, and luxury medians roughly flat to slightly higher. Whether that pattern continues depends on mortgage rates, inventory, job growth, and new construction, none of which can be read with certainty from past sales.
+
+For a forward-looking view, including rate scenarios and how each tier may behave, see my [Austin housing market forecast for 2027](/blog/austin-housing-market-forecast-2027). For the luxury outlook specifically, see the [Austin luxury real estate market forecast](/blog/austin-luxury-real-estate-market-forecast) and the [Austin luxury real estate market outlook](/blog/austin-luxury-real-estate-market-outlook).
+
+Any projection is an assumption about the future, not a result. The figures in this post are historical closed-sale results through November 30, 2026.
+
+## How should you read Austin price headlines?
+
+Read Austin price headlines by checking the geography, the time period, and the price tier. A monthly metro median, a 12-month city median, and a luxury ZIP median can move in different directions in the same season, and all three can be accurate.
+
+First, check whether the figure is a single month or a 12-month period. The metro's November 2026 median of $380,000 was 11.1% below November 2025, while the 12-month median was down 3.4%. Both come from the same data. The monthly figure is more volatile.
+
+Second, check whether the figure covers the City of Austin, Travis County, or the five-county metro. The latest 12-month medians were $565,000 for the city, $495,000 for Travis County, and $420,000 for the metro.
+
+Third, check the price tier. The overall median is dominated by sales under $1 million, which accounted for 28,319 of 31,237 metro closings in the latest 12 months. A headline about the median home does not describe the median luxury sale.
+
+For more detail on how supply and metrics fit together, see [Austin inventory levels explained](/blog/austin-inventory-levels-explained), the [Austin luxury real estate market analysis](/blog/austin-luxury-real-estate-market-analysis), and the [Austin luxury real estate market report](/austin-luxury-real-estate-market-report). For the earlier look at how the top ZIP code diverged from the metro, see [Austin real estate is down, the top ZIP code is up 3.5%](/blog/austin-real-estate-down-top-zip-code-up-3-5-percent).
+
+:::faq
+
+Q: Are Austin home prices still falling?
+A: Yes, at the metro level. The Austin metro median sale price was $420,000 over the 12 months ending November 30, 2026, down 3.4% from a year earlier, according to Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. The City of Austin median fell 1.7%. Luxury did not follow: the $1 million-plus median rose 1.5%, to $1,370,000.
+
+Q: Why are Austin home prices dropping?
+A: Austin home prices are lower mainly because the 2022 peak was unusually high and mortgage rates are much higher now. The average 30-year fixed rate was 7.21% on December 24, 2026, compared with about 5.1% to 5.3% in May 2022, according to Freddie Mac. Higher payments limit many financed buyers, and metro months of inventory rose from 2.50 to 5.12.
+
+Q: Are Austin luxury home prices dropping?
+A: Not by median sale price. From 2022 to the 12 months ending November 30, 2026, the $1 million-plus median rose 1.5%, the $2 million-plus median rose 6.0%, and the $3 million-plus median rose 1.4%. Median price per square foot did fall, by 3.8%, 7.4%, and 9.1%, partly because recently sold luxury homes were larger.
+
+Q: Is the Austin housing market going to crash?
+A: The sales data through November 2026 does not show a crash. The metro median fell 3.4% year over year, while metro closed sales rose 4.7%, to 31,237. Sales at $2 million and up rose 18.5%, to 646. Prices have corrected from the 2022 peak, especially under $1 million, but transaction counts are rising.
+
+Q: Will Austin home prices go up?
+A: Past sales cannot tell us whether Austin home prices will go up. Through November 2026, the metro median was still down 3.4% year over year, while the $1 million-plus median was up 1.5%. Future prices will depend on mortgage rates, inventory, employment, and new construction. This post reports historical results only, not a forecast.
+
+Q: When will the Austin real estate market recover?
+A: There is no set date for an Austin real estate recovery, and recovery means different things by tier. Luxury medians are already near 2022 levels: the $2 million-plus median was $2,650,000 in the latest 12 months, compared with $2,500,000 in 2022. The metro median, at $420,000, remains 16.5% below 2022.
+
+Q: Did the Austin housing market crash?
+A: No. Austin home prices corrected after 2022, but gradually and unevenly. The metro median fell from $503,000 in 2022 to $420,000 over the 12 months ending November 30, 2026, down 16.5%, and remains 33.3% above 2019. Luxury medians at $1 million, $2 million, and $3 million and up are at or above their 2022 levels.
+
+Q: How far are Austin home prices below the 2022 peak?
+A: The Austin metro median is 16.5% below 2022, at $420,000 compared with $503,000. Travis County is 13.2% below, and the City of Austin is 7.4% below. The $1 million-plus median is 1.5% above 2022. Measured from the May 2022 monthly peak of $550,000, the November 2026 metro median of $380,000 is 30.9% lower.
+
+:::
+
+## Sources
+
+- Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. Residential market statistics for the Austin metro (Travis, Williamson, Hays, Bastrop, and Caldwell counties), the City of Austin, Travis County, the metro $1 million-plus segment, and ZIP codes 78746, 78703, 78733, 78738, 78732, 78730, and 78735. Annual figures are calendar years; the latest period is the 12 months ending November 30, 2026.
+
+- Agent Intel (Unlock MLS via MLS Grid), pulled December 30, 2026. Closed residential listings at $2 million and up in the five-county metro, used to calculate $2 million to $3 million, $2 million-plus, and $3 million-plus medians, price per square foot, days on market, sale-to-list ratios, living area, and cash share. Medians for sales under $1 million and for sales of $1 million to $2 million were estimated from closed-sale counts by price.
+
+- [Freddie Mac, Primary Mortgage Market Survey](https://www.freddiemac.com/pmms), 30-year fixed-rate mortgage average of 7.21% as of December 24, 2026, and 6.18% a year earlier; historical weekly data for May 2022.
+
+## Next step
+
+If you are buying or selling a luxury home in Austin and want to know how these tier-level trends apply to a specific property, [schedule a private consultation](/contact). I will compare your home or target property with recent sales in its price tier and ZIP code, including price per square foot, days on market, and the discounts buyers have negotiated.
+
+**About the author:** Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI (TREC #734520-SA), is the founder of Echelon Property Group, advising luxury home buyers and sellers across Austin and Central Texas.
+
+**Brokerage:** Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd STE 102, Austin, TX 78746 | Taylor Sherwood TREC #734520-SA | Broker TREC #440298-BB | (512) 661-3843 | taylor@echelonpropertygroup.com`,
+  },
   {
     id: "living-in-fredericksburg-tx",
     title: "Living in Fredericksburg TX: 2026 Luxury Second-Home Guide",
@@ -7495,7 +7845,9 @@ If you are still deciding whether to own at all, my [rent vs buy in Austin cost 
     relatedPostIds: ["austin-housing-market-forecast-2027", "how-to-buy-home-austin-buyers-market-2026", "cost-of-living-in-austin", "seller-paid-rate-buydown-austin", "austin-home-prices-by-zip-code"],
     image: blogBuyAustinHero.url,
     heroImage: blogBuyAustinHero.url,
-    content: `Is it a good time to buy a house in Austin? It is a better time to negotiate than to rush, and a harder time to afford. City of Austin homes closed 3.07% below asking at a $566,500 median with 4.98 months of supply (Agent Intel, 12 months to November 30, 2026), while [Freddie Mac](https://www.freddiemac.com/pmms) reports a 7.21% 30-year rate.
+    content: `For a detailed comparison of 2022 and current metro and luxury prices, see [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
+Is it a good time to buy a house in Austin? It is a better time to negotiate than to rush, and a harder time to afford. City of Austin homes closed 3.07% below asking at a $566,500 median with 4.98 months of supply (Agent Intel, 12 months to November 30, 2026), while [Freddie Mac](https://www.freddiemac.com/pmms) reports a 7.21% 30-year rate.
 
 This article is general information, not financial, tax, insurance, or legal advice. I am a REALTOR®, not a lender, financial advisor, insurance agent, or attorney. I keep three things apart on purpose: what the data shows, what the forecasters say, and my own view, which I label as opinion and assumptions. Nothing here guarantees that prices or rates will rise or fall. Confirm any decision with a licensed lender, tax professional, insurance agent, and attorney, and confirm current contract forms at [trec.texas.gov](https://www.trec.texas.gov/agency-information/contracts).
 
@@ -10185,7 +10537,9 @@ Echelon Property Group brokered by Engel & Völkers Austin, 3700 Bee Caves Rd ST
     relatedPostIds: ["how-long-to-sell-house-austin", "austin-housing-market-forecast-2027", "how-to-buy-home-austin-buyers-market-2026", "living-in-westlake-hills-austin", "seller-paid-rate-buydown-austin"],
     image: blogAustinCompetitiveHero.url,
     heroImage: blogAustinCompetitiveHero.url,
-    content: `**Short answer:** Austin is moderately competitive. In the City of Austin, homes sold in a median of 43 days and closed an average of 3.06% below list over the 12 months ending October 31, 2026, with 4.94 months of inventory versus a [six to 6.5 month balanced benchmark](https://trerc.tamu.edu/wp-content/uploads/files/PDFs/Articles/1897.pdf), per Agent Intel (Unlock MLS via MLS Grid), pulled November 25, 2026.
+    content: `For the December 30, 2026 price-tier comparison behind these negotiating conditions, see [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
+**Short answer:** Austin is moderately competitive. In the City of Austin, homes sold in a median of 43 days and closed an average of 3.06% below list over the 12 months ending October 31, 2026, with 4.94 months of inventory versus a [six to 6.5 month balanced benchmark](https://trerc.tamu.edu/wp-content/uploads/files/PDFs/Articles/1897.pdf), per Agent Intel (Unlock MLS via MLS Grid), pulled November 25, 2026.
 
 For taxes, weather, jobs and daily life beyond the numbers, read my guide to [living in Austin, TX](/blog/living-in-austin-tx).
 
@@ -13450,7 +13804,9 @@ A: A recast applies a lump sum to principal and re-amortizes the remaining balan
     imageAlt: "Golden hour over the tree-covered hills of West Austin with Lady Bird Lake and the downtown skyline beyond",
     relatedPostIds: ["most-expensive-neighborhoods-in-austin", "austin-housing-market-forecast-2027", "best-time-to-sell-a-house-austin", "eanes-isd-premium"],
     extraSchema: [{"@context": "https://schema.org", "@type": "Dataset", "@id": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code#dataset", "name": "Austin Home Prices by ZIP Code, Trailing 12 Months Through September 30, 2026", "description": "Median sale price, median price per square foot, median days on market, months of inventory, sale-to-list ratio and one-year change for 72 ZIP codes in the Austin-Round Rock metro, all residential property types, October 1, 2025 through September 30, 2026.", "url": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code", "creator": {"@type": "Organization", "name": "Echelon Property Group", "url": "https://www.echelonpropertygroup.com"}, "temporalCoverage": "2025-10-01/2026-09-30", "spatialCoverage": {"@type": "Place", "name": "Austin-Round Rock, Texas metropolitan area"}, "dateModified": "2026-10-16", "isBasedOn": ["Unlock MLS via MLS Grid", "Agent Intel housing dataset"], "variableMeasured": ["median sale price", "median price per square foot", "median days on market", "months of inventory", "sale-to-list ratio", "one-year change in median sale price", "listing success rate"], "keywords": ["Austin home prices by ZIP code", "Austin median home price 2026", "most expensive ZIP code in Austin", "Austin price per square foot by ZIP"], "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code#download"}}, {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://www.echelonpropertygroup.com/blog/austin-home-prices-by-zip-code", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".quick-answer", ".key-facts"]}, "mentions": [{"@type": "Place", "name": "78746 Westlake Hills"}, {"@type": "Place", "name": "78703 Tarrytown"}, {"@type": "Place", "name": "78701 Downtown Austin"}, {"@type": "Place", "name": "78704 South Austin"}, {"@type": "Place", "name": "78738 Bee Cave"}, {"@type": "Place", "name": "78739 Circle C Ranch"}]}],
-    content: `Median price, price per square foot, days on market and months of inventory for 72 ZIPs, trailing twelve months through September 30, 2026
+    content: `For the December 30, 2026 comparison of metro, city and luxury price tiers, see [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
+Median price, price per square foot, days on market and months of inventory for 72 ZIPs, trailing twelve months through September 30, 2026
 
 A purchase price is only part of the budget. My [cost of living in Austin guide](/blog/cost-of-living-in-austin) compares housing, property taxes, utilities, and transportation, with a worked ownership example.
 
@@ -14783,7 +15139,9 @@ A: A reservation is required every day of the week and is currently available th
     image: blogAustinHousingForecast2027,
     heroImage: blogAustinHousingForecast2027,
     imageAlt: "New homes at framing stage with ZIP System sheathing and a CAT skid steer on site",
-    content: `[Latest data: U.S. home sales hit a 2010 low; here's how Austin compares](/blog/home-sales-2010-low-austin-housing-market).
+    content: `For the December 30, 2026 closed-sale comparison across metro and luxury price tiers, see [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
+[Latest data: U.S. home sales hit a 2010 low; here's how Austin compares](/blog/home-sales-2010-low-austin-housing-market).
 
 For a December 3, 2026 snapshot and the practical buying decision, see [is it a good time to buy a house in Austin?](/blog/is-it-a-good-time-to-buy-a-house-in-austin). It separates current data from forecasts and payment assumptions.
 
@@ -24135,6 +24493,8 @@ A: Overpricing in hopes of "testing the market." In a thin luxury buyer pool, an
     image: blogAustinTopZipUp,
     heroImage: blogAustinTopZipUp,
     content: `# Austin Real Estate Is Down. The Top Zip Code Is Up 3.5%. Here's Why.
+For the updated December 30, 2026 comparison across metro and luxury price tiers, see [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
 
 Every market story written about [Austin](/moving-to-austin-texas) in the last two years has been some version of the same headline. Prices are falling, the boom is over, the correction has arrived.
 

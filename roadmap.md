@@ -321,3 +321,8 @@
 - [x] Complete desktop and phone contrast scans of the public route sample and resolve Search dark-label conflicts.
 - [x] Strengthen photo text protection and faint shared market labels identified by the phone scan.
 - [x] Verify final desktop/phone presentation and typecheck; 22 focused contrast checks pass, with the phone Insights opening label kept below the header.
+
+# Austin home price analysis
+- [x] Add supplied article and skyline cover with seven tables, eight FAQs, dated sources and the Greater Austin market slider.
+- [x] Add five related article backlinks, West Lake Hills and Tarrytown community backlinks, and the assistant catalog entry.
+- [x] Refresh the sitemap and verify desktop/phone rendering, metadata, FAQs, tables, cover, Insights navigation and backlinks. Supplied figures and sources retained, not independently reverified.

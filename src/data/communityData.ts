@@ -66,7 +66,9 @@ export const communityPages: CommunityData[] = [
     priceRange: formatNeighborhoodMedian("westlake-hills"),
     image: westlakeHillsImg,
     heroImage: westlakeHillsHeroImg,
-    overview: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+    overview: `For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
+For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 
 For a South Florida move, our [Austin vs Miami relocation comparison](/blog/austin-vs-miami) puts West Lake Hills prices alongside Miami enclaves and explains the tax and insurance differences.
 
@@ -273,7 +275,9 @@ The combination of country club amenities, top schools, and proximity to Austin'
     metaDescription: "Find luxury homes for sale in Tarrytown Austin. Tree-lined streets, walkable to downtown, and classic Austin charm.",
     priceRange: formatNeighborhoodMedian("tarrytown"),
     image: tarrytownImg,
-    overview: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+    overview: `For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+
+For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 
 Moving from Nashville? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) sets Tarrytown beside Forest Hills and Green Hills, with dated sale prices and property tax comparisons.
 

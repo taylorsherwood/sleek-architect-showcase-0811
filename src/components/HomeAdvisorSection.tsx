@@ -105,7 +105,7 @@ const AdvisorSection = () => (
                   e.currentTarget.style.color = "hsl(var(--gold))";
                 }}
               >
-                WORK WITH ME
+                MEET THE TEAM
               </Link>
               <Link to="/past-transactions"
                 className="relative inline-flex items-center text-muted-foreground hover:text-gold transition-colors duration-[450ms] group/link"

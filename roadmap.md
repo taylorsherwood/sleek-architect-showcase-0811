@@ -330,3 +330,8 @@
 # Team access for buyer tours
 - [x] Add a tours-only role and an admin Team Access screen so a team member can build buyer tours without full admin access.
 - [x] Add Heather as a tours-only team member and verify she can sign in, build tours, and is blocked from everything else.
+
+# Advisor-branded buyer tours
+- [ ] Give tours-only staff a profile screen for their name, contact details, social links, and headshot.
+- [ ] Keep the existing buyer-tour layout and Echelon Property Group branding while using the assigned advisor throughout the page and sharing preview.
+- [ ] Verify Heather's profile, a new advisor-branded tour, and Taylor's existing tours on desktop and phone.

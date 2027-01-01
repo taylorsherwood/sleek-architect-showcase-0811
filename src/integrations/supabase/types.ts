@@ -759,6 +759,46 @@ export type Database = {
           },
         ]
       }
+      tour_agent_profiles: {
+        Row: {
+          created_at: string
+          email: string
+          full_name: string
+          headshot_url: string | null
+          instagram_url: string | null
+          linkedin_url: string | null
+          phone: string | null
+          title: string | null
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          email: string
+          full_name: string
+          headshot_url?: string | null
+          instagram_url?: string | null
+          linkedin_url?: string | null
+          phone?: string | null
+          title?: string | null
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          full_name?: string
+          headshot_url?: string | null
+          instagram_url?: string | null
+          linkedin_url?: string | null
+          phone?: string | null
+          title?: string | null
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       tour_feedback: {
         Row: {
           comment: string | null
@@ -882,6 +922,7 @@ export type Database = {
       }
       tours: {
         Row: {
+          agent_id: string | null
           archived: boolean
           area: string | null
           buyer_name: string
@@ -898,6 +939,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          agent_id?: string | null
           archived?: boolean
           area?: string | null
           buyer_name: string
@@ -913,6 +955,7 @@ export type Database = {
           updated_at?: string
         }
         Update: {
+          agent_id?: string | null
           archived?: boolean
           area?: string | null
           buyer_name?: string
@@ -927,7 +970,15 @@ export type Database = {
           tour_date?: string | null
           updated_at?: string
         }
-        Relationships: []
+        Relationships: [
+          {
+            foreignKeyName: "tours_agent_id_fkey"
+            columns: ["agent_id"]
+            isOneToOne: false
+            referencedRelation: "tour_agent_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
       }
       user_roles: {
         Row: {

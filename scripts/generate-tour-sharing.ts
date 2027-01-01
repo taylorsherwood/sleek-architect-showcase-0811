@@ -39,14 +39,14 @@ async function main() {
   if (!cloud || !key) throw new Error("Tour sharing requires the existing public Cloud configuration");
   const url = new URL(`${cloud}/rest/v1/tours`);
   // Use public access and select only sharing fields; never fetch buyer names or notes.
-  url.search = new URLSearchParams({ select: "id,slug,status,archived,tour_stops(id,display_order,photo_url)", status: "eq.published", archived: "eq.false", order: "id.asc", limit: String(MAX_TOUR_PAGES + 1) }).toString();
+  url.search = new URLSearchParams({ select: "id,slug,status,archived,agent_id,tour_stops(id,display_order,photo_url),tour_agent_profiles(full_name,headshot_url)", status: "eq.published", archived: "eq.false", order: "id.asc", limit: String(MAX_TOUR_PAGES + 1) }).toString();
   const response = await fetch(url, { headers: { apikey: key }, signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error(`Tour sharing query failed (${response.status})`);
   const tours = await response.json() as ShareTour[];
   if (tours.length > MAX_TOUR_PAGES) throw new Error(`Tour sharing exceeds ${MAX_TOUR_PAGES} published tours; archive unused tours before publishing`);
   const dist = path.resolve(process.env.TOUR_SHARE_OUT || "dist");
   const template = await readFile(path.join(dist, "index.html"), "utf8");
-  let advisor: Buffer | null = null;
+  const advisorCache = new Map<string, Buffer>();
   const fontDirectory = await mkdtemp(path.join(tmpdir(), "tour-share-fonts-"));
   let fonts: { head: string; text: string } | undefined;
   try {
@@ -56,13 +56,18 @@ async function main() {
     await mkdir(directory, { recursive: true });
     const photo = firstTourPhoto(tour.tour_stops);
     if (photo) {
-      advisor ??= await readAsset(portrait.url);
+      const advisorUrl = tour.tour_agent_profiles?.headshot_url || portrait.url;
+      let advisor = advisorCache.get(advisorUrl);
+      if (!advisor) {
+        advisor = await readAsset(advisorUrl);
+        advisorCache.set(advisorUrl, advisor);
+      }
       if (!fonts) {
         fonts = { head: path.join(fontDirectory, "head.ttf"), text: path.join(fontDirectory, "text.ttf") };
         await writeFile(fonts.head, unwrapWoff(await readAsset(headFont.url, false)));
         await writeFile(fonts.text, unwrapWoff(await readAsset(textFont.url, false)));
       }
-      const image = await composeTourShareImage(await readAsset(photo), advisor, tour.tour_stops.length, fonts);
+      const image = await composeTourShareImage(await readAsset(photo), advisor, tour.tour_stops.length, fonts, tour.tour_agent_profiles?.full_name || "Taylor Sherwood");
       await writeFile(path.join(directory, "share.jpg"), image);
     }
     await writeFile(path.join(directory, "index.html"), tourShareHtml(template, tour, !!photo));

@@ -1,6 +1,6 @@
 import sharp from "sharp";
 import { inflateSync } from "node:zlib";
-import { homeCount } from "../../src/lib/tourSharing";
+import { escapeHtml, homeCount } from "../../src/lib/tourSharing";
 
 /** Fontconfig needs SFNT, so unwrap the existing WOFF assets without changing their glyphs. */
 export function unwrapWoff(woff: Buffer): Buffer {
@@ -29,7 +29,7 @@ export function unwrapWoff(woff: Buffer): Buffer {
 }
 
 /** Deterministic composition: never regenerate or alter the supplied property or advisor photography. */
-export async function composeTourShareImage(photo: Buffer, portrait: Buffer, count: number, fonts?: { head: string; text: string }): Promise<Buffer> {
+export async function composeTourShareImage(photo: Buffer, portrait: Buffer, count: number, fonts?: { head: string; text: string }, advisorName = "Taylor Sherwood"): Promise<Buffer> {
   const house = await sharp(photo).rotate().resize(1200, 392, { fit: "cover" }).toBuffer();
   const avatar = await sharp(portrait).rotate().resize(132, 132, { fit: "cover" })
     .composite([{ input: Buffer.from('<svg width="132" height="132"><circle cx="66" cy="66" r="66" fill="white"/></svg>'), blend: "dest-in" }]).png().toBuffer();
@@ -39,7 +39,7 @@ export async function composeTourShareImage(photo: Buffer, portrait: Buffer, cou
     <rect y="627" width="1200" height="3" fill="#E60000"/>
   </svg>`);
   const labels = [
-    { text: "Taylor Sherwood", size: 27, top: 421, left: 210, face: "text" },
+    { text: escapeHtml(advisorName), size: 27, top: 421, left: 210, face: "text" },
     { text: `Echelon Property Group · ${homeCount(count)}`, size: 21, top: 462, left: 210, face: "text" },
     { text: "Your home tour with Echelon Property Group", size: 34, top: 521, left: 42, face: "head" },
     { text: "www.echelonpropertygroup.com", size: 20, top: 577, left: 42, face: "text" },

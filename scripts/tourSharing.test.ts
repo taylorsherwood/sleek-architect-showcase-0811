@@ -29,6 +29,11 @@ test("sharing metadata is branded, self-referencing, noindex and excludes buyer 
   expect(html.match(/property="og:image"/g)).toHaveLength(1);
   expect(html).toContain('/assets/app.js');
 });
+test("sharing metadata uses the tour advisor", () => {
+  const html = tourShareHtml('<head></head><body></body>', { ...tour, tour_agent_profiles: { full_name: "Heather Rupert", headshot_url: null } }, true);
+  expect(html).toContain("selected by Heather Rupert");
+  expect(html).toContain("First tour property with Heather Rupert");
+});
 test("a missing first photo never falls back to the general site sharing image", () => {
   expect(tourShareHtml('<head></head><body></body>', tour, false)).not.toContain('property="og:image"');
   expect(homeCount(1)).toBe("1 home");

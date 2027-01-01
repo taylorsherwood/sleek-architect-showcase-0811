@@ -38,12 +38,16 @@ const AdminTours = () => {
       setCreateError("Enter a buyer name of 1 to 200 characters.");
       return;
     }
+    if (!user) {
+      setCreateError("Sign in again before creating a tour.");
+      return;
+    }
     setSubmitting(true);
     setCreateError("");
     const slug = await uniqueSlug(buyerName);
     const { data, error } = await supabase
       .from("tours")
-      .insert({ buyer_name: buyerName.trim(), slug })
+      .insert({ buyer_name: buyerName.trim(), slug, agent_id: user.id })
       .select("*")
       .single();
 
@@ -59,7 +63,7 @@ const AdminTours = () => {
     try {
       const { data: stops, error } = await supabase.from("tour_stops").select("*").eq("tour_id", tour.id).order("display_order");
       if (error) throw error;
-      await duplicateBuyerTour(tour, (stops || []) as TourStop[]);
+      await duplicateBuyerTour(tour, (stops || []) as TourStop[], user?.id);
       load();
     } catch { window.alert("Could not duplicate this tour and its properties. Please try again."); }
   };
@@ -115,7 +119,13 @@ const AdminTours = () => {
               <p className="text-minimal text-[#666666] mb-2 tracking-[0.2em]">ECHELON PROPERTY GROUP · ADMIN</p>
               <h1 className="text-4xl font-display font-normal text-architectural">Buyer Tours</h1>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <Link
+                to="/admin/tour-profile"
+                className="text-minimal border border-foreground px-5 py-3 hover:bg-foreground hover:text-background transition-colors"
+              >
+                YOUR PROFILE
+              </Link>
               <button
                 onClick={() => setCreating(true)}
                 className="text-minimal border border-foreground bg-foreground text-background px-5 py-3 hover:bg-background hover:text-foreground transition-colors"

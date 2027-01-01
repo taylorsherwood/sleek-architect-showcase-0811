@@ -78,6 +78,7 @@ const AdminLogin = lazy(chunkRetry(() => import("@/pages/admin/AdminLogin")));
 const AdminDashboard = lazy(chunkRetry(() => import("@/pages/admin/AdminDashboard")));
 const AdminCommunityEditor = lazy(chunkRetry(() => import("@/pages/admin/AdminCommunityEditor")));
 const AdminTours = lazy(chunkRetry(() => import("@/pages/admin/AdminTours")));
+const AdminTourProfile = lazy(chunkRetry(() => import("@/pages/admin/AdminTourProfile")));
 const AdminTourEditor = lazy(chunkRetry(() => import("@/pages/admin/AdminTourEditor")));
 const AdminQuestionnaires = lazy(chunkRetry(() => import("@/pages/admin/AdminQuestionnaires")));
 const AdminTeam = lazy(chunkRetry(() => import("@/pages/admin/AdminTeam")));
@@ -220,6 +221,7 @@ const AppRoutes = () => {
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/admin/communities/:slug" element={<AdminCommunityEditor />} />
           <Route path="/admin/tours" element={<AdminTours />} />
+          <Route path="/admin/tour-profile" element={<AdminTourProfile />} />
           <Route path="/admin/tours/:id" element={<AdminTourEditor />} />
           <Route path="/admin/questionnaires" element={<AdminQuestionnaires />} />
           <Route path="/admin/team" element={<AdminTeam />} />

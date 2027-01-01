@@ -7,6 +7,7 @@ import TourDatePicker from "@/components/admin/TourDatePicker";
 import TourSharePreview from "@/components/admin/TourSharePreview";
 import TourItinerary from "@/components/tours/TourItinerary";
 import { tourShareUrl } from "@/lib/tourSharing";
+import { type TourAgent } from "@/lib/tourAgent";
 import { SHOWING_TIMES, sortShowingStops } from "@/lib/tourSchedule";
 import { ArrowUp, ArrowDown, GripVertical, ImagePlus, Star } from "lucide-react";
 import { summarizeTourFeedback, formatStarAverage, feedbackTimeLabel } from "@/lib/tourFeedback";
@@ -111,6 +112,7 @@ const AdminTourEditor = () => {
   const { user, canManageTours, loading, signOut } = useAuth();
 
   const [tour, setTour] = useState<Tour | null>(null);
+  const [agent, setAgent] = useState<TourAgent | null>(null);
   const [stops, setStops] = useState<TourStop[]>([]);
   const [feedback, setFeedback] = useState<TourFeedback[]>([]);
   const [ready, setReady] = useState(false);
@@ -135,6 +137,7 @@ const AdminTourEditor = () => {
     if (!id || !canManageTours) return;
     setReady(false);
     setMissing(false);
+    setAgent(null);
 
     (async () => {
       const { data: tourRow } = await supabase.from("tours").select("*").eq("id", id).maybeSingle();
@@ -145,6 +148,13 @@ const AdminTourEditor = () => {
 
       tourRef.current = tourRow as Tour;
       setTour(tourRow as Tour);
+
+      if (tourRow.agent_id) {
+        const { data: agentRow } = await supabase.from("tour_agent_profiles")
+          .select("user_id,full_name,title,email,phone,headshot_url,instagram_url,linkedin_url")
+          .eq("user_id", tourRow.agent_id).maybeSingle();
+        setAgent((agentRow as TourAgent | null) ?? null);
+      }
 
       const { data: stopRows } = await supabase
         .from("tour_stops")
@@ -312,7 +322,7 @@ const AdminTourEditor = () => {
   const duplicate = async () => {
     if (!tourRef.current || duplicating) return;
     setDuplicating(true);
-    try { const copy = await duplicateBuyerTour(tourRef.current, stopsRef.current); navigate(`/admin/tours/${copy.id}`); }
+    try { const copy = await duplicateBuyerTour(tourRef.current, stopsRef.current, user?.id); navigate(`/admin/tours/${copy.id}`); }
     catch { setSaveError("The tour could not be duplicated. Please try again."); }
     finally { setDuplicating(false); }
   };
@@ -416,7 +426,7 @@ const AdminTourEditor = () => {
               </ol>
             </>}
           </section>
-          <TourSharePreview photo={stops[0]?.photo_url || null} count={stops.length} />
+          <TourSharePreview photo={stops[0]?.photo_url || null} count={stops.length} agent={agent} />
           <section className="border-y border-border bg-white py-7 mb-10">
             <h2 className="text-2xl font-display mb-5">Tour details</h2>
             <div className="grid gap-5 md:grid-cols-2">
@@ -661,7 +671,7 @@ const AdminTourEditor = () => {
 
           </div>
           <aside className={`${previewOpen ? "order-first block" : "hidden"} min-w-0 lg:order-last lg:block`} aria-label="Live buyer preview">
-            <div className="lg:sticky lg:top-24"><h2 className="mb-2 font-display text-2xl">Live buyer preview</h2><p className="mb-4 text-xs text-muted-foreground">Changes appear as you edit. Buyer feedback is disabled here.</p><div className="max-h-[70vh] overflow-y-auto rounded-xl border border-border bg-background"><TourItinerary key={tour.id} tour={tour} stops={stops} preview routingRevision={routingRevision} /></div></div>
+            <div className="lg:sticky lg:top-24"><h2 className="mb-2 font-display text-2xl">Live buyer preview</h2><p className="mb-4 text-xs text-muted-foreground">Changes appear as you edit. Buyer feedback is disabled here.</p><div className="max-h-[70vh] overflow-y-auto rounded-xl border border-border bg-background"><TourItinerary key={tour.id} tour={tour} stops={stops} agent={agent} preview routingRevision={routingRevision} /></div></div>
           </aside>
           </div>
         </div>

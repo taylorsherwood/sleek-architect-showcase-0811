@@ -120,6 +120,13 @@
       "when": 1798762929674,
       "tag": "0016_let_people_see_their_own_roles",
       "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1798763348873,
+      "tag": "0017_add_tour_advisor_profiles",
+      "breakpoints": true
     }
   ]
 }

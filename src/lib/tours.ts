@@ -5,6 +5,7 @@ export type TourStatus = "draft" | "published";
 
 export interface Tour {
   id: string;
+  agent_id: string | null;
   slug: string;
   buyer_name: string;
   tour_date: string | null;
@@ -79,9 +80,9 @@ export const uniqueSlug = async (base: string): Promise<string> => {
 export const formatPrice = (value: number | null): string =>
   value == null ? "" : `$${Math.round(value).toLocaleString("en-US")}`;
 
-export async function duplicateBuyerTour(tour: Tour, stops: TourStop[]): Promise<Tour> {
+export async function duplicateBuyerTour(tour: Tour, stops: TourStop[], agentId?: string | null): Promise<Tour> {
   const slug = await uniqueSlug(`${tour.slug}-copy`);
-  const { data: copy, error } = await supabase.from("tours").insert({ ...tourCopyDetails(tour), slug }).select("*").single();
+  const { data: copy, error } = await supabase.from("tours").insert({ ...tourCopyDetails(tour, agentId ?? tour.agent_id), slug }).select("*").single();
   if (error || !copy) throw error || new Error("Could not duplicate tour");
   if (stops.length) {
     const { error: stopError } = await supabase.from("tour_stops").insert(tourStopCopies(stops, copy.id));

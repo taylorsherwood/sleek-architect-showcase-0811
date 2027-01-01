@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { Star, Phone, MessageSquare, Route, ArrowUpRight, Check, Car } from "lucide-react";
+import { Star, Phone, MessageSquare, Route, ArrowUpRight, Check, Car, Mail } from "lucide-react";
 import TourStopsMap from "@/components/TourStopsMap";
 import TourContactFooter from "./TourContactFooter";
 import { supabase } from "@/integrations/supabase/client";
-import { AGENT_PHONE, directionsUrl, formatPrice, formatTourDate, routeUrl, type Tour, type TourStop } from "@/lib/tours";
+import { directionsUrl, formatPrice, formatTourDate, routeUrl, type Tour, type TourStop } from "@/lib/tours";
+import { DEFAULT_TOUR_AGENT, agentFirstName, agentPhoneHref, tourAgentName, type TourAgent } from "@/lib/tourAgent";
 import { numberedMapStops, streetName, driveLabel, formatTourStopFacts } from "@/lib/tourPresentation";
 import taylorPortrait from "@/assets/sell-taylor-portrait.webp.asset.json";
 import "./tour-itinerary.css";
@@ -23,7 +24,13 @@ const visitorToken = () => {
 };
 export interface TourRouting { stops: { id: string; lat: number; lng: number }[]; geometry: { type: "LineString"; coordinates: number[][] } | null; drives: { from: string; to: string; seconds: number }[]; unlocated?: number }
 
-export default function TourItinerary({ tour, stops, preview = false, routingRevision = 0 }: { tour: Tour; stops: TourStop[]; preview?: boolean; routingRevision?: number }) {
+export default function TourItinerary({ tour, stops, agent, preview = false, routingRevision = 0 }: { tour: Tour; stops: TourStop[]; agent?: TourAgent | null; preview?: boolean; routingRevision?: number }) {
+  const advisor = agent ?? DEFAULT_TOUR_AGENT;
+  const advisorName = tourAgentName(agent);
+  const advisorFirstName = agentFirstName(advisorName);
+  const advisorPortrait = agent ? agent.headshot_url : taylorPortrait.url;
+  const advisorPhone = advisor.phone?.trim() || "";
+  const advisorPhoneHref = agentPhoneHref(advisorPhone);
   const [selectedId, setSelectedId] = useState(stops[0]?.id || "");
   const [ratings, setRatings] = useState<Record<string, number>>({});
   const [comments, setComments] = useState<Record<string, string>>({});
@@ -110,7 +117,7 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
       </div>
     </section>
     <div className="tour-content">
-      <section className="tour-intro"><img src={taylorPortrait.url} alt="Taylor Sherwood" /><div><p className="tour-eyebrow">A note from Taylor</p><p>{tour.intro_message || "Your homes, in showing order. I’m here for questions along the way."}</p><span>Taylor Sherwood · Echelon Property Group</span></div></section>
+      <section className="tour-intro">{advisorPortrait ? <img src={advisorPortrait} alt={advisorName} /> : <div className="tour-agent-initials" aria-hidden="true">{advisorFirstName.charAt(0)}</div>}<div><p className="tour-eyebrow">A note from {advisorFirstName}</p><p>{tour.intro_message || "Your homes, in showing order. I’m here for questions along the way."}</p><span>{advisorName} · Echelon Property Group</span></div></section>
       {stops.length > 0 && <section className="tour-day" aria-label="Day at a glance"><div className="tour-section-title"><h2>Day at a glance</h2><span>{tour.start_time || "Your showing itinerary"}</span></div>
         <div className="tour-timeline">{stops.map((stop,index) => <button key={stop.id} onClick={() => jump(stop.id)} aria-label={`Jump to stop ${index + 1}: ${streetName(stop.address)}`} aria-pressed={selectedId === stop.id}><span className="tour-stop-number">{index + 1}</span><span><strong>{stop.arrival_time || "Time to be confirmed"}</strong><span>{streetName(stop.address) || "Property details to come"}</span></span></button>)}</div>
       </section>}
@@ -128,14 +135,14 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
               {(stop.showing_date || tour.tour_date) && <p className="tour-stop-date">{formatTourDate(stop.showing_date || tour.tour_date)}</p>}
               <div className="tour-spec-row">{specs.map(spec => <span key={spec}>{spec}</span>)}</div>
               {stop.mls_number && <p className="tour-mls">MLS {stop.mls_number}</p>}
-              {stop.buyer_note && <div className="tour-personal-note"><p className="tour-eyebrow">Why I included it</p><p>{stop.buyer_note}</p><span>— Taylor</span></div>}
+              {stop.buyer_note && <div className="tour-personal-note"><p className="tour-eyebrow">Why I included it</p><p>{stop.buyer_note}</p><span>— {advisorFirstName}</span></div>}
               <a href={directionsUrl(stop.address)} target="_blank" rel="noopener noreferrer" className="tour-button tour-directions">Get directions <ArrowUpRight size={16} /></a>
               <div className="tour-feedback">
                 <p className="tour-eyebrow" id={`${preview ? "preview-" : ""}rating-label-${stop.id}`}>How would you rate this home?</p>
                 <div className="tour-stars" role="group" aria-labelledby={`${preview ? "preview-" : ""}rating-label-${stop.id}`}>
                   {[1,2,3,4,5].map(value => <button key={value} type="button" disabled={preview} aria-pressed={ratings[stop.id] === value} aria-label={`Rate stop ${index + 1} ${value} ${value === 1 ? "star" : "stars"}`} className={(ratings[stop.id] || 0) >= value ? "is-on" : ""} onClick={event => { event.stopPropagation(); rate(stop.id, value); }}><Star size={26} strokeWidth={1.25} fill={(ratings[stop.id] || 0) >= value ? "currentColor" : "none"} /></button>)}
                 </div>
-                <textarea aria-label={`Comment on stop ${index + 1}`} placeholder="Optional: what stood out? Add a note for Taylor." maxLength={500} rows={2} disabled={preview} value={comments[stop.id] || ""} onChange={e => writeComment(stop.id, e.target.value)} onBlur={() => finishComment(stop.id)} />
+                <textarea aria-label={`Comment on stop ${index + 1}`} placeholder={`Optional: what stood out? Add a note for ${advisorFirstName}.`} maxLength={500} rows={2} disabled={preview} value={comments[stop.id] || ""} onChange={e => writeComment(stop.id, e.target.value)} onBlur={() => finishComment(stop.id)} />
                 <p className="tour-feedback-status" aria-live="polite">
                   {preview ? "Feedback is disabled in preview"
                     : status[stop.id] === "error" ? <span role="alert">Your feedback could not be saved. Please try again.</span>
@@ -151,7 +158,7 @@ export default function TourItinerary({ tour, stops, preview = false, routingRev
         {!stops.length && <p className="tour-empty">Homes will appear here once added to your itinerary.</p>}
       </section>
     </div>
-    <TourContactFooter />
-    {!preview && <nav className="tour-mobile-actions" aria-label="Tour quick actions"><a href={`tel:${AGENT_PHONE}`}><Phone size={18} /><span>Call Taylor</span></a><a href={`sms:${AGENT_PHONE}`}><MessageSquare size={18} /><span>Text Taylor</span></a><a href={routeUrl(stops, tour.start_location)} target="_blank" rel="noopener noreferrer"><Route size={18} /><span>Full route in Maps</span></a></nav>}
+    <TourContactFooter agent={agent} />
+    {!preview && <nav className={`tour-mobile-actions${advisorPhoneHref ? "" : " is-email-only"}`} aria-label="Tour quick actions">{advisorPhoneHref ? <><a href={`tel:${advisorPhoneHref}`}><Phone size={18} /><span>Call {advisorFirstName}</span></a><a href={`sms:${advisorPhoneHref}`}><MessageSquare size={18} /><span>Text {advisorFirstName}</span></a></> : <a href={`mailto:${advisor.email}`}><Mail size={18} /><span>Email {advisorFirstName}</span></a>}<a href={routeUrl(stops, tour.start_location)} target="_blank" rel="noopener noreferrer"><Route size={18} /><span>Full route in Maps</span></a></nav>}
   </div>;
 }

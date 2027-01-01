@@ -117,3 +117,10 @@
  .tour-itinerary .tour-mobile-actions { display:grid;grid-template-columns:1fr 1fr 1.25fr;position:fixed;z-index:45;bottom:0;left:0;right:0;background:hsl(var(--primary));color:hsl(var(--primary-foreground));border-top:1px solid hsl(var(--primary-foreground) / .25);padding-bottom:env(safe-area-inset-bottom,0px); }
  .tour-itinerary .tour-mobile-actions a { display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;min-height:66px;font-size:10px;color:hsl(var(--primary-foreground)) !important; }
 }
+.tour-agent-initials { width:64px;height:64px;border-radius:50%;display:grid;place-items:center;flex-shrink:0;background:hsl(var(--primary));color:hsl(var(--primary-foreground));font-family:"Engel Voelkers Head",serif;font-size:24px; }
+.tour-contact-portrait-empty { width:100%;aspect-ratio:4/5;display:grid;place-items:center;background:hsl(var(--tour-muted));color:hsl(var(--primary-foreground));font-family:"Engel Voelkers Head",serif;font-size:42px; }
+.tour-itinerary .tour-mobile-actions.is-email-only { grid-template-columns:1fr 1.25fr; }
+@media(max-width:640px) {
+ .tour-agent-initials { width:50px;height:50px;font-size:20px; }
+ .tour-contact-portrait-empty { max-width:210px; }
+}

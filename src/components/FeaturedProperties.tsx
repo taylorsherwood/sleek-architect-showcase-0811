@@ -28,7 +28,7 @@ const properties: {
     baths: 0,
     sqft: "",
     link: "https://4314gillis.com",
-    badge: "Under Contract",
+    badge: "Sold",
     subtitle: "4314 Gillis Street, Austin 78745. 24-unit multifamily.",
   },
   {

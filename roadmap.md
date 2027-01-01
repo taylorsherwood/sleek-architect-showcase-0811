@@ -326,3 +326,7 @@
 - [x] Add supplied article and skyline cover with seven tables, eight FAQs, dated sources and the Greater Austin market slider.
 - [x] Add five related article backlinks, West Lake Hills and Tarrytown community backlinks, and the assistant catalog entry.
 - [x] Refresh the sitemap and verify desktop/phone rendering, metadata, FAQs, tables, cover, Insights navigation and backlinks. Supplied figures and sources retained, not independently reverified.
+
+# Team access for buyer tours
+- [x] Add a tours-only role and an admin Team Access screen so a team member can build buyer tours without full admin access.
+- [x] Add Heather as a tours-only team member and verify she can sign in, build tours, and is blocked from everything else.

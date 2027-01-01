@@ -342,5 +342,5 @@
 - [x] Refresh the sitemap and verify desktop/phone rendering, metadata, eight complete tables, eight FAQs and schema, cover, Insights navigation and all eight backlinks. Supplied figures retained, not independently reverified.
 
 # Team access and tour profile fixes
-- [ ] Allow removal of tours-only members while preserving self-removal and last-admin protections.
-- [ ] Create a tour profile during team invitation and verify immediate tour creation and duplication.
+- [x] Allow removal of tours-only members while preserving self-removal and last-admin protections.
+- [x] Create a tour profile during team invitation and verify immediate tour creation and duplication.

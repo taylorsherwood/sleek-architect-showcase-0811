@@ -256,7 +256,400 @@ import blogFredericksburg2026 from "@/assets/blog/living-in-fredericksburg-tx.we
 
 import blogAustinPricesDropping from "@/assets/blog/are-austin-home-prices-dropping.webp.asset.json";
 
+import blogAustinPrivateSchools from "@/assets/blog/austin-private-schools-campus.webp.asset.json";
+
 export const seoBlogPosts: BlogPost[] = [
+  {
+    id: "best-private-schools-in-austin",
+    title: "Best Private Schools in Austin: 2026 Guide to Tuition, Admissions, and Locations",
+    metaTitle: "Best Private Schools in Austin: Tuition & Admissions | Echelon Property Group",
+    excerpt: "Compare 14 Austin private schools by tuition, admissions deadlines, grades, accreditation and campus location, plus dated property taxes and neighborhood prices.",
+    author: "Taylor Sherwood",
+    date: "2026-12-31",
+    dateModified: "2026-12-31",
+    readTime: "30 min read",
+    category: "RELOCATION",
+    keywords: "best private schools in Austin, Austin private school tuition, Austin private school admissions, Austin private high schools, Austin private elementary schools",
+    aboutPlaces: ["Austin, Texas", "West Lake Hills, Texas", "Bee Cave, Texas", "Cedar Park, Texas"],
+    imageAlt: "Students and an adult walking beneath limestone arches on a tree-lined school campus",
+    imageCaption: "School campus photograph supplied by Echelon Property Group.",
+    relatedPostIds: ["austin-isd-vs-eanes-isd", "eanes-isd-premium", "austin-property-taxes-explained", "living-in-westlake-hills-austin", "austin-relocation-guide-plan-research-settle"],
+    citation: ["https://nces.ed.gov/surveys/pss/privateschoolsearch/", "https://www.sstx.org/fs/pages/435", "https://www.sstx.org/boarding", "https://www.sstx.org/admission/tuition-affordability", "https://www.sstx.org/accreditations-affiliations", "https://www.sstx.org/admission/application-process", "https://www.sasaustin.org/admissions/faqs", "https://bbk12e1-cdn.myschoolcdn.com/ftpimages/705/misc/misc_232808.pdf", "https://www.smcprep.org/about/history", "https://www.smcprep.org/", "https://www.smcprep.org/admissions/tuition-and-financial-aid", "https://www.austintrinity.org/", "https://www.austintrinity.org/admission/tuition", "https://www.austintrinity.org/about/accreditation", "https://www.austintrinity.org/admission", "https://www.regentsaustin.org/", "https://www.regentsaustin.org/tuition-and-financial-assistance", "https://www.regentsaustin.org/admissions", "https://www.austinwaldorf.org/about/campus-facilities", "https://www.austinwaldorf.org/about", "https://www.austinwaldorf.org/admissions/tuition-affordability", "https://www.austinwaldorf.org/admissions/admissions-process", "https://www.headwaters.org/campuses", "https://www.headwaters.org/admissions/tuition-and-access", "https://www.headwaters.org/about/about-headwaters/accreditation", "https://www.headwaters.org/how-to-apply", "https://griffinschool.org/files/galleries/Academic_Profile_2026_web.pdf", "https://griffinschool.org/files/galleries/Tuition_2026-27_web.pdf", "https://griffinschool.org/mission-values", "https://griffinschool.org/Admissions", "https://www.hpaustin.org/admissions", "https://www.hpaustin.org/admissions/tuition", "https://www.kirbyhallschool.org/school-profile/", "https://www.kirbyhallschool.org/wp-content/uploads/2026/11/Tuition-Form_2027-2028.pdf", "https://www.kirbyhallschool.org/admissions-process/", "https://www.brentwoodchristian.org/", "https://www.brentwoodchristian.org/about/", "https://www.brentwoodchristian.org/admissions/tuition-information/", "https://www.brentwoodchristian.org/admissions/", "https://www.hillcountrychristianschool.org/", "https://www.hillcountrychristianschool.org/wp-content/uploads/2026/08/2026-2027-Academic-School-Profile-final.pdf", "https://www.hillcountrychristianschool.org/admissions/tuition/", "https://www.hillcountrychristianschool.org/admissions/how-to-apply/", "https://www.austinmontessori.org/", "https://www.austinmontessori.org/about/who-we-are/accreditation-and-associations", "https://www.austinmontessori.org/admissions/tuition-and-fees", "https://www.apacademy.org/admissions-center/", "https://www.apacademy.org/admissions-center/tuition/", "https://internationalschooloftexas.com/about/", "https://internationalschooloftexas.com/admissions/tuition-financial-aid/", "https://comptroller.texas.gov/", "https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls", "https://tea.texas.gov/school-and-district-leaders/accountability/academic-accountability/performance-reporting/2026-statewide-multi-year-ratings-spreadsheet.xlsx", "https://traviscad.org/", "https://www.sstx.org/about", "https://www.sasaustin.org/admissions/tuition-and-financial-aid", "https://www.sasaustin.org/about/mission-and-history", "https://www.smcprep.org/admissions/how-to-apply", "https://www.austintrinity.org/about/numbers", "https://www.regentsaustin.org/about-us", "https://www.hpaustin.org/academics", "https://www.kirbyhallschool.org/tuition-financial-aid-info/"],
+    image: blogAustinPrivateSchools.url,
+    heroImage: blogAustinPrivateSchools.url,
+    content: `The best private schools in Austin, judged by published accreditation, grade span, program breadth, and outcomes each school reports, include St. Stephen's Episcopal, St. Andrew's Episcopal, St. Michael's Catholic Preparatory, Trinity Episcopal, Regents, Austin Waldorf, Headwaters, and Griffin. Published tuition runs from about $8,500 to $41,500 a year.
+
+:::intel-gauge-austin-metro
+:::
+
+:::callout
+label: Key takeaways
+class: key-takeaways
+
+- **Tuition spans a wide range.** Among the 14 schools in this guide, published annual tuition runs from $8,500 at Austin Peace Academy (2025 schedule) to $41,500 for upper school day students at St. Stephen's Episcopal School (2026-27), before fees.
+
+- **Most first-round deadlines fall between January 15 and January 25.** St. Andrew's sets January 15, 2027, St. Stephen's sets a January 20 priority deadline, and Trinity and Griffin close later in January.
+
+- **Boarding in Austin.** St. Stephen's Episcopal School offers boarding in grades 8 to 12, with 182 boarding students and seven campus dorms.
+
+- **Two well-known names changed.** St. Gabriel's Catholic School and St. Michael's Catholic Academy unified in November 2022 as St. Michael's Catholic Preparatory School, and Westlake Academy is a public school in Westlake, Texas, near Fort Worth, not an Austin private school.
+
+- **Taxes and tuition are separate costs.** On a $2,000,000 homestead, my calculation from 2026 Travis County rates puts the annual tax bill at about $36,719 in the City of Austin and Austin ISD and about $28,714 in West Lake Hills and Eanes ISD.
+
+:::
+
+I am Taylor Sherwood, and I help buyers across Austin compare neighborhoods, tax bills, and daily logistics. School questions come up often in those conversations, so I built this guide from each school's own published information, the federal private school survey, and Texas Education Agency data. It does not rank schools by student demographics or by unsourced test scores, and Echelon Property Group does not endorse any school. Verify every detail directly with each school before you apply.
+
+## How did I choose the private schools in this guide?
+
+I chose schools using four stated criteria: accreditation by a recognized body, the span of grades served, the breadth of published programs, and outcomes the school itself publishes, such as college matriculation or National Merit recognition. I also looked for geographic spread across West Austin, Central Austin, Southwest Austin, Northwest Austin, and Bee Cave.
+
+I left out schools whose current details I could not confirm from an official or government source. I also excluded charter schools, which are public schools, and preschool-only programs. The result is 14 schools that together cover Episcopal, Catholic, Christian, Islamic, Waldorf, Montessori, International Baccalaureate, and secular college preparatory models.
+
+:::compare-table
+Criterion | What I checked | Where it came from
+Accreditation | Named accrediting bodies | School websites and profiles
+Grade span | Lowest and highest grades offered | School websites and the NCES Private School Survey
+Program breadth | Curriculum model, arts, athletics, boarding, language programs | School websites
+Published outcomes | College matriculation, National Merit recognition, AP recognition | School profiles and websites
+:::
+
+## Which private schools are included, and how do they compare?
+
+The comparison table below lists grades, enrollment, published tuition, location, and accreditation for each school. Tuition years differ because schools publish on different cycles, so each figure carries its year. Fees such as registration, new student, and lunch charges are listed separately where the school publishes them.
+
+:::compare-table
+School | Grades | Enrollment | Published tuition | Campus area | Accreditation stated by the school
+St. Stephen's Episcopal School | 6 to 12, boarding 8 to 12 | 714 | 2026-27: $39,850 (6 to 8), $41,500 (9 to 12) | 6500 St. Stephen's Dr, 78746 | ISAS and SAES
+St. Andrew's Episcopal School | K to 12 | 1,020 (2026-27) | 2026-27: $33,750 (K to 4) to $41,300 (9 to 12) | 1112 W 31st St, 78705; 5901 Southwest Pkwy, 78735 | ISAS and SAES
+St. Michael's Catholic Preparatory School | PreK3 to 12 | 916 (NCES 2023-24, listed under the former St. Gabriel's name) | 2027-28: $27,540 (K to 4) to $33,515 (9 to 12) | 2500 Wimberly Ln and 3000 Barton Creek Blvd, 78735 | ISAS and Texas Catholic Conference of Bishops
+Trinity Episcopal School | PreK to 8 | 653 (NCES 2023-24) | $32,625 (K to 4), $35,175 (5 to 8); year not labeled | 3901 Bee Caves Rd, West Lake Hills, 78746 | ISAS and SAES
+Regents School of Austin | K to 12 | 1,073 (NCES 2023-24) | 2027-28: $15,794 (K) to $25,204 (9 to 12) | 3230 Travis Country Cir, 78735 | Not stated on pages reviewed
+Austin Waldorf School | PreK to 12 | Not published on pages reviewed | 2026-27: $23,744 (1 to 5) to $28,015 (high school) | 8700 South View Rd, 78737 | ISAS
+Headwaters School | 18 months to 12 | 524, 422, and 191 across three NCES campus records (2023-24) | 2026-27: $20,500 (K to 5) to $27,850 (9 to 12) | Menchaca Rd, Brodie Ln, and Rio Grande St | ISAS and TAAPS
+Griffin School | 9 to 12 | 170 | 2026-27: $23,600 to $24,000 by payment plan | 5001 Evans Ave, 78751 | TAAPS
+Hyde Park Schools | 4K to 12 | 775 (NCES 2023-24) | 2027-28: $20,530 (K to 4) to $31,490 (9 to 12) | 3901 Speedway, 78751; 11400 N MoPac, 78759 | Not stated on pages reviewed
+Kirby Hall School | PreK4 to 8 | 129 | 2027-28: $23,457 (K to 8) | 306 W 29th St, 78705 | Cognia, re-accredited 2023
+Brentwood Christian School | K4 to 12 | 679 (NCES 2023-24) | 2026-27: $12,510 (K4 to 5) to $14,055 (9 to 12) | 11908 N Lamar Blvd, 78753 | NCSA and SACS
+Hill Country Christian School | PreK to 12 | 715 | 2026-27: $15,851 (K) to $21,792 (9 to 12) | 12124 RR 620 N, 78750 | Cognia, SAIS, and CESA
+Austin Montessori School | 16 months to 15 years | 350 | 2026-27: elementary $19,992 to $20,297 | 5006 Sunset Trail, 78745, plus two other campuses | AMI recognized
+Austin Peace Academy | PK to 12 | 748 (NCES 2023-24) | 2025 schedule: $8,500 | 5110 Manor Rd, 78723 | Not stated on pages reviewed
+:::
+
+Sources: each school's official website, accessed December 31, 2026, and the [NCES Private School Survey](https://nces.ed.gov/surveys/pss/privateschoolsearch/) for the 2023-24 school year. ISAS is the Independent Schools Association of the Southwest, SAES is the Southwestern Association of Episcopal Schools, TAAPS is the Texas Alliance of Accredited Private Schools, and AMI is the Association Montessori Internationale.
+
+## What should you know about each Austin private school?
+
+Each profile below summarizes grades, enrollment, tuition, campus, accreditation, approach, notable programs, and admissions timing from the school's own pages. Where a school does not publish a figure, I say so rather than estimate it.
+
+### What does St. Stephen's Episcopal School offer?
+
+St. Stephen's Episcopal School is a coeducational boarding and day school serving grades 6 to 12 at 6500 St. Stephen's Drive in 78746, on a campus of more than 370 acres ([St. Stephen's](https://www.sstx.org/fs/pages/435)). The school reports 714 students, and its [boarding program](https://www.sstx.org/boarding) is home to 182 boarding students across seven dorms.
+
+For 2026-27, St. Stephen's lists middle school tuition of $39,850 and upper school tuition of $41,500, plus a $1,000 facilities fee and food service of $2,500 for day students ([tuition page](https://www.sstx.org/admission/tuition-affordability)). The boarding supplement for grades 8 to 12 is $34,250. The school is dually accredited by ISAS and SAES ([accreditations](https://www.sstx.org/accreditations-affiliations)) and describes itself as founded in 1950 by the Episcopal Diocese of Texas.
+
+The priority admission deadline is January 20, and decisions are communicated beginning March 10 ([application process](https://www.sstx.org/admission/application-process)). After January 20, applications are considered on a rolling basis.
+
+### What does St. Andrew's Episcopal School offer?
+
+St. Andrew's Episcopal School serves kindergarten through grade 12 across two campuses: lower and middle school at 1112 West 31st Street in 78705, and upper school at 5901 Southwest Parkway in 78735. For 2026-27, the school reports 1,020 students, with 327 in lower school, 233 in middle school, and 460 in upper school ([St. Andrew's FAQ](https://www.sasaustin.org/admissions/faqs)).
+
+The [2026-27 tuition schedule](https://bbk12e1-cdn.myschoolcdn.com/ftpimages/705/misc/misc_232808.pdf) lists $33,750 for kindergarten through grade 4, $36,515 for grade 5, $38,060 for grades 6 to 8, and $41,300 for grades 9 to 12, including annual fees and lunch. St. Andrew's is accredited by ISAS and SAES, reports that 100% of graduates attend a four-year university, and offers Spanish, Latin, and Mandarin from sixth grade. A shuttle runs between the two campuses for upper school students.
+
+For 2027-28 entry, completed applications are due on or before January 15, 2027, for first-round consideration, with decisions in early March ([St. Andrew's FAQ](https://www.sasaustin.org/admissions/faqs)).
+
+### What happened to St. Gabriel's and St. Michael's Catholic Academy?
+
+St. Gabriel's Catholic School and St. Michael's Catholic Academy unified in November 2022 as St. Michael's Catholic Preparatory School, one independent Catholic school across two campuses ([school history](https://www.smcprep.org/about/history)). The lower and middle school is at 2500 Wimberly Lane, the former St. Gabriel's campus, and the upper school is at 3000 Barton Creek Boulevard, both in 78735.
+
+St. Michael's Prep serves PreK3 through grade 12 and reports 86 campus acres, an 8:1 student-teacher ratio, and an average class size of 16 ([school home page](https://www.smcprep.org/)). The NCES survey for 2023-24 lists 916 students at the Wimberly Lane address under the former St. Gabriel's name ([NCES](https://nces.ed.gov/surveys/pss/privateschoolsearch/)). The school reports dual accreditation by Independent Schools Association of the Southwest and the Texas Catholic Conference of Bishops.
+
+For 2027-28, tuition is $27,540 for kindergarten through fourth grade, $30,760 for fifth through eighth grade, and $33,515 for ninth through twelfth grade ([tuition page](https://www.smcprep.org/admissions/tuition-and-financial-aid)). The admissions pages I reviewed do not publish an application deadline, so ask the enrollment office directly.
+
+### What does Trinity Episcopal School offer?
+
+Trinity Episcopal School serves preschool through grade 8 on a 24-acre campus at 3901 Bee Caves Road in West Lake Hills, which the school describes as five miles from downtown and close to MoPac and Loop 360 ([Trinity](https://www.austintrinity.org/)). NCES lists 653 students for 2023-24.
+
+Trinity's [tuition page](https://www.austintrinity.org/admission/tuition) lists $32,625 for grades K to 4 and $35,175 for grades 5 to 8, including lunch, plus a $1,200 annual registration fee and a one-time $5,000 facility use fee for new K to 8 students. The preschool line on the same page is labeled 2027-2028, but the K to 8 lines do not state a year. Trinity is accredited by ISAS and SAES ([accreditation](https://www.austintrinity.org/about/accreditation)) and reports a 7:1 student-teacher ratio.
+
+Applications for 2027-28 are open until January 25 for grades K to 8 ([Trinity admission](https://www.austintrinity.org/admission)).
+
+### What does Regents School of Austin offer?
+
+Regents School of Austin is a classical Christian school serving grades K to 12 on an 82-acre campus at 3230 Travis Country Circle in southwest Austin, 78735 ([Regents](https://www.regentsaustin.org/)). The school says it educates over 1,000 students, and NCES lists 1,073 for 2023-24. Regents organizes its program as a Grammar School for grades K to 6, a School of Logic for grades 7 and 8, and a School of Rhetoric for grades 9 to 12.
+
+For 2027-28, Regents lists tuition of $15,794 for kindergarten, $21,004 for grades 1 to 4, $23,549 for grades 5 to 8, and $25,204 for grades 9 to 12 ([tuition page](https://www.regentsaustin.org/tuition-and-financial-assistance)). Regular decision applications run from October 1 to January 1, with rolling decisions opening January 2 ([admissions](https://www.regentsaustin.org/admissions)). I did not find an accreditation statement on the Regents pages I reviewed.
+
+### What does Austin Waldorf School offer?
+
+Austin Waldorf School serves pre-kindergarten through 12th grade on more than 30 wooded acres at 8700 South View Road in 78737, in southwest Austin ([campus page](https://www.austinwaldorf.org/about/campus-facilities)). The school describes itself as offering the only fully accredited Waldorf program in Texas, accredited by ISAS ([about](https://www.austinwaldorf.org/about)). It does not publish an enrollment figure on the pages I reviewed.
+
+For 2026-27, tuition is $23,744 for grades 1 to 5, $24,699 for grades 6 to 8, and $28,015 for high school, with separate student fees ([tuition page](https://www.austinwaldorf.org/admissions/tuition-affordability)). For grades 2 to 12, the first review period runs October 7 to January 15, and the second runs January 20 to March 12 ([admissions process](https://www.austinwaldorf.org/admissions/admissions-process)).
+
+### What does Headwaters School offer?
+
+Headwaters School is an independent school serving students from 18 months through grade 12 across three campuses: early childhood at 6305 Menchaca Road, elementary at 9607 Brodie Lane, and middle and high school at 801 Rio Grande Street near downtown ([campuses](https://www.headwaters.org/campuses)). Headwaters uses Montessori in the early years and the International Baccalaureate Middle Years and Diploma Programmes later, with the Diploma Programme beginning in 11th grade.
+
+For 2026-27, Headwaters lists $20,500 for grades K to 5, $25,750 for grades 6 to 8, and $27,850 for grades 9 to 12 ([tuition and access](https://www.headwaters.org/admissions/tuition-and-access)). It is accredited by ISAS and by TAAPS ([accreditation](https://www.headwaters.org/about/about-headwaters/accreditation)). For elementary through high school, Headwaters describes an early decision window from December 1 to February 1 rather than a single deadline ([how to apply](https://www.headwaters.org/how-to-apply)).
+
+### What does Griffin School offer?
+
+Griffin School is a secular college preparatory high school for grades 9 to 12 at 5001 Evans Avenue in central Austin, 78751, founded in 1996. Its [2026-27 academic profile](https://griffinschool.org/files/galleries/Academic_Profile_2026_web.pdf) reports 170 students, a 7:1 student-teacher ratio, an average class size of 12, and 20 AP courses. The profile also reports AP Platinum Honor Roll recognition in 2023, 2024, and 2025.
+
+For 2026-27, tuition is $23,600 on the annual plan, $23,850 on the semester plan, or $24,000 on the monthly plan, plus a $1,500 annual fee ([tuition PDF](https://griffinschool.org/files/galleries/Tuition_2026-27_web.pdf)). Griffin is accredited by TAAPS ([mission and values](https://griffinschool.org/mission-values)). The application deadline for 2027-28 is January 24, 2027 ([admissions](https://griffinschool.org/Admissions)).
+
+### What do Hyde Park Schools offer?
+
+Hyde Park Schools is a Christian school serving 4K through 12th grade on two campuses: 4K through 8th grade at 3901 Speedway in 78751, and 9th through 12th grade at 11400 North MoPac Expressway in 78759 ([Hyde Park admissions](https://www.hpaustin.org/admissions)). NCES lists 775 students for 2023-24. The high school offers AP courses and dual credit, and the school lists TAPPS athletics.
+
+For 2027-28, Hyde Park lists base tuition of $20,530 for grades K to 4, $25,940 for grades 5 to 8, and $31,490 for grades 9 to 12 ([tuition](https://www.hpaustin.org/admissions/tuition)). For 2026-27 entry, the school listed a January priority decision and an April regular decision. I did not find a current accreditation statement on the Hyde Park pages I reviewed, so confirm accreditation directly with the school.
+
+### What does Kirby Hall School offer?
+
+Kirby Hall School is a secular school serving PreK4 through 8th grade at 306 West 29th Street in central Austin, 78705, founded in 1976. Its [school profile](https://www.kirbyhallschool.org/school-profile/) lists 129 students, a maximum class size of 15, no religious affiliation, and Cognia re-accreditation in 2023.
+
+For 2027-28, Kirby Hall lists tuition of $23,457 for kindergarten through 8th grade and $17,000 for PreK4 ([2027-2028 tuition schedule](https://www.kirbyhallschool.org/wp-content/uploads/2026/11/Tuition-Form_2027-2028.pdf)). For 2027-28 entry, early decision applications are due November 1, 2026, and regular decision applications are due February 1, 2027 ([admissions process](https://www.kirbyhallschool.org/admissions-process/)).
+
+### What does Brentwood Christian School offer?
+
+Brentwood Christian School serves K4 through 12th grade on a 44-acre campus at 11908 North Lamar Boulevard in north Austin, 78753 ([Brentwood](https://www.brentwoodchristian.org/)). NCES lists 679 students for 2023-24. The school says it is accredited by the National Christian School Association and the Southern Association of Colleges and Schools, and its high school competes in TAPPS ([about](https://www.brentwoodchristian.org/about/)).
+
+For 2026-27, Brentwood lists tuition of $12,510 for K4 through 5th grade, $13,240 for 6th through 8th grade, and $14,055 for 9th through 12th grade ([tuition](https://www.brentwoodchristian.org/admissions/tuition-information/)). Brentwood uses rolling admissions with no deadline, and applications open around the beginning of October ([admissions](https://www.brentwoodchristian.org/admissions/)).
+
+### What does Hill Country Christian School offer?
+
+Hill Country Christian School of Austin is a classical Christian school serving PreK through 12th grade at 12124 RR 620 North in northwest Austin, 78750, founded in 1996 ([Hill Country](https://www.hillcountrychristianschool.org/)). Its [2026-27 school profile](https://www.hillcountrychristianschool.org/wp-content/uploads/2026/08/2026-2027-Academic-School-Profile-final.pdf) lists 715 students and accreditations from Cognia, the Southern Association of Independent Schools, and the Council on Educational Standards and Accountability.
+
+For 2026-27, tuition is $15,851 for kindergarten, $17,594 for grades 1 to 5, $19,554 for grades 6 to 8, and $21,792 for grades 9 to 12 ([tuition](https://www.hillcountrychristianschool.org/admissions/tuition/)). Early decision runs October 1 to January 31, and open applications run February 1 to April 30 ([how to apply](https://www.hillcountrychristianschool.org/admissions/how-to-apply/)).
+
+### What Montessori options does Austin have?
+
+Austin Montessori School is the largest Montessori program in this guide, serving students from 16 months to 15 years across three campuses, with its main address at 5006 Sunset Trail in south Austin, 78745 ([Austin Montessori](https://www.austinmontessori.org/)). The school reports 350 students enrolled and recognition by AMI, and describes itself as the oldest and largest AMI-recognized school in the Austin area ([accreditation](https://www.austinmontessori.org/about/who-we-are/accreditation-and-associations)).
+
+For 2026-27, Austin Montessori lists elementary tuition from $19,992 to $20,297 and adolescent community tuition from $24,573 to $27,673, depending on schedule ([tuition and fees](https://www.austinmontessori.org/admissions/tuition-and-fees)). Smaller Montessori programs operate across the metro, including in Bee Cave and Cedar Park, according to the [NCES Private School Survey](https://nces.ed.gov/surveys/pss/privateschoolsearch/).
+
+### What does Austin Peace Academy offer?
+
+Austin Peace Academy is an Islamic school serving PK through 12th grade at 5110 Manor Road in east Austin, 78723 ([admissions center](https://www.apacademy.org/admissions-center/)). NCES lists 748 students for 2023-24. The school describes daily classes in Islamic studies, Quran, and Quranic Arabic.
+
+The school's [tuition page](https://www.apacademy.org/admissions-center/tuition/) is headed "2025 Tuition Costs" and lists $8,500 for the first child, plus building, security, registration, and grade-level fees. I did not find an accreditation statement or an application deadline on the pages I reviewed.
+
+### Are there private schools in Bee Cave, Lakeway, and Cedar Park?
+
+Yes, the western and northern suburbs have several private schools, mostly smaller programs. The International School of Texas, an IB World School, opened a purpose-built campus in Bee Cave in August 2024 ([IST](https://internationalschooloftexas.com/about/)), and NCES lists 202 students there for 2023-24. Its tuition page lists $26,500 for grades 1 to 5 and $29,400 for grades 9 to 12, but does not label the year on that page ([IST tuition](https://internationalschooloftexas.com/admissions/tuition-financial-aid/)).
+
+In Cedar Park, NCES lists Summit Christian Academy of Cedar Park with 291 students in PK to 12 and Sapientia Montessori School with 143 students. In far northwest Austin, NCES lists Holy Family Catholic School with 620 students in PK to 8 and St. Dominic Savio Catholic High School with 414 students in grades 9 to 12.
+
+## When are private school applications due in Austin?
+
+Most Austin private schools that publish a deadline set it between early January and late January for fall entry, and several open applications on October 1. A few schools use review windows or rolling admissions instead of a single date. Financial aid deadlines often fall close to the application deadline, so plan both together.
+
+:::compare-table
+School | Published admissions timing | Source
+Kirby Hall School | Early decision November 1, 2026; regular decision February 1, 2027 | [Admissions process](https://www.kirbyhallschool.org/admissions-process/)
+Regents School of Austin | Regular decision October 1 to January 1; rolling from January 2 | [Admissions](https://www.regentsaustin.org/admissions)
+St. Andrew's Episcopal School | First round due January 15, 2027 | [FAQ](https://www.sasaustin.org/admissions/faqs)
+Austin Waldorf School | Grades 2 to 12 first review October 7 to January 15 | [Admissions process](https://www.austinwaldorf.org/admissions/admissions-process)
+St. Stephen's Episcopal School | Priority deadline January 20; decisions from March 10 | [Application process](https://www.sstx.org/admission/application-process)
+Griffin School | Deadline January 24, 2027 | [Admissions](https://griffinschool.org/Admissions)
+Trinity Episcopal School | Applications open until January 25 for K to 8 | [Admission](https://www.austintrinity.org/admission)
+Hill Country Christian School | Early decision October 1 to January 31 | [How to apply](https://www.hillcountrychristianschool.org/admissions/how-to-apply/)
+Headwaters School | Early decision window December 1 to February 1 | [How to apply](https://www.headwaters.org/how-to-apply)
+Hyde Park Schools | Priority decision in January; regular decision in April (2026-27 cycle) | [Admissions](https://www.hpaustin.org/admissions)
+Brentwood Christian School | Rolling admissions, no deadline | [Admissions](https://www.brentwoodchristian.org/admissions/)
+:::
+
+If you are relocating to Austin, start inquiries in early fall, because tours, assessments, and recommendations take time. My [Austin relocation guide](/blog/austin-relocation-guide-plan-research-settle) covers the broader timeline for a move.
+
+## How much does private school cost in Austin?
+
+Published tuition at the schools in this guide ranges from $8,500 to $41,500 per student per year, and the figure depends heavily on grade level and school model. Episcopal and Catholic college preparatory schools generally publish the highest tuition, while several Christian schools publish lower tuition. Fees for registration, new students, lunch, and trips can add to the total.
+
+:::compare-table
+School | Lower grades | Middle grades | High school | Year
+St. Stephen's Episcopal School | n/a | $39,850 | $41,500 | 2026-27
+St. Andrew's Episcopal School | $33,750 (K to 4) | $38,060 (6 to 8) | $41,300 | 2026-27
+Trinity Episcopal School | $32,625 (K to 4) | $35,175 (5 to 8) | n/a | Not labeled
+St. Michael's Catholic Preparatory School | $27,540 (K to 4) | $30,760 (5 to 8) | $33,515 | 2027-28
+Hyde Park Schools | $20,530 (K to 4) | $25,940 (5 to 8) | $31,490 | 2027-28
+Austin Waldorf School | $23,744 (1 to 5) | $24,699 (6 to 8) | $28,015 | 2026-27
+Headwaters School | $20,500 (K to 5) | $25,750 (6 to 8) | $27,850 | 2026-27
+Regents School of Austin | $21,004 (1 to 4) | $23,549 (5 to 8) | $25,204 | 2027-28
+Griffin School | n/a | n/a | $23,600 to $24,000 | 2026-27
+Kirby Hall School | $23,457 (K to 8) | $23,457 (K to 8) | n/a | 2027-28
+Hill Country Christian School | $17,594 (1 to 5) | $19,554 (6 to 8) | $21,792 | 2026-27
+Brentwood Christian School | $12,510 (K4 to 5) | $13,240 (6 to 8) | $14,055 | 2026-27
+Austin Peace Academy | $8,500 | $8,500 | $8,500 | 2025 schedule
+:::
+
+Source: each school's tuition page, accessed December 31, 2026. Tuition is per student and excludes fees unless the school states otherwise.
+
+Most of these schools publish need-based financial aid. St. Stephen's reports that 22% of its student body received more than $6.6 million in financial assistance for 2026-27, and St. Andrew's reports more than $3 million awarded to 155 students. Texas also created the Texas Education Freedom Accounts program, and schools differ on participation: St. Andrew's and Trinity say they are not accepting those funds at this time, while St. Michael's Prep and Hill Country Christian describe the program on their sites. Program rules are set by the state, so confirm eligibility with the [Texas Comptroller](https://comptroller.texas.gov/).
+
+## How does private school tuition compare with the property tax difference between districts?
+
+Private school tuition is an annual cost paid directly to a school, while the cost of living in a particular public school district shows up in home prices and, differently, in property tax bills. In 2026, the tax comparison runs in an unexpected direction: at the same home value, a homestead in West Lake Hills in Eanes ISD pays less in total property tax than a homestead in the City of Austin in Austin ISD.
+
+Using 2026 rates from the [Travis County Tax Office](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls), I calculated homestead tax bills that include the $140,000 school district homestead exemption and local percentage exemptions. These are my calculations, not quotes from any agency.
+
+:::compare-table
+Homestead value | City of Austin / Austin ISD | West Lake Hills / Eanes ISD | Lakeway / Lake Travis ISD | Bee Cave / Lake Travis ISD
+$1,000,000 | $17,716 | $13,779 | $13,607 | $12,066
+$1,500,000 | $27,218 | $21,246 | $21,133 | $18,822
+$2,000,000 | $36,719 | $28,714 | $28,660 | $25,578
+$3,000,000 | $55,721 | $43,648 | $43,713 | $39,090
+:::
+
+Source: 2026 adopted rates, Travis County Tax Office; calculations by Echelon Property Group. Actual bills vary by exemptions, appraisal, and special districts. This is general information, not tax advice.
+
+The price difference between areas is a separate question from taxes. Over the 12 months ending November 30, 2026, Agent Intel (Unlock MLS via MLS Grid), pulled December 31, 2026, shows a median sale price of $1,845,000 in 78746, which is mostly Eanes ISD, compared with $1,362,000 in 78703, $827,500 in 78735, and $880,000 in 78738, which is mostly Lake Travis ISD. ZIP codes do not match district boundaries exactly, so treat these as area figures, not district figures.
+
+:::compare-table
+Area (ZIP) | Closed sales | Median sale price | Median price per sq ft
+78746 | 321 | $1,845,000 | $561
+78703 | 218 | $1,362,000 | $614
+78733 | 86 | $1,332,000 | $431
+78731 | 352 | $1,085,000 | $413
+78738 | 669 | $880,000 | $283
+78704 | 572 | $850,000 | $514
+78735 | 162 | $827,500 | $357
+Austin metro (five counties) | 31,238 | $420,000 | $207
+:::
+
+Source: Agent Intel (Unlock MLS via MLS Grid), residential sales, December 1, 2025 to November 30, 2026, pulled December 31, 2026.
+
+For context, one year of upper school tuition at St. Stephen's is $41,500 for 2026-27, which is more than the entire annual homestead tax bill on a $2,000,000 home in any row of the tax table. Tuition recurs every year for each student, while a purchase price difference is paid once and may be recovered at resale. My guides to the [Eanes ISD premium](/blog/eanes-isd-premium) and [Austin property taxes](/blog/austin-property-taxes-explained) go deeper on both sides.
+
+## What does the public school district landscape look like?
+
+Austin-area public school districts are rated each year by the Texas Education Agency on an A to F scale. In the 2026 ratings, TEA gave Eanes ISD an A with a score of 94, Lake Travis ISD an A with a score of 91, Leander ISD a B with a score of 87, and Austin ISD a B with a score of 81 ([TEA 2026 statewide ratings](https://tea.texas.gov/school-and-district-leaders/accountability/academic-accountability/performance-reporting/2026-statewide-multi-year-ratings-spreadsheet.xlsx)).
+
+:::compare-table
+District | 2026 TEA rating | 2026 score | 2025 rating | Students (TEA 2026)
+Eanes ISD | A | 94 | A | 7,524
+Lake Travis ISD | A | 91 | A | 10,748
+Leander ISD | B | 87 | B | 41,854
+Austin ISD | B | 81 | C | 69,000
+:::
+
+Source: Texas Education Agency, 2026 accountability ratings.
+
+District ratings describe district-wide results, and individual campuses can differ from the district rating. Austin ISD, for example, includes magnet programs with their own admissions processes. For a campus-level comparison of the two districts buyers ask about most, see [Austin ISD vs Eanes ISD](/blog/austin-isd-vs-eanes-isd). Always confirm the assigned schools for a specific address with the district.
+
+## Where are Austin private schools located, and what are the commute corridors?
+
+Austin private schools cluster in a few areas: West Lake Hills and the 78746 hills, the Barton Creek and southwest Austin corridor, central Austin near the University of Texas, and north and northwest Austin along MoPac and RM 620. The table below pairs each school with nearby areas and the main roads that connect them. Distances and drive times vary by hour, so test any route at school drop-off time.
+
+:::compare-table
+Area | Schools located there | Main commute corridors
+West Lake Hills and 78746 | St. Stephen's Episcopal, Trinity Episcopal | Bee Caves Road, Loop 360, MoPac
+Barton Creek and southwest Austin, 78735 | St. Michael's Prep, Regents, St. Andrew's upper school | Southwest Parkway, Loop 1, Loop 360
+Southwest Austin, 78737 and 78745 | Austin Waldorf, Headwaters early childhood and elementary, Austin Montessori | US 290, Brodie Lane, Menchaca Road
+Central Austin, 78701 and 78705 | St. Andrew's lower and middle school, Kirby Hall, Headwaters middle and high school | Lamar Boulevard, Guadalupe Street, MLK Boulevard
+Hyde Park and central north, 78751 | Griffin School, Hyde Park lower and middle school | Speedway, Duval Road, I-35
+North and northwest Austin, 78750 to 78759 | Hyde Park upper school, Hill Country Christian, Brentwood Christian | MoPac, RM 620, North Lamar Boulevard
+East Austin, 78723 | Austin Peace Academy | Manor Road, Airport Boulevard, I-35
+Bee Cave, 78738 | International School of Texas | Highway 71, RM 620
+:::
+
+Nearby neighborhood guides include [Westlake Hills](/communities/westlake-hills), [Rollingwood](/communities/rollingwood), [Barton Creek](/communities/barton-creek), [Tarrytown](/communities/tarrytown), [Hyde Park](/communities/hyde-park), [Northwest Hills](/communities/northwest-hills), [Bee Cave](/communities/bee-cave), and [Lakeway](/communities/lakeway).
+
+## How does school location factor into a home search?
+
+School location factors into a home search mainly through daily drive time, because private schools do not assign students by address. A household that chooses a private school can consider homes across district lines, and the practical question becomes how long the trip to campus takes at drop-off and pick-up times.
+
+Here are neutral logistics to check for any address:
+
+- **Drive time at peak hours.** Test the route from the home to campus on a school day morning and afternoon.
+
+- **Multiple campuses.** Some schools split grades across campuses, such as St. Andrew's, Hyde Park Schools, Headwaters, and St. Michael's Prep, so the relevant campus can change as a student moves up.
+
+- **Transportation options.** Ask each school whether it offers bus or shuttle service. St. Andrew's, for example, runs a shuttle between its two campuses but does not offer bus service to or from homes.
+
+- **Public district assignment.** If public school is a possibility now or later, confirm the assigned district and campuses for the exact address with the district.
+
+- **Boarding.** For boarding students at St. Stephen's, daily commuting matters less, but weekend travel and airport access may matter more.
+
+I do not recommend any area based on schools. The right location depends on your own priorities, schedule, and budget. For broader area comparisons, see [living in Westlake Hills](/blog/living-in-westlake-hills-austin), [living in Tarrytown](/blog/living-in-tarrytown-austin), [living in Barton Creek](/blog/living-in-barton-creek-austin), and [Rollingwood vs Westlake Hills](/blog/rollingwood-vs-westlake-hills).
+
+## How should you verify private school information?
+
+Verify tuition, enrollment, accreditation, and deadlines directly with each school, because schools update these details every year and sometimes mid-cycle. Ask for the current tuition and fee schedule in writing, confirm the application deadline for your entry year, and ask which accrediting body currently accredits the school.
+
+For public school assignment, use the district's own address lookup rather than a listing's school field. For property taxes, pull the parcel record from the [Travis Central Appraisal District](https://traviscad.org/). Echelon Property Group does not endorse or rank schools beyond the stated criteria in this guide.
+
+:::faq
+Q: What are the best private schools in Austin?
+A: There is no single best private school in Austin, so this guide compares schools on accreditation, grade span, program breadth, and outcomes each school publishes. On those criteria, the guide covers St. Stephen's Episcopal, St. Andrew's Episcopal, St. Michael's Catholic Preparatory, Trinity Episcopal, Regents, Austin Waldorf, Headwaters, Griffin, and others. Visit schools and verify details directly.
+
+Q: How much is private school in Austin?
+A: Published tuition at the private schools in this guide ranges from $8,500 per year at Austin Peace Academy, on its 2025 schedule, to $41,500 for upper school day students at St. Stephen's Episcopal School for 2026-27. Many schools fall between about $20,000 and $35,000, depending on grade level. Registration, new student, lunch, and trip fees can add to the total.
+
+Q: What are the best private high schools in Austin?
+A: Austin private high schools in this guide include St. Stephen's Episcopal, St. Andrew's Episcopal, St. Michael's Catholic Preparatory, Regents, Austin Waldorf, Headwaters, Griffin, Hyde Park Schools, Brentwood Christian, Hill Country Christian, and Austin Peace Academy. They differ in curriculum, religious affiliation, size, and tuition. Compare accreditation, course offerings such as AP or IB, and outcomes each school publishes, then visit.
+
+Q: What are the best private elementary schools in Austin?
+A: Private elementary options in this guide include St. Andrew's Episcopal, Trinity Episcopal, St. Michael's Catholic Preparatory, Regents, Austin Waldorf, Headwaters, Hyde Park Schools, Kirby Hall, Brentwood Christian, Hill Country Christian, and Austin Montessori. St. Stephen's and Griffin do not serve elementary grades. Compare accreditation, class size, curriculum approach, and location, and confirm openings directly with each school.
+
+Q: Are there non religious private schools in Austin?
+A: Yes, Austin has secular private schools. Kirby Hall School states that it has no religious affiliation and serves PreK4 through 8th grade. Griffin School describes itself as a college preparatory high school for grades 9 to 12. Austin Montessori School follows the Montessori method, and Headwaters School combines Montessori and International Baccalaureate programs. Confirm each school's current approach directly.
+
+Q: Are there private boarding schools in Austin Texas?
+A: Yes, St. Stephen's Episcopal School is a boarding and day school in Austin serving grades 6 to 12, with boarding offered in grades 8 to 12. The school reports 182 boarding students and seven campus dorms on more than 370 acres. For 2026-27, the boarding supplement is $34,250 on top of tuition, and the priority admission deadline is January 20.
+
+Q: How many private schools are in Austin?
+A: The NCES Private School Survey for 2023-24 lists 73 private schools with an Austin city address, ranging from preschool programs to PK-12 schools. Additional private schools are listed under nearby cities such as Bee Cave, Cedar Park, West Lake Hills, and Round Rock. Counts change as schools open, close, or merge, so check the current NCES listing.
+
+Q: What is the most expensive private school in Austin?
+A: Among schools in this guide, St. Stephen's Episcopal School lists the highest day tuition, at $41,500 for grades 9 to 12 in 2026-27, with St. Andrew's Episcopal School close behind at $41,300 for grades 9 to 12. Boarding adds a $34,250 supplement. This comparison covers only the schools reviewed here, not every private school in the Austin area.
+:::
+
+## Sources
+
+- St. Stephen's Episcopal School, [Affordability and Tuition](https://www.sstx.org/admission/tuition-affordability), [About](https://www.sstx.org/about), [Our Campus](https://www.sstx.org/fs/pages/435), [Boarding](https://www.sstx.org/boarding), [Application Process](https://www.sstx.org/admission/application-process), and [Accreditations and Affiliations](https://www.sstx.org/accreditations-affiliations).
+
+- St. Andrew's Episcopal School, [Tuition and Financial Aid](https://www.sasaustin.org/admissions/tuition-and-financial-aid), [2026-27 Tuition and Fees PDF](https://bbk12e1-cdn.myschoolcdn.com/ftpimages/705/misc/misc_232808.pdf), [Admissions FAQ](https://www.sasaustin.org/admissions/faqs), and [Mission and History](https://www.sasaustin.org/about/mission-and-history).
+
+- St. Michael's Catholic Preparatory School, [History](https://www.smcprep.org/about/history), [Home](https://www.smcprep.org/), [Tuition and Financial Aid](https://www.smcprep.org/admissions/tuition-and-financial-aid), and [How to Apply](https://www.smcprep.org/admissions/how-to-apply).
+
+- Trinity Episcopal School, [Home](https://www.austintrinity.org/), [Tuition and Assistance](https://www.austintrinity.org/admission/tuition), [Admission](https://www.austintrinity.org/admission), [Accreditation](https://www.austintrinity.org/about/accreditation), and [By the Numbers](https://www.austintrinity.org/about/numbers).
+
+- Regents School of Austin, [Home](https://www.regentsaustin.org/), [About Us](https://www.regentsaustin.org/about-us), [Tuition and Financial Assistance](https://www.regentsaustin.org/tuition-and-financial-assistance), and [Admissions](https://www.regentsaustin.org/admissions).
+
+- Austin Waldorf School, [Tuition and Affordability](https://www.austinwaldorf.org/admissions/tuition-affordability), [About](https://www.austinwaldorf.org/about), [Campus and Facilities](https://www.austinwaldorf.org/about/campus-facilities), and [Admissions Process](https://www.austinwaldorf.org/admissions/admissions-process).
+
+- Headwaters School, [Tuition and Access](https://www.headwaters.org/admissions/tuition-and-access), [Campuses](https://www.headwaters.org/campuses), [Accreditation](https://www.headwaters.org/about/about-headwaters/accreditation), and [How to Apply](https://www.headwaters.org/how-to-apply).
+
+- Griffin School, [2026-27 Academic Profile](https://griffinschool.org/files/galleries/Academic_Profile_2026_web.pdf), [2026-27 Tuition and Fees](https://griffinschool.org/files/galleries/Tuition_2026-27_web.pdf), [Admissions](https://griffinschool.org/Admissions), and [Mission and Values](https://griffinschool.org/mission-values).
+
+- Hyde Park Schools, [Admissions](https://www.hpaustin.org/admissions), [Tuition](https://www.hpaustin.org/admissions/tuition), and [Academics](https://www.hpaustin.org/academics).
+
+- Kirby Hall School, [Tuition and Financial Aid](https://www.kirbyhallschool.org/tuition-financial-aid-info/), [2027-2028 Tuition and Fees](https://www.kirbyhallschool.org/wp-content/uploads/2026/11/Tuition-Form_2027-2028.pdf), [School Profile](https://www.kirbyhallschool.org/school-profile/), and [Admissions Process](https://www.kirbyhallschool.org/admissions-process/).
+
+- Brentwood Christian School, [Tuition Information](https://www.brentwoodchristian.org/admissions/tuition-information/), [About](https://www.brentwoodchristian.org/about/), [Home](https://www.brentwoodchristian.org/), and [Admissions](https://www.brentwoodchristian.org/admissions/).
+
+- Hill Country Christian School of Austin, [Home](https://www.hillcountrychristianschool.org/), [Tuition](https://www.hillcountrychristianschool.org/admissions/tuition/), [2026-27 School Profile](https://www.hillcountrychristianschool.org/wp-content/uploads/2026/08/2026-2027-Academic-School-Profile-final.pdf), and [How to Apply](https://www.hillcountrychristianschool.org/admissions/how-to-apply/).
+
+- Austin Montessori School, [Home](https://www.austinmontessori.org/), [Tuition and Fees](https://www.austinmontessori.org/admissions/tuition-and-fees), and [Accreditation and Associations](https://www.austinmontessori.org/about/who-we-are/accreditation-and-associations).
+
+- Austin Peace Academy, [Admissions Center](https://www.apacademy.org/admissions-center/) and [Tuition](https://www.apacademy.org/admissions-center/tuition/).
+
+- International School of Texas, [About](https://internationalschooloftexas.com/about/) and [Tuition and Financial Aid](https://internationalschooloftexas.com/admissions/tuition-financial-aid/).
+
+- National Center for Education Statistics, [Private School Universe Survey search](https://nces.ed.gov/surveys/pss/privateschoolsearch/), 2023-24 data, accessed December 31, 2026.
+
+- Texas Education Agency, [2026 statewide multi-year ratings spreadsheet](https://tea.texas.gov/school-and-district-leaders/accountability/academic-accountability/performance-reporting/2026-statewide-multi-year-ratings-spreadsheet.xlsx).
+
+- Travis County Tax Office, [2026 tax rates for taxing entities](https://www.traviscountytx.gov/images/tax_assessor/truth_in_taxation/qryJurisRateWeb2026.xls).
+
+- Agent Intel (Unlock MLS via MLS Grid), residential sales statistics for ZIPs 78746, 78703, 78733, 78731, 78738, 78704, 78735, and the Austin metro, December 1, 2025 to November 30, 2026, pulled December 31, 2026.
+
+## Planning your Austin home search
+
+If you are comparing homes across Austin and want a clear picture of drive times, district assignments, and 2026 tax bills for specific addresses, [schedule a private consultation](/contact). I can pull address-level details and recent comparable sales so you can weigh each option on the facts. You can also browse [Austin luxury homes for sale](/austin-luxury-homes-for-sale) or read my guide to [moving to Austin](/moving-to-austin-texas).
+
+**About the author:** Taylor Sherwood, REALTOR®, CLHMS, ABR, GRI, is the founder of Echelon Property Group, brokered by Engel & Völkers Austin, and is licensed in Texas and Tennessee. Learn more [about Taylor](/about).`,
+  },
   {
     id: "are-austin-home-prices-dropping",
     title: "Are Austin Home Prices Dropping? Luxury vs the Rest of the Market",
@@ -11026,7 +11419,9 @@ href: /contact
     relatedPostIds: ["tarrytown-vs-bryker-woods", "tarrytown-vs-westlake-austin", "living-in-clarksville-austin", "what-makes-pemberton-heights-desirable"],
     image: blogTarrytownHero.url,
     heroImage: blogTarrytownHero.url,
-    content: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+    content: `For private-campus locations around central and west Austin, my [Austin private schools guide](/blog/best-private-schools-in-austin) compares tuition, grade spans, admissions and commute corridors without recommending a neighborhood based on schools.
+
+For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 
 **Short answer:** Living in Tarrytown means owning in a central West Austin neighborhood in ZIP 78703, set between MoPac and Lake Austin, with tree-lined streets, Austin ISD schools and city parks along the water. Tarrytown homes sold at a median of $1,677,500 over the 12 months ending October 31, 2026, per Agent Intel (Unlock MLS via MLS Grid), pulled November 24, 2026.
 
@@ -11279,7 +11674,9 @@ href: /contact
     relatedPostIds: ["rollingwood-vs-westlake-hills", "78746-luxury-homes-guide-for-smart-buyers", "eanes-isd-premium", "rob-roy-austin-gated-luxury"],
     image: blogWestlakeHillsHero.url,
     heroImage: blogWestlakeHillsHero.url,
-    content: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+    content: `Considering private school alongside a West Lake Hills home search? My [Austin private schools guide](/blog/best-private-schools-in-austin) compares St. Stephen's, Trinity and other campuses by tuition, admissions and daily commute corridors.
+
+For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 
 **Short answer:** Living in West Lake Hills means owning in a [small, separately incorporated city](https://www.westlakehills.gov/117/History-of-West-Lake-Hills) in the Hill Country about six miles west of downtown Austin, in ZIP 78746 and Eanes ISD. Homes there sold at a median of about $2.40 million over the 12 months ending October 31, 2026, per Unlock MLS data.
 
@@ -15917,7 +16314,9 @@ A: You are not required to have one, but the on-site sales counselor works for t
     image: blogEanesIsdPremium,
     heroImage: blogEanesIsdPremium,
     imageAlt: "Modern minimalist West Austin home with a glowing pool at dusk, floor-to-ceiling glass doors open to an open-concept living and dining area under a purple-pink sky",
-    content: `On August 18, 2026, the Eanes ISD board adopted a tax rate of $0.8254 per $100 of value. The next night, Lake Travis ISD adopted $1.0329. The two districts share a border west of Austin and, thanks to state compression, the exact same maintenance and operations rate of $0.7054. The entire 20.75-cent gap is debt. Eanes carries 12 cents of it. Lake Travis carries 32.75.
+    content: `Comparing a public district purchase with private tuition? My [Austin private schools guide](/blog/best-private-schools-in-austin) covers 14 schools, dated tuition, admissions and a 2026 homestead tax comparison.
+
+On August 18, 2026, the Eanes ISD board adopted a tax rate of $0.8254 per $100 of value. The next night, Lake Travis ISD adopted $1.0329. The two districts share a border west of Austin and, thanks to state compression, the exact same maintenance and operations rate of $0.7054. The entire 20.75-cent gap is debt. Eanes carries 12 cents of it. Lake Travis carries 32.75.
 
 That is the quiet half of the Eanes premium. The loud half is in the MLS. Over the twelve months ending August 31, 2026, homes in 78746 closed at a median of $563 per square foot. Across the line in 78738, the number was $281. Across Lake Austin in 78732, Leander ISD territory, it was $271. Buyers on the Eanes side are paying two times per foot for roughly the same amount of house.
 
@@ -27874,7 +28273,9 @@ West Lake Hills, Barton Creek, Tarrytown, and Lake Austin waterfront communities
     id: "austin-property-taxes-explained",
     title: "Austin Property Taxes Explained",
     excerpt: "A comprehensive guide to understanding property taxes in Austin, Texas. Learn about tax rates, exemptions, protests, and how property taxes affect luxury real estate.",
-    content: `## Understanding Property Taxes in Austin Texas
+    content: `For the separate costs of private tuition and homeownership, my [Austin private schools guide](/blog/best-private-schools-in-austin) compares school fees with 2026 homestead tax bills in Austin, West Lake Hills, Lakeway and Bee Cave.
+
+## Understanding Property Taxes in Austin Texas
 
 For a worked 2026 homestead example and how taxes fit alongside mortgage payments and utilities, see my [cost of living in Austin guide](/blog/cost-of-living-in-austin).
 

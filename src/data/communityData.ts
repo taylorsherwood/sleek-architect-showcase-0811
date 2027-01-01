@@ -66,7 +66,9 @@ export const communityPages: CommunityData[] = [
     priceRange: formatNeighborhoodMedian("westlake-hills"),
     image: westlakeHillsImg,
     heroImage: westlakeHillsHeroImg,
-    overview: `For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+    overview: `For St. Stephen's, Trinity and other Austin campuses, my [private schools guide](/blog/best-private-schools-in-austin) compares tuition, admissions and campus locations. Confirm school details directly and test daily drive times from the address you are considering.
+
+For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
 
 For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 
@@ -153,7 +155,9 @@ Canopy and canyon views come with upkeep. Our [Austin wildfire risk guide](/blog
     priceRange: formatNeighborhoodMedian("barton-creek"),
     image: bartonCreekCommunityImg,
     heroImage: bartonCreekHeroImg,
-    overview: `For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
+    overview: `For St. Michael's Prep, Regents, St. Andrew's upper school and other campuses, my [Austin private schools guide](/blog/best-private-schools-in-austin) compares tuition, admissions and southwest Austin commute corridors. School selection and housing preferences are separate decisions.
+
+For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 
 Relocating from Tennessee? Our [Austin vs Nashville guide](/blog/austin-vs-nashville) compares Barton Creek with Belle Meade, Brentwood and Franklin on price per square foot, taxes and insurance.
 
@@ -275,7 +279,9 @@ The combination of country club amenities, top schools, and proximity to Austin'
     metaDescription: "Find luxury homes for sale in Tarrytown Austin. Tree-lined streets, walkable to downtown, and classic Austin charm.",
     priceRange: formatNeighborhoodMedian("tarrytown"),
     image: tarrytownImg,
-    overview: `For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
+    overview: `Comparing private campuses near central Austin? My [Austin private schools guide](/blog/best-private-schools-in-austin) covers tuition, admissions and the locations of St. Andrew's, Kirby Hall, Headwaters and other schools. Test peak-hour routes from any prospective home.
+
+For the December 30, 2026 comparison of metro and luxury price tiers, read [are Austin home prices dropping](/blog/are-austin-home-prices-dropping).
 
 For a dated side-by-side comparison of prices, waterfront and golf settings, schools and parcel-specific taxes, read my [2026 guide to Austin's best luxury neighborhoods](/blog/best-luxury-neighborhoods-in-austin).
 

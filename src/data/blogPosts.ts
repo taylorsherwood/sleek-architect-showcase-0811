@@ -456,7 +456,9 @@ If you want to understand how infill activity affects a specific neighborhood or
     heroImage: blogAustinIsdVsEanesIsd.url,
     imageAlt: "Students with backpacks walking toward a modern Austin-area school campus with limestone architecture and mature trees, representing the daily reality behind Austin ISD vs Eanes ISD district decisions",
     imageCaption: "For Austin buyers, the choice between Austin ISD and Eanes ISD shapes property values, neighborhood character, and long-term investment potential.",
-    content: `
+    content: `For another school option, my [Austin private schools guide](/blog/best-private-schools-in-austin) compares 14 campuses by tuition, grade span, accreditation and admissions, with dated taxes and location logistics.
+
+
 
 For buyers relocating to Austin or moving within the city, school district boundaries often shape where people look before they ever schedule a showing. Austin ISD and Eanes ISD are the two districts that come up most often in this conversation, and the differences between them go well beyond test scores.
 

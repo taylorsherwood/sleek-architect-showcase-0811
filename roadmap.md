@@ -335,3 +335,8 @@
 - [x] Give tours-only staff a profile screen for their name, contact details, social links, and headshot.
 - [x] Keep the existing buyer-tour layout and Echelon Property Group branding while using the assigned advisor throughout the page and sharing preview.
 - [x] Verify Heather's profile, a new advisor-branded tour, and Taylor's existing tours on desktop and phone.
+
+# Austin private schools guide
+- [x] Add the supplied guide and campus photo with eight complete tables, eight FAQs, original sources and the Greater Austin market slider.
+- [x] Add five article and three community backlinks and update the public assistant catalogs.
+- [x] Refresh the sitemap and verify desktop/phone rendering, metadata, eight complete tables, eight FAQs and schema, cover, Insights navigation and all eight backlinks. Supplied figures retained, not independently reverified.

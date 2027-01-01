@@ -65,6 +65,7 @@ const AdminTeam = () => {
   const [members, setMembers] = useState<TeamMember[]>([]);
   const [loadingData, setLoadingData] = useState(true);
   const [email, setEmail] = useState("");
+  const [fullName, setFullName] = useState("");
   const [role, setRole] = useState<TeamRole>("tour_editor");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -92,6 +93,11 @@ const AdminTeam = () => {
 
   const addMember = async () => {
     const value = email.trim();
+    const name = fullName.trim();
+    if (!name) {
+      setError("Enter her full name.");
+      return;
+    }
     if (!value) {
       setError("Enter her email address.");
       return;
@@ -103,7 +109,7 @@ const AdminTeam = () => {
 
     const { data, error: invokeError } = await supabase.functions.invoke<
       { ok?: boolean; email?: string; password?: string | null; existing_account?: boolean }
-    >("manage-team-access", { body: { action: "invite", email: value, role } });
+    >("manage-team-access", { body: { action: "invite", email: value, role, full_name: name } });
 
     if (invokeError || !data?.ok) {
       setError(await messageFrom(invokeError));
@@ -117,6 +123,7 @@ const AdminTeam = () => {
       existing_account: Boolean(data.existing_account),
     });
     setEmail("");
+    setFullName("");
     setSubmitting(false);
     load();
   };
@@ -212,8 +219,8 @@ const AdminTeam = () => {
           >
             <h2 className="font-display text-2xl mb-2">Add a team member</h2>
             <p className="text-sm text-muted-foreground mb-5 max-w-2xl">
-              Enter her email address and choose what she can reach. She gets a temporary password
-              you can share with her, then she signs in at the admin sign-in page.
+              Enter her name and email address and choose what she can reach. She gets a temporary
+              password you can share with her, then she signs in at the admin sign-in page.
             </p>
 
             <fieldset className="mb-5">
@@ -244,6 +251,21 @@ const AdminTeam = () => {
                 ))}
               </div>
             </fieldset>
+
+            <label htmlFor="team-member-name" className="block text-xs uppercase tracking-wider mb-2">
+              Full name
+            </label>
+            <input
+              id="team-member-name"
+              type="text"
+              required
+              maxLength={120}
+              autoComplete="off"
+              value={fullName}
+              onChange={(event) => setFullName(event.target.value)}
+              className="mb-5 w-full max-w-2xl border border-border px-4 py-3 bg-white text-foreground"
+              placeholder="Her full name"
+            />
 
             <label htmlFor="team-member-email" className="block text-xs uppercase tracking-wider mb-2">
               Email address

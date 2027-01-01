@@ -340,3 +340,7 @@
 - [x] Add the supplied guide and campus photo with eight complete tables, eight FAQs, original sources and the Greater Austin market slider.
 - [x] Add five article and three community backlinks and update the public assistant catalogs.
 - [x] Refresh the sitemap and verify desktop/phone rendering, metadata, eight complete tables, eight FAQs and schema, cover, Insights navigation and all eight backlinks. Supplied figures retained, not independently reverified.
+
+# Team access and tour profile fixes
+- [ ] Allow removal of tours-only members while preserving self-removal and last-admin protections.
+- [ ] Create a tour profile during team invitation and verify immediate tour creation and duplication.

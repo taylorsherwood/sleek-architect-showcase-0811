@@ -153,6 +153,11 @@ Deno.serve(async (request) => {
     const role = body.role;
     if (!isTeamRole(role)) return json({ error: "Choose an access level." }, 400);
 
+    const requestedFullName = String(body.full_name ?? "").trim();
+    if (requestedFullName.length > 120) {
+      return json({ error: "Enter her full name, up to 120 characters." }, 400);
+    }
+
     const { data: users, error: usersError } = await admin.auth.admin.listUsers({
       page: 1,
       perPage: 1000,
@@ -160,6 +165,14 @@ Deno.serve(async (request) => {
     if (usersError) return json({ error: "Could not add this person. Please try again." }, 500);
 
     const existing = (users?.users ?? []).find((u) => (u.email ?? "").toLowerCase() === email);
+    // The previously published invitation form has no name field. Keep it
+    // working until the updated form is published; the member can refine her
+    // name, photo, and contact details later in Your Profile.
+    const fullName = (
+      requestedFullName
+      || String(existing?.user_metadata?.full_name ?? "").trim()
+      || email.split("@")[0]
+    ).slice(0, 120);
 
     const { data: existingRoles, error: existingRolesError } = await admin
       .from("user_roles")
@@ -183,6 +196,18 @@ Deno.serve(async (request) => {
       }
       userId = created.data.user.id;
       createdNow = true;
+    }
+
+    // Create the advisor profile before granting tour access. tours.agent_id
+    // references this profile, so a new member can create or duplicate a tour
+    // immediately instead of failing on a missing profile.
+    const { error: profileError } = await admin.from("tour_agent_profiles").upsert(
+      { user_id: userId, full_name: fullName, title: "Advisor", email },
+      { onConflict: "user_id", ignoreDuplicates: true },
+    );
+    if (profileError) {
+      if (createdNow && userId) await admin.auth.admin.deleteUser(userId);
+      return json({ error: "Could not create her tour profile. Please try again." }, 500);
     }
 
     const { error: insertError } = await admin
@@ -223,12 +248,17 @@ Deno.serve(async (request) => {
 
   if (action === "remove") {
     const userId = String(body.user_id ?? "");
-    const currentAdmins = await adminIdsOf(admin);
-    if (currentAdmins === null) {
+    const [currentTeam, currentAdmins] = await Promise.all([teamIdsOf(admin), adminIdsOf(admin)]);
+    if (currentTeam === null || currentAdmins === null) {
       return json({ error: "Could not update the team. Please try again." }, 500);
     }
 
-    const decision = decideRemoval({ targetId: userId, callerId: caller.id, adminIds: currentAdmins });
+    const decision = decideRemoval({
+      targetId: userId,
+      callerId: caller.id,
+      teamIds: currentTeam,
+      adminIds: currentAdmins,
+    });
     if (!decision.ok) return json({ error: decision.reason }, 400);
 
     const { error: deleteRoleError } = await admin.from("user_roles").delete().eq("user_id", userId);

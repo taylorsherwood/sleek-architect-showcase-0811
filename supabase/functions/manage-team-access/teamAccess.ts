@@ -54,11 +54,14 @@ export type RemovalDecision = { ok: true } | { ok: false; reason: string };
 export function decideRemoval(options: {
   targetId: string;
   callerId: string;
+  teamIds: string[];
   adminIds: string[];
 }): RemovalDecision {
-  const { targetId, callerId, adminIds } = options;
-  if (!adminIds.includes(targetId)) return { ok: false, reason: "That account is not on the team." };
+  const { targetId, callerId, teamIds, adminIds } = options;
+  if (!teamIds.includes(targetId)) return { ok: false, reason: "That account is not on the team." };
   if (targetId === callerId) return { ok: false, reason: "You cannot remove your own access." };
-  if (adminIds.length <= 1) return { ok: false, reason: "You cannot remove the last admin." };
+  if (adminIds.includes(targetId) && adminIds.length <= 1) {
+    return { ok: false, reason: "You cannot remove the last admin." };
+  }
   return { ok: true };
 }

@@ -70,20 +70,50 @@ test("only a real email address is accepted", () => {
 
 test("the last admin can never be removed", () => {
   expect(
-    decideRemoval({ targetId: "solo", callerId: "solo", adminIds: ["solo"] }),
+    decideRemoval({ targetId: "solo", callerId: "solo", teamIds: ["solo"], adminIds: ["solo"] }),
   ).toEqual({ ok: false, reason: "You cannot remove your own access." });
 
   expect(
-    decideRemoval({ targetId: "other", callerId: "solo", adminIds: ["solo"] }),
+    decideRemoval({ targetId: "other", callerId: "solo", teamIds: ["solo"], adminIds: ["solo"] }),
   ).toEqual({ ok: false, reason: "That account is not on the team." });
 
   expect(
-    decideRemoval({ targetId: "new-admin", callerId: "solo", adminIds: ["solo", "new-admin"] }),
+    decideRemoval({
+      targetId: "new-admin",
+      callerId: "solo",
+      teamIds: ["solo", "new-admin"],
+      adminIds: ["solo", "new-admin"],
+    }),
   ).toEqual({ ok: true });
 
   expect(
-    decideRemoval({ targetId: "stranger", callerId: "solo", adminIds: ["solo", "new-admin"] }),
+    decideRemoval({
+      targetId: "stranger",
+      callerId: "solo",
+      teamIds: ["solo", "new-admin"],
+      adminIds: ["solo", "new-admin"],
+    }),
   ).toEqual({ ok: false, reason: "That account is not on the team." });
+});
+
+test("a tours-only member can be removed while the remaining admin stays protected", () => {
+  expect(
+    decideRemoval({
+      targetId: "tour-editor",
+      callerId: "admin",
+      teamIds: ["admin", "tour-editor"],
+      adminIds: ["admin"],
+    }),
+  ).toEqual({ ok: true });
+
+  expect(
+    decideRemoval({
+      targetId: "admin",
+      callerId: "admin",
+      teamIds: ["admin", "tour-editor"],
+      adminIds: ["admin"],
+    }),
+  ).toEqual({ ok: false, reason: "You cannot remove your own access." });
 });
 
 test("only the two real access levels are accepted", () => {

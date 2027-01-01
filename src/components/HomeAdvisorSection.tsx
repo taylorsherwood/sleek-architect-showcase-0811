@@ -87,7 +87,7 @@ const AdvisorSection = () => (
             <div className="grid grid-cols-1 sm:grid-cols-[auto_auto] items-center gap-y-12 gap-x-10 justify-start">
               {/* Row 1, CTAs */}
               <Link
-                to="/contact"
+                to="/about#team"
                 className="inline-block text-minimal px-8 py-3.5 transition-all duration-300"
                 style={{
                   border: "1px solid hsl(var(--gold))",

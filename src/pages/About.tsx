@@ -136,7 +136,7 @@ const About = () => (
 
       <LakeBand />
 
-      <section className="ev-panel" aria-labelledby="about-founder-title">
+      <section id="team" className="ev-panel" aria-labelledby="about-founder-title">
         <div className="ev-wrap ev-section ev-founder">
           <OptimizedImage src={taylorAboutHeadshot.url} alt="Taylor Sherwood, founder of Echelon Property Group" width={800} height={1000} />
           <div>

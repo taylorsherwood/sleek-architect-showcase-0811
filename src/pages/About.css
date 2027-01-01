@@ -130,3 +130,5 @@
   .ev-about .ev-place-photos img:last-child { height: 200px; }
 }
 @media (prefers-reduced-motion: reduce) { .ev-about .ev-link, .ev-about .ev-btn { transition: none; } }
+
+#team { scroll-margin-top: 96px; }

@@ -3,3 +3,4 @@
 - Use only routing-service durations for drive labels; missing estimates remain explicitly unavailable rather than guessed.
 - Scope approved E&V neutral overrides to .tour-page and .tour-itinerary so buyer pages and editor previews share readable colors without changing the rest of the site.
 - Read and write buyer feedback only through the visitor-key database functions; direct public table access would expose other visitors' feedback.
+- Resolve advisor presentation from `tours.agent_id` and `tour_agent_profiles`; keep the shared Echelon Property Group branding and never hard-code one advisor into all tours.

@@ -108,7 +108,7 @@ const labelClass = "block text-[10px] uppercase tracking-[0.18em] text-[#666666]
 const AdminTourEditor = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { user, isAdmin, loading, signOut } = useAuth();
+  const { user, canManageTours, loading, signOut } = useAuth();
 
   const [tour, setTour] = useState<Tour | null>(null);
   const [stops, setStops] = useState<TourStop[]>([]);
@@ -132,7 +132,7 @@ const AdminTourEditor = () => {
   const [saveError, setSaveError] = useState("");
 
   useEffect(() => {
-    if (!id || !isAdmin) return;
+    if (!id || !canManageTours) return;
     setReady(false);
     setMissing(false);
 
@@ -170,7 +170,7 @@ const AdminTourEditor = () => {
     return () => {
       if (timerRef.current !== null) window.clearTimeout(timerRef.current);
     };
-  }, [id, isAdmin]);
+  }, [id, canManageTours]);
 
   const persist = async () => {
     const current = tourRef.current;
@@ -319,7 +319,7 @@ const AdminTourEditor = () => {
 
   if (loading) return <div className="min-h-screen bg-background" />;
   if (!user) return <Navigate to="/admin/login" replace />;
-  if (!isAdmin) {
+  if (!canManageTours) {
     return (
       <div className="min-h-screen bg-background">
         <Navigation />

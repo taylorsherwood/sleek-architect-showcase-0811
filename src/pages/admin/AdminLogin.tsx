@@ -22,7 +22,7 @@ const AdminLogin = () => {
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const next = safeNext(params.get("next"));
-  const { user, isAdmin, loading } = useAuth();
+  const { user, isAdmin, isTourEditor, loading } = useAuth();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
@@ -37,8 +37,9 @@ const AdminLogin = () => {
         return;
       }
       if (isAdmin) navigate("/admin", { replace: true });
+      else if (isTourEditor) navigate("/admin/tours", { replace: true });
     }
-  }, [user, isAdmin, loading, navigate, next]);
+  }, [user, isAdmin, isTourEditor, loading, navigate, next]);
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -98,7 +99,7 @@ const AdminLogin = () => {
               </button>
             </form>
 
-            {user && !isAdmin && !loading && (
+            {user && !isAdmin && !isTourEditor && !loading && (
               <p className="mt-8 text-sm text-destructive border border-destructive p-4">
                 Signed in as {user.email}, but this account does not have admin access.
               </p>

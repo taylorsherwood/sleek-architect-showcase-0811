@@ -140,6 +140,19 @@ const AdminDashboard = () => {
             </Link>
           </section>
 
+          <section aria-labelledby="team-access-heading" className="-mt-12 mb-12 border-b border-border py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            <div>
+              <h2 id="team-access-heading" className="text-2xl font-display text-architectural mb-2">Team Access</h2>
+              <p className="text-sm text-muted-foreground">Add a team member so she can sign in and build buyer tours.</p>
+            </div>
+            <Link
+              to="/admin/team"
+              className="text-minimal border border-foreground px-6 py-3 hover:bg-foreground hover:text-background transition-colors text-center shrink-0"
+            >
+              MANAGE TEAM ACCESS
+            </Link>
+          </section>
+
           {loadingData ? (
             <p className="text-muted-foreground">Loading…</p>
           ) : (

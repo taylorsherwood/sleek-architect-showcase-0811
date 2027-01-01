@@ -7,7 +7,7 @@ import { formatTourDate, uniqueSlug, duplicateBuyerTour, type Tour, type TourSto
 import { tourShareUrl } from "@/lib/tourSharing";
 
 const AdminTours = () => {
-  const { user, isAdmin, loading, signOut } = useAuth();
+  const { user, canManageTours, loading, signOut } = useAuth();
   const navigate = useNavigate();
   const [tours, setTours] = useState<Tour[]>([]);
   const [showArchived, setShowArchived] = useState(false);
@@ -30,8 +30,8 @@ const AdminTours = () => {
   };
 
   useEffect(() => {
-    if (isAdmin) load();
-  }, [isAdmin]);
+    if (canManageTours) load();
+  }, [canManageTours]);
 
   const createTour = async () => {
     if (!buyerName.trim() || buyerName.trim().length > 200) {
@@ -88,7 +88,7 @@ const AdminTours = () => {
 
   if (loading) return <div className="min-h-screen bg-background" />;
   if (!user) return <Navigate to="/admin/login" replace />;
-  if (!isAdmin) {
+  if (!canManageTours) {
     return (
       <div className="min-h-screen bg-background">
         <Navigation />
